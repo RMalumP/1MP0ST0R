@@ -103,3 +103,8 @@
 .preg-box .on-vote-btn{width:100%}
 #preguntas-config .multi-word-btns{flex-wrap:wrap}
 #preguntas-config [data-pn]{flex:1 1 calc(33% - 8px);min-width:0;padding-left:4px;padding-right:4px}
+/* Cinco modos: rejilla que no se desborda (5 columnas; 3 + 2 en móviles muy estrechos) */
+.mode-btns{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.mode-btns .mode-btn{min-width:0;padding:10px 2px}
+.mode-btns .mode-btn-title{font-size:.66rem;letter-spacing:-.01em;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:374px){.mode-btns{grid-template-columns:repeat(3,minmax(0,1fr))}.mode-btns .mode-btn-title{font-size:.72rem}}
