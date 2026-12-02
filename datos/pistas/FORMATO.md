@@ -1,0 +1,37 @@
+# Instrucciones para añadir pistas a words.json
+
+## Objetivo
+Transformar cada palabra del archivo `words.json` en un objeto con:
+- `word`: la palabra original.
+- `hints`: array de 3 pistas ordenadas de fácil a difícil.
+
+## Formato JSON acordado
+```json
+{
+  "id": "CATEGORIA",
+  "name": "CATEGORIA",
+  "words": [
+    {
+      "word": "Palabra original",
+      "hints": [
+        "Pista fácil",
+        "Pista media",
+        "Pista difícil"
+      ]
+    }
+  ]
+}
+---
+
+## Cómo se incorporan al juego (para quien mantiene el repositorio)
+
+1. Guarda el JSON de la categoría en `datos/pistas/<ID>.json` (el `id` debe ser el de la categoría en `index.html`, p. ej. `PAISES`).
+2. Comprueba sin escribir nada: `python3 tools/importar-pistas.py datos/pistas/<ID>.json --solo-comprobar`
+3. Escribe las pistas en `index.html`: `python3 tools/importar-pistas.py datos/pistas/<ID>.json`
+   (repetible; la palabra de la lista no se toca, así que lo que va entre paréntesis se conserva).
+
+Reglas que comprueba la herramienta: exactamente 3 pistas con texto, máximo 120 caracteres cada una, la palabra debe existir en la categoría
+(se compara sin acentos, mayúsculas ni paréntesis) y avisa si una pista (la 2 o la 3) contiene el nombre de la propia palabra.
+
+Orden de las pistas: `hints[0]` = fácil (la más reveladora, normalmente la capital/definición), `hints[1]` = media, `hints[2]` = difícil (la más críptica).
+En `index.html` quedan en el mapa `"pistas"` de cada categoría: `"afganistan": ["fácil", "media", "difícil"]`.

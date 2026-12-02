@@ -28,7 +28,7 @@ function misionesPropias() {
   Misiones.CLAVES.forEach(k => { const s = new Set(Misiones.serie(k)); const extra = M[k].filter(t => !s.has(t)); if (extra.length) { o[k] = extra; n += extra.length; } });
   return { o, n };
 }
-const objetoLista = (cats, mis) => Object.assign({ version: 2, categorias: cats.map(c => { const o = { id: c.id, nombre: c.name, bloqueada: !!c.blocked, sinImagenes: !!c.noImages, palabras: c.words.slice() }; if (c.image) o.imagen = c.image; if (c.images && Object.keys(c.images).length) o.imagenes = c.images; return o; }) }, mis ? { misiones: mis } : {});
+const objetoLista = (cats, mis) => Object.assign({ version: 3, categorias: cats.map(c => { const o = { id: c.id, nombre: c.name, bloqueada: !!c.blocked, sinImagenes: !!c.noImages, palabras: c.words.slice() }; if (c.image) o.imagen = c.image; if (c.images && Object.keys(c.images).length) o.imagenes = c.images; if (c.pistas && Object.keys(c.pistas).length) o.pistas = c.pistas; return o; }) }, mis ? { misiones: mis } : {});
 function cerrable(contenido) {
   const ov = el('div', 'rol-overlay'); ov.style.zIndex = 1200; ov.style.alignItems = 'flex-start'; ov.style.overflowY = 'auto';
   const card = el('div', 'rol-card'); card.style.textAlign = 'left'; card.style.margin = 'auto'; card.appendChild(contenido);

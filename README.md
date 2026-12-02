@@ -24,6 +24,7 @@ firebase/database.rules.json  Reglas de seguridad de Realtime Database (se pegan
 cloudflare/worker.js        Worker de Cloudflare que reparte las credenciales TURN sin ponerlas en el repo
 docs/GUIA.md                Guía paso a paso de toda la configuración (para no programadores)
 docs/PRUEBAS.md             Lista de pruebas con 2–3 móviles + limitaciones conocidas
+datos/pistas/, tools/        Pistas por niveles (JSON de origen) y herramienta para importarlas a index.html
 docs/prompt-original.md     Prompt original del proyecto y resumen de lo hecho en cada fase
 ```
 
@@ -50,6 +51,31 @@ Las **misiones** se editan en la pestaña «📋 Misiones» del editor y se guar
 Opcional por categoría: `"imagen": "Archivo.jpg"` (imagen de Wikimedia Commons para todas las palabras) o `"imagenes": { "pizza": "Pizza.jpg" }` (por palabra; la clave va en minúsculas y sin acentos). Si existe, se usa siempre y no se busca en Wikipedia.
 En pantalla, «Archivo de palabras» permite **Guardar** (descarga `palabras.json`) y **Cargar** una lista solo para ese dispositivo; en modo online solo cuenta la lista del anfitrión.
 
+## Pistas por niveles
+
+Cada palabra puede llevar tres pistas reales: **fácil** (la más reveladora), **media** y **difícil**. En Opciones → Pista → *Tipo de pista* → **💡 Pistas**:
+
+- **Nivel**: Fácil, Media, Difícil o **Progresiva** (empieza difícil y se vuelve más fácil con cada eliminación: difícil → media → fácil).
+- **¿Quién la ve?**: solo el impostor, o todos (los civiles ven la categoría y además la pista).
+- **Modo local**: la pista fija sale en la carta; la progresiva se consulta con el botón «💡 Pista de la ronda» de la pantalla de juego (cada jugador toca su nombre y la ve en privado).
+- **Online**: el anfitrión envía los tres niveles en la carta de cada jugador y cada móvil muestra el de la ronda actual (cuenta las eliminaciones). La «pista escalonada» por tiempo sigue funcionando aparte.
+- **Palabras sin pista propia**: se muestra la categoría con la nota «sin pista propia», y en Opciones sale un aviso con cuántas palabras de las categorías elegidas no tienen pista.
+- Modo Múltiple: el impostor ve una pista por cada palabra. Modo Bandos y Alcalde (palabras propias): sin cambios.
+
+**En el editor** cada palabra tiene un botón 💡 con cuatro modos: **Niveles** (3 cajas), **Global** (un texto para los tres niveles), **Categoría** (a propósito, sin aviso) y **En blanco** (se usa la categoría, con aviso). Funciona con deshacer, renombrar y mover; las categorías muestran cuántas palabras tienen pista (💡n) y hay un filtro «Solo palabras sin pista».
+
+En el JSON son un mapa por categoría, como las imágenes (la clave es la palabra en minúsculas y sin acentos ni paréntesis; versión de formato 3):
+
+```json
+"pistas": {
+  "afganistan": ["fácil", "media", "difícil"],
+  "birmania": "un texto único para los tres niveles",
+  "cuba": null
+}
+```
+
+`[…]` = niveles, texto = global, `null` = categoría a propósito, sin entrada = en blanco. Para incorporar categorías nuevas desde el JSON de pistas: `python3 tools/importar-pistas.py datos/pistas/<ID>.json` (detalle en `datos/pistas/FORMATO.md`). Las listas guardadas en el navegador antes de existir las pistas reciben las de serie la primera vez que se cargan.
+
 ## Modo online en breve
 
 - La sala se identifica por SHA-256(nombre + contraseña): no hay listado de salas y la contraseña nunca se guarda ni se envía.
@@ -57,7 +83,7 @@ En pantalla, «Archivo de palabras» permite **Guardar** (descarga `palabras.jso
 - Un móvil puede servir para **dos jugadores** (el anfitrión pulsa «👥 +1»); ese móvil alterna las tarjetas con un botón «Pasar». El anfitrión también puede cambiar nombres (✏️).
 - **Relevo de anfitrión** (Firebase): si el anfitrión desaparece, pasa automáticamente al siguiente jugador de la lista. El anfitrión aguanta 10 minutos en segundo plano (pantalla bloqueada) antes del relevo; los jugadores sin conexión del lobby se quitan solos a los 10 minutos.
 - **Votación integrada** (opcional), **palabras propuestas** por los jugadores, **resumen final** para todos, hasta 2 invitados por móvil y orden de jugadores editable.
-- **Ronda rápida**, **historial de rondas** y **pista** con tres niveles (categoría, inicial y letras, descripción).
+- **Ronda rápida**, **historial de rondas** y **pista** con tres tipos (categoría, inicial y letras, descripción) y, nuevo, **💡 Pistas reales por niveles** (fácil, media, difícil o progresiva por ronda; ver «Pistas por niveles»).
 - **Escondite configurable**: los impostores pueden conocer o no la palabra de la gente, y su palabra común puede ser de la misma categoría o de otra.
 - **Más modalidades** (todas opcionales): modo **Bandos**, **Traidor**, **Misiones secretas**, **Pista escalonada**, **Modo rápido**, Alcalde **sin repetir** con desempate por voto de gracia, **estadísticas** y **lista de palabras por QR** (con lector de cámara).
 - **Compartir sala** con un enlace o **código QR**; **sonidos** (se pueden apagar en Opciones); app **instalable** y modo local **sin conexión**.
