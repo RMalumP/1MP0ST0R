@@ -467,6 +467,22 @@
       ]
     },
     {
+      "word": "Corazón",
+      "hints": [
+        "Personaje de dibujos animados con un nombre de sentimiento.",
+        "Pertenece a una serie infantil de animación de carácter sentimental.",
+        "Su nombre se usa como personaje central en un programa de dibujos."
+      ]
+    },
+    {
+      "word": "valiente (personaje)",
+      "hints": [
+        "Personaje de dibujos animados de carácter valeroso.",
+        "Su nombre remite a un carácter que se enfrenta a los peligros.",
+        "Pertenece a una serie infantil de animación clásica."
+      ]
+    },
+    {
       "word": "Vickie el vikingo (Vickie, Wickie)",
       "hints": [
         "Niño vikingo de la serie de dibujos alemana y japonesa.",
@@ -584,6 +600,14 @@
         "Personaje de dibujos de los ochenta con olor a fresa, creado para juguetes.",
         "Es una niña con aroma dulce que vive en un pueblo colorido.",
         "Fue un éxito de juguetes en Estados Unidos en los ochenta."
+      ]
+    },
+    {
+      "word": "Pastel de nata",
+      "hints": [
+        "Dulce típico de Portugal.",
+        "Tiene una base de hojaldre y un relleno de crema de huevo.",
+        "Se atribuye su origen a un monasterio de Belém, en Lisboa."
       ]
     },
     {
@@ -840,6 +864,22 @@
         "Dibujo animado francés de una pantera de color rosa con un silbido famoso.",
         "Es una felina de color llamativo con un inspector torpe.",
         "Su estreno fue en 1964 con créditos muy coloridos."
+      ]
+    },
+    {
+      "word": "Pantera rosa (silbido famoso)",
+      "hints": [
+        "Felino de dibujos animados de color rosa.",
+        "Protagonista de cortos que empezaron en los años sesenta.",
+        "Su música de presentación, de Henry Mancini, es muy reconocible."
+      ]
+    },
+    {
+      "word": "El inspector",
+      "hints": [
+        "Serie de dibujos animados de un detective.",
+        "Su protagonista tiene equipos inventados que usa para resolver casos.",
+        "Es una serie de animación de los años ochenta de tono cómico."
       ]
     },
     {
@@ -1235,6 +1275,14 @@
       ]
     },
     {
+      "word": "El fantástico mundo de los hermanos Kratt (no es anime)",
+      "hints": [
+        "Serie educativa sobre animales.",
+        "Los protagonistas son los naturalistas Martin y Chris.",
+        "Mezcla animales reales con animación y se emitió en la cadena PBS de Estados Unidos."
+      ]
+    },
+    {
       "word": "Los Snorkels (Snorks)",
       "hints": [
         "Seres azules de la serie de dibujos belgas, parientes de los pitufos.",
@@ -1259,11 +1307,27 @@
       ]
     },
     {
+      "word": "Serie: Érase una vez el hombre",
+      "hints": [
+        "Serie de dibujos animados de divulgación.",
+        "Se estrenó en 1978 y la dirigió el francés Albert Barillé.",
+        "Repasa la historia de la humanidad desde las cavernas en episodios breves."
+      ]
+    },
+    {
       "word": "Érase una vez el hombre (divulgación histórica)",
       "hints": [
         "Serie de dibujos de divulgación histórica sobre la evolución humana.",
         "Es una producción que explica el pasado humano con animación.",
         "Fue emitida en la televisión francesa en 1978."
+      ]
+    },
+    {
+      "word": "Maestro",
+      "hints": [
+        "Personaje de dibujos animados con un papel de guía.",
+        "Enseña a los protagonistas a través de sus consejos y su experiencia.",
+        "Es un personaje habitual en las series infantiles de animación."
       ]
     },
     {
@@ -1304,6 +1368,14 @@
         "Serie de dibujos de Disney con Mickey y sus amigos.",
         "Es un hogar lleno de amigos de la compañía del ratón.",
         "Es una producción de televisión con los amigos de siempre."
+      ]
+    },
+    {
+      "word": "Mickey",
+      "hints": [
+        "Ratón de dibujos animados de Disney.",
+        "Debutó en 1928 en Steamboat Willie, un corto con sonido sincronizado.",
+        "Su creación se atribuye a Walt Disney y a Ub Iwerks."
       ]
     },
     {

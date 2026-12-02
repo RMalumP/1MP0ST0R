@@ -37,7 +37,7 @@
     {
       "word": "Pink Floyd (grupo británico de rock progresivo)",
       "hints": [
-        "Banda británica de rock progresivo con álbumes conceptuales de fama mundial.",
+        "Banda británica de rock progresivo con álbumes conceptuales como The Wall.",
         "Su álbum The Dark Side of the Moon de 1973 es uno de los más vendidos del rock.",
         "Su canción Wish You Were Here da nombre a otro de sus discos."
       ]
@@ -491,11 +491,35 @@
       ]
     },
     {
+      "word": "Manuel Carrasco (cantautor español de pop flamenco)",
+      "hints": [
+        "Cantautor español de pop flamenco.",
+        "Su música mezcla melodías con letras de corte sentimental.",
+        "Ha tenido gran presencia en la radio de su país durante su carrera."
+      ]
+    },
+    {
       "word": "Aitana (cantante española de pop)",
       "hints": [
         "Cantante española de pop, de Alcoy, ganadora de Operación Triunfo.",
         "Su álbum Alien de 2020 fue un gran éxito.",
         "Es una de las voces del pop actual de su país."
+      ]
+    },
+    {
+      "word": "Ana Mena (cantante española de pop y reguetón)",
+      "hints": [
+        "Cantante española de pop y reguetón con voz potente.",
+        "Mezcla melodías pop con ritmos urbanos en sus temas.",
+        "Ha tenido éxito en su país y en el mercado latino durante la última década."
+      ]
+    },
+    {
+      "word": "Lola Índigo (cantante española de pop urbano)",
+      "hints": [
+        "Cantante española de pop urbano.",
+        "Su música combina el pop con ritmos de baile y letras directas.",
+        "Se dio a conocer en parte gracias a su presencia en las redes sociales."
       ]
     },
     {
@@ -579,6 +603,14 @@
       ]
     },
     {
+      "word": "Mecano (grupo español de pop tecno de los 80)",
+      "hints": [
+        "Grupo español de pop tecno de los 80.",
+        "Se formó en Madrid a comienzos de los años ochenta.",
+        "Su éxito Hijo de la luna dio la vuelta al mundo hispano en su época."
+      ]
+    },
+    {
       "word": "La Oreja de Van Gogh (grupo español de pop melódico)",
       "hints": [
         "Grupo español de pop rock formado en San Sebastián en 1996.",
@@ -603,6 +635,14 @@
       ]
     },
     {
+      "word": "Platero y Tú (grupo español de rock urbano)",
+      "hints": [
+        "Grupo español de rock urbano.",
+        "Su nombre recuerda a una obra literaria clásica del idioma.",
+        "Sus letras hablan de la vida cotidiana de la ciudad y del día a día."
+      ]
+    },
+    {
       "word": "Extremoduro (grupo español de rock transgresor)",
       "hints": [
         "Grupo español de rock formado en Plasencia en 1987.",
@@ -619,11 +659,35 @@
       ]
     },
     {
+      "word": "Ska-P (grupo español de ska punk)",
+      "hints": [
+        "Grupo español de ska punk.",
+        "Es de Madrid y lleva décadas mezclando ska con mensajes sociales.",
+        "Su vocalista es conocido por el apodo de Pulpul."
+      ]
+    },
+    {
       "word": "La Polla Records (grupo español de punk)",
       "hints": [
         "Grupo español de punk rock formado en Hernani en 1979.",
         "Su canción Cárcel es uno de sus temas más conocidos.",
         "Son uno de los conjuntos más importantes de la historia de su país."
+      ]
+    },
+    {
+      "word": "Def Con Dos (grupo español de rap metal)",
+      "hints": [
+        "Grupo español de rap metal.",
+        "Mezcla el rap con guitarras pesadas y letras de tono crítico.",
+        "Surgió a finales de los años noventa, cuando el estilo estaba en auge."
+      ]
+    },
+    {
+      "word": "Los Rodríguez (grupo de rock argentino-español)",
+      "hints": [
+        "Grupo de rock argentino-español.",
+        "Su música se sitúa en la escena de habla hispana de ambos países.",
+        "Sus integrantes tienen origen en los dos países y su música es de carácter pop-rock."
       ]
     },
     {
@@ -664,6 +728,14 @@
         "Grupo mexicano de rock formado en Ciudad de México en 1989.",
         "Su canción Eres es uno de sus temas más conocidos.",
         "Son uno de los conjuntos más influyentes de su país."
+      ]
+    },
+    {
+      "word": "Molotov (grupo mexicano de rap rock)",
+      "hints": [
+        "Grupo mexicano de rap rock.",
+        "Se formó en la capital de su país a mediados de los noventa.",
+        "Su álbum de 1997 ¿Dónde jugarán las niñas? incluye el tema Gimme the power."
       ]
     },
     {
@@ -768,6 +840,22 @@
         "Cantante puertorriqueño de reguetón, conocido como El Rey del Reggaeton.",
         "Su canción Danza kuduro es uno de sus éxitos más conocidos.",
         "Su álbum The Last Don es uno de sus discos más vendidos."
+      ]
+    },
+    {
+      "word": "Ivy Queen (cantante puertorriqueña de reguetón)",
+      "hints": [
+        "Cantante puertorriqueña de reguetón.",
+        "Es una de las pioneras del género urbano con voz femenina.",
+        "Se la conoce como la reina del género y su tema Yo quiero bailar es famoso."
+      ]
+    },
+    {
+      "word": "Tego Calderón (rapero puertorriqueño de reguetón)",
+      "hints": [
+        "Rapero puertorriqueño de reguetón.",
+        "Fue uno de los pioneros del género urbano de su isla natal.",
+        "Su estilo callejero con crítica social lo distingue de otros artistas de su país."
       ]
     },
     {
@@ -998,7 +1086,7 @@
       "word": "Sweet Child o' Mine (canción de Guns N' Roses)",
       "hints": [
         "Canción de Guns N' Roses de 1987, con un riff de guitarra famoso.",
-        "Es un tema del disco de rock más vendido de su época.",
+        "Es un tema del álbum Appetite for Destruction, de 1987.",
         "Su riff de guitarra es uno de los más reconocidos del rock."
       ]
     },
@@ -1015,7 +1103,7 @@
       "hints": [
         "Canción de Deep Purple de 1972, uno de los riffs más famosos del rock.",
         "Es un tema que habla de un incendio en un lago.",
-        "Su riff principal es uno de los más reconocidos de la historia del rock."
+        "Su riff lo tocó el guitarrista Ritchie Blackmore, de la banda."
       ]
     },
     {
@@ -1083,6 +1171,14 @@
       ]
     },
     {
+      "word": "La Bomba (canción de Azul Azul)",
+      "hints": [
+        "Tema de Azul Azul.",
+        "Es un tema de tono festivo, con ritmo de baile.",
+        "Su estructura de estribillo repetido lo hace fácil de cantar en fiestas."
+      ]
+    },
+    {
       "word": "Gasolina (canción de Daddy Yankee)",
       "hints": [
         "Canción de Daddy Yankee de 2004, un himno del reguetón.",
@@ -1093,7 +1189,7 @@
     {
       "word": "Despacito (canción de Luis Fonsi con Daddy Yankee)",
       "hints": [
-        "Canción de Luis Fonsi y Daddy Yankee de 2017, un éxito mundial.",
+        "Canción de Luis Fonsi y Daddy Yankee de 2017, con un estribillo en español muy coreado.",
         "Es un tema de reguetón que se hizo el más visto de YouTube.",
         "Su versión con Justin Bieber fue un gran éxito en 2017."
       ]
@@ -1123,6 +1219,14 @@
       ]
     },
     {
+      "word": "Paquito el chocolatero (canción popular)",
+      "hints": [
+        "Villancico popular de Navidad.",
+        "Es una pieza tradicional navideña que se canta en muchos hogares.",
+        "Su protagonista vende dulces por las calles en Navidad."
+      ]
+    },
+    {
       "word": "Corazón partío (canción de Alejandro Sanz)",
       "hints": [
         "Canción de Alejandro Sanz de 1997, uno de sus mayores éxitos.",
@@ -1131,11 +1235,115 @@
       ]
     },
     {
+      "word": "La flaca (canción de Jarabe de Palo)",
+      "hints": [
+        "Tema del grupo Jarabe de Palo.",
+        "Es un tema de un grupo de rock español de los años noventa.",
+        "Pau Donés fue su vocalista y murió en 2020."
+      ]
+    },
+    {
       "word": "Mediterráneo (canción de Joan Manuel Serrat)",
       "hints": [
         "Canción de Joan Manuel Serrat de 1971, un himno de la música catalana.",
         "Es una pieza de letra marinera de tradición catalana.",
         "Se publicó a comienzos de los años setenta."
+      ]
+    },
+    {
+      "word": "Calle del Olvido (canción de Joaquín Sabina)",
+      "hints": [
+        "Tema de un cantautor español de los más populares.",
+        "Es un tema de tono melancólico, con letra de corte poético.",
+        "El título habla de un lugar, en una letra de tono nostálgico."
+      ]
+    },
+    {
+      "word": "20 de abril (canción de Celtas Cortos)",
+      "hints": [
+        "Tema de Celtas Cortos.",
+        "Es un tema de un grupo español de folk rock de Valladolid.",
+        "Mezcla la gaita con guitarras y tiene un sonido de raíz tradicional."
+      ]
+    },
+    {
+      "word": "Camisa de once varas (canción de Saratoga o Los Misterios)",
+      "hints": [
+        "Tema de Saratoga o Los Misterios.",
+        "Es un tema de rock de origen español.",
+        "Su título es una expresión popular que alude a un exceso de complicaciones."
+      ]
+    },
+    {
+      "word": "Pero a tu lado (canción de Los Secretos)",
+      "hints": [
+        "Tema de Los Secretos.",
+        "Es una balada de un grupo de pop-rock español.",
+        "Es uno de los temas románticos más recordados de su etapa de éxito en España."
+      ]
+    },
+    {
+      "word": "Entre dos tierras (canción de Héroes del Silencio)",
+      "hints": [
+        "Tema de Héroes del Silencio.",
+        "Pertenece a un disco de rock español de los años noventa.",
+        "La banda es de Zaragoza, y su cantante es Enrique Bunbury."
+      ]
+    },
+    {
+      "word": "Avalancha (canción de Héroes del Silencio)",
+      "hints": [
+        "Tema de Héroes del Silencio.",
+        "Es un tema de rock de origen español, con letra de tono intenso.",
+        "Enrique Bunbury es su cantante, y el grupo se separó y volvió a reunirse."
+      ]
+    },
+    {
+      "word": "Mar adentro (canción de Héroes del Silencio)",
+      "hints": [
+        "Tema de Héroes del Silencio.",
+        "Es un tema de rock español de los noventa.",
+        "El grupo se formó en Zaragoza."
+      ]
+    },
+    {
+      "word": "Cada vez que te vas (canción de Los Piratas)",
+      "hints": [
+        "Tema de Los Piratas.",
+        "Es un tema de pop español de los años ochenta.",
+        "Su estribillo pegadizo es típico de aquella época."
+      ]
+    },
+    {
+      "word": "El debut (canción de Los Piratas)",
+      "hints": [
+        "Tema de Los Piratas.",
+        "Es un tema de pop español de la misma época.",
+        "Su título alude a un primer trabajo de grupo, en tono de crónica."
+      ]
+    },
+    {
+      "word": "La chica de ayer (canción de Nacha Pop)",
+      "hints": [
+        "Tema de un grupo español de pop.",
+        "Pertenece a un grupo de la movida madrileña de los años ochenta.",
+        "Su vocalista fue Antonio Vega."
+      ]
+    },
+    {
+      "word": "Insurrección (canción de El Último de la Fila)",
+      "hints": [
+        "Tema de El Último de la Fila.",
+        "Es un tema de rock español de tono reivindicativo.",
+        "Su cantante es Pablo Carbonell."
+      ]
+    },
+    {
+      "word": "Me quedo contigo (canción de Los Chunguitos)",
+      "hints": [
+        "Tema de Los Chunguitos.",
+        "Es un tema popular de un grupo de rumba español.",
+        "Su estilo viene de la rumba de Andalucía."
       ]
     },
     {
@@ -1163,11 +1371,43 @@
       ]
     },
     {
+      "word": "No me queda más (canción de Selena)",
+      "hints": [
+        "Tema de Selena.",
+        "Es un tema de la cantante mexicoamericana de música tejana.",
+        "La cantante murió asesinada en 1995."
+      ]
+    },
+    {
       "word": "Bidi bidi bom bom (canción de Selena)",
       "hints": [
         "Canción de Selena de 1994, un gran éxito de la música tejana.",
         "Es un tema de un álbum de 1994 de la cantante.",
         "Es una pieza de la escena regional de los noventa."
+      ]
+    },
+    {
+      "word": "Como la flor (canción de Selena)",
+      "hints": [
+        "Tema de Selena.",
+        "Es un tema de la cantante mexicoamericana de música tejana.",
+        "Se publicó a principios de los años noventa."
+      ]
+    },
+    {
+      "word": "Oye mi amor (canción de Maná)",
+      "hints": [
+        "Tema de Maná.",
+        "Es de un grupo mexicano de rock latino.",
+        "El grupo se formó en Guadalajara a finales de los ochenta."
+      ]
+    },
+    {
+      "word": "Rayando el sol (canción de Maná)",
+      "hints": [
+        "Tema de Maná.",
+        "Pertenece a un grupo mexicano de rock latino de larga trayectoria.",
+        "Es uno de los títulos más coreados del rock en español de los noventa."
       ]
     },
     {
@@ -1179,11 +1419,59 @@
       ]
     },
     {
+      "word": "Mientes (canción de Camila)",
+      "hints": [
+        "Tema de Camila.",
+        "Es de un grupo mexicano de pop con voces femeninas.",
+        "Su formación se dio a conocer en México a finales de los noventa."
+      ]
+    },
+    {
+      "word": "Víveme (canción de Laura Pausini)",
+      "hints": [
+        "Tema de Laura Pausini.",
+        "Es de una cantante italiana de pop melódico.",
+        "La artista grabó muchos temas en otras lenguas, sobre todo en los noventa."
+      ]
+    },
+    {
+      "word": "Se fue (canción de Laura Pausini)",
+      "hints": [
+        "Tema de Laura Pausini.",
+        "Es de una cantante italiana de pop melódico.",
+        "Su obra incluye discos en italiano y en otras lenguas."
+      ]
+    },
+    {
+      "word": "La soledad (canción de Laura Pausini)",
+      "hints": [
+        "Tema de Laura Pausini.",
+        "Es de una cantante italiana de pop melódico.",
+        "Nació en Solarolo, en la región de Emilia-Romaña."
+      ]
+    },
+    {
+      "word": "Entre tú y mil mares (canción de Laura Pausini)",
+      "hints": [
+        "Tema de Laura Pausini.",
+        "Es un tema de una cantante italiana de pop melódico.",
+        "Ha grabado discos en varias lenguas, incluido el italiano."
+      ]
+    },
+    {
       "word": "Héroe (canción de Enrique Iglesias)",
       "hints": [
         "Canción de Enrique Iglesias de 2001, un éxito del pop latino.",
         "Es un tema de un álbum de 2001 del cantante.",
         "Es una balada del pop latino de los dos mil."
+      ]
+    },
+    {
+      "word": "El perdedor (canción de Enrique Iglesias)",
+      "hints": [
+        "Tema de Enrique Iglesias.",
+        "Es un tema de un cantante español de pop latino.",
+        "El artista es hijo de un cantante muy famoso."
       ]
     },
     {
@@ -1275,6 +1563,54 @@
       ]
     },
     {
+      "word": "El Club de Herrete (Phineas y Ferb)",
+      "hints": [
+        "Tema de la serie Phineas y Ferb.",
+        "Es una pieza musical de una serie animada de Disney.",
+        "La serie fue creada por Dan Povenmire y Jeff Marsh."
+      ]
+    },
+    {
+      "word": "Bailando por ahí (canción de Juan Magán)",
+      "hints": [
+        "Tema de Juan Magán.",
+        "Es un tema de un productor y cantante español de música de baile.",
+        "Es un tema de tono festivo pensado para las pistas de baile."
+      ]
+    },
+    {
+      "word": "Bailando (remix) (colaboración)",
+      "hints": [
+        "Versión remezclada de un tema de baile latino.",
+        "Es una colaboración en la que participan varios artistas, entre ellos un grupo cubano.",
+        "Su versión con Enrique Iglesias fue un gran éxito internacional."
+      ]
+    },
+    {
+      "word": "Sofía (canción de Álvaro Soler)",
+      "hints": [
+        "Tema de Álvaro Soler.",
+        "Es un tema de un cantante español de pop latino.",
+        "Combina ritmos latinos con un estribillo pegadizo."
+      ]
+    },
+    {
+      "word": "El mismo sol (canción de Álvaro Soler)",
+      "hints": [
+        "Tema de Álvaro Soler.",
+        "Es un tema de un cantante español de pop latino.",
+        "Es un tema de ritmo alegre, pensado para el verano."
+      ]
+    },
+    {
+      "word": "La bicicleta (canción de Carlos Vives y Shakira)",
+      "hints": [
+        "Tema de Carlos Vives y Shakira.",
+        "Es un tema de dos artistas colombianos de música latina.",
+        "Se publicó en 2016 como una colaboración en español."
+      ]
+    },
+    {
       "word": "La gozadera (canción de Gente de Zona y Marc Anthony)",
       "hints": [
         "Canción de Gente de Zona y Gloria Estefan de 2014, un gran éxito.",
@@ -1344,6 +1680,14 @@
         "Canción de Rosalía de 2018, de su álbum El mal querer.",
         "Es un tema de un álbum de 2018 de flamenco y pop.",
         "Es una pieza de referencias tradicionales."
+      ]
+    },
+    {
+      "word": "Milano (canción de C. Tangana y Omar Montes)",
+      "hints": [
+        "Tema de C. Tangana y Omar Montes.",
+        "Es un tema de dos artistas españoles de música urbana.",
+        "Pertenece al estilo urbano del trap español de los últimos años."
       ]
     },
     {
