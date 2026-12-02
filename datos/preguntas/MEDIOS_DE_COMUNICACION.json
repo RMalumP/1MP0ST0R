@@ -1,0 +1,140 @@
+{
+  "id": "MEDIOS_DE_COMUNICACION",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué cadena estrenó en 2000 un concurso de convivencia cuyo título alude a la novela «1984» de Orwell, donde unas telepantallas vigilaban a todos?",
+      "respuesta": "Telecinco",
+      "nivel": "facil",
+      "nota": "Gran Hermano."
+    },
+    {
+      "pregunta": "¿Qué cadena musical lleva en su nombre la cifra de canciones de su lista de éxitos, copiada de las listas estadounidenses?",
+      "respuesta": "Los 40",
+      "nivel": "facil",
+      "nota": "Nació como «Los 40 Principales», inspirada en el Top 40."
+    },
+    {
+      "pregunta": "¿Qué cadena británica emitió en 1963 el primer episodio de una serie de un viajero del tiempo, un día después del asesinato de Kennedy, y tuvo que repetirlo la semana siguiente?",
+      "respuesta": "BBC",
+      "nivel": "facil",
+      "nota": "Doctor Who, 23 de noviembre de 1963."
+    },
+    {
+      "pregunta": "¿Qué diario nació en mayo de 1976, medio año después de la muerte de Franco, con Juan Luis Cebrián de primer director?",
+      "respuesta": "El País",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cadena de radio comparte nombre con el verbo más existencial del idioma, y sus siglas significan «Sociedad Española de Radiodifusión»?",
+      "respuesta": "Cadena SER",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cadena fue la primera televisión privada de España en empezar a emitir con regularidad, en enero de 1990, unas semanas antes que Telecinco?",
+      "respuesta": "Antena 3",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué canal de noticias se hizo famoso en 1991 al emitir en directo desde Bagdad cómo caían las bombas, mientras sus periodistas se resguardaban en un hotel?",
+      "respuesta": "CNN",
+      "nivel": "facil",
+      "nota": "Peter Arnett, Bernard Shaw y John Holliman, desde el hotel Al Rashid."
+    },
+    {
+      "pregunta": "¿Qué diario fundó en 1989 Pedro J. Ramírez tras ser cesado como director de Diario 16?",
+      "respuesta": "El Mundo",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cadena emitió en 1957 un reportaje sobre la «cosecha del espagueti» en Suiza y recibió llamadas de espectadores que querían plantar espaguetis?",
+      "respuesta": "BBC",
+      "nivel": "medio",
+      "nota": "Inocentada del programa Panorama, 1 de abril de 1957."
+    },
+    {
+      "pregunta": "¿Qué canal de noticias, nacido en 1980 y apodado al principio «Chicken Noodle News» por sus escasos medios, creó Ted Turner?",
+      "respuesta": "CNN",
+      "nivel": "medio",
+      "nota": "Fue el primer canal de noticias de 24 horas."
+    },
+    {
+      "pregunta": "¿Qué diario, apodado «la Dama Gris» por su sobriedad, adoptó en 1896 el lema «Todas las noticias que merezcan imprimirse»?",
+      "respuesta": "The New York Times",
+      "nivel": "medio",
+      "nota": "Lema de Adolph Ochs."
+    },
+    {
+      "pregunta": "¿Qué diario británico, nacido en 1821 en Mánchester, quitó esa ciudad de su nombre en 1959?",
+      "respuesta": "The Guardian",
+      "nivel": "medio",
+      "nota": "Antes: Manchester Guardian."
+    },
+    {
+      "pregunta": "¿Qué canal, soñado por Jacques Chirac como respuesta francesa a la CNN y la BBC, emite desde 2006 en francés, inglés, árabe y español?",
+      "respuesta": "France 24",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué emisora española esconde en sus siglas el nombre «Cadena de Ondas Populares Españolas»?",
+      "respuesta": "COPE",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué diario español nació en 1903 como revista semanal y no fue diario hasta 1905, con una cabecera que alude a las primeras letras del alfabeto?",
+      "respuesta": "ABC",
+      "nivel": "medio",
+      "nota": "Fundado por Torcuato Luca de Tena."
+    },
+    {
+      "pregunta": "¿Qué diario nacido en A Coruña en 1882 es hoy el más vendido de Galicia?",
+      "respuesta": "La Voz de Galicia",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué diario de Barcelona, fundado en 1881 por los hermanos Carlos y Bartolomé Godó, es hoy uno de los más leídos de Cataluña?",
+      "respuesta": "La Vanguardia",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué diario británico fue apodado «The Grauniad» por sus célebres erratas?",
+      "respuesta": "The Guardian",
+      "nivel": "dificil",
+      "nota": "Apodo popularizado por la revista Private Eye."
+    },
+    {
+      "pregunta": "¿Qué diario, tras publicar en 1971 los Papeles del Pentágono, fue frenado por orden judicial a los pocos días, hasta que el Tribunal Supremo le dio la razón?",
+      "respuesta": "The New York Times",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué cadena, cuyo nombre en árabe significa «La Isla», nació en 1996 en Catar con periodistas de la BBC en árabe?",
+      "respuesta": "Al Jazeera",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué emisora alemana de radio y televisión internacional, cuyo nombre significa «onda alemana», empezó en 1953 desde Colonia?",
+      "respuesta": "Deutsche Welle",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué canal británico de noticias, lanzado en 1989 por Rupert Murdoch, fue el primero en emitir las 24 horas en el Reino Unido?",
+      "respuesta": "Sky News",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué diario francés nació el 19 de diciembre de 1944, a petición de De Gaulle, en las oficinas de «Le Temps»?",
+      "respuesta": "Le Monde",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué televisión autonómica fue la primera de España, con su primera emisión el 31 de diciembre de 1982, y emite en euskera?",
+      "respuesta": "ETB",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué cadena de radio nació en 1990 impulsada por la ONCE, la organización de ciegos?",
+      "respuesta": "Onda Cero",
+      "nivel": "dificil"
+    }
+  ]
+}

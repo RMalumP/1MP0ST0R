@@ -120,6 +120,66 @@
       "respuesta": "Valle de Arán",
       "nivel": "dificil",
       "nota": "Pertenece a la cuenca del Garona."
+    },
+    {
+      "pregunta": "¿Qué metal precioso, si juntáramos todo el que se ha extraído en la historia, cabría en un cubo de unos 22 metros de lado?",
+      "respuesta": "Oro",
+      "nivel": "facil",
+      "nota": "Unas 210.000 toneladas extraídas (World Gold Council)."
+    },
+    {
+      "pregunta": "¿Qué elemento, cuyo nombre significa «portador de luz», brilla en la oscuridad por oxidación lenta?",
+      "respuesta": "Fósforo",
+      "nivel": "facil",
+      "nota": "El fósforo blanco presenta quimioluminiscencia."
+    },
+    {
+      "pregunta": "¿Qué lago siberiano alberga la nerpa, una de las pocas focas del mundo que viven solo en agua dulce?",
+      "respuesta": "Lago Baikal",
+      "nivel": "medio",
+      "nota": "La foca del Baikal (Pusa sibirica) es endémica."
+    },
+    {
+      "pregunta": "¿Qué metal da nombre a un país sudamericano, porque los primeros exploradores soñaban con sierras y ríos repletos de él?",
+      "respuesta": "Plata",
+      "nivel": "medio",
+      "nota": "Argentina, del latín argentum, y el Río de la Plata."
+    },
+    {
+      "pregunta": "¿Qué elemento da su color rojo a los rubíes y su verde a las esmeraldas?",
+      "respuesta": "Cromo",
+      "nivel": "medio",
+      "nota": "El cromo es el cromóforo del rubí y la esmeralda."
+    },
+    {
+      "pregunta": "¿Qué elemento es el único que no se congela por mucho frío que haga, ni siquiera en el cero absoluto, a presión normal?",
+      "respuesta": "Helio",
+      "nivel": "medio",
+      "nota": "Solo solidifica por encima de unas 25 atmósferas."
+    },
+    {
+      "pregunta": "¿Qué archipiélago debe su nombre, según Plinio, a unos perros enormes que vieron los exploradores del rey Juba?",
+      "respuesta": "Islas Canarias",
+      "nivel": "medio",
+      "nota": "Plinio, citando a Juba II: «Canaria» por la multitud de perros."
+    },
+    {
+      "pregunta": "¿Qué gas verdoso, descubierto en 1774 por Scheele y tenido por compuesto con oxígeno, fue reconocido como elemento por Davy en 1810?",
+      "respuesta": "Cloro",
+      "nivel": "dificil",
+      "nota": "Davy lo bautizó chlorine, del griego chloros."
+    },
+    {
+      "pregunta": "¿Qué gas noble natural es el más pesado de todos, unas ocho veces más denso que el aire?",
+      "respuesta": "Radón",
+      "nivel": "dificil",
+      "nota": "Densidad de unos 9,7 g/L frente a 1,2 g/L del aire."
+    },
+    {
+      "pregunta": "¿Qué gas noble lleva por nombre la palabra griega para «perezoso», por lo poco que le gusta reaccionar?",
+      "respuesta": "Argón",
+      "nivel": "dificil",
+      "nota": "Del griego argos, inactivo."
     }
   ]
 }

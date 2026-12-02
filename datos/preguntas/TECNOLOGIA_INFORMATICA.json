@@ -120,6 +120,66 @@
       "respuesta": "Fibra óptica",
       "nivel": "dificil",
       "nota": "Compartido con Boyle y Smith."
+    },
+    {
+      "pregunta": "¿Qué tecnología inalámbrica debe parte de su invención a un organismo científico australiano que cobró unos 430 millones de dólares por una patente?",
+      "respuesta": "Wi-Fi",
+      "nivel": "medio",
+      "nota": "CSIRO."
+    },
+    {
+      "pregunta": "¿Qué servicio de correo ofrecía al nacer un gigabyte de espacio cuando sus rivales daban dos o cuatro megas?",
+      "respuesta": "Gmail",
+      "nivel": "medio",
+      "nota": "2004: Hotmail daba 2 MB y Yahoo 4 MB."
+    },
+    {
+      "pregunta": "¿Qué asistente de voz tomó su nombre del que su creador pensaba ponerle a una hija, un nombre noruego que significa «mujer hermosa que te lleva a la victoria»?",
+      "respuesta": "Siri",
+      "nivel": "facil",
+      "nota": "Dag Kittlaus."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de programación tiene como mascota a Duke, un personaje de cabeza puntiaguda que saluda con la mano?",
+      "respuesta": "Java",
+      "nivel": "facil",
+      "nota": "Duke, creado por Joe Palrang."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de marcado, ideado en el CERN por Tim Berners-Lee, tenía en su primera descripción pública solo 18 etiquetas?",
+      "respuesta": "HTML",
+      "nivel": "dificil",
+      "nota": "«HTML Tags», 1991."
+    },
+    {
+      "pregunta": "¿Qué lenguaje perdió en 2018 a su «dictador benévolo vitalicio», cuando su creador anunció que dejaba el cargo?",
+      "respuesta": "Python",
+      "nivel": "dificil",
+      "nota": "Guido van Rossum, julio de 2018."
+    },
+    {
+      "pregunta": "¿Qué criptomoneda tiene un límite de 21 millones de unidades, cuya última se extraerá hacia el año 2140?",
+      "respuesta": "Bitcoin",
+      "nivel": "medio",
+      "nota": "Límite programado en el protocolo."
+    },
+    {
+      "pregunta": "¿Qué sistema operativo nació como software para cámaras digitales antes de dominar los móviles?",
+      "respuesta": "Android",
+      "nivel": "medio",
+      "nota": "Android Inc., 2003."
+    },
+    {
+      "pregunta": "¿Qué técnica permitió en 2014 fabricar en la Estación Espacial una llave de carraca cuyo diseño se había enviado por correo electrónico?",
+      "respuesta": "Impresión 3D",
+      "nivel": "dificil",
+      "nota": "Made In Space, diciembre de 2014."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de la web recibió su nombre actual por una alianza de marketing con Sun, aunque no tiene nada que ver con Java?",
+      "respuesta": "JavaScript",
+      "nivel": "dificil",
+      "nota": "Primero Mocha, luego LiveScript."
     }
   ]
 }

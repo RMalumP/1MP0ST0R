@@ -1,0 +1,150 @@
+{
+  "id": "MUSICA",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué canción de dos sevillanos reinó 14 semanas en la lista estadounidense en 1996 y obligó a medio mundo a mover caderas y manos?",
+      "respuesta": "Macarena",
+      "nivel": "facil",
+      "nota": "Remix de los Bayside Boys."
+    },
+    {
+      "pregunta": "¿Qué cantante, nacido como Farrokh Bulsara en la isla de Zanzíbar, atribuía su gran voz a tener cuatro dientes de más?",
+      "respuesta": "Freddie Mercury",
+      "nivel": "facil",
+      "nota": "Decía que sus incisivos extra le daban más rango vocal."
+    },
+    {
+      "pregunta": "¿Qué cantante tiene su tumba en el cementerio de Père Lachaise, en París, donde han tenido que vigilar a los fans para que no la llenen de pintadas?",
+      "respuesta": "Jim Morrison",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cantante parece tener los ojos de distinto color, pero solo tiene una pupila permanentemente dilatada tras un puñetazo de un amigo del colegio?",
+      "respuesta": "David Bowie",
+      "nivel": "facil",
+      "nota": "Anisocoria por un golpe de George Underwood."
+    },
+    {
+      "pregunta": "¿Qué canción de The Beatles se llamó al principio «Jules», porque McCartney la escribió para consolar a Julian Lennon?",
+      "respuesta": "Hey Jude",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué canción de Michael Jackson cierra con un rap recitado por el actor de terror Vincent Price?",
+      "respuesta": "Thriller",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué estrella del pop compró en 1985 por unos 47 millones de dólares canciones de los Beatles, tras un consejo de Paul McCartney sobre invertir en catálogos?",
+      "respuesta": "Michael Jackson",
+      "nivel": "facil",
+      "nota": "Catálogo ATV Music."
+    },
+    {
+      "pregunta": "¿Qué cantante fue grabado solo de cintura para arriba en un programa de televisión de 1957 porque sus caderas se consideraban demasiado atrevidas?",
+      "respuesta": "Elvis Presley",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué canción de seis minutos, que las radios veían demasiado larga, puso 14 veces en dos días un locutor que había recibido una copia a escondidas?",
+      "respuesta": "Bohemian Rhapsody",
+      "nivel": "medio",
+      "nota": "Kenny Everett, en Capital Radio."
+    },
+    {
+      "pregunta": "¿Qué canción de Nirvana debe su título a una pintada de Kathleen Hanna sobre una marca de desodorante que Kurt Cobain ni conocía?",
+      "respuesta": "Smells Like Teen Spirit",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué himno de despedidas de Sinatra nació como «Comme d'habitude», una triste canción francesa sobre una pareja que se apaga, y hoy suena en muchísimos funerales?",
+      "respuesta": "My Way",
+      "nivel": "medio",
+      "nota": "Paul Anka escribió la letra en inglés."
+    },
+    {
+      "pregunta": "¿Qué concurso ganó España en 1968 con Massiel, que sustituyó a Joan Manuel Serrat después de que este quisiera cantar en catalán?",
+      "respuesta": "Eurovision",
+      "nivel": "medio",
+      "nota": "«La, la, la»."
+    },
+    {
+      "pregunta": "¿Qué canción rechazó Dolly Parton ceder a Elvis porque su mánager exigía la mitad de los derechos, y le dio millones tras el éxito de Whitney Houston?",
+      "respuesta": "I Will Always Love You",
+      "nivel": "medio",
+      "nota": "Parton la escribió en 1973."
+    },
+    {
+      "pregunta": "¿Qué cantante grabó el himno del Mundial de 2010 basado en una canción de soldados camerunenses, «Zangalewa»?",
+      "respuesta": "Shakira",
+      "nivel": "medio",
+      "nota": "«Waka Waka (Esto es África)»."
+    },
+    {
+      "pregunta": "¿Qué grupo sueco, formado con las iniciales de sus cuatro miembros, tuvo que pedir permiso a una marca de conservas de pescado que se llamaba igual?",
+      "respuesta": "ABBA",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué grupo australiano tomó su nombre de las siglas que la hermana de los Young vio en un electrodoméstico?",
+      "respuesta": "AC/DC",
+      "nivel": "medio",
+      "nota": "Una máquina de coser, según la versión más repetida."
+    },
+    {
+      "pregunta": "¿Qué guitarrista zurdo tocaba guitarras de diestro dadas la vuelta y quemó una en pleno escenario en 1967?",
+      "respuesta": "Jimi Hendrix",
+      "nivel": "medio",
+      "palabra": "Jimmy Hendrix",
+      "nota": "Festival de Monterrey, 1967."
+    },
+    {
+      "pregunta": "¿Qué guitarrista perdió dos puntas de dedos en una fábrica y se hizo unas prótesis fundiendo una botella de plástico de lavavajillas?",
+      "respuesta": "Tony Iommi",
+      "nivel": "dificil",
+      "nota": "Cambió también las cuerdas por otras más ligeras."
+    },
+    {
+      "pregunta": "¿Qué guitarrista montó él mismo su guitarra más famosa con piezas baratas y la pintó a rayas con cinta adhesiva y pintura?",
+      "respuesta": "Eddie Van Halen",
+      "nivel": "dificil",
+      "nota": "La «Frankenstrat»."
+    },
+    {
+      "pregunta": "¿Qué éxito mundial de 1989, bailable muy pegadito, era una versión sin permiso de «Llorando se fue», de los bolivianos Los Kjarkas?",
+      "respuesta": "Lambada",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué éxito de Lou Bega de 1999 era en realidad una versión de un mambo del cubano Dámaso Pérez Prado, de 1949?",
+      "respuesta": "Mambo No. 5",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué cantante surcoreano obligó a YouTube en 2014 a cambiar su contador de visitas porque superó los 2.147 millones, el máximo de un entero de 32 bits?",
+      "respuesta": "PSY",
+      "nivel": "dificil",
+      "nota": "Gangnam Style."
+    },
+    {
+      "pregunta": "¿Qué canción de Deep Purple cuenta cómo ardió el casino de Montreux, por una bengala disparada por un espectador en un concierto de Frank Zappa?",
+      "respuesta": "Smoke on the Water",
+      "nivel": "dificil",
+      "nota": "Incendio de 1971."
+    },
+    {
+      "pregunta": "¿Qué canción de los Beatles, que Paul McCartney soñó entera, tuvo como letra provisional «huevos revueltos, cómo me gustan tus piernas»?",
+      "respuesta": "Yesterday",
+      "nivel": "dificil",
+      "nota": "Letra provisional «Scrambled Eggs»."
+    },
+    {
+      "pregunta": "¿Qué discográfica británica fichó a los Beatles tras el «no» de otras compañías y acabó repartida entre Universal y Sony en 2012?",
+      "respuesta": "EMI",
+      "nivel": "dificil",
+      "nota": "Decca había rechazado a los Beatles."
+    }
+  ]
+}

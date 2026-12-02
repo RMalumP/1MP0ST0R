@@ -1,0 +1,153 @@
+{
+  "id": "TITULOS_DE_PELICULAS_CLASICAS_Y_FAMOSAS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué película de 1972 tiene un gato en el regazo del jefe mafioso, un intruso que Coppola encontró merodeando por el estudio y le puso encima a Brando?",
+      "respuesta": "El Padrino",
+      "nivel": "facil",
+      "nota": "El gato no estaba en el guion."
+    },
+    {
+      "pregunta": "¿Qué película de 1990 convirtió una clase de alfarería en una de las escenas más sensuales del cine, con «Unchained Melody» de fondo?",
+      "respuesta": "Ghost",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué película de 1975 asusta más porque el escualo mecánico se estropeaba tanto en el agua salada que Spielberg tuvo que enseñarlo lo mínimo?",
+      "respuesta": "Tiburón",
+      "nivel": "facil",
+      "nota": "El tiburón apenas aparece hasta bien entrada la película."
+    },
+    {
+      "pregunta": "¿Qué película de 1982 disparó las ventas de unos dulces de cacahuete cuando una marca de chocolatinas rechazó aparecer en ella?",
+      "respuesta": "E.T. el extraterrestre",
+      "nivel": "facil",
+      "nota": "Mars rechazó; Hershey's Reese's Pieces sí."
+    },
+    {
+      "pregunta": "¿Qué película de 1942 es célebre por una frase que en realidad nadie dice: «Tócala otra vez, Sam»?",
+      "respuesta": "Casablanca",
+      "nivel": "facil",
+      "nota": "Se dice «Play it, Sam» o «Play it once, Sam», nunca «Play it again»."
+    },
+    {
+      "pregunta": "¿Qué película de 1985 iba a viajar en el tiempo en una nevera, hasta que el director temió que los niños se encerraran en las suyas y la cambió por un coche?",
+      "respuesta": "Regreso al futuro",
+      "nivel": "facil",
+      "nota": "Lo contó Robert Zemeckis."
+    },
+    {
+      "pregunta": "¿Qué película de 1939 costó a su productor una multa de 5.000 dólares por colar un «maldita sea» en la frase final de Rhett Butler?",
+      "respuesta": "Lo que el viento se llevó",
+      "nivel": "facil",
+      "nota": "Multa a Selznick por «damn»."
+    },
+    {
+      "pregunta": "¿Qué comedia de 1959 se rodó en blanco y negro porque, en color, el maquillaje de Tony Curtis y Jack Lemmon vestidos de mujer se veía verdoso?",
+      "respuesta": "Con faldas y a lo loco",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué película de 1960 prohibió a los cines dejar entrar a nadie una vez comenzada la proyección, algo inédito entonces?",
+      "respuesta": "Psicosis",
+      "nivel": "medio",
+      "nota": "Hitchcock lo exigió para no destripar la trama."
+    },
+    {
+      "pregunta": "¿Qué película, considerada durante décadas la mejor de la historia, ganó un solo Óscar, el de mejor guion original?",
+      "respuesta": "Ciudadano Kane",
+      "nivel": "medio",
+      "nota": "Guion de Welles y Mankiewicz."
+    },
+    {
+      "pregunta": "¿Qué película de Hitchcock destronó en 2012 a «Ciudadano Kane» como mejor película de la historia en la encuesta de Sight & Sound, tras medio siglo en lo más alto?",
+      "respuesta": "Vértigo",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué película de ciencia ficción de 1968 hace esperar casi 25 minutos hasta la primera palabra, mientras unos simios se pelean por un charco?",
+      "respuesta": "2001: Una odisea del espacio",
+      "nivel": "medio",
+      "nota": "Primer diálogo tras unos 25 minutos."
+    },
+    {
+      "pregunta": "¿Qué película de Amenábar tuvo un remake con Tom Cruise en el que Penélope Cruz repitió su mismo personaje?",
+      "respuesta": "Abre los ojos",
+      "nivel": "medio",
+      "nota": "Remake: «Vanilla Sky» (2001)."
+    },
+    {
+      "pregunta": "¿Qué película española ganó el Óscar a la mejor película extranjera tras un discurso en el que su director dio las gracias a Billy Wilder en vez de a Dios?",
+      "respuesta": "Belle Époque",
+      "nivel": "medio",
+      "nota": "Wilder llamó después a Trueba: «Fernando, soy Dios»."
+    },
+    {
+      "pregunta": "¿Qué película de Almodóvar de 1988 tiene un gazpacho con somníferos que duerme a media trama, y fue nominada al Óscar?",
+      "respuesta": "Mujeres al borde de un ataque de nervios",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué película de 1980 paró el rodaje cuatro meses para que su protagonista engordara unos 27 kilos comiendo por Italia y Francia?",
+      "respuesta": "Toro salvaje",
+      "nivel": "medio",
+      "nota": "Robert De Niro, unos 60 libras."
+    },
+    {
+      "pregunta": "¿Qué película española de terror de 2007, filmada como un reportaje de televisión en directo, tuvo una versión estadounidense llamada «Quarantine»?",
+      "respuesta": "REC",
+      "nivel": "medio",
+      "nota": "Remake de 2008."
+    },
+    {
+      "pregunta": "¿Qué película de 1960 dio nombre a los fotógrafos que acosan a famosos, por un personaje llamado Paparazzo?",
+      "respuesta": "La dolce vita",
+      "nivel": "dificil",
+      "nota": "El fotógrafo Paparazzo."
+    },
+    {
+      "pregunta": "¿Qué película ganó el Óscar al mejor guion adaptado a nombre de un novelista francés que no escribió el guion ni hablaba inglés, mientras los guionistas reales estaban en la lista negra?",
+      "respuesta": "El puente sobre el río Kwai",
+      "nivel": "dificil",
+      "nota": "Pierre Boulle; los guionistas Foreman y Wilson estaban vetados."
+    },
+    {
+      "pregunta": "¿En qué película de 1980 el actor que vestía a Darth Vader dijo en el rodaje «Obi-Wan mató a tu padre», para que no se filtrara la revelación?",
+      "respuesta": "El Imperio contraataca",
+      "nivel": "dificil",
+      "nota": "La frase real se grabó después."
+    },
+    {
+      "pregunta": "¿Qué película de 1981 resolvió un duelo de espadas con un disparo porque el estómago de su protagonista no soportaba más días de rodaje?",
+      "respuesta": "Indiana Jones",
+      "nivel": "dificil",
+      "palabra": "Indiana Jones: En busca del arca perdida",
+      "nota": "Harrison Ford estaba indispuesto; improvisaron el disparo."
+    },
+    {
+      "pregunta": "¿Qué película de 1991 es una de las tres de la historia que ganaron los cinco Óscar principales: película, dirección, actor, actriz y guion?",
+      "respuesta": "El silencio de los corderos",
+      "nivel": "dificil",
+      "nota": "Las otras: «Sucedió una noche» y «Alguien voló sobre el nido del cuco»."
+    },
+    {
+      "pregunta": "¿Qué película de Almodóvar de 1999 está dedicada a Bette Davis, Gena Rowlands y Romy Schneider?",
+      "respuesta": "Todo sobre mi madre",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué película de 1979 se alargó unos 16 meses de rodaje en Filipinas entre tifones, el infarto de su protagonista y un Brando que llegó sin leerse el libro?",
+      "respuesta": "Apocalypse Now",
+      "nivel": "dificil",
+      "nota": "Martin Sheen sufrió un infarto durante el rodaje."
+    },
+    {
+      "pregunta": "¿Qué película de 1971 retiró su propio director de las salas británicas tras acusarla de inspirar actos violentos?",
+      "respuesta": "La naranja mecánica",
+      "nivel": "dificil",
+      "nota": "Kubrick la retiró del Reino Unido en 1973."
+    }
+  ]
+}

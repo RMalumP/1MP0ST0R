@@ -1,0 +1,155 @@
+{
+  "id": "MODA_ROPA_COMPLEMENTOS",
+  "preguntas": [
+    {
+      "pregunta": "Cuenta la leyenda que una emperatriz china descubrió la fibra más lujosa cuando un capullo de gusano cayó en su té y se deshizo en un hilo larguísimo. ¿Qué fibra?",
+      "respuesta": "Seda",
+      "nivel": "facil",
+      "nota": "Leyenda de la emperatriz Leizu; es leyenda, no hecho histórico comprobado."
+    },
+    {
+      "pregunta": "¿Qué tejido vegetal envolvió momias en el antiguo Egipto y hoy se arruga con solo mirarlo, para desesperación de quien plancha?",
+      "respuesta": "Lino",
+      "nivel": "facil",
+      "nota": "Las vendas de muchas momias egipcias eran de lino."
+    },
+    {
+      "pregunta": "¿Qué calzado playero de dos tiras se inspira en las «zōri», las sandalias de paja de Japón?",
+      "respuesta": "Chanclas",
+      "nivel": "facil",
+      "nota": "Las Havaianas brasileñas (1962) se basaron en las zōri japonesas."
+    },
+    {
+      "pregunta": "¿Qué prenda es la «mini», cuyo nombre eligió la diseñadora Mary Quant en honor a su coche favorito?",
+      "respuesta": "Falda",
+      "nivel": "facil",
+      "nota": "Mary Quant la bautizó por el Mini."
+    },
+    {
+      "pregunta": "¿Qué prenda de oficinista debe su nombre a los mercenarios croatas del siglo XVII, que llevaban un pañuelo anudado al cuello?",
+      "respuesta": "Corbata",
+      "nivel": "facil",
+      "nota": "Del francés «cravate», deformación de «croate»."
+    },
+    {
+      "pregunta": "¿Qué prenda de cabeza, símbolo de la Revolución francesa, se llama «frigio» por una antigua región de la actual Turquía?",
+      "respuesta": "Gorro",
+      "nivel": "facil",
+      "nota": "Gorro frigio, de la antigua Frigia."
+    },
+    {
+      "pregunta": "¿Qué prenda lleva en la cadera un diminuto bolsillo nacido para guardar el reloj de bolsillo, hoy usado para monedas, entradas y chicles?",
+      "respuesta": "Pantalón vaquero",
+      "nivel": "facil",
+      "nota": "El «watch pocket» de los vaqueros de Levi's."
+    },
+    {
+      "pregunta": "¿Qué prenda acolchada ideó Eddie Bauer tras casi morir de frío mientras pescaba en 1936?",
+      "respuesta": "Plumífero",
+      "nivel": "facil",
+      "nota": "Bauer patentó su chaqueta de plumón (Skyliner) en 1940."
+    },
+    {
+      "pregunta": "¿Qué calzado usaba Luis XIV para ganar unos centímetros, reservando el rojo para los nobles de su corte?",
+      "respuesta": "Tacones",
+      "nivel": "medio",
+      "nota": "Los «talons rouges» eran un privilegio de la corte."
+    },
+    {
+      "pregunta": "¿Qué tela debe su nombre a la expresión francesa «de Nîmes», mientras que su pariente «jeans» alude a Génova?",
+      "respuesta": "Denim",
+      "nivel": "medio",
+      "nota": "Serge de Nîmes; «jeans» viene de Gênes."
+    },
+    {
+      "pregunta": "¿Qué fibra vegetal toma su nombre en español del árabe «al-qutn», igual que «cotton» en inglés?",
+      "respuesta": "Algodón",
+      "nivel": "medio",
+      "nota": "Del árabe «al-quṭn»."
+    },
+    {
+      "pregunta": "¿Qué accesorio creó Cartier en 1904 para un amigo aviador, Santos-Dumont, harto de sacar el de bolsillo mientras volaba?",
+      "respuesta": "Reloj de pulsera",
+      "nivel": "medio",
+      "nota": "Reloj Cartier Santos."
+    },
+    {
+      "pregunta": "¿Qué marca de moda iba a llamarse «Zorba» hasta que descubrieron que en la misma calle de A Coruña ya había un bar con ese nombre?",
+      "respuesta": "Zara",
+      "nivel": "medio",
+      "nota": "Amancio Ortega reordenó las letras ya preparadas para el rótulo."
+    },
+    {
+      "pregunta": "¿Qué marca alemana juntó el apodo de su fundador, Adi, con las tres primeras letras de su apellido, Dassler?",
+      "respuesta": "Adidas",
+      "nivel": "medio",
+      "nota": "Su hermano Rudolf fundó Puma."
+    },
+    {
+      "pregunta": "¿Qué casa francesa de lujo tiene un bolso con nombre de actriz inglesa, nacido tras charlar con el director de la casa en un avión en 1984?",
+      "respuesta": "Hermès",
+      "nivel": "medio",
+      "nota": "Jane Birkin y Jean-Louis Dumas, en un vuelo París-Londres."
+    },
+    {
+      "pregunta": "¿Qué estilo, de camisas de franela y ropa gastada, le costó el puesto a Marc Jacobs en Perry Ellis cuando lo llevó a la pasarela?",
+      "respuesta": "Estilo grunge",
+      "nivel": "medio",
+      "nota": "Jacobs fue despedido tras su colección grunge de 1992."
+    },
+    {
+      "pregunta": "¿Qué casa italiana firmó el vestido verde de Jennifer Lopez en los Grammy de 2000, cuyo escote inspiró, según Google, su buscador de imágenes?",
+      "respuesta": "Versace",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué prenda tejía la máquina que inventó en 1589 el inglés William Lee, a quien Isabel I negó la patente por miedo al paro de los tejedores a mano?",
+      "respuesta": "Medias",
+      "nivel": "dificil",
+      "nota": "Telar de medias de William Lee."
+    },
+    {
+      "pregunta": "¿Qué tejido de lana de las Hébridas tiene una ley británica que obliga a que lo teja a mano un isleño en su propia casa?",
+      "respuesta": "Tweed",
+      "nivel": "dificil",
+      "nota": "Se trata del Harris Tweed, protegido por una ley de 1993."
+    },
+    {
+      "pregunta": "¿Qué estampado escocés prohibió una ley británica tras la derrota jacobita de Culloden, en 1746, y no volvió a ser legal hasta 1782?",
+      "respuesta": "Tartán",
+      "nivel": "dificil",
+      "nota": "Dress Act de 1746, derogada en 1782."
+    },
+    {
+      "pregunta": "¿Qué casa italiana ideó en 1947 un bolso con asa de bambú, porque la posguerra había dejado sin cuero?",
+      "respuesta": "Gucci",
+      "nivel": "dificil",
+      "nota": "Bolso Bamboo, 1947."
+    },
+    {
+      "pregunta": "¿Qué modisto vio cómo a su clienta Nan Kempner le negaban la entrada a un restaurante de Nueva York por ir con pantalón, y ella se los quitó y entró con la chaqueta como minivestido?",
+      "respuesta": "Saint Laurent",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué marca de estilo preppy fundó un neoyorquino que cambió su apellido de nacimiento, Lifshitz?",
+      "respuesta": "Ralph Lauren",
+      "nivel": "dificil",
+      "nota": "Nació como Ralph Lifshitz, en el Bronx."
+    },
+    {
+      "pregunta": "¿Qué marca barcelonesa de ropa colorida fundó en 1984 un suizo, Thomas Meyer?",
+      "respuesta": "Desigual",
+      "nivel": "dificil",
+      "nota": "Fundada en Barcelona en 1984."
+    },
+    {
+      "pregunta": "¿Qué marca de zapatos nacida en Inca, Mallorca, se llama «campesino» en mallorquín?",
+      "respuesta": "Camper",
+      "nivel": "dificil",
+      "nota": "Fundada en 1975 por Lorenzo Fluxà."
+    }
+  ]
+}

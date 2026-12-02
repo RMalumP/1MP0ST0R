@@ -120,6 +120,66 @@
       "respuesta": "Pavlova",
       "nivel": "dificil",
       "nota": "Anna Pavlova; el país de origen del postre es disputado, el nombre no."
+    },
+    {
+      "pregunta": "¿Qué plato italiano logró que el «arte» de quien lo prepara a mano en Nápoles fuera declarado Patrimonio Inmaterial de la Humanidad en 2017?",
+      "respuesta": "Pizza",
+      "nivel": "facil",
+      "nota": "UNESCO, diciembre de 2017: arte del pizzaiolo napolitano."
+    },
+    {
+      "pregunta": "¿Qué infusión fue declarada «infusión nacional» por ley en Argentina en 2013?",
+      "respuesta": "Mate",
+      "nivel": "facil",
+      "nota": "Ley 26.871 (2013)."
+    },
+    {
+      "pregunta": "¿Qué manjar español puede tardar en estar listo tanto como una carrera universitaria, hasta cuatro años de curación?",
+      "respuesta": "Jamón ibérico",
+      "nivel": "facil",
+      "nota": "Los de bellota 100 % ibéricos pueden curarse entre 36 y 48 meses."
+    },
+    {
+      "pregunta": "¿Qué plato de arroz provoca peleas familiares por rascar el «socarrat», la capa tostada y crujiente del fondo?",
+      "respuesta": "Paella",
+      "nivel": "medio",
+      "nota": "El socarrat es la capa de arroz caramelizado pegada al fondo."
+    },
+    {
+      "pregunta": "¿Qué pan etíope, de masa fermentada durante días, sirve a la vez de plato, cubierto y servilleta?",
+      "respuesta": "Injera",
+      "nivel": "medio",
+      "nota": "Se come con la mano; la injera recoge los guisos."
+    },
+    {
+      "pregunta": "¿Qué pimientos verdes gallegos llegaron, según la tradición, desde México de la mano de frailes franciscanos del convento de Herbón?",
+      "respuesta": "Pimientos del padrón",
+      "nivel": "medio",
+      "nota": "Tradición ligada al convento franciscano de Herbón (Padrón)."
+    },
+    {
+      "pregunta": "¿Qué dulce portugués se vende desde 1837 en una pastelería de Belém que presume de que su receta solo la conoce un puñado de maestros pasteleros?",
+      "respuesta": "Pastel de nata",
+      "nivel": "dificil",
+      "nota": "Pastéis de Belém, receta secreta."
+    },
+    {
+      "pregunta": "¿Qué bollería francesa suele venderse, tradicionalmente, recta si lleva mantequilla y curva si no la lleva?",
+      "respuesta": "Croissant",
+      "nivel": "dificil",
+      "nota": "Costumbre de las panaderías francesas: croissant au beurre recto, ordinaire curvo."
+    },
+    {
+      "pregunta": "¿Qué plato alemán de col fermentada rebautizaron en Estados Unidos como «col de la libertad» durante la Primera Guerra Mundial?",
+      "respuesta": "Sauerkraut",
+      "nivel": "dificil",
+      "nota": "«Liberty cabbage», 1917-1918."
+    },
+    {
+      "pregunta": "¿Qué plato japonés suele servirse con un «wasabi» que, fuera de Japón, casi siempre es rábano picante teñido de verde?",
+      "respuesta": "Sushi",
+      "nivel": "medio",
+      "nota": "El wasabi auténtico es raro y caro."
     }
   ]
 }

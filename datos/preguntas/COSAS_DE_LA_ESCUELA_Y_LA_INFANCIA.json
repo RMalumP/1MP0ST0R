@@ -120,6 +120,66 @@
       "respuesta": "Línea del tiempo",
       "nivel": "dificil",
       "nota": "Joseph Priestley, «A Chart of Biography» (1765)."
+    },
+    {
+      "pregunta": "¿Qué pasatiempo vivió una fiebre en la Gran Depresión de los años treinta porque en EE. UU. se alquilaba por unos pocos centavos?",
+      "respuesta": "Puzzle",
+      "nivel": "dificil",
+      "nota": "Bibliotecas de alquiler y ediciones semanales."
+    },
+    {
+      "pregunta": "¿Qué objeto de escritura se perfeccionó en 1795 cuando Nicolas-Jacques Conté mezcló grafito con arcilla ante la falta de grafito inglés?",
+      "respuesta": "Lápiz",
+      "nivel": "dificil",
+      "nota": "Bloqueo por la guerra con Gran Bretaña."
+    },
+    {
+      "pregunta": "¿Qué juguete se hizo pequeñito en 1953 porque la hija de su inventor solo podía llevar al colegio juguetes que cupieran en una caja de cerillas?",
+      "respuesta": "Cochecito de juguete",
+      "nivel": "medio",
+      "nota": "Matchbox, de Jack Odell."
+    },
+    {
+      "pregunta": "¿Qué objeto escolar de hacia 1510 lleva grabado «Hic sunt dracones» («aquí hay dragones»)?",
+      "respuesta": "Globo terráqueo",
+      "nivel": "dificil",
+      "nota": "Globo Hunt-Lenox."
+    },
+    {
+      "pregunta": "¿Qué objeto escolar sustituyó a la miga de pan, que era lo que se usaba para deshacer el trazo de lápiz antes de 1770?",
+      "respuesta": "Goma de borrar",
+      "nivel": "facil",
+      "nota": "Priestley, 1770."
+    },
+    {
+      "pregunta": "¿Qué libro de mapas se considera el primero moderno desde 1570, con el título «Teatro del orbe de la Tierra», de Abraham Ortelius?",
+      "respuesta": "Atlas geográfico",
+      "nivel": "dificil",
+      "nota": "Theatrum Orbis Terrarum."
+    },
+    {
+      "pregunta": "¿Qué útil de escritura compró la Real Fuerza Aérea británica por miles en la Segunda Guerra Mundial porque, a diferencia de las plumas, no goteaba en altura?",
+      "respuesta": "Bolígrafo",
+      "nivel": "medio",
+      "nota": "Unas 30.000 unidades Biro para la RAF."
+    },
+    {
+      "pregunta": "¿Qué juguete giratorio, que se lanza con una cuerda, ya entretenía a los niños de Ur hace unos 5.000 años?",
+      "respuesta": "Trompo",
+      "nivel": "facil",
+      "nota": "Peonza hallada en Ur, hacia 3500 a. C."
+    },
+    {
+      "pregunta": "¿Qué pasatiempo protagonizó en 1924 el primer libro de la editorial Simon & Schuster, que se vendió con un lápiz de regalo?",
+      "respuesta": "Crucigrama",
+      "nivel": "medio",
+      "nota": "The Cross Word Puzzle Book."
+    },
+    {
+      "pregunta": "¿Qué juguete alemán de figuras de 7,5 cm nació de una crisis del petróleo, porque el plástico se encareció y había que gastar menos?",
+      "respuesta": "Playmobil",
+      "nivel": "medio",
+      "nota": "Hans Beck, crisis de 1973."
     }
   ]
 }

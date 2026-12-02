@@ -120,6 +120,66 @@
       "respuesta": "Draco",
       "nivel": "dificil",
       "nota": "Thuban (alfa Draconis) fue polar hacia 2800 a. C."
+    },
+    {
+      "pregunta": "¿Qué constelación da nombre a la «canícula», los días más calurosos del verano?",
+      "respuesta": "Canis Major",
+      "nivel": "facil",
+      "nota": "Sirio salía junto al Sol en verano."
+    },
+    {
+      "pregunta": "¿Qué signo da nombre a un trópico terrestre, aunque desde hace siglos el Sol en el solsticio de diciembre ya no esté en él, sino en Sagitario?",
+      "respuesta": "Capricornio",
+      "nivel": "dificil",
+      "nota": "Precesión de los equinoccios."
+    },
+    {
+      "pregunta": "¿En qué constelación está Omega, el mayor cúmulo globular de la Vía Láctea, visible a simple vista como una estrella borrosa?",
+      "respuesta": "Centaurus",
+      "nivel": "dificil",
+      "nota": "Omega Centauri."
+    },
+    {
+      "pregunta": "¿Qué constelación es la quinta más grande de las 88 oficiales, pese a no tener ninguna estrella muy brillante?",
+      "respuesta": "Hercules",
+      "nivel": "medio",
+      "nota": "Unos 1.225 grados cuadrados."
+    },
+    {
+      "pregunta": "¿En qué constelación se encuentra hoy el punto del equinoccio de primavera, aunque se llame «primer punto de Aries»?",
+      "respuesta": "Piscis",
+      "nivel": "dificil",
+      "nota": "El equinoccio está en Piscis desde hace unos dos mil años."
+    },
+    {
+      "pregunta": "¿Qué constelación zodiacal fue antes parte de otra, pues los griegos la veían como las pinzas de Escorpio?",
+      "respuesta": "Libra",
+      "nivel": "medio",
+      "nota": "Chelae, «las pinzas»."
+    },
+    {
+      "pregunta": "¿Qué constelación alberga la Estrella de Barnard, la de mayor movimiento aparente en el cielo, a unos seis años luz?",
+      "respuesta": "Ofiuco",
+      "nivel": "medio",
+      "nota": "Barnard está a unos 6 años luz."
+    },
+    {
+      "pregunta": "¿En qué constelación está el Doble Cúmulo, dos cúmulos abiertos visibles a simple vista como una mancha brillante?",
+      "respuesta": "Perseus",
+      "nivel": "medio",
+      "nota": "h y χ Persei."
+    },
+    {
+      "pregunta": "¿De qué constelación zodiacal parece surgir la lluvia de meteoros de noviembre que en 1833 fue una tormenta tan intensa que muchos creyeron que acababa el mundo?",
+      "respuesta": "Leo",
+      "nivel": "dificil",
+      "nota": "Leónidas, 1833."
+    },
+    {
+      "pregunta": "¿Junto a qué constelación austral se ve a simple vista el «Saco de Carbón», una nebulosa oscura que parece un agujero en la Vía Láctea?",
+      "respuesta": "Crux",
+      "nivel": "dificil",
+      "nota": "Nebulosa Saco de Carbón."
     }
   ]
 }

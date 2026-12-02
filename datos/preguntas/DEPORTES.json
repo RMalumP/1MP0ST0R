@@ -77,7 +77,7 @@
       "pregunta": "¿Qué prueba de atletismo alargó su recorrido en Londres en 1908 para que terminara frente al palco real?",
       "respuesta": "Maratón",
       "nivel": "medio",
-      "nota": "Juegos de 1908; la distancia final se fijó ante el palco de la familia real."
+      "nota": "La distancia oficial de la maratón se fijó en Londres 1908."
     },
     {
       "pregunta": "¿Qué deporte se jugó en su primer partido, en 1891, con nueve jugadores por equipo y terminó con un solo punto, el 1-0?",
@@ -120,6 +120,66 @@
       "respuesta": "Cetrería",
       "nivel": "dificil",
       "nota": "Inscrita en la Lista Representativa de la UNESCO en 2010."
+    },
+    {
+      "pregunta": "¿En qué deporte frotar el hielo con una escoba sirve para que una piedra de unos 20 kilos llegue más lejos?",
+      "respuesta": "Curling",
+      "nivel": "facil",
+      "nota": "El barrido reduce la fricción."
+    },
+    {
+      "pregunta": "¿Qué deporte practicó un astronauta en la Luna en 1971, con un hierro 6 improvisado?",
+      "respuesta": "Golf",
+      "nivel": "facil",
+      "nota": "Alan Shepard, Apolo 14."
+    },
+    {
+      "pregunta": "¿Qué prueba ganó en los primeros Juegos Olímpicos modernos, en 1896, un aguador griego llamado Spyridon Louis?",
+      "respuesta": "Maratón",
+      "nivel": "facil",
+      "nota": "Atenas 1896."
+    },
+    {
+      "pregunta": "¿Qué deporte de combate incorporó a las mujeres como disciplina olímpica de pleno derecho en Barcelona 1992?",
+      "respuesta": "Judo",
+      "nivel": "dificil",
+      "nota": "En Seúl 1988 fue demostración."
+    },
+    {
+      "pregunta": "¿En qué deporte de raqueta el proyectil, hecho con plumas de ganso, puede superar los 400 km/h en un remate?",
+      "respuesta": "Bádminton",
+      "nivel": "medio",
+      "nota": "El volante es el proyectil más rápido de los deportes de raqueta."
+    },
+    {
+      "pregunta": "¿Qué deporte inventó James Naismith en 1891 usando cestas de melocotón?",
+      "respuesta": "Baloncesto",
+      "nivel": "medio",
+      "nota": "Las cestas originales eran de melocotones."
+    },
+    {
+      "pregunta": "¿Qué deporte colombiano tiene su origen en un juego de los muiscas, que lanzaban discos de oro, y se conoce también como «turmequé»?",
+      "respuesta": "Tejo",
+      "nivel": "medio",
+      "nota": "Turmequé (Boyacá)."
+    },
+    {
+      "pregunta": "¿Qué embarcación ligera, que se maneja con una pala de doble hoja, debutó como disciplina olímpica en los Juegos de Berlín 1936?",
+      "respuesta": "Kayak",
+      "nivel": "dificil",
+      "nota": "Piragüismo en Berlín 1936."
+    },
+    {
+      "pregunta": "¿Qué deporte de pared llegó a España en 1974 de la mano del príncipe Alfonso de Hohenlohe, que lo instaló en el Marbella Club?",
+      "respuesta": "Pádel",
+      "nivel": "dificil",
+      "nota": "Primeras pistas españolas, Marbella."
+    },
+    {
+      "pregunta": "¿En qué deporte las «Brujas de Oriente» japonesas ganaron el oro olímpico en casa en 1964?",
+      "respuesta": "Voleibol",
+      "nivel": "dificil",
+      "nota": "Tokio 1964, debut olímpico del voleibol."
     }
   ]
 }

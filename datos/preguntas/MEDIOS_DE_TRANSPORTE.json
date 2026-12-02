@@ -120,6 +120,66 @@
       "respuesta": "Monorraíl",
       "nivel": "dificil",
       "nota": "Schwebebahn de Wuppertal."
+    },
+    {
+      "pregunta": "¿Qué sistema de transporte tiene en Moscú estaciones con lámparas de araña, mosaicos y estatuas, apodadas «palacios del pueblo»?",
+      "respuesta": "Metro",
+      "nivel": "facil",
+      "nota": "Metro de Moscú, años treinta."
+    },
+    {
+      "pregunta": "¿Qué vehículo ideado por el catalán Narcís Monturiol, bautizado Ictíneo, fue el primero con un motor que no consumía el oxígeno del aire?",
+      "respuesta": "Submarino",
+      "nivel": "dificil",
+      "nota": "Ictíneo II, 1864."
+    },
+    {
+      "pregunta": "¿Qué vehículo nació de experimentar con una lata de comida para gatos dentro de otra de café y una aspiradora?",
+      "respuesta": "Hovercraft",
+      "nivel": "facil",
+      "nota": "Christopher Cockerell."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte hizo su primer vuelo comercial regular en 1914, en Florida, con un único pasajero que pagó 400 dólares en una subasta por el billete?",
+      "respuesta": "Avión",
+      "nivel": "medio",
+      "nota": "Línea St. Petersburg-Tampa, 1 de enero de 1914."
+    },
+    {
+      "pregunta": "¿Qué vehículo protagonizó la primera multa por exceso de velocidad, en 1896, por ir a 13 km/h donde el límite eran 3 km/h, y fue perseguido por un policía en bicicleta?",
+      "respuesta": "Coche",
+      "nivel": "medio",
+      "nota": "Walter Arnold, Kent, 1896."
+    },
+    {
+      "pregunta": "¿Qué vehículo de dos ruedas hizo caer en 2003 a un presidente de Estados Unidos durante sus vacaciones en Maine?",
+      "respuesta": "Segway",
+      "nivel": "medio",
+      "nota": "George W. Bush, Kennebunkport."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte sobre raíles ganó el concurso de Rainhill de 1829 con la locomotora Rocket?",
+      "respuesta": "Tren",
+      "nivel": "medio",
+      "nota": "Rocket fue diseñada por George Stephenson."
+    },
+    {
+      "pregunta": "¿En qué medio de transporte quiso Luis XVI que volaran primero dos condenados a muerte, antes de que dos nobles consiguieran el honor?",
+      "respuesta": "Globo aerostático",
+      "nivel": "dificil",
+      "nota": "Pilâtre de Rozier y el marqués d'Arlandes, 1783."
+    },
+    {
+      "pregunta": "¿Qué aeronave debe su nombre a dos palabras griegas que significan «espiral» y «ala»?",
+      "respuesta": "Helicóptero",
+      "nivel": "dificil",
+      "nota": "Del griego helix y pteron."
+    },
+    {
+      "pregunta": "¿Qué aparato tiene, sobre todo en Estados Unidos, un botón de «cerrar puertas» que muchas veces está desactivado y no hace nada?",
+      "respuesta": "Ascensor",
+      "nivel": "dificil",
+      "nota": "Muchos están desactivados por accesibilidad."
     }
   ]
 }

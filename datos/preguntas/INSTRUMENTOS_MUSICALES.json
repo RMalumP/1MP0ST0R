@@ -120,6 +120,66 @@
       "respuesta": "Sitar",
       "nivel": "dificil",
       "nota": "Cuerdas simpáticas bajo las principales."
+    },
+    {
+      "pregunta": "¿Qué instrumento aborigen se toca soplando mientras se toma aire por la nariz, para que el sonido no se interrumpa nunca?",
+      "respuesta": "Didgeridoo",
+      "nivel": "facil",
+      "nota": "Respiración circular."
+    },
+    {
+      "pregunta": "¿Qué instrumento chino de dos cuerdas tocaba el músico ciego Abing, cuya pieza «La luna reflejada en la segunda fuente» hizo llorar al director Seiji Ozawa?",
+      "respuesta": "Erhu",
+      "nivel": "dificil",
+      "nota": "Ozawa la escuchó en 1978 en Pekín."
+    },
+    {
+      "pregunta": "¿Qué instrumento de viento lleva el nombre de un inventor belga tan propenso a los accidentes que sobrevivió a un envenenamiento, una caída desde un tercer piso y una explosión de pólvora?",
+      "respuesta": "Saxofón",
+      "nivel": "facil",
+      "nota": "Adolphe Sax."
+    },
+    {
+      "pregunta": "¿Qué instrumento de cuerda es el instrumento nacional de Paraguay?",
+      "respuesta": "Arpa",
+      "nivel": "medio",
+      "nota": "El arpa paraguaya, sin pedales."
+    },
+    {
+      "pregunta": "¿Qué instrumento tuvo como primer modelo comercial, hacia 1932, uno apodado «sartén» por su aspecto?",
+      "respuesta": "Guitarra eléctrica",
+      "nivel": "medio",
+      "nota": "Rickenbacker «Frying Pan»."
+    },
+    {
+      "pregunta": "¿Qué teclado de los años sesenta solo podía sonar unos ocho segundos seguidos con cada tecla, porque la cinta de esa tecla se acababa?",
+      "respuesta": "Mellotron",
+      "nivel": "medio",
+      "nota": "Cada tecla reproduce unos 8 segundos de cinta."
+    },
+    {
+      "pregunta": "¿Qué instrumento de madera inspiró a Mozart su último concierto, escrito en 1791 para su amigo Anton Stadler?",
+      "respuesta": "Clarinete",
+      "nivel": "dificil",
+      "nota": "Concierto para clarinete K. 622."
+    },
+    {
+      "pregunta": "¿Qué instrumento tiene un marco de hierro que soporta cerca de 20 toneladas de tensión de sus cuerdas?",
+      "respuesta": "Piano",
+      "nivel": "medio",
+      "nota": "Un piano de cola puede rondar las 18-20 toneladas."
+    },
+    {
+      "pregunta": "¿Qué instrumento tiene un inventor soviético que ideó también un micrófono espía sin pilas, escondido en un escudo de madera regalado a la embajada de Estados Unidos en Moscú?",
+      "respuesta": "Theremin",
+      "nivel": "dificil",
+      "nota": "«The Thing», 1945."
+    },
+    {
+      "pregunta": "¿Qué pequeño instrumento andino suele tener diez cuerdas, agrupadas en cinco pares?",
+      "respuesta": "Charango",
+      "nivel": "dificil",
+      "nota": "Cinco órdenes dobles."
     }
   ]
 }

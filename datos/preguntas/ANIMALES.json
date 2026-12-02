@@ -120,6 +120,66 @@
       "respuesta": "Loro gris africano",
       "nivel": "dificil",
       "nota": "Alex, el loro del experimento de Pepperberg, aprendió el concepto de «ninguno»."
+    },
+    {
+      "pregunta": "¿Qué pequeño mamífero africano enseña a sus crías a comer escorpiones después de que los adultos les quiten el aguijón?",
+      "respuesta": "Suricata",
+      "nivel": "medio",
+      "nota": "Los adultos desactivan al escorpión para que las crías practiquen (Thornton y McAuliffe, 2006)."
+    },
+    {
+      "pregunta": "¿Qué marsupial australiano alimenta a sus crías con una papilla que sale de su propio intestino, para que luego puedan digerir el eucalipto?",
+      "respuesta": "Koala",
+      "nivel": "medio",
+      "nota": "La cría come «pap», heces blandas con microbios que digieren el eucalipto."
+    },
+    {
+      "pregunta": "¿Qué animal da nombre a una reserva de fauna del noreste del Congo declarada Patrimonio Mundial por la UNESCO en 1996?",
+      "respuesta": "Okapi",
+      "nivel": "medio",
+      "nota": "Reserva de Fauna de Okapis, bosque de Ituri (RD Congo)."
+    },
+    {
+      "pregunta": "¿Qué ave tropical lleva un pico enorme que pesa muy poco porque por dentro es una espuma de finas fibras óseas?",
+      "respuesta": "Tucán",
+      "nivel": "medio",
+      "nota": "Por dentro, una espuma de trabéculas óseas con cubierta de queratina."
+    },
+    {
+      "pregunta": "¿Qué ave diminuta, campeona del vuelo, es tan mala caminando que usa las patas casi solo para posarse?",
+      "respuesta": "Colibrí",
+      "nivel": "facil",
+      "nota": "Patas muy cortas; se desplazan de lado sobre la rama."
+    },
+    {
+      "pregunta": "¿Qué mamífero doméstico, por mal que le siente la comida, no puede vomitar?",
+      "respuesta": "Caballo",
+      "nivel": "facil",
+      "nota": "Esfínter muy fuerte en la entrada del estómago."
+    },
+    {
+      "pregunta": "¿Qué anfibio mexicano conserva toda la vida las branquias externas, como si nunca hubiera dejado de ser renacuajo?",
+      "respuesta": "Axolote",
+      "nivel": "facil",
+      "nota": "Neotenia: mantiene rasgos larvarios de adulto."
+    },
+    {
+      "pregunta": "¿Qué insecto tiene machos que nacen de huevos no fecundados y por eso no tienen padre?",
+      "respuesta": "Abeja melífera",
+      "nivel": "dificil",
+      "nota": "Los zánganos son haploides; tienen abuelo pero no padre."
+    },
+    {
+      "pregunta": "¿Qué ave de patas largas come con la cabeza boca abajo y filtra el agua con el pico, bombeándola con una lengua que funciona como un pistón?",
+      "respuesta": "Flamenco",
+      "nivel": "dificil",
+      "nota": "Alimentación por filtración con lengua que actúa de bomba."
+    },
+    {
+      "pregunta": "¿Qué animal de granja tiene un macho con anatomía íntima en espiral, como un sacacorchos, y una hembra con una cerradura a juego?",
+      "respuesta": "Cerdo",
+      "nivel": "medio",
+      "nota": "picante"
     }
   ]
 }

@@ -120,6 +120,67 @@
       "respuesta": "Ébano",
       "nivel": "dificil",
       "nota": "Ébano negro (Diospyros)."
+    },
+    {
+      "pregunta": "¿Qué «flor» amarilla es en realidad miles de florecillas apretadas, dispuestas en espirales que siguen la sucesión de Fibonacci?",
+      "respuesta": "Girasol",
+      "nivel": "facil",
+      "nota": "Capítulo con flósculos en espirales de Fibonacci."
+    },
+    {
+      "pregunta": "¿Qué árbol tiene que esperar unos 40 años para dar su primer corcho de calidad, el que sí sirve para hacer tapones?",
+      "respuesta": "Alcornoque",
+      "nivel": "facil",
+      "nota": "El primer corcho (virgen) y el segundo no sirven para tapones; el tercero, hacia los 40 años, sí."
+    },
+    {
+      "pregunta": "¿Qué árbol australiano es famoso por dar una sombra pésima, porque sus hojas cuelgan casi de canto al sol?",
+      "respuesta": "Eucalipto",
+      "nivel": "facil",
+      "nota": "Hojas adultas colgantes, orientadas verticalmente."
+    },
+    {
+      "pregunta": "¿De qué árbol de ribera se hace la madera de los bates de críquet?",
+      "respuesta": "Sauce",
+      "nivel": "dificil",
+      "nota": "Salix alba var. caerulea (sauce blanco)."
+    },
+    {
+      "pregunta": "¿Qué tubérculo cuenta con más de 4.000 variedades nativas en los Andes, de colores que van del morado al amarillo y el rojo?",
+      "respuesta": "Patata",
+      "nivel": "dificil",
+      "nota": "El Centro Internacional de la Papa cita más de 4.000 variedades nativas andinas."
+    },
+    {
+      "pregunta": "¿Qué flor tuvo que comer la población neerlandesa en el duro invierno de 1944-45, aprovechando sus bulbos?",
+      "respuesta": "Tulipán",
+      "nivel": "dificil",
+      "nota": "Hongerwinter: se comieron bulbos de tulipán."
+    },
+    {
+      "pregunta": "¿Qué planta aromática, de las que se echan al cordero asado, dejó en 2017 de tener género propio para ser, científicamente, una salvia?",
+      "respuesta": "Romero",
+      "nivel": "medio",
+      "nota": "Salvia rosmarinus desde 2017."
+    },
+    {
+      "pregunta": "¿Bajo qué árbol, en su especie «sagrada», alcanzó Buda la iluminación en Bodh Gaya?",
+      "respuesta": "Higuera",
+      "nivel": "medio",
+      "palabra": "Higuera",
+      "nota": "Ficus religiosa, la higuera sagrada o árbol de Bodhi."
+    },
+    {
+      "pregunta": "¿Qué árbol africano abre sus grandes flores blancas de noche, las poliniza con murciélagos y las marchita en menos de un día?",
+      "respuesta": "Baobab",
+      "nivel": "medio",
+      "nota": "Flores nocturnas de vida muy corta."
+    },
+    {
+      "pregunta": "¿Qué gigante de apariencia leñosa es en realidad una hierba, y algunas de sus especies solo florecen una vez cada 60 a 120 años?",
+      "respuesta": "Bambú",
+      "nivel": "medio",
+      "nota": "Familia de las gramíneas; floración gregaria muy espaciada."
     }
   ]
 }

@@ -120,6 +120,66 @@
       "respuesta": "Charles Darwin",
       "nivel": "dificil",
       "nota": "Publicado en 1881."
+    },
+    {
+      "pregunta": "¿Qué genio proyectó en 1502 un puente de unos 240 metros sobre el Cuerno de Oro para el sultán otomano, que rechazó la idea?",
+      "respuesta": "Leonardo da Vinci",
+      "nivel": "dificil",
+      "nota": "Carta de Leonardo a Bayaceto II."
+    },
+    {
+      "pregunta": "¿Qué rey huno, que había arrasado media Europa, murió en 453 la noche de su boda, según la tradición por una hemorragia nasal?",
+      "respuesta": "Atila",
+      "nivel": "medio",
+      "nota": "Relato de Prisco y Jordanes."
+    },
+    {
+      "pregunta": "¿Qué compositor, según su secretario, contaba exactamente sesenta granos de café para preparar cada taza?",
+      "respuesta": "Ludwig van Beethoven",
+      "nivel": "medio",
+      "nota": "Anécdota de Anton Schindler."
+    },
+    {
+      "pregunta": "¿Qué científico, como director de la Casa de la Moneda, persiguió en persona a los falsificadores, con una dureza que llevó al patíbulo a William Chaloner?",
+      "respuesta": "Isaac Newton",
+      "nivel": "medio",
+      "nota": "Master of the Mint desde 1699."
+    },
+    {
+      "pregunta": "¿Qué científica, ganadora de dos Nobel, equipó unas veinte ambulancias con aparatos de rayos X en la Primera Guerra Mundial y aprendió a conducirlas ella misma?",
+      "respuesta": "Marie Curie",
+      "nivel": "dificil",
+      "nota": "Los «petits Curies»."
+    },
+    {
+      "pregunta": "¿Qué zar ruso impuso un impuesto a quienes llevaran barba?",
+      "respuesta": "Pedro el Grande",
+      "nivel": "dificil",
+      "nota": "Se introdujo en 1698."
+    },
+    {
+      "pregunta": "¿Qué reina vivió más cerca en el tiempo del primer paseo lunar, en 1969, que de la construcción de la Gran Pirámide?",
+      "respuesta": "Cleopatra",
+      "nivel": "facil",
+      "nota": "Pirámide hacia 2560 a. C.; Cleopatra murió en 30 a. C."
+    },
+    {
+      "pregunta": "¿Qué compositor tuvo de mascota un estornino que silbaba fragmentos de su música y, cuando murió, le organizó un funeral con poema incluido?",
+      "respuesta": "Wolfgang Amadeus Mozart",
+      "nivel": "facil",
+      "nota": "Compró el estornino en 1784; lo enterró en 1787."
+    },
+    {
+      "pregunta": "¿Qué científico italiano tiene su dedo medio expuesto en un museo de Florencia?",
+      "respuesta": "Galileo Galilei",
+      "nivel": "facil",
+      "nota": "Museo Galileo de Florencia."
+    },
+    {
+      "pregunta": "¿Qué líder tenía por nombre de nacimiento Rolihlahla, que en xhosa se suele traducir como «alborotador»?",
+      "respuesta": "Nelson Mandela",
+      "nivel": "medio",
+      "nota": "Nelson fue el nombre inglés que le dio una maestra."
     }
   ]
 }

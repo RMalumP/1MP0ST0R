@@ -1,0 +1,154 @@
+{
+  "id": "VERANO",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué animal veraniego, del que solo pican las hembras, es el que más muertes provoca en el mundo por las enfermedades que transmite?",
+      "respuesta": "Mosquito",
+      "nivel": "facil",
+      "nota": "Las hembras necesitan sangre para sus huevos."
+    },
+    {
+      "pregunta": "¿Qué astro tarda unos ocho minutos en mandar su luz a tu toalla, pero esa energía antes tardó miles de años en salir de su propio interior?",
+      "respuesta": "Sol",
+      "nivel": "facil",
+      "nota": "Los fotones tardan entre decenas de miles y cientos de miles de años en salir del núcleo."
+    },
+    {
+      "pregunta": "¿Qué materia de las playas tropicales es en buena parte caca de pez loro, que muerde el coral y lo expulsa triturado?",
+      "respuesta": "Arena",
+      "nivel": "facil",
+      "nota": "Los peces loro producen gran parte de la arena de atolones como Maldivas."
+    },
+    {
+      "pregunta": "¿Qué fruta veraniega cultivan en Japón dentro de cajas de cristal para que crezca cuadrada y quepa mejor en la nevera?",
+      "respuesta": "Sandía",
+      "nivel": "facil",
+      "nota": "Sandías cúbicas de Zentsuji."
+    },
+    {
+      "pregunta": "¿Qué aparato refresca a las personas pero, en realidad, calienta un poquito la habitación por el calor de su motor?",
+      "respuesta": "Ventilador",
+      "nivel": "facil",
+      "nota": "Enfría la piel al evaporar el sudor, no el aire."
+    },
+    {
+      "pregunta": "¿Qué tela colgante para la siesta tiene un nombre que los españoles tomaron del taíno, como «huracán» o «canoa»?",
+      "respuesta": "Hamaca",
+      "nivel": "facil",
+      "nota": "Del taíno «hamaka»."
+    },
+    {
+      "pregunta": "¿Qué insecto veraniego es tan buen ganadero que «ordeña» pulgones para quedarse con su melaza?",
+      "respuesta": "Hormiga",
+      "nivel": "facil",
+      "nota": "Muchas hormigas cuidan y defienden pulgones por la melaza."
+    },
+    {
+      "pregunta": "¿Qué insecto es el cantante de serenatas más pesado del verano: canta solo el macho, con unos «timbales» del abdomen, para conquistar a hembras mudas?",
+      "respuesta": "Cigarra",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué golosina de verano inventó, según la historia, un niño de 11 años que en 1905 dejó una mezcla de refresco con un palito en el porche durante una noche helada?",
+      "respuesta": "Polo de hielo",
+      "nivel": "medio",
+      "nota": "Frank Epperson, 1905; patentó su «Epsicle» en 1923."
+    },
+    {
+      "pregunta": "¿Qué producto nació porque el alpinista austriaco Franz Greiter se achicharró escalando el Piz Buin en 1938, nombre que dio a su marca?",
+      "respuesta": "Protector solar",
+      "nivel": "medio",
+      "nota": "Greiter creó la «Gletscher Crème» y la marca Piz Buin."
+    },
+    {
+      "pregunta": "¿Qué bebida valenciana debe su nombre, según la leyenda, a que Jaime I exclamó «Això és or, xata» al probarla?",
+      "respuesta": "Horchata",
+      "nivel": "medio",
+      "nota": "Leyenda sin base documental; la chufa es un tubérculo."
+    },
+    {
+      "pregunta": "¿Qué aparato inventó Willis Carrier en 1902 para que una imprenta de Brooklyn dejara de arrugar el papel con la humedad, no para dar frescor a la gente?",
+      "respuesta": "Aire acondicionado",
+      "nivel": "medio",
+      "nota": "Carrier trabajaba para una litografía de Brooklyn."
+    },
+    {
+      "pregunta": "¿Qué producto, ideado por el ejército de EE. UU. tras sufrir mosquitos en selvas de la Segunda Guerra Mundial, llevan hoy los veraneantes en la mochila?",
+      "respuesta": "Repelente",
+      "nivel": "medio",
+      "nota": "El DEET se desarrolló en 1946 y se vendió al público en 1957."
+    },
+    {
+      "pregunta": "¿Qué accesorio de playa debe su nombre al conducto con el que los submarinos alemanes de la Segunda Guerra Mundial respiraban sumergidos?",
+      "respuesta": "Esnórquel",
+      "nivel": "medio",
+      "nota": "Del alemán «Schnorchel»."
+    },
+    {
+      "pregunta": "¿Qué recipiente inventó el científico escocés James Dewar en 1892, sin patentarlo, para conservar gases licuados, y hoy conserva tu agua fría en la playa?",
+      "respuesta": "Termo",
+      "nivel": "medio",
+      "nota": "Dewar no lo patentó; el nombre comercial Thermos vino después."
+    },
+    {
+      "pregunta": "¿Qué experimento de verano con unos veinte chicos celebró Baden-Powell en 1907 en una isla inglesa y dio origen al movimiento scout?",
+      "respuesta": "Campamento",
+      "nivel": "medio",
+      "nota": "Isla de Brownsea, 1907."
+    },
+    {
+      "pregunta": "¿Qué plato peruano de pescado se «cocina» sin fuego, solo con el ácido de los cítricos?",
+      "respuesta": "Ceviche",
+      "nivel": "medio",
+      "nota": "El ácido desnaturaliza las proteínas."
+    },
+    {
+      "pregunta": "¿Qué prenda, por ser de una pieza y ajustada, contaba la nadadora Annette Kellerman que le costó ser detenida por indecente en una playa cerca de Boston en 1907?",
+      "respuesta": "Bañador",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué insecto trabaja tanto que, en toda su vida, produce apenas una doceava parte de una cucharadita de miel?",
+      "respuesta": "Abeja",
+      "nivel": "dificil",
+      "nota": "Dato habitual para una obrera."
+    },
+    {
+      "pregunta": "¿Qué fruta tropical es pariente del anacardo y de la hiedra venenosa, y su piel puede dar urticaria a algunas personas?",
+      "respuesta": "Mango",
+      "nivel": "dificil",
+      "nota": "Familia Anacardiaceae; la piel contiene urushiol."
+    },
+    {
+      "pregunta": "¿Qué fruta roja, que no es una baya, lleva sus verdaderos frutos por fuera: esas «pepitas» de la superficie?",
+      "respuesta": "Fresas",
+      "nivel": "dificil",
+      "nota": "Las pepitas son aquenios, los frutos verdaderos."
+    },
+    {
+      "pregunta": "¿Qué fruta veraniega no es un fruto sino una especie de bolsa con cientos de flores diminutas dentro, y por eso casi nunca ves su flor?",
+      "respuesta": "Higo",
+      "nivel": "dificil",
+      "nota": "Infrutescencia llamada sicono."
+    },
+    {
+      "pregunta": "¿Qué sopa fría andaluza, en su versión original, no llevaba tomate (que llegó de América) sino pan, ajo, aceite y vinagre?",
+      "respuesta": "Gazpacho",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué palabra para el calor húmedo y sofocante viene del latín «vulturnus», un viento cálido del sureste?",
+      "respuesta": "Bochorno",
+      "nivel": "dificil",
+      "nota": "Etimología recogida por la RAE."
+    },
+    {
+      "pregunta": "¿Qué sombrero veraniego se llama «panamá» aunque se teje en Ecuador con fibra de toquilla, una confusión de nacionalidad centenaria?",
+      "respuesta": "Sombrero de paja",
+      "nivel": "dificil",
+      "nota": "La UNESCO reconoce el tejido del sombrero de paja toquilla ecuatoriano."
+    }
+  ]
+}

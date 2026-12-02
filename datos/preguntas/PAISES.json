@@ -29,7 +29,7 @@
       "pregunta": "¿Qué país del sudeste asiático es el único sin costa al mar?",
       "respuesta": "Laos",
       "nivel": "facil",
-      "nota": "Entre Tailandia, Vietnam, Camboya, China y Birmania."
+      "nota": "Recibió más de dos millones de toneladas de bombas durante la guerra de Vietnam."
     },
     {
       "pregunta": "¿Qué país, que se extiende por cinco husos horarios, usa oficialmente solo uno?",
@@ -120,6 +120,66 @@
       "respuesta": "Eswatini",
       "nivel": "dificil",
       "nota": "Antes se llamaba Suazilandia."
+    },
+    {
+      "pregunta": "¿Qué país centroafricano se vende como «África en miniatura» por reunir selva, sabana, desierto, montañas y costa?",
+      "respuesta": "Camerún",
+      "nivel": "facil",
+      "nota": "Apodo turístico de Camerún."
+    },
+    {
+      "pregunta": "¿Qué país de Asia Central tuvo como capital hasta 1997 una ciudad cuyo nombre se suele traducir como «padre de las manzanas», y alberga bosques de manzanos silvestres, antepasados de los actuales?",
+      "respuesta": "Kazajistán",
+      "nivel": "facil",
+      "nota": "Alma-Ata (hoy Almatý); Malus sieversii."
+    },
+    {
+      "pregunta": "¿Qué país africano de montaña vende agua a su vecino sudafricano mediante enormes presas y túneles?",
+      "respuesta": "Lesoto",
+      "nivel": "facil",
+      "nota": "Lesotho Highlands Water Project."
+    },
+    {
+      "pregunta": "¿Qué país levantó a principios del siglo XX varias vallas que sumaban más de 3.000 kilómetros para frenar a los conejos?",
+      "respuesta": "Australia",
+      "nivel": "medio",
+      "nota": "Rabbit-proof fence, 1901-1907."
+    },
+    {
+      "pregunta": "¿Qué país europeo se proclamó en 1967 el primer Estado oficialmente ateo del mundo?",
+      "respuesta": "Albania",
+      "nivel": "medio",
+      "nota": "Campaña de Hoxha, 1967."
+    },
+    {
+      "pregunta": "¿Qué país del Cáucaso guarda en una cueva el zapato de cuero más antiguo que se conoce, de hace unos 5.500 años?",
+      "respuesta": "Armenia",
+      "nivel": "medio",
+      "nota": "Cueva Areni-1, hallado en 2008."
+    },
+    {
+      "pregunta": "¿Qué reino africano es la última monarquía absoluta del continente?",
+      "respuesta": "Eswatini",
+      "nivel": "medio",
+      "nota": "Reino de Eswatini, rey Mswati III."
+    },
+    {
+      "pregunta": "¿Qué país del sudeste asiático nació en el siglo XIV como el reino del «millón de elefantes»?",
+      "respuesta": "Laos",
+      "nivel": "dificil",
+      "nota": "Lan Xang, fundado hacia 1353."
+    },
+    {
+      "pregunta": "¿Qué país sudamericano presume de la catarata Kaieteur, una caída única de 226 metros, casi cuatro veces más alta que el Niágara?",
+      "respuesta": "Guyana",
+      "nivel": "dificil",
+      "nota": "Kaieteur: 226 m de caída."
+    },
+    {
+      "pregunta": "¿Qué país imprimió el primer papel moneda del mundo, siglos antes de que Europa lo usara?",
+      "respuesta": "China",
+      "nivel": "medio",
+      "nota": "Dinastía Song, siglo XI."
     }
   ]
 }

@@ -120,6 +120,66 @@
       "respuesta": "Aspiradora",
       "nivel": "dificil",
       "nota": "Funcionaba con motor de gasolina."
+    },
+    {
+      "pregunta": "¿Qué papelitos adhesivos de oficina son amarillos porque en el laboratorio de al lado solo tenían papel de borrador de ese color?",
+      "respuesta": "Post-it",
+      "nivel": "facil",
+      "nota": "El amarillo fue casualidad (3M)."
+    },
+    {
+      "pregunta": "¿Qué adhesivo de ferretería se usa en criminología para hacer visibles huellas dactilares, al evaporarlo sobre un objeto?",
+      "respuesta": "Pegamento instantáneo",
+      "nivel": "facil",
+      "nota": "Cianoacrilato: «fumigación» de huellas."
+    },
+    {
+      "pregunta": "¿Qué herramienta de cuchilla segmentada se inspiró, según su inventor japonés Yoshio Okada en 1956, en las tabletas de chocolate?",
+      "respuesta": "Cutter",
+      "nivel": "dificil",
+      "nota": "Olfa: cuchilla que se rompe en segmentos."
+    },
+    {
+      "pregunta": "¿Qué electrodoméstico medía en su primera versión comercial 1,8 metros de alto y pesaba unos 340 kilos?",
+      "respuesta": "Microondas",
+      "nivel": "medio",
+      "nota": "Raytheon Radarange, 1947."
+    },
+    {
+      "pregunta": "¿Qué objeto de escritura recibió en 1858 la primera patente con una goma de borrar pegada en un extremo, del estadounidense Hymen Lipman?",
+      "respuesta": "Lápiz",
+      "nivel": "medio",
+      "nota": "La patente se anuló años después."
+    },
+    {
+      "pregunta": "¿Qué utensilio de cocina se recubrió de teflón en Francia, en 1954, tras sugerírselo la mujer de un ingeniero que ya lo usaba en sus aparejos de pesca?",
+      "respuesta": "Sartén",
+      "nivel": "medio",
+      "nota": "Marc Grégoire y Colette: nació Tefal."
+    },
+    {
+      "pregunta": "¿En qué objeto de cocina, en versión gigante, fueron enterradas en 2016 las cenizas de Renato Bialetti?",
+      "respuesta": "Cafetera",
+      "nivel": "dificil",
+      "nota": "Cafetera moka gigante."
+    },
+    {
+      "pregunta": "¿Qué objeto cotidiano fue limitado deliberadamente a unas 1.000 horas de vida por un cártel de fabricantes en 1924?",
+      "respuesta": "Bombilla",
+      "nivel": "dificil",
+      "nota": "Cártel Phoebus."
+    },
+    {
+      "pregunta": "¿Qué periférico recibió nombre de animal porque su primer modelo tenía un cable saliendo por detrás, como una cola?",
+      "respuesta": "Ratón de ordenador",
+      "nivel": "facil",
+      "nota": "Laboratorio de Engelbart."
+    },
+    {
+      "pregunta": "¿Qué aparato costaba casi 4.000 dólares en su primera versión comercial y tardaba unas diez horas en cargarse para ofrecer solo media hora de charla?",
+      "respuesta": "Teléfono móvil",
+      "nivel": "dificil",
+      "nota": "Motorola DynaTAC 8000X: 3.995 dólares."
     }
   ]
 }

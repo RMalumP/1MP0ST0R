@@ -120,6 +120,66 @@
       "respuesta": "Miele",
       "nivel": "dificil",
       "nota": "Fundada en 1899."
+    },
+    {
+      "pregunta": "¿Qué marca japonesa vio cómo su camioneta Hilux resistía en un programa británico a ser hundida en el mar, estrellada contra un árbol y soltada desde un edificio en demolición?",
+      "respuesta": "Toyota",
+      "nivel": "facil",
+      "nota": "Top Gear, «camión indestructible»."
+    },
+    {
+      "pregunta": "¿Qué empresa tecnológica se llama así porque sus dos fundadores echaron a cara o cruz el orden de sus apellidos?",
+      "respuesta": "HP",
+      "nivel": "facil",
+      "nota": "1939, lanzamiento de moneda."
+    },
+    {
+      "pregunta": "¿Qué buscador se llamó en un principio «BackRub» («masaje de espalda»), por analizar los enlaces de vuelta entre páginas?",
+      "respuesta": "Google",
+      "nivel": "facil",
+      "nota": "BackRub, 1996."
+    },
+    {
+      "pregunta": "¿Qué aerolínea española nació en 1927 con apoyo de Lufthansa y empezó volando entre Madrid y Barcelona?",
+      "respuesta": "Iberia",
+      "nivel": "medio",
+      "nota": "Fundada por Horacio Echevarrieta y Luft Hansa."
+    },
+    {
+      "pregunta": "¿Qué fabricante alemán de coches vende más salchichas al curry que automóviles y las comercializa con su propia referencia de repuesto?",
+      "respuesta": "Volkswagen",
+      "nivel": "medio",
+      "nota": "Referencia 199 398 500 A."
+    },
+    {
+      "pregunta": "¿Qué empresa tiene un logotipo con un mordisco, añadido para que no se confundiera con una cereza?",
+      "respuesta": "Apple",
+      "nivel": "medio",
+      "nota": "Rob Janoff, 1977."
+    },
+    {
+      "pregunta": "¿Qué empresa de comercio electrónico conserva la tradición de los «escritorios de puerta», puertas con patas, por el ahorro de sus primeros tiempos?",
+      "respuesta": "Amazon",
+      "nivel": "medio",
+      "nota": "Door desks."
+    },
+    {
+      "pregunta": "¿Qué marca de deporte estadounidense pagó 35 dólares a una estudiante por el diseño de su logotipo?",
+      "respuesta": "Nike",
+      "nivel": "dificil",
+      "nota": "Carolyn Davidson, 1971."
+    },
+    {
+      "pregunta": "¿Qué marca de refrescos se vio obligada en 1985 a recuperar su fórmula original a los 79 días de lanzar una nueva?",
+      "respuesta": "Coca-Cola",
+      "nivel": "dificil",
+      "nota": "New Coke."
+    },
+    {
+      "pregunta": "¿Qué marca de deportivos italianos empezó fabricando tractores?",
+      "respuesta": "Lamborghini",
+      "nivel": "dificil",
+      "nota": "Ferruccio Lamborghini era fabricante de tractores."
     }
   ]
 }
