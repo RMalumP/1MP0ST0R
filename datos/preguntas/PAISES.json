@@ -1,0 +1,125 @@
+{
+  "id": "PAISES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué país africano es el único del continente donde el español es idioma oficial?",
+      "respuesta": "Guinea Ecuatorial",
+      "nivel": "facil",
+      "nota": "Único país africano con el español como lengua oficial."
+    },
+    {
+      "pregunta": "¿Qué país caribeño es conocido como «la isla de las especias» por su nuez moscada?",
+      "respuesta": "Granada",
+      "nivel": "facil",
+      "nota": "Es uno de los mayores productores mundiales de nuez moscada."
+    },
+    {
+      "pregunta": "¿Qué país europeo tiene más de 180.000 lagos?",
+      "respuesta": "Finlandia",
+      "nivel": "facil",
+      "nota": "La cifra habitual ronda los 188.000 lagos."
+    },
+    {
+      "pregunta": "¿Qué país sudamericano es tan largo que se extiende unos 4.300 km de norte a sur?",
+      "respuesta": "Chile",
+      "nivel": "facil",
+      "nota": "Su anchura media ronda los 180 km."
+    },
+    {
+      "pregunta": "¿Qué país del sudeste asiático es el único sin costa al mar?",
+      "respuesta": "Laos",
+      "nivel": "facil",
+      "nota": "Es el único país sin litoral de la región."
+    },
+    {
+      "pregunta": "¿Qué país africano debe su nombre a unos crustáceos que vieron navegantes portugueses en su río?",
+      "respuesta": "Camerún",
+      "nivel": "facil",
+      "nota": "De «Rio dos Camarões», río de los camarones, en portugués."
+    },
+    {
+      "pregunta": "¿Qué país africano produce cerca del 40 % del cacao del mundo?",
+      "respuesta": "Costa de Marfil",
+      "nivel": "facil",
+      "nota": "Es el mayor productor mundial de cacao."
+    },
+    {
+      "pregunta": "¿Qué país centroamericano es el único sin costa en el mar Caribe?",
+      "respuesta": "El Salvador",
+      "nivel": "medio",
+      "nota": "Su única costa da al océano Pacífico."
+    },
+    {
+      "pregunta": "¿Qué país sin costa al mar es el más extenso del mundo?",
+      "respuesta": "Kazajistán",
+      "nivel": "medio",
+      "nota": "Mayor país sin litoral del mundo, con unos 2,7 millones de km²."
+    },
+    {
+      "pregunta": "¿En qué país de Oriente Medio, cuna de la antigua Sumeria, se inventó la escritura cuneiforme?",
+      "respuesta": "Irak",
+      "nivel": "medio",
+      "nota": "Mesopotamia, hacia el 3300 a. C."
+    },
+    {
+      "pregunta": "¿Qué país sudamericano es el único con el inglés como idioma oficial?",
+      "respuesta": "Guyana",
+      "nivel": "medio",
+      "nota": "Antigua Guayana Británica; Surinam y Guayana Francesa hablan otras lenguas."
+    },
+    {
+      "pregunta": "¿Qué país báltico fue pionero en el voto nacional por internet en 2005?",
+      "respuesta": "Estonia",
+      "nivel": "medio",
+      "nota": "Primer país con votación por internet a escala nacional."
+    },
+    {
+      "pregunta": "¿Qué país, que se extiende por cinco husos horarios, usa oficialmente solo uno?",
+      "respuesta": "China",
+      "nivel": "medio",
+      "nota": "Pekín marca la hora oficial en todo el país."
+    },
+    {
+      "pregunta": "¿Qué país europeo tiene decenas de miles de búnkeres de hormigón levantados durante una dictadura?",
+      "respuesta": "Albania",
+      "nivel": "medio",
+      "nota": "Enver Hoxha mandó construir unos 170.000 búnkeres."
+    },
+    {
+      "pregunta": "¿Qué país fue el primero del mundo en recibir el año 2000, por su ubicación junto a la línea de cambio de fecha?",
+      "respuesta": "Kiribati",
+      "nivel": "dificil",
+      "nota": "Sus islas de la línea están entre las más orientales del planeta."
+    },
+    {
+      "pregunta": "¿Qué país africano tiene todo su territorio situado a más de 1.000 metros de altitud?",
+      "respuesta": "Lesoto",
+      "nivel": "dificil",
+      "nota": "Su punto más bajo ronda los 1.400 m."
+    },
+    {
+      "pregunta": "¿Qué país del Cáucaso fue el primero en declarar el cristianismo religión de Estado, hacia el año 301?",
+      "respuesta": "Armenia",
+      "nivel": "dificil",
+      "nota": "Adoptó el cristianismo como religión de Estado hacia el 301."
+    },
+    {
+      "pregunta": "¿Qué país tiene la mayor población de camellos salvajes del mundo?",
+      "respuesta": "Australia",
+      "nivel": "dificil",
+      "nota": "Unos 1 millón de camellos asilvestrados, la mayor población del planeta."
+    },
+    {
+      "pregunta": "¿Qué país africano tiene un nombre que, en sus lenguas locales, significa «tierra de hombres íntegros»?",
+      "respuesta": "Burkina Faso",
+      "nivel": "dificil",
+      "nota": "«Burkina» significa algo como íntegro o digno; «faso», patria."
+    },
+    {
+      "pregunta": "¿Qué país africano, antes llamado Suazilandia, es una de las últimas monarquías absolutas del mundo?",
+      "respuesta": "Eswatini",
+      "nivel": "dificil",
+      "nota": "El rey Mswati III mantiene amplios poderes ejecutivos."
+    }
+  ]
+}

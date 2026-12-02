@@ -99,3 +99,4 @@ Sigue [`PRUEBAS.md`](PRUEBAS.md). Errores habituales:
 - Si regeneras la API key de Metered: Cloudflare → Worker → **Settings → Variables and Secrets** → edita `METERED_API_KEY` → **Deploy**. No hay que tocar el repositorio.
 - Si cambias el nombre de la app de Metered: edita `METERED_APP` igual.
 - Si cambias la URL del Worker: actualiza `TURN_PROXY_URL`.
+- La modalidad **Preguntas** no necesita configuración nueva: usa las mismas reglas de Firebase (no hay que volver a publicarlas) y el mismo Worker.

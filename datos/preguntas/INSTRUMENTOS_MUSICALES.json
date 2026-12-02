@@ -1,0 +1,25 @@
+{
+  "id": "INSTRUMENTOS_MUSICALES",
+  "preguntas": [
+    {"pregunta": "¿Qué instrumento inventó Bartolomeo Cristofori hacia 1700 en Florencia, capaz de sonar suave y fuerte?", "respuesta": "Piano", "nivel": "facil", "nota": "Lo llamó gravicembalo col piano e forte."},
+    {"pregunta": "¿Qué instrumento de metal se halló en la tumba de Tutankamón, con dos ejemplares de plata?", "respuesta": "Trompeta", "nivel": "facil", "nota": "Dos trompetas de plata, en la tumba de Tutankamón (1922)."},
+    {"pregunta": "¿Qué instrumento aparece en el escudo de Irlanda y en el reverso de sus monedas de euro?", "respuesta": "Arpa", "nivel": "facil", "nota": "Arpa de Brian Boru en las monedas irlandesas."},
+    {"pregunta": "¿Qué instrumento patentó en 1846 el belga Adolphe Sax?", "respuesta": "Saxofón", "nivel": "facil", "nota": "Patente parisina de 1846."},
+    {"pregunta": "¿Qué instrumento de percusión latina se fabrica con una calabaza seca llena de semillas?", "respuesta": "Maracas", "nivel": "facil", "nota": "Tradicionalmente de calabaza (higüera) seca con semillas dentro."},
+    {"pregunta": "¿Qué par de tambores de la India se tocan con las palmas y los dedos?", "respuesta": "Tabla", "nivel": "facil", "nota": "Par de tambores de la India, tocados con las manos."},
+    {"pregunta": "¿Qué instrumento de fuelle patentó en Viena en 1829 el armenio Cyrill Demian?", "respuesta": "Acordeón", "nivel": "facil", "nota": "Patente vienesa de 1829; su autoría se discute en algunas fuentes."},
+    {"pregunta": "¿Qué instrumento creó Leo Fender en 1951 como sustituto del contrabajo en las bandas?", "respuesta": "Bajo eléctrico", "nivel": "medio", "nota": "Fender Precision Bass, 1951."},
+    {"pregunta": "¿Qué instrumento aborigen australiano se hace ahuecando un eucalipto que las termitas han comido por dentro?", "respuesta": "Didgeridoo", "nivel": "medio", "nota": "Tradicionalmente, troncos de eucalipto huecos por termitas."},
+    {"pregunta": "¿Qué instrumento de viento inventó hacia 1700 el alemán Johann Christoph Denner?", "respuesta": "Clarinete", "nivel": "medio", "nota": "Atribuido a Denner, fabricante de Núremberg, hacia 1700."},
+    {"pregunta": "¿Qué instrumento chino de dos cuerdas se toca apoyado sobre la rodilla con un arco?", "respuesta": "Erhu", "nivel": "medio", "nota": "Su caja de resonancia reposa sobre la pierna del intérprete."},
+    {"pregunta": "¿Qué instrumento vasco de percusión lo tocan dos personas sobre tablones de madera?", "respuesta": "Txalaparta", "nivel": "medio", "nota": "Dos intérpretes golpean tablas de madera con palos."},
+    {"pregunta": "¿Qué instrumento electrónico se toca sin contacto, moviendo las manos cerca de dos antenas?", "respuesta": "Theremin", "nivel": "medio", "nota": "Lev Termen, 1920; una antena controla el tono y otra el volumen."},
+    {"pregunta": "¿Qué instrumento electrónico popularizó Robert Moog en 1964?", "respuesta": "Sintetizador", "nivel": "medio", "nota": "Moog, primer sintetizador modular comercial (1964)."},
+    {"pregunta": "¿Qué instrumento tiene en Atlantic City, en la sala Boardwalk Hall, más de 30.000 tubos?", "respuesta": "Órgano de tubos", "nivel": "dificil", "nota": "Unos 33.000 tubos; se considera el mayor del mundo."},
+    {"pregunta": "¿Qué teclado eléctrico inventó Laurens Hammond en 1935 y se hizo famoso en el jazz y el rock?", "respuesta": "Órgano electrónico", "nivel": "dificil", "nota": "Hammond Organ, 1935."},
+    {"pregunta": "¿Qué instrumento electrónico francés de 1928 se toca con un anillo que lleva el intérprete en el dedo?", "respuesta": "Ondas Martenot", "nivel": "dificil", "nota": "Maurice Martenot, 1928; el anillo se desliza sobre un cable para cambiar el tono."},
+    {"pregunta": "¿Qué teclado de los años sesenta sonaba gracias a cintas magnéticas con grabaciones de instrumentos reales?", "respuesta": "Mellotron", "nivel": "dificil", "nota": "Usado por The Beatles y King Crimson."},
+    {"pregunta": "¿Qué instrumento japonés de tres cuerdas tenía tradicionalmente la caja cubierta con piel de gato?", "respuesta": "Shamisen", "nivel": "dificil", "nota": "Neko-kawa (piel de gato) en la tradición; hoy también se usa piel de perro o sintética."},
+    {"pregunta": "¿Qué instrumento indio tiene entre 18 y 21 cuerdas, algunas que vibran por simpatía sin tocarse?", "respuesta": "Sitar", "nivel": "dificil", "nota": "Las cuerdas simpáticas resuenan sin ser pulsadas."}
+  ]
+}

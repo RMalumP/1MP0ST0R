@@ -87,3 +87,17 @@
 .on-host-info summary::-webkit-details-marker{display:none}
 .on-host-info[open] summary{margin-bottom:8px}
 .btn-tiny{display:inline-block;width:auto !important;font-size:.74rem !important;padding:7px 12px !important;margin:2px 6px 2px 0 !important;font-weight:500 !important;color:var(--text-dim);background:transparent;border:1px solid var(--border-strong);border-radius:20px;cursor:pointer}
+/* Modalidad «Preguntas» */
+.mode-badge.preguntas{background:rgba(255,200,87,.15);color:var(--gold);border:1px solid rgba(255,200,87,.4)}
+.mode-desc.preguntas{border-left-color:var(--gold)}
+.mode-desc.preguntas .mode-desc-title{color:var(--gold)}
+.mode-desc.preguntas .mode-desc-bullets li::before{color:var(--gold)}
+.pregunta-text{font-size:1.15rem;line-height:1.35;color:var(--text);font-weight:600;margin:6px 0 4px;word-break:break-word}
+.respuesta-box{margin-top:10px;padding:10px 16px;background:rgba(255,200,87,.08);border:1px solid rgba(255,200,87,.45);border-radius:10px;text-align:center}
+.respuesta-box .respuesta-label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text-faded)}
+.respuesta-box .respuesta-word{font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:.05em;color:var(--gold);line-height:1.1;word-break:break-word}
+.verdad-text{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:.08em;color:var(--green);line-height:1;margin-top:12px}
+.farol-text{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:.08em;color:var(--accent);line-height:1;margin-top:12px;text-shadow:0 0 30px var(--accent-glow)}
+.preg-box .pregunta-text{text-align:center}
+.preg-box .preg-label{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text-faded);text-align:center}
+.preg-box .on-vote-btn{width:100%}

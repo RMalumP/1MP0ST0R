@@ -1,0 +1,25 @@
+{
+  "id": "ANIMALES",
+  "preguntas": [
+    {"pregunta": "¿Qué animal, pese a su aspecto rechoncho, puede correr en tierra a unos 30 km/h?", "respuesta": "Hipopótamo", "nivel": "facil", "nota": "Alcanza unos 30 km/h en distancias cortas."},
+    {"pregunta": "¿Qué pequeño roedor mascota guarda comida en bolsas que tiene en las mejillas?", "respuesta": "Hámster", "nivel": "facil", "nota": "Tiene abazones, bolsas en las mejillas para transportar alimento."},
+    {"pregunta": "¿Qué pequeño mamífero africano se yergue sobre las patas traseras para vigilar mientras el grupo busca comida?", "respuesta": "Suricata", "nivel": "facil", "nota": "Los individuos centinela vigilan desde posiciones erguidas."},
+    {"pregunta": "¿Qué ave de patas muy largas nace de color gris y se vuelve rosa por lo que come?", "respuesta": "Flamenco", "nivel": "facil", "nota": "El color procede de carotenoides de algas y crustáceos."},
+    {"pregunta": "¿Qué pájaro es capaz de volar hacia atrás?", "respuesta": "Colibrí", "nivel": "facil", "nota": "Puede volar hacia atrás y mantenerse suspendido en el aire."},
+    {"pregunta": "¿Qué mascota tiene 32 músculos en cada oreja?", "respuesta": "Gato doméstico", "nivel": "facil", "nota": "Cifra habitual en anatomía felina; el gato usa las orejas como radar."},
+    {"pregunta": "¿Qué animal doméstico tiene un campo visual de casi 350 grados?", "respuesta": "Caballo", "nivel": "facil", "nota": "Visión panorámica casi completa gracias a la posición de los ojos."},
+    {"pregunta": "En cierta especie de pez marino, ¿es el macho quien incuba los huevos y da a luz a las crías?", "respuesta": "Caballito de mar", "nivel": "medio", "nota": "El macho tiene una bolsa incubadora donde se desarrollan los embriones."},
+    {"pregunta": "¿Qué marsupial australiano, que vive en los eucaliptos, duerme entre 18 y 22 horas al día?", "respuesta": "Koala", "nivel": "medio", "nota": "Su dieta de hojas de eucalipto es pobre en energía."},
+    {"pregunta": "Aunque parece blanco, ¿qué animal ártico tiene la piel debajo del pelo de color negro?", "respuesta": "Oso polar", "nivel": "medio", "nota": "El pelo es translúcido y la piel negra absorbe el calor."},
+    {"pregunta": "¿Qué insecto americano de alas anaranjadas realiza migraciones de miles de kilómetros hasta México?", "respuesta": "Mariposa monarca", "nivel": "medio", "nota": "Algunas poblaciones viajan desde Canadá y EE.UU. hasta los bosques de México."},
+    {"pregunta": "¿Qué pariente de la jirafa, de la selva del Congo, tiene las patas con rayas blancas?", "respuesta": "Okapi", "nivel": "medio", "nota": "Es el único pariente vivo de la jirafa; sus rayas en las patas son muy llamativas."},
+    {"pregunta": "¿Qué insecto social es capaz de aprender a reconocer rostros humanos?", "respuesta": "Abeja melífera", "nivel": "medio", "nota": "Dyer et al. (2005): las abejas aprenden a distinguir rostros humanos."},
+    {"pregunta": "¿Qué ave tiene una bolsa bajo el pico que puede contener hasta unos 10 litros de agua?", "respuesta": "Pelícano", "nivel": "medio", "nota": "La bolsa gular sirve para pescar y almacenar agua y alimento."},
+    {"pregunta": "¿Qué animal tiene un corazón de unos 180 kilos, del tamaño de un coche pequeño?", "respuesta": "Ballena azul", "nivel": "dificil", "nota": "El corazón de la ballena azul puede pesar unos 180 kg."},
+    {"pregunta": "¿Qué mamífero sudamericano lleva algas verdes en el pelo, que le dan un tono verdoso?", "respuesta": "Perezoso", "nivel": "dificil", "nota": "Las algas del pelaje son un hábitat y dan a su pelo tono verdoso."},
+    {"pregunta": "¿Qué anfibio colombiano tiene veneno suficiente para matar a unas diez personas?", "respuesta": "Rana venenosa dorada", "nivel": "dificil", "nota": "Su batracotoxina es una de las más potentes conocidas en animales."},
+    {"pregunta": "¿Qué insecto de la selva americana tiene la picadura más dolorosa según una escala de un entomólogo?", "respuesta": "Hormiga bala", "nivel": "dificil", "nota": "Escala de Schmidt: la máxima puntuación de dolor de la escala."},
+    {"pregunta": "¿Qué molusco pertenece a un grupo que existe desde hace unos 500 millones de años?", "respuesta": "Nautilus", "nivel": "dificil", "nota": "Los nautiloideos aparecen en el registro fósil hace más de 500 millones de años."},
+    {"pregunta": "¿Qué ave famosa en un experimento de Irene Pepperberg entendía el concepto de «ninguno»?", "respuesta": "Loro gris africano", "nivel": "dificil", "nota": "Alex, el loro del experimento de Pepperberg, aprendió el concepto de «ninguno»."}
+  ]
+}

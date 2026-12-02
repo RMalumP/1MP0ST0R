@@ -1,0 +1,25 @@
+{
+  "id": "COMIDAS_BEBIDAS",
+  "preguntas": [
+    {"pregunta": "¿Con leche de qué animal se elabora el queso más famoso de La Mancha?", "respuesta": "Queso manchego", "nivel": "facil", "nota": "Se hace con leche de oveja manchega."},
+    {"pregunta": "De esta pequeña verdura gallega se dice que unos pican y otros no. ¿Cuál es?", "respuesta": "Pimientos del padrón", "nivel": "facil", "nota": "Refrán popular: aproximadamente uno de cada diez pica."},
+    {"pregunta": "¿Qué sustancia supone alrededor del 60 % del peso de un adulto?", "respuesta": "Agua", "nivel": "facil", "nota": "Varía según edad, sexo y masa grasa; el 60 % es cifra habitual."},
+    {"pregunta": "¿Qué infusión sudamericana se bebe desde una calabaza con bombilla?", "respuesta": "Mate", "nivel": "facil", "nota": "Se toma en Argentina, Uruguay, Paraguay y el sur de Brasil."},
+    {"pregunta": "¿Qué bocadillo danés se sirve abierto, con ingredientes sobre pan de centeno?", "respuesta": "Smørrebrød", "nivel": "facil", "nota": "Bocadillo abierto de pan de centeno con variados toppings."},
+    {"pregunta": "¿Qué fiambre se obtiene de cerdos que engordan con bellotas en la dehesa?", "respuesta": "Jamón ibérico", "nivel": "facil", "nota": "Las denominaciones de origen exigen cerdos ibéricos de montanera."},
+    {"pregunta": "¿Qué plato japonés nació como forma de conservar pescado fermentándolo en arroz?", "respuesta": "Sushi", "nivel": "medio", "nota": "El narezushi era pescado fermentado en arroz; el sushi actual es posterior."},
+    {"pregunta": "¿Qué arroz valenciano se preparaba originalmente con caracoles y conejo?", "respuesta": "Paella", "nivel": "medio", "nota": "La paella tradicional valenciana lleva conejo, caracoles y judías."},
+    {"pregunta": "¿Qué col fermentada llevó el capitán Cook en sus viajes para evitar el escorbuto?", "respuesta": "Sauerkraut", "nivel": "medio", "nota": "La col fermentada aportaba vitamina C a sus tripulaciones."},
+    {"pregunta": "¿Qué bebida italiana se empezó a preparar a presión con una máquina patentada en 1901?", "respuesta": "Café espresso", "nivel": "medio", "nota": "Luigi Bezzera patentó la máquina en Milán en 1901."},
+    {"pregunta": "¿Qué sopa fría andaluza se preparaba antiguamente sin tomate, solo con pan, ajo y aceite?", "respuesta": "Gazpacho", "nivel": "medio", "nota": "El tomate llegó de América y se incorporó después."},
+    {"pregunta": "¿Qué dulce portugués, de crema de huevo y hojaldre, nació en un monasterio de Lisboa?", "respuesta": "Pastel de nata", "nivel": "medio", "nota": "Se atribuye a los monjes del monasterio de los Jerónimos de Belém."},
+    {"pregunta": "¿Qué bolita frita de Oriente Medio se hacía originalmente con habas en Egipto?", "respuesta": "Falafel", "nivel": "medio", "nota": "La versión egipcia, ta'ameya, usa habas; la levantina usa garbanzos."},
+    {"pregunta": "¿Qué nombre, muy usado en Occidente, no designa ningún plato tradicional de la India?", "respuesta": "Curry", "nivel": "dificil", "nota": "Es un término occidental que agrupa muchos guisos indios distintos."},
+    {"pregunta": "En húngaro, su nombre original significa «pastor de vacas». ¿Qué guiso es?", "respuesta": "Goulash", "nivel": "dificil", "nota": "De la palabra húngara gulyás, pastor o vaquero."},
+    {"pregunta": "¿Qué pan agrio y esponjoso, hecho con teff, es la base de la comida etíope?", "respuesta": "Injera", "nivel": "dificil", "nota": "El teff es un cereal originario de Etiopía."},
+    {"pregunta": "¿Qué untable de levadura, creado en 1922, es un icono de la cocina australiana?", "respuesta": "Vegemite", "nivel": "dificil", "nota": "Creado en 1922 con restos de la elaboración de cerveza."},
+    {"pregunta": "¿Qué fritura japonesa fue introducida en el siglo XVI por misioneros portugueses?", "respuesta": "Tempura", "nivel": "dificil", "nota": "Origen probable en la fritura de cuaresma portuguesa."},
+    {"pregunta": "¿Qué dulce brasileño de chocolate lleva el nombre de un militar candidato a presidente?", "respuesta": "Brigadeiro", "nivel": "dificil", "nota": "Lleva el nombre del brigadier Eduardo Gomes, candidato en 1945."},
+    {"pregunta": "Aunque se asocia a Francia, esta bollería tiene un antecedente austríaco llamado «kipferl». ¿Cuál es?", "respuesta": "Croissant", "nivel": "dificil", "nota": "El kipferl vienés es el antecesor de la media luna francesa."}
+  ]
+}

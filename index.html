@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=30">
+<link rel="stylesheet" href="css/styles.css?v=31">
 </head>
 <body>
 <div class="app">
@@ -148,6 +148,10 @@
           <span class="mode-btn-icon">⚔️</span>
           <div class="mode-btn-title">Bandos</div>
         </button>
+        <button class="mode-btn" data-mode="preguntas" id="mode-preguntas">
+          <span class="mode-btn-icon">🎤</span>
+          <div class="mode-btn-title">Preguntas</div>
+        </button>
       </div>
       <div id="mode-details-wrap">
         <button class="mode-details-toggle" id="mode-details-toggle">
@@ -164,6 +168,15 @@
         <div class="multi-word-label" style="margin-top:8px;">Su clave (palabra común)</div>
         <div class="multi-word-btns compact"><button class="multi-word-btn selected" data-kc="otra">Otra categoría</button><button class="multi-word-btn" data-kc="misma">Misma categoría</button></div>
         <div class="new-cat-hint" style="margin-top:6px;">Con «Personalizada» la clave la escribe el primer impostor.</div>
+      </div>
+      <div id="preguntas-config" style="display:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">
+        <div class="multi-word-label">Cómo gana el preguntador</div>
+        <div class="multi-word-btns compact"><button class="multi-word-btn selected" data-pm="A">A · Eliminando faroleros</button><button class="multi-word-btn" data-pm="B">B · Adivinando a la primera</button></div>
+        <div class="multi-word-label" style="margin-top:8px;">Preguntador</div>
+        <div class="multi-word-btns compact"><button class="multi-word-btn selected" data-pt="azar">Al azar</button><button class="multi-word-btn" data-pt="turnos">Por turnos</button></div>
+        <div class="multi-word-label" style="margin-top:8px;">Nivel (lo difícil que es colar un farol)</div>
+        <div class="multi-word-btns compact"><button class="multi-word-btn" data-pn="f">Fácil</button><button class="multi-word-btn" data-pn="m">Medio</button><button class="multi-word-btn" data-pn="d">Difícil</button><button class="multi-word-btn selected" data-pn="mix">Mixto</button><button class="multi-word-btn" data-pn="prog">Progresivo</button></div>
+        <div class="new-cat-hint" id="preguntas-info" style="margin-top:6px;"></div>
       </div>
       <div id="multi-word-config" style="display:none;">
         <div class="multi-word-label">Palabras distintas</div>
@@ -347,6 +360,7 @@
       <div>¡A jugar! Sin cronómetro.</div>
     </div>
 
+    <div class="section preg-box" id="preg-game-box" style="display:none;margin-top:14px;"></div>
     <button class="btn-secondary" id="btn-pista-ronda" style="display:none;width:100%;margin-top:14px;">💡 Pista de la ronda</button>
     <div class="section" style="margin-top:16px;">
       <div class="section-title">Jugadores</div>
@@ -437,6 +451,7 @@
     </div>
     <div id="on-game-main">
     <div id="on-result"></div>
+    <div id="on-preg-box" class="section preg-box" style="display:none;"></div>
     <div id="on-vote-box" class="section" style="display:none;">
       <div class="section-title">🗳 Votación</div>
       <div class="on-msg" id="on-vote-msg"></div>
@@ -9573,11 +9588,11 @@
 }
 </script>
 <script src="js/misiones.js?v=1"></script>
-<script src="js/script.js?v=30"></script>
-<script src="js/editor.js?v=2"></script>
-<script src="js/stats.js?v=1"></script>
+<script src="js/script.js?v=31"></script>
+<script src="js/editor.js?v=3"></script>
+<script src="js/stats.js?v=2"></script>
 <script src="js/compartir.js?v=2"></script>
-<script src="js/transport.js?v=30"></script>
-<script src="js/online.js?v=30"></script>
+<script src="js/transport.js?v=31"></script>
+<script src="js/online.js?v=31"></script>
 </body>
 </html>

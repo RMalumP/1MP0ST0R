@@ -31,6 +31,8 @@ function cargarGuardada() {
     const d = JSON.parse(raw), r = parseWordsData(JSON.parse(d.json), { dedupe: false });
     // Listas guardadas antes de las pistas (versión < 3): se les añaden las pistas de la lista de serie (solo esta vez).
     if (!(JSON.parse(d.json).version >= 3)) completarPistasDeSerie(r.categories);
+    completarPreguntasDeSerie(r.categories); // las preguntas son de serie (no se editan aquí): las listas guardadas antes de que existieran las reciben
+
     applyCategories(r.categories);
     Misiones.set(r.misiones || null);
     const b = q('archivo-lista-estado');
@@ -53,7 +55,7 @@ function completarPistasDeSerie(cats) {
 function tienePista(cat, w) { const v = pistaDe(cat, pistaClave(w)); return (typeof v === 'string' && !!v.trim()) || (Array.isArray(v) && v.some(x => String(x || '').trim())); }
 
 // ---------- deshacer ----------
-const plano = () => JSON.stringify({ c: CATEGORIES.map(c => ({ id: c.id, name: c.name, words: c.words.slice(), blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: JSON.parse(JSON.stringify(c.pistas || {})) })), m: Misiones.get() });
+const plano = () => JSON.stringify({ c: CATEGORIES.map(c => ({ id: c.id, name: c.name, words: c.words.slice(), blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: JSON.parse(JSON.stringify(c.pistas || {})), preguntas: JSON.parse(JSON.stringify(c.preguntas || [])) })), m: Misiones.get() });
 function snap() { undo.push(plano()); if (undo.length > MAX_UNDO) undo.shift(); q('editor-undo').disabled = false; }
 function deshacer() {
   const s = undo.pop(); if (!s) return;
@@ -248,7 +250,7 @@ function nueva() {
   const n = q('editor-new-name').value.trim(); if (!n) { aviso('Escribe un nombre.'); return; }
   if (CATEGORIES.some(c => norm(c.name) === norm(n))) { aviso('Ya existe una categoría con ese nombre.'); return; }
   let id = n.toUpperCase().replace(/\s+/g, '_').replace(/[^A-Z0-9_ÁÉÍÓÚÑÜ]/g, '') || 'CATEGORIA'; while (CATEGORIES.some(c => c.id === id)) id += '_';
-  snap(); CATEGORIES.push({ id, name: n, words: [], blocked: false, noImages: false, image: '', images: {}, pistas: {}, unsorted: false }); abiertas.add(id);
+  snap(); CATEGORIES.push({ id, name: n, words: [], blocked: false, noImages: false, image: '', images: {}, pistas: {}, preguntas: [], unsorted: false }); abiertas.add(id);
   q('editor-new-name').value = ''; cambio({ grid: true }); render();
 }
 
@@ -277,12 +279,13 @@ persistencia();
 function fusionar(cats, mis) {
   // El QR solo trae las pistas propias: en las categorías que aún no tienes se completan con las de serie (no pisa lo recibido ni resucita pistas que quitaste).
   completarPistasDeSerie(cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name))));
+  completarPreguntasDeSerie(cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name)))); // el QR no lleva preguntas: salen de la lista de serie
   snap(); let nuevas = 0, palabras = 0, misiones = 0;
   cats.forEach(c => {
     let dest = CATEGORIES.find(x => norm(x.name) === norm(c.name));
     if (!dest) {
       let id = c.id || 'IMPORTADA'; while (CATEGORIES.some(x => x.id === id)) id += '_';
-      dest = { id, name: c.name, words: [], blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: {}, unsorted: false };
+      dest = { id, name: c.name, words: [], blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: {}, preguntas: (c.preguntas || []).slice(), unsorted: false };
       CATEGORIES.push(dest); nuevas++; if (!dest.blocked) state.selectedCats.add(dest.id);
     }
     const ya = new Set(dest.words.map(clave));

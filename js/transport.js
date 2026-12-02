@@ -33,7 +33,7 @@ const Transport = (function () {
   }
   function cargar(nombre) {
     if (!cargados[nombre]) {
-      const importar = nombre === 'firebase' ? import('./transport-firebase.js') : import('./transport-peer.js');
+      const importar = nombre === 'firebase' ? import('./transport-firebase.js') : import('./transport-peer.js?v=31');
       cargados[nombre] = importar.then(m => adjuntar(nombre, m.default)).catch(e => {
         delete cargados[nombre];
         const err = errApp('carga', nombre === 'firebase'

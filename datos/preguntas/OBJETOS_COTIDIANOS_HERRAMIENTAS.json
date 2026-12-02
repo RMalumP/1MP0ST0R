@@ -1,0 +1,25 @@
+{
+  "id": "OBJETOS_COTIDIANOS_HERRAMIENTAS",
+  "preguntas": [
+    {"pregunta": "¿Qué objeto cotidiano lleva encendido desde 1901 en un parque de bomberos de California?", "respuesta": "Bombilla", "nivel": "facil", "nota": "Centennial Light, en Livermore; funciona desde 1901."},
+    {"pregunta": "¿Qué objeto de madera tiene una «mina» que en realidad no lleva plomo?", "respuesta": "Lápiz", "nivel": "facil", "nota": "La mina es de grafito, no de plomo."},
+    {"pregunta": "¿Qué electrodoméstico nació cuando un ingeniero notó que una barra de chocolate se derretía en su bolsillo?", "respuesta": "Microondas", "nivel": "facil", "nota": "Percy Spencer, Raytheon, 1945."},
+    {"pregunta": "¿Qué objeto de higiene se fabricó en China con cerdas de cerdo desde el siglo XV?", "respuesta": "Cepillo de dientes", "nivel": "facil", "nota": "Cepillos de cerdas de cerdo de la dinastía Ming."},
+    {"pregunta": "¿Qué aparato para preparar café diseñó en 1933 el italiano Alfonso Bialetti, de forma octogonal?", "respuesta": "Cafetera", "nivel": "facil", "nota": "La Moka Express, de aluminio y ocho caras."},
+    {"pregunta": "¿Qué electrodoméstico patentó en 1886 la estadounidense Josephine Cochrane?", "respuesta": "Lavavajillas", "nivel": "facil", "nota": "Patente de 1886; era para evitar que se rompiera la vajilla."},
+    {"pregunta": "¿Qué utensilio de cocina se recubre de un material descubierto en 1938 al buscar un gas refrigerante?", "respuesta": "Sartén", "nivel": "facil", "nota": "El PTFE (teflón) lo descubrió Roy Plunkett en DuPont."},
+    {"pregunta": "¿Qué objeto de oficina nació de un pegamento tan débil que no servía para casi nada?", "respuesta": "Post-it", "nivel": "medio", "nota": "Spencer Silver (3M, 1968) y Art Fry, que lo usó de marcapáginas."},
+    {"pregunta": "¿Qué objeto escolar debe su nombre inglés al químico que descubrió que borraba trazos de lápiz?", "respuesta": "Goma de borrar", "nivel": "medio", "nota": "Joseph Priestley, 1770: rubber (caucho) borra el lápiz."},
+    {"pregunta": "¿Qué aparato se usó por primera vez en 1973 para hacer una llamada desde la calle en Nueva York?", "respuesta": "Teléfono móvil", "nivel": "medio", "nota": "Martin Cooper, Motorola, 3 de abril de 1973."},
+    {"pregunta": "¿Qué objeto de uso diario popularizó el aviador Santos-Dumont para mirar la hora sin soltar los mandos?", "respuesta": "Reloj de pulsera", "nivel": "medio", "nota": "Pidió un reloj a Cartier en 1904."},
+    {"pregunta": "¿Qué periférico tuvo un primer prototipo de madera en 1964, con un único botón?", "respuesta": "Ratón de ordenador", "nivel": "medio", "nota": "Douglas Engelbart, SRI, 1964."},
+    {"pregunta": "¿Qué adhesivo nació al buscar un plástico transparente para miras de armas durante la Segunda Guerra Mundial?", "respuesta": "Pegamento instantáneo", "nivel": "medio", "nota": "Harry Coover, Eastman Kodak; lo descartó en 1942 y lo redescubrió en 1951."},
+    {"pregunta": "¿Qué aparato para sumar y restar construyó Blaise Pascal en 1642 para ayudar a su padre con los impuestos?", "respuesta": "Calculadora", "nivel": "medio", "nota": "La Pascalina; su padre era recaudador en Ruan."},
+    {"pregunta": "¿Qué herramienta de punta en cruz lleva el nombre de Henry F. Phillips, que la patentó en 1936?", "respuesta": "Destornillador de estrella", "nivel": "dificil", "nota": "Patente estadounidense de 1936."},
+    {"pregunta": "¿Qué aparato permitió en 1957 digitalizar por primera vez una fotografía, la de un hijo del inventor?", "respuesta": "Escáner", "nivel": "dificil", "nota": "Russell Kirsch, NBS, 1957: imagen de 176 x 176 píxeles."},
+    {"pregunta": "¿Qué periférico ideó Gary Starkweather en Xerox en 1971 al usar un láser para dibujar páginas?", "respuesta": "Impresora", "nivel": "dificil", "nota": "Primera impresora láser, Xerox, 1971."},
+    {"pregunta": "¿Qué objeto de uso diario se inventó en 1800 apilando discos de plata y zinc?", "respuesta": "Pila", "nivel": "dificil", "nota": "Alessandro Volta, la pila voltaica."},
+    {"pregunta": "¿Qué objeto de oficina patentó en Alemania en 1899 el noruego Johan Vaaler?", "respuesta": "Clips", "nivel": "dificil", "nota": "Patente alemana de 1899; su origen está algo disputado."},
+    {"pregunta": "¿Qué electrodoméstico fabricó en 1908 el estadounidense Alva Fisher, el primero de su tipo con motor eléctrico?", "respuesta": "Lavadora", "nivel": "dificil", "nota": "Hurley Machine Company, Chicago, 1908."}
+  ]
+}

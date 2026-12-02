@@ -1,0 +1,23 @@
+{
+  "id": "ANIMALES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué animal duerme con medio cerebro despierto y un ojo abierto?",
+      "respuesta": "Delfín",
+      "nivel": "facil",
+      "nota": "Sueño unihemisférico."
+    },
+    {
+      "pregunta": "¿Qué animal tiene tres corazones y la sangre azul?",
+      "respuesta": "Pulpo",
+      "nivel": "medio",
+      "nota": "Dos corazones branquiales y uno sistémico; la hemocianina (con cobre) da el color azul."
+    },
+    {
+      "pregunta": "¿Qué animal mexicano puede regenerar patas, parte del corazón y del cerebro, y pasa toda su vida con aspecto de larva?",
+      "respuesta": "Axolote",
+      "nivel": "dificil",
+      "nota": "Ambystoma mexicanum, neotenia."
+    }
+  ]
+}
