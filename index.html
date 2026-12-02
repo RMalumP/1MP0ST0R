@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=31">
+<link rel="stylesheet" href="css/styles.css?v=32">
 </head>
 <body>
 <div class="app">
@@ -510,7 +510,7 @@
       <button class="btn-secondary btn-ghost btn-mini" id="editor-undo" title="Deshacer el último cambio" style="margin-top:0;font-size:1rem;">↶ Deshacer</button>
       <button class="btn-secondary btn-ghost btn-mini" id="btn-restore-seed" title="Volver a la lista original" style="margin-top:0;font-size:1rem;">↺ Lista de serie</button>
     </div>
-    <div class="multi-word-btns compact" style="margin:0 0 10px;"><button class="multi-word-btn selected" id="editor-tab-pal">📝 Palabras</button><button class="multi-word-btn" id="editor-tab-mis">📋 Misiones</button></div>
+    <div class="multi-word-btns compact" style="margin:0 0 10px;"><button class="multi-word-btn selected" id="editor-tab-pal">📝 Palabras</button><button class="multi-word-btn" id="editor-tab-mis">📋 Misiones</button><button class="multi-word-btn" id="editor-tab-preg">🎤 Preguntas</button></div>
     <div id="editor-pal-only">
     <div class="timer-controls" style="margin:0 0 10px;">
       <button class="btn-secondary btn-ghost btn-mini" id="btn-share-list" style="margin-top:0;font-size:1rem;">📱 Compartir QR</button>
@@ -657,6 +657,28 @@
         "laos": ["País del sudeste asiático cuya capital es Vientián.", "Es el único país sin salida al mar del sudeste asiático y tiene el Mekong.", "Su nombre deriva de 'Lan Xang', reino del millón de elefantes."],
         "lesoto": ["Pequeño país del sur de África cuya capital es Maseru.", "Está completamente rodeado por Sudáfrica y es muy montañoso.", "Su nombre deriva de los sotho; es el país independiente más alto del mundo."]
       },
+      "preguntas": [
+        {"p": "¿Qué país africano es el único del continente donde el español es idioma oficial?", "r": "Guinea Ecuatorial", "n": "f", "w": "guinea ecuatorial"},
+        {"p": "¿Qué país caribeño es conocido como «la isla de las especias» por su nuez moscada?", "r": "Granada", "n": "f", "w": "granada"},
+        {"p": "¿Qué país europeo tiene más de 180.000 lagos?", "r": "Finlandia", "n": "f", "w": "finlandia"},
+        {"p": "¿Qué país sudamericano es tan largo que se extiende unos 4.300 km de norte a sur?", "r": "Chile", "n": "f", "w": "chile"},
+        {"p": "¿Qué país del sudeste asiático es el único sin costa al mar?", "r": "Laos", "n": "f", "w": "laos"},
+        {"p": "¿Qué país, que se extiende por cinco husos horarios, usa oficialmente solo uno?", "r": "China", "n": "f", "w": "china"},
+        {"p": "¿Qué país tiene la mayor población de camellos salvajes del mundo?", "r": "Australia", "n": "f", "w": "australia"},
+        {"p": "¿Qué país africano debe su nombre a unos crustáceos que vieron navegantes portugueses en su río?", "r": "Camerún", "n": "m", "w": "camerun"},
+        {"p": "¿Qué país africano produce cerca del 40 % del cacao del mundo?", "r": "Costa de Marfil", "n": "m", "w": "costa de marfil"},
+        {"p": "¿Qué país centroamericano es el único sin costa en el mar Caribe?", "r": "El Salvador", "n": "m", "w": "el salvador"},
+        {"p": "¿Qué país sin costa al mar es el más extenso del mundo?", "r": "Kazajistán", "n": "m", "w": "kazajistan"},
+        {"p": "¿En qué país de Oriente Medio, cuna de la antigua Sumeria, se inventó la escritura cuneiforme?", "r": "Irak", "n": "m", "w": "irak"},
+        {"p": "¿Qué país sudamericano es el único con el inglés como idioma oficial?", "r": "Guyana", "n": "m", "w": "guyana"},
+        {"p": "¿Qué país báltico fue pionero en el voto nacional por internet en 2005?", "r": "Estonia", "n": "m", "w": "estonia"},
+        {"p": "¿Qué país europeo, durante la dictadura de Enver Hoxha, levantó más de cien mil búnkeres de hormigón?", "r": "Albania", "n": "d", "w": "albania"},
+        {"p": "¿Qué país del Pacífico es el único que tiene territorio en los cuatro hemisferios: norte, sur, este y oeste?", "r": "Kiribati", "n": "d", "w": "kiribati"},
+        {"p": "¿Qué país africano tiene todo su territorio situado a más de 1.000 metros de altitud?", "r": "Lesoto", "n": "d", "w": "lesoto"},
+        {"p": "¿Qué país del Cáucaso fue el primero en declarar el cristianismo religión de Estado, hacia el año 301?", "r": "Armenia", "n": "d", "w": "armenia"},
+        {"p": "¿Qué país africano tiene un nombre que, en sus lenguas locales, significa «tierra de hombres íntegros»?", "r": "Burkina Faso", "n": "d", "w": "burkina faso"},
+        {"p": "¿Qué país africano cambió oficialmente su nombre en 2018 por decisión de su rey, Mswati III?", "r": "Eswatini", "n": "d", "w": "eswatini"}
+      ],
       "palabras": [
         "Afganistán",
         "Albania",
@@ -867,6 +889,28 @@
         "stephen hawking": ["Físico británico de los agujeros negros.", "Escribió 'Breve historia del tiempo'.", "Padeció ELA; ocupó la cátedra lucasiana en Cambridge."],
         "hipocrates": ["Médico griego considerado padre de la medicina.", "A él se atribuye un juramento ético que aún evocan los médicos.", "Nació en la isla de Cos; propuso que las enfermedades tienen causas naturales."]
       },
+      "preguntas": [
+        {"p": "¿Qué genio del Renacimiento escribía sus notas en escritura especular, de derecha a izquierda?", "r": "Leonardo da Vinci", "n": "f", "w": "leonardo da vinci"},
+        {"p": "¿Qué caudillo huno llamaban los romanos «azote de Dios»?", "r": "Atila", "n": "f", "w": "atila"},
+        {"p": "¿Qué compositor alemán compuso su Novena sinfonía casi totalmente sordo?", "r": "Ludwig van Beethoven", "n": "f", "w": "ludwig van beethoven"},
+        {"p": "¿Qué físico recibió el Nobel de 1921 por el efecto fotoeléctrico y no por la relatividad?", "r": "Albert Einstein", "n": "f", "w": "albert einstein"},
+        {"p": "¿Qué científico inglés dedicó más páginas a la alquimia y la teología que a la física?", "r": "Isaac Newton", "n": "f", "w": "isaac newton"},
+        {"p": "¿Qué navegante portugués al servicio de España murió en Filipinas sin completar la primera vuelta al mundo?", "r": "Fernando de Magallanes", "n": "f", "w": "fernando de magallanes"},
+        {"p": "¿Qué científica guardó cuadernos de laboratorio que aún hoy son radiactivos y se consultan con protección?", "r": "Marie Curie", "n": "f", "w": "marie curie"},
+        {"p": "¿Qué dictador romano alargó el año 46 a. C. hasta 445 días para corregir el calendario?", "r": "Julio César", "n": "m", "w": "julio cesar"},
+        {"p": "¿Qué presidente mexicano hablaba solo zapoteca hasta los doce años?", "r": "Benito Juárez", "n": "m", "w": "benito juarez"},
+        {"p": "¿Qué presidente de Estados Unidos fue el único elegido para cuatro mandatos?", "r": "Franklin D. Roosevelt", "n": "m", "w": "franklin d roosevelt"},
+        {"p": "¿Qué zar ruso trabajó de incógnito como carpintero de barcos en los astilleros de los Países Bajos?", "r": "Pedro el Grande", "n": "m", "w": "pedro el grande"},
+        {"p": "¿Qué zarina rusa nació en Alemania con el nombre de Sofía de Anhalt-Zerbst?", "r": "Catalina la Grande", "n": "m", "w": "catalina la grande"},
+        {"p": "¿Qué reina egipcia era de origen macedonio y fue la primera de su dinastía en aprender egipcio?", "r": "Cleopatra", "n": "m", "w": "cleopatra"},
+        {"p": "¿Qué compositor tenía como nombres de bautismo Johannes Chrysostomus Wolfgangus Theophilus?", "r": "Wolfgang Amadeus Mozart", "n": "d", "w": "wolfgang amadeus mozart"},
+        {"p": "¿Qué líder sudafricano tenía el número de preso 466/64 en la prisión de Robben Island?", "r": "Nelson Mandela", "n": "d", "w": "nelson mandela"},
+        {"p": "¿Qué astrónomo alemán vio cómo juzgaban a su madre por brujería?", "r": "Johannes Kepler", "n": "d", "w": "johannes kepler"},
+        {"p": "¿Qué científico italiano tuvo una hija monja cuyas cartas a él se conservan?", "r": "Galileo Galilei", "n": "d", "w": "galileo galilei"},
+        {"p": "¿Qué rey inglés pasó solo unos seis meses de sus diez años de reinado en Inglaterra?", "r": "Ricardo Corazón de León", "n": "d", "w": "ricardo corazon de leon"},
+        {"p": "¿Qué científica británica dirigió el trabajo que logró la «Fotografía 51», clave para entender el ADN, sin recibir el Nobel de 1962?", "r": "Rosalind Franklin", "n": "d", "w": "rosalind franklin"},
+        {"p": "¿Qué naturalista escribió su último libro sobre las lombrices de tierra?", "r": "Charles Darwin", "n": "d", "w": "charles darwin"}
+      ],
       "palabras": [
         "Napoleón Bonaparte",
         "Julio César",
@@ -1708,6 +1752,28 @@
         "pegamento instantaneo": ["Adhesivo líquido que pega muy rápido.", "Se usa para reparar objetos pequeños.", "Adhesivo que fragua en segundos al contacto con la humedad y pega también los dedos."],
         "cutter": ["Herramienta con hoja retráctil para cortar papel o cartón.", "Tiene mango y cuchilla afilada.", "En inglés se dice 'utility knife'; la hoja se guarda dentro del mango."]
       },
+      "preguntas": [
+        {"p": "¿Qué objeto de madera tiene una «mina» que en realidad no lleva plomo?", "r": "Lápiz", "n": "f", "w": "lapiz"},
+        {"p": "¿Qué electrodoméstico nació cuando un ingeniero notó que una chocolatina se derretía en su bolsillo?", "r": "Microondas", "n": "f", "w": "microondas"},
+        {"p": "¿Qué objeto de higiene se fabricó en China con cerdas de cerdo desde el siglo XV?", "r": "Cepillo de dientes", "n": "f", "w": "cepillo de dientes"},
+        {"p": "¿Qué electrodoméstico patentó en 1886 la estadounidense Josephine Cochrane?", "r": "Lavavajillas", "n": "f", "w": "lavavajillas"},
+        {"p": "¿Qué aparato para preparar café diseñó en 1933 el italiano Alfonso Bialetti, de forma octogonal?", "r": "Cafetera", "n": "f", "w": "cafetera"},
+        {"p": "¿Qué utensilio de cocina se recubre de un material descubierto en 1938 al buscar un gas refrigerante?", "r": "Sartén", "n": "f", "w": "sarten"},
+        {"p": "¿Qué aparato se usó por primera vez en 1973 para hacer una llamada desde la calle en Nueva York?", "r": "Teléfono móvil", "n": "f", "w": "telefono movil"},
+        {"p": "¿Qué objeto cotidiano lleva encendido desde 1901 en un parque de bomberos de California?", "r": "Bombilla", "n": "m", "w": "bombilla"},
+        {"p": "¿Qué objeto de oficina nació de un pegamento tan débil que no servía para casi nada?", "r": "Post-it", "n": "m", "w": "post it"},
+        {"p": "¿Qué objeto se inventó primero para dar sombra y no para protegerse de la lluvia?", "r": "Paraguas", "n": "m", "w": "paraguas"},
+        {"p": "¿Qué objeto de uso diario popularizó el aviador Santos-Dumont para mirar la hora sin soltar los mandos?", "r": "Reloj de pulsera", "n": "m", "w": "reloj de pulsera"},
+        {"p": "¿Qué periférico tuvo un primer prototipo de madera en 1964, con un único botón?", "r": "Ratón de ordenador", "n": "m", "w": "raton de ordenador"},
+        {"p": "¿Qué adhesivo nació al buscar un plástico transparente para miras de armas durante la Segunda Guerra Mundial?", "r": "Pegamento instantáneo", "n": "m", "w": "pegamento instantaneo"},
+        {"p": "¿Qué aparato para sumar y restar construyó Blaise Pascal en 1642 para ayudar a su padre con los impuestos?", "r": "Calculadora", "n": "m", "w": "calculadora"},
+        {"p": "¿Qué herramienta de punta en cruz lleva el nombre de Henry F. Phillips, que la patentó en 1936?", "r": "Destornillador de estrella", "n": "d", "w": "destornillador de estrella"},
+        {"p": "¿Qué aparato permitió en 1957 digitalizar por primera vez una fotografía, la de un hijo del inventor?", "r": "Escáner", "n": "d", "w": "escaner"},
+        {"p": "¿Qué periférico ideó Gary Starkweather en Xerox en 1971 al usar un láser para dibujar páginas?", "r": "Impresora", "n": "d", "w": "impresora"},
+        {"p": "¿Qué objeto de uso diario se inventó en 1800 apilando discos de plata y zinc?", "r": "Pila", "n": "d", "w": "pila"},
+        {"p": "¿Qué objeto de oficina llevaron en la solapa los noruegos durante la ocupación nazi como símbolo de unidad?", "r": "Clips", "n": "d", "w": "clips"},
+        {"p": "¿Qué aparato de limpieza patentó en 1901 el británico Hubert Cecil Booth, tan grande que iba en un carro tirado por caballos?", "r": "Aspiradora", "n": "d", "w": "aspiradora"}
+      ],
       "palabras": [
         "Taza",
         "Plato",
@@ -2129,6 +2195,28 @@
         "sake": ["Bebida alcohólica de arroz.", "Se bebe en tacitas llamadas ochoko, frío o caliente.", "Su nombre significa 'bebida alcohólica'; se fermenta con koji."],
         "agua": ["Líquido transparente e inodoro.", "Es esencial para la vida.", "Su fórmula es H₂O; cubre el 71% de la Tierra."]
       },
+      "preguntas": [
+        {"p": "¿Qué pequeños pimientos verdes, fritos y con sal gruesa, llevan el nombre de un municipio coruñés?", "r": "Pimientos del padrón", "n": "f", "w": "pimientos del padron"},
+        {"p": "¿Qué infusión procede de la misma planta que el té negro, pero se calientan las hojas con vapor o en sartén para frenar su oxidación?", "r": "Té verde", "n": "f", "w": "te verde"},
+        {"p": "¿Qué bocadillo danés se sirve abierto, con ingredientes sobre pan de centeno?", "r": "Smørrebrød", "n": "f", "w": "sm rrebr d"},
+        {"p": "¿Qué dulce portugués, de crema de huevo y hojaldre, nació en un monasterio de Lisboa?", "r": "Pastel de nata", "n": "f", "w": "pastel de nata"},
+        {"p": "¿Qué plato valenciano de arroz, antes de llevar marisco, se hacía con conejo, pollo, caracoles y judías?", "r": "Paella", "n": "f", "w": "paella"},
+        {"p": "¿Qué plato japonés nació como forma de conservar pescado fermentándolo en arroz?", "r": "Sushi", "n": "f", "w": "sushi"},
+        {"p": "¿Qué sopa fría andaluza se preparaba antiguamente sin tomate, solo con pan, ajo, aceite y vinagre?", "r": "Gazpacho", "n": "f", "w": "gazpacho"},
+        {"p": "¿Qué queso español de oveja, con denominación de origen y hecho solo en cuatro provincias del centro-sur, deja en su corteza la marca del esparto?", "r": "Queso manchego", "n": "m", "w": "queso manchego"},
+        {"p": "¿Qué infusión consumen más por habitante los uruguayos que ningún otro pueblo del mundo?", "r": "Mate", "n": "m", "w": "mate"},
+        {"p": "¿Qué producto español se clasifica con etiquetas de colores negra, roja, verde y blanca según la raza y la alimentación del cerdo?", "r": "Jamón ibérico", "n": "m", "w": "jamon iberico"},
+        {"p": "¿Qué col fermentada llevó el capitán Cook en sus viajes para evitar el escorbuto?", "r": "Sauerkraut", "n": "m", "w": "sauerkraut"},
+        {"p": "¿Qué bebida italiana se empezó a preparar a presión con una máquina patentada en Milán en 1901?", "r": "Café espresso", "n": "m", "w": "cafe espresso"},
+        {"p": "¿Qué bolita frita, llamada ta'amiya en Egipto, se hace allí con habas en lugar de garbanzos?", "r": "Falafel", "n": "m", "w": "falafel"},
+        {"p": "Aunque se asocia a Francia, esta bollería tiene un antecedente austríaco llamado «kipferl». ¿Cuál es?", "r": "Croissant", "n": "m", "w": "croissant"},
+        {"p": "¿Qué pan agrio y esponjoso, hecho con teff, es la base de la comida etíope?", "r": "Injera", "n": "d", "w": "injera"},
+        {"p": "¿Qué palabra occidental, hoy aplicada a muchos guisos de especias, deriva probablemente del término tamil «kari»?", "r": "Curry", "n": "d", "w": "curry"},
+        {"p": "¿Qué guiso húngaro debe su nombre a la palabra que designa al vaquero o pastor de ganado?", "r": "Goulash", "n": "d", "w": "goulash"},
+        {"p": "¿Qué pasta salada de extracto de levadura creó Cyril Callister en 1922 y es un icono de Australia?", "r": "Vegemite", "n": "d", "w": "vegemite"},
+        {"p": "¿Qué plato coreano se desarrolló especialmente para el viaje a la Estación Espacial de la astronauta Yi So-yeon en 2008?", "r": "Kimchi", "n": "d", "w": "kimchi"},
+        {"p": "¿Qué postre de merengue, nata y fruta lleva el nombre de una bailarina rusa de ballet?", "r": "Pavlova", "n": "d", "w": "pavlova"}
+      ],
       "palabras": [
         "Pizza (Italia)",
         "Sushi (Japón)",
@@ -2366,6 +2454,28 @@
         "bardenas reales": ["Paisaje semidesértico navarro de cárcavas y mesetas de arcilla, con aspecto lunar.", "Es un desierto de cárcavas, mesetas y barrancos formado por la erosión de la arcilla.", "Se usó como escenario de películas del oeste por su aspecto de paisaje extraterrestre."],
         "alfaro": ["Villa riojana junto al Ebro, famosa por su fiesta de las cabras y sus huertas de verduras.", "Es una villa del Ebro con huertas de pimientos y tradición agrícola.", "Su fiesta tiene una tradición curiosa: sus habitantes participan en una carrera con animales."]
       },
+      "preguntas": [
+        {"p": "¿Qué monumento parisino iba a ser desmontado veinte años después de su construcción?", "r": "Torre Eiffel", "n": "f", "w": "torre eiffel"},
+        {"p": "¿Qué ciudad inca fue dada a conocer al mundo en 1911 por un explorador estadounidense?", "r": "Machu Picchu", "n": "f", "w": "machu picchu"},
+        {"p": "¿Qué anfiteatro de Roma debe su nombre, según la explicación más aceptada, a una estatua colosal de Nerón que había cerca?", "r": "Coliseo Romano", "n": "f", "w": "coliseo romano"},
+        {"p": "¿Qué mausoleo indio mandó construir un emperador en memoria de su esposa favorita?", "r": "Taj Mahal", "n": "f", "w": "taj mahal"},
+        {"p": "¿Qué estatua de Nueva York pasó de color cobrizo a verde con los años?", "r": "Estatua de la Libertad", "n": "f", "w": "estatua de la libertad"},
+        {"p": "¿Qué ciudad italiana se levanta sobre unas 118 islotes de una laguna, sin calles para coches?", "r": "Venecia", "n": "f", "w": "venecia"},
+        {"p": "¿Qué monumento megalítico inglés se levantó con piedras traídas desde Gales?", "r": "Stonehenge", "n": "f", "w": "stonehenge"},
+        {"p": "¿Qué obra humana asiática, que según una leyenda popular se ve desde la Luna, en realidad no se distingue a simple vista desde allí?", "r": "Gran Muralla China", "n": "m", "w": "gran muralla china"},
+        {"p": "¿Qué torre italiana, cuya construcción duró casi 200 años, empezó a inclinarse en 1178 al levantar el tercer piso?", "r": "Torre de Pisa", "n": "m", "w": "torre de pisa"},
+        {"p": "¿Qué conjunto palaciego de Granada recibe su nombre de un adjetivo árabe que significa «la roja»?", "r": "Alhambra", "n": "m", "w": "alhambra"},
+        {"p": "¿Qué conjunto de saltos entre Argentina y Brasil incluye la Garganta del Diablo, un tajo en forma de U de unos 80 metros de altura?", "r": "Cataratas del Iguazú", "n": "m", "w": "cataratas del iguazu"},
+        {"p": "¿Qué ciudad andaluza, partida en dos por el Tajo, terminó en 1793 su Puente Nuevo tras unos cuarenta años de obras?", "r": "Ronda", "n": "m", "w": "ronda"},
+        {"p": "¿Qué ciudad excavada en roca fue la capital de los nabateos?", "r": "Petra", "n": "m", "w": "petra"},
+        {"p": "¿Qué estatua de Río de Janeiro es de hormigón armado recubierto de esteatita, o «piedra jabón»?", "r": "Cristo Redentor", "n": "m", "w": "cristo redentor"},
+        {"p": "¿Qué montaña vio fijar su altura oficial en 8.848,86 metros tras la medición conjunta de China y Nepal en 2020?", "r": "Monte Everest", "n": "d", "w": "monte everest"},
+        {"p": "¿Qué pirámide maya muestra en cada equinoccio una sombra con forma de serpiente que baja por la escalera?", "r": "Chichén Itzá", "n": "d", "w": "chichen itza"},
+        {"p": "¿Qué territorio chileno del Pacífico recibió su nombre europeo del neerlandés Roggeveen, que llegó el día de la Resurrección de 1722?", "r": "Isla de Pascua", "n": "d", "w": "isla de pascua"},
+        {"p": "¿Qué templo camboyano está orientado hacia el oeste, algo poco habitual en su época?", "r": "Angkor Wat", "n": "d", "w": "angkor wat"},
+        {"p": "¿Qué garganta del río Colorado, en Arizona, deja al descubierto rocas de más de 1.700 millones de años?", "r": "Gran Cañón", "n": "d", "w": "gran canon"},
+        {"p": "¿Qué rascacielos, inaugurado en 2010 en Dubái, mide 828 metros?", "r": "Burj Khalifa", "n": "d", "w": "burj khalifa"}
+      ],
       "palabras": [
         "Torre Eiffel (París, Francia)",
         "Gran Muralla China (China)",
@@ -2598,6 +2708,28 @@
         "gimnasia acrobatica": ["Deporte de gimnasia en parejas o grupos, con levantamientos y acrobacias sincronizadas.", "Las figuras se puntúan por dificultad y por la sincronía del conjunto.", "Sus competiciones incluyen rutinas de dos, tres y cuatro personas."],
         "kick boxing": ["Deporte de combate en el que se pelea con puños y piernas, con golpes de pie.", "Sus enfrentamientos se disputan en asaltos con guantes y protecciones.", "Mezcla técnicas de boxeo tradicional con patadas procedentes de artes marciales orientales."]
       },
+      "preguntas": [
+        {"p": "¿Qué embarcación cubierta de una sola plaza desarrollaron los pueblos inuit del Ártico?", "r": "Kayak", "n": "f", "w": "kayak"},
+        {"p": "¿En qué deporte logró la rumana Nadia Comăneci en 1976 el primer 10 perfecto de la historia olímpica?", "r": "Gimnasia artística", "n": "f", "w": "gimnasia artistica"},
+        {"p": "¿En qué deporte se introdujo en 1919 el maillot amarillo, copiando el color del papel del periódico organizador?", "r": "Ciclismo", "n": "f", "w": "ciclismo"},
+        {"p": "¿Qué deporte de pala nació en 1969 en Acapulco, a partir de una pista de tenis con paredes?", "r": "Pádel", "n": "f", "w": "padel"},
+        {"p": "¿Qué deporte de raqueta toma su nombre de la mansión inglesa del duque de Beaufort, en Gloucestershire?", "r": "Bádminton", "n": "f", "w": "badminton"},
+        {"p": "¿Qué variante del béisbol se juega con una pelota más grande, de unos 30 cm de circunferencia, lanzada siempre por debajo del hombro?", "r": "Sóftbol", "n": "f", "w": "softbol"},
+        {"p": "¿Qué arte marcial de Okinawa se estrenó en los Juegos de Tokio 2020 y no está en el programa de París 2024?", "r": "Karate", "n": "d", "w": "karate"},
+        {"p": "¿Qué deporte de combate creado en Japón debutó en los Juegos de Tokio 1964, donde el neerlandés Anton Geesink ganó el oro en la categoría abierta?", "r": "Judo", "n": "m", "w": "judo"},
+        {"p": "¿En qué deporte se usó hasta mediados del siglo XIX la pelota «feathery», rellena de plumas hervidas?", "r": "Golf", "n": "m", "w": "golf"},
+        {"p": "¿Qué deporte se llamó al principio «mintonette» y se inventó en 1895 en Holyoke, Massachusetts?", "r": "Voleibol", "n": "m", "w": "voleibol"},
+        {"p": "¿Qué deporte de nieve surgió en 1965 cuando un padre de Michigan unió dos esquís para su hija?", "r": "Snowboard", "n": "m", "w": "snowboard"},
+        {"p": "¿Qué variante del billar se inventó en 1875 en un cuartel británico de la India?", "r": "Snooker", "n": "m", "w": "snooker"},
+        {"p": "¿Qué prueba de atletismo alargó su recorrido en Londres en 1908 para que terminara frente al palco real?", "r": "Maratón", "n": "m", "w": "maraton"},
+        {"p": "¿Qué deporte se jugó en su primer partido, en 1891, con nueve jugadores por equipo y terminó con un solo punto, el 1-0?", "r": "Baloncesto", "n": "d", "w": "baloncesto"},
+        {"p": "¿En qué deporte logró el estadounidense Ilia Malinin en 2022 ser el primero en aterrizar un «cuádruple axel» en competición?", "r": "Patinaje artístico", "n": "d", "w": "patinaje artistico"},
+        {"p": "¿Qué variante de cinco jugadores por equipo ideó en 1930 en Montevideo el profesor Juan Carlos Ceriani?", "r": "Fútbol sala", "n": "d", "w": "futbol sala"},
+        {"p": "¿Qué deporte nacional de Colombia consiste en lanzar un disco hacia una caja de arcilla con mechas que explotan al golpearlas?", "r": "Tejo", "n": "d", "w": "tejo"},
+        {"p": "¿Qué deporte de hielo usa piedras de granito procedentes de la isla escocesa de Ailsa Craig?", "r": "Curling", "n": "d", "w": "curling"},
+        {"p": "¿Qué deporte olímpico ideó Pierre de Coubertin para simular la peripecia de un mensajero militar tras las líneas enemigas?", "r": "Pentatlón moderno", "n": "d", "w": "pentatlon moderno"},
+        {"p": "¿Qué práctica de caza con aves rapaces fue declarada por la UNESCO Patrimonio Inmaterial de la Humanidad en 2010?", "r": "Cetrería", "n": "d", "w": "cetreria"}
+      ],
       "palabras": [
         "Fútbol (11 jugadores)",
         "Fútbol sala (fútbol de salón)",
@@ -2804,6 +2936,28 @@
         "vibrafono de jazz": ["Vibráfono usado en jazz, con sonido más cálido y sostenido.", "Sus láminas de metal se hacen sonar con mazas y su sonido se extiende en el espacio.", "Lionel Hampton lo hizo célebre en el swing de los años treinta y cuarenta."],
         "marimba de teclas": ["Marimba moderna con teclas de madera o sintéticas, usada en música actual.", "Sus láminas se sostienen sobre tubos resonadores y se tocan con dos o cuatro mazas.", "En su versión más extendida permite a un solo intérprete tocar acordes de cuatro sonidos."]
       },
+      "preguntas": [
+        {"p": "¿Qué instrumento inventó Bartolomeo Cristofori hacia 1700 en Florencia, capaz de sonar suave y fuerte?", "r": "Piano", "n": "f", "w": "piano"},
+        {"p": "¿Qué instrumento aparece en el escudo de Irlanda y en el reverso de sus monedas de euro?", "r": "Arpa", "n": "f", "w": "arpa"},
+        {"p": "¿Qué instrumento de percusión latina se fabrica con una calabaza seca llena de semillas?", "r": "Maracas", "n": "f", "w": "maracas"},
+        {"p": "¿Qué par de tambores de la India se tocan con las palmas y los dedos?", "r": "Tabla", "n": "f", "w": "tabla"},
+        {"p": "¿Qué instrumento creó Leo Fender en 1951 como sustituto del contrabajo en las bandas?", "r": "Bajo eléctrico", "n": "f", "w": "bajo electrico"},
+        {"p": "¿Qué instrumento de viento inventó hacia 1700 el alemán Johann Christoph Denner?", "r": "Clarinete", "n": "f", "w": "clarinete"},
+        {"p": "¿Qué instrumento, aunque su cuerpo es de metal, se clasifica como de madera porque suena con una lengüeta de caña?", "r": "Saxofón", "n": "m", "w": "saxofon"},
+        {"p": "¿Qué instrumento aborigen australiano se hace ahuecando un eucalipto que las termitas han comido por dentro?", "r": "Didgeridoo", "n": "m", "w": "didgeridoo"},
+        {"p": "¿Qué instrumento chino de dos cuerdas se toca apoyado sobre la rodilla con un arco?", "r": "Erhu", "n": "m", "w": "erhu"},
+        {"p": "¿Qué instrumento vasco de percusión lo tocan dos personas sobre tablones de madera?", "r": "Txalaparta", "n": "m", "w": "txalaparta"},
+        {"p": "¿Qué instrumento electrónico se toca sin contacto, moviendo las manos cerca de dos antenas?", "r": "Theremin", "n": "m", "w": "theremin"},
+        {"p": "¿Qué pequeño instrumento de cuerda andino se fabricaba tradicionalmente con la caja hecha de un caparazón de armadillo?", "r": "Charango", "n": "m", "w": "charango"},
+        {"p": "¿Qué instrumento de metal se halló en la tumba de Tutankamón, uno de plata y otro de bronce, y aún se tocó ante la BBC en 1939?", "r": "Trompeta", "n": "d", "w": "trompeta"},
+        {"p": "¿Qué instrumento electrónico tocó Wendy Carlos en el álbum «Switched-On Bach» (1968), que vendió millones y lo hizo popular?", "r": "Sintetizador", "n": "d", "w": "sintetizador"},
+        {"p": "¿Qué instrumento tiene su antepasado más antiguo en el «hydraulis» que, según la tradición, inventó Ctesibio en Alejandría hacia el siglo III a. C.?", "r": "Órgano de tubos", "n": "d", "w": "organo de tubos"},
+        {"p": "¿Qué instrumento, creado por Laurens Hammond en 1935 con ruedas giratorias llamadas «tonewheels», marcó el jazz y el rock?", "r": "Órgano electrónico", "n": "d", "w": "organo electronico"},
+        {"p": "¿Qué instrumento electrónico francés de 1928 se toca con un anillo que lleva el intérprete en el dedo?", "r": "Ondas Martenot", "n": "d", "w": "ondas martenot"},
+        {"p": "¿Qué teclado de los años sesenta sonaba gracias a cintas magnéticas con grabaciones de instrumentos reales?", "r": "Mellotron", "n": "d", "w": "mellotron"},
+        {"p": "¿Qué instrumento japonés de tres cuerdas lleva en su caja un parche de piel, tradicionalmente de gato o de perro?", "r": "Shamisen", "n": "d", "w": "shamisen"},
+        {"p": "¿Qué instrumento indio tiene entre 18 y 21 cuerdas, algunas que vibran por simpatía sin tocarse?", "r": "Sitar", "n": "d", "w": "sitar"}
+      ],
       "palabras": [
         "Piano (acústico o de cola)",
         "Guitarra (clásica o acústica)",
@@ -3015,6 +3169,28 @@
         "raton domestico": ["Pequeño roedor de cola larga y oídos redondos, que vive cerca de las personas.", "Tiene un sentido del olfato muy agudo y se comunica con ultrasonidos.", "Comparte gran parte de su genoma con el ser humano, por eso se usa en laboratorios."],
         "rata": ["Roedor de cola larga y desnuda, habitual en ciudades y alcantarillas.", "Puede nadar bien, trepar y pasar por huecos muy estrechos.", "Su dentadura crece sin cesar y por eso roe materiales muy duros."]
       },
+      "preguntas": [
+        {"p": "¿Qué animal, pese a su aspecto rechoncho, puede correr en tierra a unos 30 km/h?", "r": "Hipopótamo", "n": "f", "w": "hipopotamo"},
+        {"p": "¿Qué pequeño mamífero africano se yergue sobre las patas traseras para vigilar mientras el grupo busca comida?", "r": "Suricata", "n": "f", "w": "suricata"},
+        {"p": "¿Qué ave de patas largas alimenta a sus polluelos con una «leche» roja producida en su buche?", "r": "Flamenco", "n": "f", "w": "flamenco"},
+        {"p": "¿Qué mascota carece de receptor funcional para el sabor dulce y por eso no distingue lo dulce?", "r": "Gato doméstico", "n": "f", "w": "gato domestico"},
+        {"p": "¿Qué marsupial australiano, que vive en los eucaliptos, duerme entre 18 y 22 horas al día?", "r": "Koala", "n": "f", "w": "koala"},
+        {"p": "Aunque parece blanco, ¿qué animal ártico tiene la piel debajo del pelo de color negro?", "r": "Oso polar", "n": "f", "w": "oso polar"},
+        {"p": "¿Qué ave americana usa su enorme pico como radiador para perder calor y regular su temperatura?", "r": "Tucán", "n": "d", "w": "tucan"},
+        {"p": "¿Qué ave americana diminuta puede tener un corazón que late más de 1.000 veces por minuto en pleno vuelo?", "r": "Colibrí", "n": "m", "w": "colibri"},
+        {"p": "¿Qué animal doméstico puede dormitar de pie gracias a un mecanismo que bloquea las articulaciones de sus patas?", "r": "Caballo", "n": "m", "w": "caballo"},
+        {"p": "¿Qué pez de cabeza equina tiene machos que incuban los huevos en una bolsa y después «dan a luz» a las crías?", "r": "Caballito de mar", "n": "m", "w": "caballito de mar"},
+        {"p": "¿Qué mariposa de alas anaranjadas tiene una generación migratoria que vive ocho o nueve meses, cuando las demás viven pocas semanas?", "r": "Mariposa monarca", "n": "m", "w": "mariposa monarca"},
+        {"p": "¿Qué insecto, cuya «danza» indica la dirección del alimento respecto al Sol, valió a Karl von Frisch el Nobel de 1973?", "r": "Abeja melífera", "n": "m", "w": "abeja melifera"},
+        {"p": "¿Qué mamífero sudamericano lleva algas verdes en el pelo, que le dan un tono verdoso?", "r": "Perezoso", "n": "m", "w": "perezoso"},
+        {"p": "¿Qué anfibio mexicano puede regenerar extremidades, partes del corazón e incluso zonas de la médula espinal?", "r": "Axolote", "n": "m", "w": "axolote"},
+        {"p": "¿Qué animal, único pariente vivo de la jirafa, no fue conocido por la ciencia occidental hasta 1901?", "r": "Okapi", "n": "d", "w": "okapi"},
+        {"p": "¿Qué animal tiene el cerebro más grande del reino animal, de unos 8 kilos?", "r": "Cachalote", "n": "d", "w": "cachalote"},
+        {"p": "¿Qué ranita colombiana de color amarillo vivo, de piel entre las más tóxicas del mundo, usaban los emberá para untar sus dardos?", "r": "Rana venenosa dorada", "n": "d", "w": "rana venenosa dorada"},
+        {"p": "¿Qué insecto usan los sateré-mawé de Brasil en un rito de iniciación, con las manos metidas en guantes llenos de ellos?", "r": "Hormiga bala", "n": "d", "w": "hormiga bala"},
+        {"p": "¿Qué cefalópodo actual conserva una gran concha espiral externa con cámaras llenas de gas, a diferencia de pulpos y calamares?", "r": "Nautilus", "n": "d", "w": "nautilus"},
+        {"p": "¿Qué ave famosa en un experimento de Irene Pepperberg entendía el concepto de «ninguno»?", "r": "Loro gris africano", "n": "d", "w": "loro gris africano"}
+      ],
       "palabras": [
         "León (mamífero felino africano)",
         "Tigre (mamífero felino asiático)",
@@ -3297,6 +3473,28 @@
         "islas galapagos": ["Archipiélago del Pacífico famoso por la biodiversidad y la teoría de la evolución.", "Sus animales no temían a los humanos, y por eso muchas especies son tan singulares.", "Charles Darwin visitó sus costas en 1835, y sus pinzones inspiraron sus ideas."],
         "islas maldivas": ["Archipiélago de atolones de coral en el sur de Asia, con aguas turquesas.", "Es uno de los países más bajos del planeta, con la mayor parte de su territorio a poca altura.", "Muchos de sus atolones forman lagunas interiores rodeadas de arrecifes."]
       },
+      "preguntas": [
+        {"p": "Muchos «diamantes» de bisutería son en realidad un óxido de este elemento. ¿Cuál es?", "r": "Circonio", "n": "f", "w": "circonio"},
+        {"p": "¿Qué océano es más extenso que todas las tierras emergidas del planeta juntas?", "r": "Océano Pacífico", "n": "f", "w": "oceano pacifico"},
+        {"p": "¿Qué archipiélago español está más cerca de África que de la península?", "r": "Islas Canarias", "n": "f", "w": "islas canarias"},
+        {"p": "¿Qué gas, usado como arma química en la Primera Guerra Mundial, también desinfecta las piscinas?", "r": "Cloro", "n": "f", "w": "cloro"},
+        {"p": "¿Qué metal conduce la electricidad mejor que ningún otro?", "r": "Plata", "n": "f", "w": "plata"},
+        {"p": "¿Qué gas radiactivo e incoloro es la segunda causa de cáncer de pulmón, tras el tabaco?", "r": "Radón", "n": "f", "w": "radon"},
+        {"p": "¿Qué elemento debe su nombre a la palabra griega para «color», por sus compuestos tan vistosos?", "r": "Cromo", "n": "f", "w": "cromo"},
+        {"p": "¿Qué zona árida de Almería sirvió de escenario a muchos westerns de los años sesenta, como los de Sergio Leone?", "r": "Desierto de Tabernas", "n": "m", "w": "desierto de tabernas"},
+        {"p": "¿Qué elemento descubrió el alquimista Hennig Brand en 1669 al evaporar grandes cantidades de orina?", "r": "Fósforo", "n": "m", "w": "fosforo"},
+        {"p": "¿Qué metal se puede batir hasta una lámina tan fina que un solo gramo cubre aproximadamente un metro cuadrado?", "r": "Oro", "n": "m", "w": "oro"},
+        {"p": "¿Qué gas noble es el tercer componente más abundante del aire, tras el nitrógeno y el oxígeno?", "r": "Argón", "n": "m", "w": "argon"},
+        {"p": "¿Qué metal es el menos denso de todos, con algo más de la mitad de la densidad del agua?", "r": "Litio", "n": "m", "w": "litio"},
+        {"p": "¿Qué pico, y no el Aneto, es el más alto de la península ibérica?", "r": "Mulhacén", "n": "m", "w": "mulhacen"},
+        {"p": "¿Qué elemento radiactivo bautizó Marie Curie en honor a su país de origen?", "r": "Polonio", "n": "m", "w": "polonio"},
+        {"p": "¿Qué elemento se descubrió en el Sol antes que en la Tierra?", "r": "Helio", "n": "d", "w": "helio"},
+        {"p": "¿Qué elemento líquido y de color rojizo debe su nombre a una palabra griega que significa «hedor»?", "r": "Bromo", "n": "d", "w": "bromo"},
+        {"p": "¿Qué metal tiene el punto de fusión más alto de todos los metales?", "r": "Wolframio", "n": "d", "w": "wolframio"},
+        {"p": "¿Qué archipiélago del Índico es el país con la menor altitud máxima natural del mundo, de unos 2,4 metros?", "r": "Islas Maldivas", "n": "d", "w": "islas maldivas"},
+        {"p": "¿Qué lago ruso contiene cerca del 20 % del agua dulce superficial no congelada del planeta?", "r": "Lago Baikal", "n": "d", "w": "lago baikal"},
+        {"p": "¿Qué comarca pirenaica de Lleida es la única de Cataluña cuyas aguas van al océano Atlántico?", "r": "Valle de Arán", "n": "d", "w": "valle de aran"}
+      ],
       "palabras": [
         "Hidrógeno (gas ligero, H)",
         "Helio (gas noble, He)",
@@ -3575,6 +3773,28 @@
         "clavel": ["Flor de tallo recto y muchos pétalos, muy usada en ramos y ofrendas.", "Sus bordes se ondulan y existen variedades de muchos colores.", "Su nombre procede de la palabra clavo, por la forma de sus hojas en punta."],
         "buganvilla": ["Planta trepadora de flores vistosas, muy común en jardines de climas cálidos.", "Lo que parecen pétalos son en realidad hojas modificadas que rodean la flor.", "Su nombre rinde homenaje a Louis de Bougainville, navegante francés del siglo XVIII."]
       },
+      "preguntas": [
+        {"p": "¿Qué árbol de tronco enorme puede almacenar miles de litros de agua durante la sequía?", "r": "Baobab", "n": "f", "w": "baobab"},
+        {"p": "¿Qué planta de tallo hueco puede crecer hasta unos 90 centímetros en un solo día?", "r": "Bambú", "n": "f", "w": "bambu"},
+        {"p": "¿Qué flor bulbosa protagonizó una de las primeras burbujas financieras de la historia, en el siglo XVII?", "r": "Tulipán", "n": "f", "w": "tulipan"},
+        {"p": "¿Qué raíz comestible era originalmente morada antes de que se seleccionaran variedades naranjas?", "r": "Zanahoria", "n": "f", "w": "zanahoria"},
+        {"p": "¿De qué flor exótica procede la vainilla que se usa en repostería?", "r": "Orquídea", "n": "f", "w": "orquidea"},
+        {"p": "¿Qué árbol gigante de California puede vivir más de 3.000 años?", "r": "Sequoia", "n": "f", "w": "sequoia"},
+        {"p": "¿Qué tubérculo cultivó la NASA en 1995 a bordo del transbordador Columbia, en un experimento en el espacio?", "r": "Patata", "n": "m", "w": "patata"},
+        {"p": "¿Qué flor amarilla, ya madura, suele dejar de seguir al sol y mirar hacia el este?", "r": "Girasol", "n": "m", "w": "girasol"},
+        {"p": "¿Qué fruto seco es en realidad la semilla de un fruto de la familia del melocotón?", "r": "Almendra", "n": "m", "w": "almendra"},
+        {"p": "¿Qué hortaliza de hojas verdes produce un jugo lechoso que se usó como sedante?", "r": "Lechuga", "n": "m", "w": "lechuga"},
+        {"p": "¿Qué cereal americano tiene en cada mazorca unos hilos sedosos, cada uno unido a un grano?", "r": "Maíz", "n": "m", "w": "maiz"},
+        {"p": "¿De qué árbol se extrajo originalmente la salicina, precursora de la aspirina?", "r": "Sauce", "n": "m", "w": "sauce"},
+        {"p": "¿Qué árbol puede pelarse cada nueve años aproximadamente sin morir para obtener su corteza?", "r": "Alcornoque", "n": "m", "w": "alcornoque"},
+        {"p": "¿Qué árbol australiano puede alcanzar unos 100 metros y es el árbol de flor más alto del mundo?", "r": "Eucalipto", "n": "d", "w": "eucalipto"},
+        {"p": "¿Qué fruto seco es pariente botánico del anacardo o marañón?", "r": "Pistacho", "n": "d", "w": "pistacho"},
+        {"p": "¿Qué árbol frutal, cuyo nombre científico alude a Persia, es originario de China?", "r": "Melocotonero", "n": "d", "w": "melocotonero"},
+        {"p": "¿Qué arbusto aromático mediterráneo tiene un nombre latino que significa «rocío del mar»?", "r": "Romero", "n": "d", "w": "romero"},
+        {"p": "¿Qué árbol tiene sus flores dentro del propio fruto y necesita avispas para polinizarlas?", "r": "Higuera", "n": "d", "w": "higuera"},
+        {"p": "¿Qué árbol produce juglona, una sustancia que impide crecer a muchas plantas cercanas?", "r": "Nogal", "n": "d", "w": "nogal"},
+        {"p": "¿Qué madera de un árbol africano es tan densa que se hunde en el agua?", "r": "Ébano", "n": "d", "w": "ebano"}
+      ],
       "palabras": [
         "Tomate (fruto hortaliza rojo usado en ensaladas)",
         "Lechuga (verdura de hoja verde base de ensaladas)",
@@ -3871,6 +4091,28 @@
         "dron de reparto": ["Aeronave pequeña sin piloto a bordo, que puede llevar paquetes a domicilio.", "Vuela con control remoto o con software y sigue rutas programadas por GPS.", "Su autonomía limitada hace que se usen en trayectos cortos dentro de centros de distribución."],
         "moto de agua": ["Vehículo acuático de una sola plaza, pequeño y muy veloz, que se maneja de pie o sentado.", "Se impulsa expulsando agua a presión por una tobera en la parte trasera.", "Su nombre inglés alude a un esquí a reacción, y es popular en playas de verano."]
       },
+      "preguntas": [
+        {"p": "¿Qué vehículo actual desciende de la «draisina», creada por Karl Drais en 1817, que se impulsaba con los pies?", "r": "Bicicleta", "n": "f", "w": "bicicleta"},
+        {"p": "¿Qué medio de transporte logró su primer vuelo en Kitty Hawk en 1903, de apenas doce segundos?", "r": "Avión", "n": "f", "w": "avion"},
+        {"p": "¿Qué medio de transporte de vapor sobre raíles abrió al público en 1825 la línea Stockton-Darlington?", "r": "Tren", "n": "f", "w": "tren"},
+        {"p": "¿Qué vehículo de dos ruedas construyó Gottlieb Daimler en 1885, hecho en gran parte de madera?", "r": "Motocicleta", "n": "f", "w": "motocicleta"},
+        {"p": "¿Qué vehículo lanzó en 1957 el primer satélite artificial de la historia, el Sputnik?", "r": "Cohete", "n": "f", "w": "cohete"},
+        {"p": "¿Qué vehículo usó Bertha Benz en 1888 para hacer el primer viaje largo de la historia en automóvil?", "r": "Coche", "n": "f", "w": "coche"},
+        {"p": "¿Qué medio de transporte aéreo se probó por primera vez en 1783 con una oveja, un pato y un gallo?", "r": "Globo aerostático", "n": "f", "w": "globo aerostatico"},
+        {"p": "¿Qué aeronave de alas rotatorias logró su primer vuelo práctico con el modelo VS-300 de Igor Sikorsky?", "r": "Helicóptero", "n": "m", "w": "helicoptero"},
+        {"p": "¿Qué sistema de transporte urbano bajo tierra abrió Londres en 1863 con trenes de vapor?", "r": "Metro", "n": "m", "w": "metro"},
+        {"p": "¿Qué medio de transporte terrestre se estrenó en Japón en 1964 con el apodo de «bala»?", "r": "Tren de alta velocidad", "n": "m", "w": "tren de alta velocidad"},
+        {"p": "¿Qué dirigible rígido alemán, con armazón metálico, hizo su primer vuelo en 1900 sobre el lago Constanza?", "r": "Zepelín", "n": "m", "w": "zepelin"},
+        {"p": "¿Qué medio de transporte vertical hizo famoso Elisha Otis en 1854 al cortar el cable ante el público?", "r": "Ascensor", "n": "m", "w": "ascensor"},
+        {"p": "¿Qué vehículo acuático probó Cornelius Drebbel en el Támesis hacia 1620, remado bajo el agua?", "r": "Submarino", "n": "m", "w": "submarino"},
+        {"p": "¿Qué vehículo cruzó el canal de la Mancha por primera vez en 1959 sin tocar el agua?", "r": "Hovercraft", "n": "m", "w": "hovercraft"},
+        {"p": "¿Qué medio de transporte público inició Blaise Pascal en París en 1662, con tarifa de cinco sueldos?", "r": "Autobús", "n": "d", "w": "autobus"},
+        {"p": "¿Qué embarcación veneciana tiene el casco deliberadamente asimétrico, más ancho por un lado, para avanzar recta con un solo remo?", "r": "Góndola", "n": "d", "w": "gondola"},
+        {"p": "¿Qué medio de transporte por cable se estrenó en 1936 en Sun Valley (Idaho) para llevar esquiadores?", "r": "Telesilla", "n": "d", "w": "telesilla"},
+        {"p": "¿Qué medio de transporte urbano eléctrico estrenó Werner von Siemens en 1881 en Lichterfelde, cerca de Berlín?", "r": "Tranvía", "n": "d", "w": "tranvia"},
+        {"p": "¿Qué vehículo de dos ruedas salió al mercado en 2001 y en su desarrollo se llamó en clave «Ginger»?", "r": "Segway", "n": "d", "w": "segway"},
+        {"p": "¿Qué tren colgado de una viga circula desde 1901 en la ciudad alemana de Wuppertal?", "r": "Monorraíl", "n": "d", "w": "monorrail"}
+      ],
       "palabras": [
         "Coche (vehículo automóvil terrestre de cuatro ruedas)",
         "Motocicleta (vehículo automóvil terrestre de dos ruedas)",
@@ -4458,6 +4700,28 @@
         "baile fin de curso": ["Actuación preparada por los alumnos para mostrar a las familias al terminar el año.", "Incluye coreografías, música y vestuario, y se celebra en el salón de actos.", "Es una costumbre de muchos colegios para despedir el ciclo lectivo."],
         "lista de materiales": ["Relación de útiles que el alumno debe traer al empezar el curso escolar.", "Incluye libretas, elementos de escritura y recursos específicos de cada disciplina.", "Se entrega a las familias a comienzos de septiembre."]
       },
+      "preguntas": [
+        {"p": "¿Qué juego de encajar piezas nació en Londres en 1767 como mapa troceado para enseñar geografía?", "r": "Puzzle", "n": "f", "w": "puzzle"},
+        {"p": "¿Qué útil escolar empezó a fabricarse en Inglaterra tras descubrirse un yacimiento de grafito en el siglo XVI?", "r": "Lápiz", "n": "f", "w": "lapiz"},
+        {"p": "¿Qué juguete de figuras articuladas lanzó en 1974 la empresa alemana Geobra Brandstätter?", "r": "Playmobil", "n": "f", "w": "playmobil"},
+        {"p": "¿Quiénes eran, según el Evangelio de Mateo, unos «magos» de Oriente de los que no se dice ni cuántos eran ni cómo se llamaban?", "r": "Los reyes magos", "n": "f", "w": "los reyes magos"},
+        {"p": "¿Qué cuerda con la que saltan los niños en el patio usan también los boxeadores para entrenar?", "r": "Comba", "n": "f", "w": "comba"},
+        {"p": "¿Qué herramienta para cortar existía ya en el Antiguo Egipto hace unos 3.500 años, en forma de una sola pieza de bronce doblada?", "r": "Tijeras", "n": "f", "w": "tijeras"},
+        {"p": "¿Qué tarjetas con imágenes para pegar en álbumes popularizó en 1961 la empresa italiana Panini?", "r": "Cromos", "n": "d", "w": "cromos"},
+        {"p": "¿Qué fábula de Félix María de Samaniego trata de una joven que soñaba con hacerse rica vendiendo leche?", "r": "La lechera", "n": "m", "w": "la lechera"},
+        {"p": "¿Qué arte de doblar papel está ligado a la niña Sadako Sasaki y sus mil grullas?", "r": "Papiroflexia", "n": "m", "w": "papiroflexia"},
+        {"p": "¿Qué libro de mapas recibió su nombre por obra del cartógrafo Mercator, que lo usó en 1595 para su colección?", "r": "Atlas geográfico", "n": "m", "w": "atlas geografico"},
+        {"p": "¿Qué esfera que representa la Tierra, fabricada en Núremberg en 1492, es el globo más antiguo que se conserva?", "r": "Globo terráqueo", "n": "m", "w": "globo terraqueo"},
+        {"p": "¿Qué útil de escritura con punta de fieltro creó en 1962 el japonés Yukio Horie?", "r": "Rotulador", "n": "m", "w": "rotulador"},
+        {"p": "¿Qué útil escolar lleva en inglés el nombre de «rubber», porque un químico británico vio que borraba trazos de lápiz?", "r": "Goma de borrar", "n": "m", "w": "goma de borrar"},
+        {"p": "¿Qué adhesivo sólido ideó en 1969 el empleado de Henkel Wolfgang Dierichs al ver cómo una mujer usaba una barra de labios?", "r": "Pegamento de barra", "n": "d", "w": "pegamento de barra"},
+        {"p": "¿Qué instrumento de escritura se conoce en Argentina como «birome», apodo derivado del nombre de su inventor húngaro?", "r": "Bolígrafo", "n": "d", "w": "boligrafo"},
+        {"p": "¿Qué prueba escolar debe su nombre a un término latino que significaba «lengüeta de la balanza»?", "r": "Examen", "n": "d", "w": "examen"},
+        {"p": "¿Qué costumbre se atribuye al colegio londinense Christ's Hospital, que vestía a sus alumnos con abrigo azul desde el siglo XVI?", "r": "Uniforme escolar", "n": "d", "w": "uniforme escolar"},
+        {"p": "¿Qué pasta de colores que nunca se seca creó en 1897 un artista inglés para modelar?", "r": "Plastilina", "n": "d", "w": "plastilina"},
+        {"p": "¿Qué pasatiempo de casillas se publicó por primera vez el 21 de diciembre de 1913 en el New York World?", "r": "Crucigrama", "n": "d", "w": "crucigrama"},
+        {"p": "¿Qué representación gráfica de hechos en orden cronológico ideó en 1765 un químico británico con un «gráfico de biografías»?", "r": "Línea del tiempo", "n": "d", "w": "linea del tiempo"}
+      ],
       "palabras": [
         "Mochila escolar (bolsa con tirantes para llevar libros y cuadernos)",
         "Estuche (funda para guardar bolígrafos, lápices y gomas)",
@@ -5797,6 +6061,28 @@
         "canon": ["Marca de cámaras e impresoras con sede en Tokio.", "Su logotipo rojo se ha visto en muchos eventos y en el mundo de la fotografía.", "Su historia empezó con un equipo de medición óptica en una capital asiática."],
         "nikon": ["Marca de fotografía con cámaras y objetivos de alta calidad.", "Sus réflex y objetivos son muy apreciados por profesionales del disparo.", "Su nombre procede de la unión de palabras que aluden a su país y a la óptica."]
       },
+      "preguntas": [
+        {"p": "¿Qué cadena de moda fundada en A Coruña en 1975 es la marca estrella del grupo Inditex?", "r": "Zara", "n": "f", "w": "zara"},
+        {"p": "¿Qué banco español fue fundado en 1857 en la ciudad cántabra que le da su nombre?", "r": "Santander", "n": "f", "w": "santander"},
+        {"p": "¿Qué marca deportiva estadounidense debe su nombre a la diosa griega de la victoria?", "r": "Nike", "n": "f", "w": "nike"},
+        {"p": "¿Qué cadena francesa de artículos deportivos toma su nombre de una prueba atlética de diez disciplinas?", "r": "Decathlon", "n": "f", "w": "decathlon"},
+        {"p": "¿Qué cadena francesa de hipermercados toma su nombre de la palabra que significa «encrucijada»?", "r": "Carrefour", "n": "f", "w": "carrefour"},
+        {"p": "¿Qué fabricante de coches eléctricos debe su nombre a un inventor serbio-estadounidense?", "r": "Tesla", "n": "f", "w": "tesla"},
+        {"p": "¿Qué fabricante alemán, cuyo nombre significa «coche del pueblo», lanzó el Escarabajo?", "r": "Volkswagen", "n": "f", "w": "volkswagen"},
+        {"p": "¿Qué empresa de tecnología estadounidense nació en 1939 en un garaje de Palo Alto?", "r": "HP", "n": "m", "w": "hp"},
+        {"p": "¿Qué operadora ferroviaria pública española nació en 1941 al unirse las grandes compañías de ferrocarril?", "r": "Renfe", "n": "m", "w": "renfe"},
+        {"p": "¿Qué cadena de supermercados valenciana fue fundada en 1977 por Francisco Roig y Trinidad Alfonso?", "r": "Mercadona", "n": "m", "w": "mercadona"},
+        {"p": "¿Qué bebida refrescante, lanzada en 1886 como jarabe medicinal, contuvo cocaína en su receta hasta comienzos del siglo XX?", "r": "Coca-Cola", "n": "m", "w": "coca cola"},
+        {"p": "¿Qué empresa tecnológica debe su nombre a una errata de «googol», el número 1 seguido de cien ceros?", "r": "Google", "n": "m", "w": "google"},
+        {"p": "¿Qué fabricante italiano de superdeportivos tiene un toro como emblema y da a muchos modelos nombres de toros de lidia, como Miura?", "r": "Lamborghini", "n": "m", "w": "lamborghini"},
+        {"p": "¿Qué empresa suiza usa como logotipo un nido con aves, que alude al apellido de su fundador, que significa «nidito»?", "r": "Nestlé", "n": "m", "w": "nestle"},
+        {"p": "¿Qué empresa tecnológica tuvo un tercer cofundador, Ronald Wayne, que vendió su parte en 1976 por 800 dólares?", "r": "Apple", "n": "d", "w": "apple"},
+        {"p": "¿Qué comercio electrónico iba a llamarse «Cadabra» antes de elegir el nombre de un gran río?", "r": "Amazon", "n": "d", "w": "amazon"},
+        {"p": "¿Qué fabricante japonés de coches cambió el apellido de su familia por una grafía de ocho trazos, considerada más afortunada?", "r": "Toyota", "n": "d", "w": "toyota"},
+        {"p": "¿Qué conglomerado surcoreano toma un nombre que en coreano significa «tres estrellas»?", "r": "Samsung", "n": "d", "w": "samsung"},
+        {"p": "¿Qué marca japonesa de cámaras tuvo como primer prototipo la «Kwanon», nombre de una deidad budista de la compasión?", "r": "Canon", "n": "d", "w": "canon"},
+        {"p": "¿Qué electrodoméstico alemán de alta gama tiene como lema «Immer besser» (siempre mejor)?", "r": "Miele", "n": "d", "w": "miele"}
+      ],
       "palabras": [
         "Zara (marca española de moda, grupo Inditex)",
         "Mango (marca española de moda)",
@@ -6327,6 +6613,28 @@
         "antivirus": ["Programa que detecta y elimina virus informáticos en el ordenador.", "Defensa que escanea archivos en busca de amenazas y mantiene el equipo a salvo.", "Vigila la actividad del sistema y pone en cuarentena los programas sospechosos."],
         "firewall de software": ["Protección de la red que viene dentro del propio sistema operativo del equipo.", "Filtro que bloquea conexiones entrantes en el ordenador, sin necesidad de hardware extra.", "Su utilidad se limita a controlar el tráfico que entra y sale del equipo."]
       },
+      "preguntas": [
+        {"p": "¿Qué lenguaje de programación debe su nombre a un grupo de humor británico y no a un reptil?", "r": "Python", "n": "f", "w": "python"},
+        {"p": "¿En qué sistema operativo móvil las versiones se llamaban con postres como Cupcake o Donut?", "r": "Android", "n": "f", "w": "android"},
+        {"p": "¿Qué servicio de correo de Google se anunció el 1 de abril de 2004 y muchos creyeron que era una broma?", "r": "Gmail", "n": "f", "w": "gmail"},
+        {"p": "¿Qué servicio de nube de Microsoft se llamó antes SkyDrive?", "r": "OneDrive", "n": "f", "w": "onedrive"},
+        {"p": "¿Qué app de mensajería fue creada por el fundador de la red social rusa VKontakte?", "r": "Telegram", "n": "f", "w": "telegram"},
+        {"p": "¿Qué criptomoneda se usó en 2010 para pagar dos pizzas, que costaron 10.000 unidades?", "r": "Bitcoin", "n": "f", "w": "bitcoin"},
+        {"p": "¿Qué palabra viene del nombre latinizado del matemático persa Al-Juarismi, del siglo IX?", "r": "Algoritmo", "n": "m", "w": "algoritmo"},
+        {"p": "¿Qué asistente de voz de Microsoft toma su nombre de una inteligencia artificial de un videojuego de Halo?", "r": "Cortana", "n": "m", "w": "cortana"},
+        {"p": "¿Qué lenguaje de programación recibió su nombre de una variedad de café, según su creador James Gosling?", "r": "Java", "n": "m", "w": "java"},
+        {"p": "¿Qué tipo de activo digital se vendió en Christie's en 2021 por unos 69 millones de dólares con una obra de Beeple?", "r": "NFT", "n": "m", "w": "nft"},
+        {"p": "¿Qué técnica de fabricación por capas empezó con la estereolitografía patentada por Chuck Hull en 1986?", "r": "Impresión 3D", "n": "m", "w": "impresion 3d"},
+        {"p": "¿Qué lenguaje de programación debe su nombre al operador que suma uno a una variable?", "r": "C++", "n": "m", "w": "c plus plus"},
+        {"p": "¿Qué lenguaje de programación para la web se diseñó en unos diez días en 1995?", "r": "JavaScript", "n": "m", "w": "javascript"},
+        {"p": "¿Qué sigla popularizó Nvidia en 1999 al presentar la GeForce 256?", "r": "GPU", "n": "d", "w": "gpu"},
+        {"p": "¿Qué tecnología inalámbrica no es, pese a lo que mucha gente cree, la abreviatura de «wireless fidelity»?", "r": "Wi-Fi", "n": "d", "w": "wi fi"},
+        {"p": "¿Qué sistema operativo libre se llamaba «Freax» en un primer momento, antes de su nombre definitivo?", "r": "Linux", "n": "d", "w": "linux"},
+        {"p": "¿Qué lenguaje para Android debe su nombre a una isla cercana a San Petersburgo?", "r": "Kotlin", "n": "d", "w": "kotlin"},
+        {"p": "¿Qué placa electrónica libre toma su nombre de un bar de Ivrea (Italia) donde se reunían sus creadores?", "r": "Arduino", "n": "d", "w": "arduino"},
+        {"p": "¿Qué protocolo inalámbrico lleva el nombre de un rey vikingo danés que unió Dinamarca y Noruega?", "r": "Bluetooth", "n": "d", "w": "bluetooth"},
+        {"p": "¿Qué tecnología transmite datos con pulsos de luz y su base teórica valió a Charles Kao el Nobel de Física de 2009?", "r": "Fibra óptica", "n": "d", "w": "fibra optica"}
+      ],
       "palabras": [
         "Windows (sistema operativo de Microsoft)",
         "macOS (sistema operativo de Apple)",
@@ -6528,6 +6836,28 @@
         "volans": ["Constelación pequeña del sur, junto a la Nube de Magallanes y Dorado.", "Figura tenue del hemisferio sur, con estrellas débiles y poco llamativas.", "Fue descrita por navegantes holandeses en el siglo XVI, y su nombre alude a un pez que vuela."],
         "vulpecula": ["Constelación pequeña del verano que representa un zorro, cerca de Cygnus y Sagitta.", "Es una figura tenue del verano, y contiene una nebulosa conocida como Dumbbell.", "Fue introducida por Hevelius en el siglo XVII, y se encuentra junto a Sagitta."]
       },
+      "preguntas": [
+        {"p": "¿Qué signo zodiacal es el único que lleva el nombre de un objeto inanimado?", "r": "Libra", "n": "f", "w": "libra"},
+        {"p": "¿Qué signo zodiacal representa un ser mitad cabra y mitad pez?", "r": "Capricornio", "n": "f", "w": "capricornio"},
+        {"p": "¿Qué signo zodiacal se representa con dos peces atados por una cuerda?", "r": "Piscis", "n": "f", "w": "piscis"},
+        {"p": "¿Qué signo tiene como estrella roja a Antares, cuyo nombre significa «rival de Marte»?", "r": "Escorpio", "n": "f", "w": "escorpio"},
+        {"p": "¿Qué signo zodiacal tiene como estrella principal a Régulo, que significa «pequeño rey»?", "r": "Leo", "n": "f", "w": "leo"},
+        {"p": "¿Qué constelación circumpolar boreal sirve para hallar la Estrella Polar siguiendo las dos estrellas del borde de su cuenco?", "r": "Ursa Major", "n": "f", "w": "ursa major"},
+        {"p": "¿Qué constelación, la más pequeña de las 88 oficiales, aparece en las banderas de Australia y Nueva Zelanda?", "r": "Crux", "n": "f", "w": "crux"},
+        {"p": "¿En qué constelación está Sirio, la estrella más brillante del cielo nocturno?", "r": "Canis Major", "n": "m", "w": "canis major"},
+        {"p": "¿En qué constelación zodiacal está el centro de nuestra galaxia?", "r": "Sagitario", "n": "m", "w": "sagitario"},
+        {"p": "¿En qué constelación está la Cruz del Norte, un asterismo con forma de cruz?", "r": "Cygnus", "n": "m", "w": "cygnus"},
+        {"p": "¿En qué constelación del hemisferio sur está la estrella Próxima, la más cercana al Sol después del propio Sol?", "r": "Centaurus", "n": "m", "w": "centaurus"},
+        {"p": "¿Qué constelación, que representa a una princesa encadenada, comparte con Pegaso su estrella Alpheratz?", "r": "Andrómeda", "n": "m", "w": "andromeda"},
+        {"p": "¿Qué signo zodiacal tiene como estrella principal a Hamal, cuyo nombre árabe alude a un cordero o carnero?", "r": "Aries", "n": "m", "w": "aries"},
+        {"p": "¿Qué constelación atraviesa el Sol entre Escorpio y Sagitario, aunque no forma parte de los doce signos tradicionales?", "r": "Ofiuco", "n": "d", "w": "ofiuco"},
+        {"p": "¿En qué constelación está el cúmulo globular M13, uno de los más brillantes del hemisferio norte?", "r": "Hercules", "n": "d", "w": "hercules"},
+        {"p": "¿En qué constelación está Algol, la «estrella del demonio» que se atenúa cada pocos días?", "r": "Perseus", "n": "d", "w": "perseus"},
+        {"p": "¿Qué signo zodiacal contiene el cúmulo abierto del Pesebre, visible a simple vista como una mancha?", "r": "Cáncer", "n": "d", "w": "cancer"},
+        {"p": "¿En qué signo zodiacal la estrella más brillante es Pólux, y no Cástor, como cabría esperar?", "r": "Géminis", "n": "d", "w": "geminis"},
+        {"p": "¿En qué signo zodiacal se encuentra la Nebulosa de la Hélice, conocida como «ojo de Dios»?", "r": "Acuario", "n": "d", "w": "acuario"},
+        {"p": "¿Qué constelación tuvo como estrella polar a Thuban en la época de las pirámides de Egipto?", "r": "Draco", "n": "d", "w": "draco"}
+      ],
       "palabras": [
         "Aries (signo zodiacal)",
         "Tauro (signo)",
@@ -9588,10 +9918,10 @@
 }
 </script>
 <script src="js/misiones.js?v=1"></script>
-<script src="js/script.js?v=31"></script>
-<script src="js/editor.js?v=3"></script>
+<script src="js/script.js?v=32"></script>
+<script src="js/editor.js?v=4"></script>
 <script src="js/stats.js?v=2"></script>
-<script src="js/compartir.js?v=2"></script>
+<script src="js/compartir.js?v=3"></script>
 <script src="js/transport.js?v=31"></script>
 <script src="js/online.js?v=31"></script>
 </body>

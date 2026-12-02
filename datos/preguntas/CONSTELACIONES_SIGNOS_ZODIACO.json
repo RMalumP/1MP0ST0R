@@ -1,25 +1,125 @@
 {
   "id": "CONSTELACIONES_SIGNOS_ZODIACO",
   "preguntas": [
-    {"pregunta": "¿Qué signo zodiacal es el único que lleva el nombre de un objeto inanimado?", "respuesta": "Libra", "nivel": "facil", "nota": "Es la balanza."},
-    {"pregunta": "¿Qué signo zodiacal representa un ser mitad cabra y mitad pez?", "respuesta": "Capricornio", "nivel": "facil", "nota": "Capricornus, según la mitología."},
-    {"pregunta": "¿Qué signo zodiacal tiene como estrella principal a Régulo, que significa «pequeño rey»?", "respuesta": "Leo", "nivel": "facil", "nota": "Régulo (alfa Leonis) significa «pequeño rey» en latín."},
-    {"pregunta": "¿En qué constelación está el famoso asterismo del Carro?", "respuesta": "Ursa Major", "nivel": "facil", "nota": "El Carro (Gran Carro) es un asterismo de la Osa Mayor."},
-    {"pregunta": "¿En qué constelación está Sirio, la estrella más brillante del cielo nocturno?", "respuesta": "Canis Major", "nivel": "facil", "nota": "Sirio (alfa Canis Majoris)."},
-    {"pregunta": "¿Qué signo tiene como estrella roja a Antares, cuyo nombre significa «rival de Marte»?", "respuesta": "Escorpio", "nivel": "facil", "nota": "Antares: «anti Ares»."},
-    {"pregunta": "¿Qué signo zodiacal se representa con dos peces atados por una cuerda?", "respuesta": "Piscis", "nivel": "facil", "nota": "Mito de Afrodita y Eros huyendo de Tifón."},
-    {"pregunta": "¿Qué constelación atraviesa el Sol entre Escorpio y Sagitario, aunque no forma parte de los doce signos tradicionales?", "respuesta": "Ofiuco", "nivel": "medio", "nota": "El Sol la cruza de finales de noviembre a mediados de diciembre."},
-    {"pregunta": "¿En qué constelación zodiacal está el centro de nuestra galaxia?", "respuesta": "Sagitario", "nivel": "medio", "nota": "Sagitario A* está en esa dirección."},
-    {"pregunta": "¿En qué constelación se ve a simple vista la galaxia espiral más cercana a la Vía Láctea?", "respuesta": "Andrómeda", "nivel": "medio", "nota": "M31, a unos 2,5 millones de años luz."},
-    {"pregunta": "¿En qué constelación está el cúmulo globular M13, uno de los más brillantes del hemisferio norte?", "respuesta": "Hercules", "nivel": "medio", "nota": "Cúmulo de Hércules (M13)."},
-    {"pregunta": "¿En qué constelación está la Cruz del Norte, un asterismo con forma de cruz?", "respuesta": "Cygnus", "nivel": "medio", "nota": "La Cruz del Norte forma parte del Cisne."},
-    {"pregunta": "¿En qué constelación del hemisferio sur está la estrella Próxima, la más cercana al Sol después del propio Sol?", "respuesta": "Centaurus", "nivel": "medio", "nota": "Próxima Centauri está en el Centauro."},
-    {"pregunta": "¿En qué constelación está Algol, la «estrella del demonio» que se atenúa cada pocos días?", "respuesta": "Perseus", "nivel": "medio", "nota": "Beta Persei, binaria eclipsante."},
-    {"pregunta": "¿Qué signo zodiacal contiene el cúmulo abierto del Pesebre, visible a simple vista como una mancha?", "respuesta": "Cáncer", "nivel": "dificil", "nota": "Praesepe (M44)."},
-    {"pregunta": "¿En qué signo zodiacal la estrella más brillante es Pólux, y no Cástor, como cabría esperar?", "respuesta": "Géminis", "nivel": "dificil", "nota": "Pólux (mag. 1,1) supera a Cástor (mag. 1,6)."},
-    {"pregunta": "¿En qué signo zodiacal se encuentra la Nebulosa de la Hélice, conocida como «ojo de Dios»?", "respuesta": "Acuario", "nivel": "dificil", "nota": "NGC 7293."},
-    {"pregunta": "¿Qué signo zodiacal ocupaba el punto vernal en la época de Hiparco, hacia el siglo II a. C.?", "respuesta": "Aries", "nivel": "dificil", "nota": "Precesión de los equinoccios; el punto vernal pasó a Piscis con el tiempo."},
-    {"pregunta": "¿Qué constelación, la más pequeña de las 88 oficiales, aparece en las banderas de Australia y Nueva Zelanda?", "respuesta": "Crux", "nivel": "dificil", "nota": "Cruz del Sur."},
-    {"pregunta": "¿Qué constelación tuvo como estrella polar a Thuban en la época de las pirámides de Egipto?", "respuesta": "Draco", "nivel": "dificil", "nota": "Thuban (alfa Draconis) fue polar hacia 2800 a. C."}
+    {
+      "pregunta": "¿Qué signo zodiacal es el único que lleva el nombre de un objeto inanimado?",
+      "respuesta": "Libra",
+      "nivel": "facil",
+      "nota": "Es la balanza."
+    },
+    {
+      "pregunta": "¿Qué signo zodiacal representa un ser mitad cabra y mitad pez?",
+      "respuesta": "Capricornio",
+      "nivel": "facil",
+      "nota": "Capricornus, según la mitología."
+    },
+    {
+      "pregunta": "¿Qué signo zodiacal se representa con dos peces atados por una cuerda?",
+      "respuesta": "Piscis",
+      "nivel": "facil",
+      "nota": "Mito de Afrodita y Eros huyendo de Tifón."
+    },
+    {
+      "pregunta": "¿Qué signo tiene como estrella roja a Antares, cuyo nombre significa «rival de Marte»?",
+      "respuesta": "Escorpio",
+      "nivel": "facil",
+      "nota": "Antares: «anti Ares»."
+    },
+    {
+      "pregunta": "¿Qué signo zodiacal tiene como estrella principal a Régulo, que significa «pequeño rey»?",
+      "respuesta": "Leo",
+      "nivel": "facil",
+      "nota": "Régulo (alfa Leonis) significa «pequeño rey» en latín."
+    },
+    {
+      "pregunta": "¿Qué constelación circumpolar boreal sirve para hallar la Estrella Polar siguiendo las dos estrellas del borde de su cuenco?",
+      "respuesta": "Ursa Major",
+      "nivel": "facil",
+      "nota": "Dubhe y Merak, las «guardianas» del Carro."
+    },
+    {
+      "pregunta": "¿Qué constelación, la más pequeña de las 88 oficiales, aparece en las banderas de Australia y Nueva Zelanda?",
+      "respuesta": "Crux",
+      "nivel": "facil",
+      "nota": "Cruz del Sur."
+    },
+    {
+      "pregunta": "¿En qué constelación está Sirio, la estrella más brillante del cielo nocturno?",
+      "respuesta": "Canis Major",
+      "nivel": "medio",
+      "nota": "Sirio (alfa Canis Majoris)."
+    },
+    {
+      "pregunta": "¿En qué constelación zodiacal está el centro de nuestra galaxia?",
+      "respuesta": "Sagitario",
+      "nivel": "medio",
+      "nota": "Sagitario A* está en esa dirección."
+    },
+    {
+      "pregunta": "¿En qué constelación está la Cruz del Norte, un asterismo con forma de cruz?",
+      "respuesta": "Cygnus",
+      "nivel": "medio",
+      "nota": "La Cruz del Norte forma parte del Cisne."
+    },
+    {
+      "pregunta": "¿En qué constelación del hemisferio sur está la estrella Próxima, la más cercana al Sol después del propio Sol?",
+      "respuesta": "Centaurus",
+      "nivel": "medio",
+      "nota": "Próxima Centauri está en el Centauro."
+    },
+    {
+      "pregunta": "¿Qué constelación, que representa a una princesa encadenada, comparte con Pegaso su estrella Alpheratz?",
+      "respuesta": "Andrómeda",
+      "nivel": "medio",
+      "nota": "Alpheratz es alfa Andromedae y antes se llamó delta Pegasi."
+    },
+    {
+      "pregunta": "¿Qué signo zodiacal tiene como estrella principal a Hamal, cuyo nombre árabe alude a un cordero o carnero?",
+      "respuesta": "Aries",
+      "nivel": "medio",
+      "nota": "Hamal (alfa Arietis)."
+    },
+    {
+      "pregunta": "¿Qué constelación atraviesa el Sol entre Escorpio y Sagitario, aunque no forma parte de los doce signos tradicionales?",
+      "respuesta": "Ofiuco",
+      "nivel": "dificil",
+      "nota": "El Sol la cruza de finales de noviembre a mediados de diciembre."
+    },
+    {
+      "pregunta": "¿En qué constelación está el cúmulo globular M13, uno de los más brillantes del hemisferio norte?",
+      "respuesta": "Hercules",
+      "nivel": "dificil",
+      "nota": "Cúmulo de Hércules (M13)."
+    },
+    {
+      "pregunta": "¿En qué constelación está Algol, la «estrella del demonio» que se atenúa cada pocos días?",
+      "respuesta": "Perseus",
+      "nivel": "dificil",
+      "nota": "Beta Persei, binaria eclipsante de unos 2,9 días."
+    },
+    {
+      "pregunta": "¿Qué signo zodiacal contiene el cúmulo abierto del Pesebre, visible a simple vista como una mancha?",
+      "respuesta": "Cáncer",
+      "nivel": "dificil",
+      "nota": "Praesepe (M44)."
+    },
+    {
+      "pregunta": "¿En qué signo zodiacal la estrella más brillante es Pólux, y no Cástor, como cabría esperar?",
+      "respuesta": "Géminis",
+      "nivel": "dificil",
+      "nota": "Pólux (mag. 1,1) supera a Cástor (mag. 1,6)."
+    },
+    {
+      "pregunta": "¿En qué signo zodiacal se encuentra la Nebulosa de la Hélice, conocida como «ojo de Dios»?",
+      "respuesta": "Acuario",
+      "nivel": "dificil",
+      "nota": "NGC 7293."
+    },
+    {
+      "pregunta": "¿Qué constelación tuvo como estrella polar a Thuban en la época de las pirámides de Egipto?",
+      "respuesta": "Draco",
+      "nivel": "dificil",
+      "nota": "Thuban (alfa Draconis) fue polar hacia 2800 a. C."
+    }
   ]
 }

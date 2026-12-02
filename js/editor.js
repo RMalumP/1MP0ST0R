@@ -55,7 +55,7 @@ function completarPistasDeSerie(cats) {
 function tienePista(cat, w) { const v = pistaDe(cat, pistaClave(w)); return (typeof v === 'string' && !!v.trim()) || (Array.isArray(v) && v.some(x => String(x || '').trim())); }
 
 // ---------- deshacer ----------
-const plano = () => JSON.stringify({ c: CATEGORIES.map(c => ({ id: c.id, name: c.name, words: c.words.slice(), blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: JSON.parse(JSON.stringify(c.pistas || {})), preguntas: JSON.parse(JSON.stringify(c.preguntas || [])) })), m: Misiones.get() });
+const plano = () => JSON.stringify({ c: CATEGORIES.map(c => ({ id: c.id, name: c.name, words: c.words.slice(), blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: JSON.parse(JSON.stringify(c.pistas || {})), preguntas: JSON.parse(JSON.stringify(c.preguntas || [])), pqDef: !!c.pqDef })), m: Misiones.get() });
 function snap() { undo.push(plano()); if (undo.length > MAX_UNDO) undo.shift(); q('editor-undo').disabled = false; }
 function deshacer() {
   const s = undo.pop(); if (!s) return;
@@ -71,9 +71,10 @@ function repetidas(cat) { const v = new Map(); cat.words.forEach(w => { const k 
 function render() {
   q('editor-pal-only').style.display = q('editor-pal-only2').style.display = vista === 'palabras' ? '' : 'none';
   q('editor-mis-only').style.display = vista === 'misiones' ? '' : 'none';
-  q('editor-tab-pal').classList.toggle('selected', vista === 'palabras'); q('editor-tab-mis').classList.toggle('selected', vista === 'misiones');
-  q('editor-search').placeholder = vista === 'misiones' ? 'Buscar misión…' : 'Buscar categoría o palabra…';
+  q('editor-tab-pal').classList.toggle('selected', vista === 'palabras'); q('editor-tab-mis').classList.toggle('selected', vista === 'misiones'); q('editor-tab-preg').classList.toggle('selected', vista === 'preguntas');
+  q('editor-search').placeholder = vista === 'misiones' ? 'Buscar misión…' : vista === 'preguntas' ? 'Buscar categoría, palabra o pregunta…' : 'Buscar categoría o palabra…';
   if (vista === 'misiones') { renderMisiones(); return; }
+  if (vista === 'preguntas') { renderPreguntas(); return; }
   const lista = q('editor-list'), f = norm(q('editor-search').value); lista.innerHTML = '';
   let visibles = 0;
   CATEGORIES.forEach((cat, ci) => {
@@ -152,17 +153,21 @@ function fila(cat, ci, i, rep) {
   const idd = el('input', 'field-inp'); idd.value = d; idd.placeholder = 'Descripción (opcional)'; idd.maxLength = 120;
   const dup = rep.get(clave(w)) > 1; if (dup) ip.classList.add('ed-dup'), ip.title = 'Repetida';
   const mas = el('button', 'on-kick', '⋯'), x = el('button', 'on-kick', '✕'); mas.type = x.type = 'button'; mas.style.marginLeft = '0'; x.style.marginLeft = '0';
+  const vigente = () => box.isConnected && cat.words[i] === w; // evita repetir la acción con una fila ya repintada
   const guardarPal = () => {
+    if (!vigente()) return;
     const np = ip.value.trim(), nd = idd.value.trim(); if (!np) { ip.value = p; return; }
     const nuevo = unir(np, nd); if (nuevo === w) return;
+    const susPreg = (cat.preguntas || []).filter(x => palabraDePregunta(cat, x) === pistaClave(w)); // se calculan antes de cambiar la palabra
     snap(); const k0 = clave(w); cat.words[i] = nuevo;
+    if (susPreg.length) { cat.pqDef = true; susPreg.forEach(x => { x.w = pistaClave(nuevo); if (imgNorm(x.r) === imgNorm(p)) x.r = partir(nuevo).p.slice(0, 60); }); }
     if (cat.images && cat.images[k0] && clave(nuevo) !== k0) { cat.images[clave(nuevo)] = cat.images[k0]; delete cat.images[k0]; }
     const p0 = pistaClave(w), p1 = pistaClave(nuevo);
     if (p0 !== p1 && tiene(cat.pistas, p0) && !tiene(cat.pistas, p1)) { cat.pistas[p1] = cat.pistas[p0]; if (!cat.words.some((x, j) => j !== i && pistaClave(x) === p0)) delete cat.pistas[p0]; }
     cambio(); render();
   };
   ip.addEventListener('change', guardarPal); idd.addEventListener('change', guardarPal);
-  x.addEventListener('click', () => { snap(); delete (cat.images || {})[clave(w)]; quitarPista(cat, w, i); cat.words.splice(i, 1); cambio(); render(); });
+  x.addEventListener('click', () => { if (!vigente()) return; snap(); delete (cat.images || {})[clave(w)]; quitarPista(cat, w, i); cat.words.splice(i, 1); cambio(); render(); });
   const k = pistaClave(w), bp = el('button', 'on-kick', '💡'); bp.type = 'button'; bp.style.marginLeft = '0'; bp.title = 'Pistas de esta palabra';
   const pintaBp = () => { const v = pistaDe(cat, k); bp.style.opacity = v === undefined ? '.45' : '1'; bp.style.outline = tienePista(cat, w) ? '1px solid var(--gold)' : 'none'; };
   pintaBp();
@@ -175,7 +180,7 @@ function fila(cat, ci, i, rep) {
   ii.addEventListener('change', () => { snap(); cat.images = cat.images || {}; const v = ii.value.trim().replace(/^(file|archivo):/i, ''); if (v) cat.images[clave(w)] = v; else delete cat.images[clave(w)]; cambio(); });
   const mv = el('select', 'field-inp'); mv.appendChild(el('option', '', 'Mover a…')).value = '';
   CATEGORIES.forEach((c, j) => { if (j !== ci) { const o = el('option', '', c.name); o.value = j; mv.appendChild(o); } });
-  mv.addEventListener('change', () => { if (mv.value === '') return; const dest = CATEGORIES[+mv.value]; snap(); const ya = new Set(dest.words.map(clave)); const k1 = clave(w), pk = pistaClave(w); if (!ya.has(k1)) { dest.words.push(w); if (tiene(cat.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = cat.pistas[pk]; } } quitarPista(cat, w, i); cat.words.splice(i, 1); cambio(); render(); aviso('Movida a «' + dest.name + '».'); });
+  mv.addEventListener('change', () => { if (mv.value === '' || !vigente()) return; const dest = CATEGORIES[+mv.value]; snap(); const ya = new Set(dest.words.map(clave)); const k1 = clave(w), pk = pistaClave(w); if (!ya.has(k1)) { dest.words.push(w); if (tiene(cat.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = cat.pistas[pk]; } } const susPreg = (cat.preguntas || []).filter(x => palabraDePregunta(cat, x) === pk); if (susPreg.length) { cat.preguntas = cat.preguntas.filter(x => !susPreg.includes(x)); dest.preguntas = (dest.preguntas || []).concat(susPreg.filter(x => !dest.preguntas || !dest.preguntas.some(y => norm(y.p) === norm(x.p)))); cat.pqDef = dest.pqDef = true; } quitarPista(cat, w, i); cat.words.splice(i, 1); cambio({ grid: susPreg.length > 0 }); render(); aviso('Movida a «' + dest.name + '».'); });
   r2.append(ii, mv); box.appendChild(r2);
   mas.addEventListener('click', () => { r2.style.display = r2.style.display === 'none' ? 'flex' : 'none'; });
   return box;
@@ -245,6 +250,125 @@ function renderMisiones() {
     lista.appendChild(card);
   });
 }
+// ---------- preguntas (modalidad «Preguntas»): hasta tres por palabra, una por nivel ----------
+const NIVELES_P = [['f', 'Fácil'], ['m', 'Medio'], ['d', 'Difícil']], MAX_P = 200, MAX_R = 60;
+const abiertasP = new Set(), palAbiertas = new Set(), soloSinP = new Set();
+const alternar = (set, k) => { if (set.has(k)) set.delete(k); else set.add(k); };
+// Aviso (no bloquea): la pregunta parece contener la respuesta.
+function pareceContener(pr, r) { const tp = ' ' + imgNorm(pr) + ' '; return imgNorm(r).split(' ').filter(t => t.length > 3).some(t => tp.includes(' ' + t.slice(0, 5))); }
+function repetida(cat, texto, salvo) { return (cat.preguntas || []).some(x => x !== salvo && norm(x.p) === norm(texto)); }
+function renderPreguntas() {
+  const lista = q('editor-list'), f = norm(q('editor-search').value); lista.innerHTML = '';
+  const info = el('div', 'on-msg', 'Preguntas de la modalidad 🎤 Preguntas. Cada palabra puede tener hasta tres, una por nivel (lo difícil que es colar un farol). Toca una palabra para escribir sus preguntas; borra el texto para quitar una. Deben ser curiosidades poco conocidas: el preguntador no ve la respuesta.');
+  info.style.marginBottom = '10px'; lista.appendChild(info);
+  let vis = 0;
+  CATEGORIES.forEach(cat => {
+    const pr = cat.preguntas || [], okCat = !f || norm(cat.name).includes(f);
+    const okAlgo = !!f && (cat.words.some(w => norm(w).includes(f)) || pr.some(x => norm(x.p).includes(f) || norm(x.r).includes(f)));
+    if (f && !okCat && !okAlgo) return;
+    vis++;
+    const conP = new Set(pr.map(x => palabraDePregunta(cat, x)).filter(Boolean));
+    const card = el('div', 'cat-card' + (abiertasP.has(cat.id) || (f && okAlgo && !okCat) ? ' open' : ''));
+    const h = el('div', 'cat-card-header');
+    h.append(el('span', 'cat-card-name', cat.name), el('span', 'cat-card-count', '🎤 ' + pr.length + (pr.length ? ' · ' + conP.size + '/' + cat.words.length : '')), el('span', 'cat-card-chevron', '▼'));
+    h.addEventListener('click', () => { alternar(abiertasP, cat.id); render(); });
+    card.appendChild(h);
+    if (card.classList.contains('open')) { const b = el('div', 'cat-card-body'); b.style.padding = '12px'; cuerpoPreguntas(b, cat, f); card.appendChild(b); }
+    lista.appendChild(card);
+  });
+  if (!vis) lista.appendChild(el('div', 'on-msg', 'Nada coincide con «' + q('editor-search').value + '».'));
+}
+function cuerpoPreguntas(b, cat, f) {
+  const pr = cat.preguntas || [], cnt = { f: 0, m: 0, d: 0 }; pr.forEach(x => { cnt[x.n] = (cnt[x.n] || 0) + 1; });
+  b.appendChild(el('div', 'on-msg', pr.length + ' preguntas · fácil ' + cnt.f + ' · medio ' + cnt.m + ' · difícil ' + cnt.d)).style.textAlign = 'left';
+  const porPal = {}, sueltas = [];
+  pr.forEach(x => { const k = palabraDePregunta(cat, x); if (k) (porPal[k] = porPal[k] || []).push(x); else sueltas.push(x); });
+  b.appendChild(interruptor('Solo palabras sin pregunta', 'Para ver qué palabras aún no tienen ninguna (' + cat.words.filter(w => !porPal[pistaClave(w)]).length + ')', soloSinP.has(cat.id), v => { alternar(soloSinP, cat.id); pagina['P|' + cat.id] = PAGE; render(); }));
+  const idx = cat.words.map((w, i) => i).filter(i => {
+    const w = cat.words[i], mias = porPal[pistaClave(w)] || [];
+    if (soloSinP.has(cat.id) && mias.length) return false;
+    return !f || norm(cat.name).includes(f) || norm(w).includes(f) || mias.some(x => norm(x.p).includes(f) || norm(x.r).includes(f));
+  });
+  const kp = 'P|' + cat.id, lim = pagina[kp] || PAGE, ver = idx.slice(0, lim);
+  b.appendChild(el('div', 'section-title', 'Palabras (' + idx.length + ')')).style.marginTop = '14px';
+  ver.forEach(i => b.appendChild(filaPregunta(cat, cat.words[i], porPal[pistaClave(cat.words[i])] || [])));
+  if (idx.length > ver.length) { const m = el('button', 'btn-secondary btn-ghost', 'Mostrar más (' + (idx.length - ver.length) + ' restantes)'); m.addEventListener('click', () => { pagina[kp] = lim + PAGE; render(); }); b.appendChild(m); }
+  // preguntas cuya respuesta no es una palabra de la lista
+  const vs = sueltas.filter(x => !f || norm(cat.name).includes(f) || norm(x.p).includes(f) || norm(x.r).includes(f));
+  b.appendChild(el('div', 'section-title', 'Preguntas sin palabra de la lista (' + vs.length + ')')).style.marginTop = '14px';
+  vs.forEach(x => b.appendChild(editorSuelta(cat, x)));
+  const nb = el('div', 'ed-preg-nivel'), np = el('textarea', 'field-inp'), nr = el('input', 'field-inp'), nn = selectNivel('m'), ok = el('button', 'btn-add-cat', 'Añadir pregunta suelta');
+  np.rows = 2; np.maxLength = MAX_P; np.placeholder = '¿Pregunta…?'; nr.maxLength = MAX_R; nr.placeholder = 'Respuesta';
+  ok.addEventListener('click', () => {
+    const t = np.value.trim(), r = nr.value.trim(); if (!t || !r) { aviso('Escribe la pregunta y la respuesta.'); return; }
+    if (repetida(cat, t)) { aviso('Esa pregunta ya está en la categoría.'); return; }
+    snap(); cat.pqDef = true; cat.preguntas = cat.preguntas || []; const o = { p: t.slice(0, MAX_P), r: r.slice(0, MAX_R), n: nn.value }; const w = palabraDePregunta(cat, o); if (w) o.w = w;
+    cat.preguntas.push(o); cambio({ grid: true }); render(); aviso(w ? 'Añadida (la respuesta es una palabra de la lista: queda enlazada).' : 'Pregunta añadida.');
+  });
+  nb.append(np, nr, nn, ok); b.appendChild(nb);
+}
+function selectNivel(v) { const s = el('select', 'field-inp'); NIVELES_P.forEach(([n, t]) => { const o = el('option', '', t); o.value = n; s.appendChild(o); }); s.value = v; return s; }
+// Una palabra: nombre + F M D (los niveles que ya tienen pregunta). Al tocarla se abren las tres cajas.
+function filaPregunta(cat, w, mias) {
+  const k = pistaClave(w), box = el('div', 'ed-word'), clavePanel = cat.id + '|' + k, limpia = partir(w).p;
+  const r1 = el('div', 'ed-row ed-preg-head'); r1.setAttribute('role', 'button');
+  const pills = el('div', 'ed-preg-pills');
+  NIVELES_P.forEach(([n, t]) => { const on = mias.some(x => x.n === n), pl = el('span', 'ed-preg-pill' + (on ? ' on' : ''), t.charAt(0)); pl.title = t + (on ? ': tiene pregunta' : ': sin pregunta'); pills.appendChild(pl); });
+  r1.append(el('div', 'ed-preg-pal', limpia), pills); box.appendChild(r1);
+  const panel = el('div', 'ed-pistas ed-preg-panel'); box.appendChild(panel);
+  const pinta = () => {
+    panel.innerHTML = '';
+    NIVELES_P.forEach(([n, t]) => {
+      const delNivel = mias.filter(x => x.n === n), x0 = delNivel[0];
+      const blq = el('div', 'ed-preg-nivel'); blq.appendChild(el('div', 'multi-word-label', t));
+      const tp = el('textarea', 'field-inp'); tp.rows = 2; tp.maxLength = MAX_P; tp.placeholder = 'Pregunta de nivel ' + t.toLowerCase() + ' (vacío = sin pregunta)'; tp.value = x0 ? x0.p : '';
+      const tr = el('input', 'field-inp'); tr.maxLength = MAX_R; tr.placeholder = 'Respuesta (por defecto: ' + limpia + ')'; tr.value = x0 && imgNorm(x0.r) !== imgNorm(limpia) ? x0.r : '';
+      const guardarNivel = () => {
+        const tx = tp.value.trim(), rr = (tr.value.trim() || limpia).slice(0, MAX_R);
+        if (!tp.isConnected || (x0 && !(cat.preguntas || []).includes(x0))) return; // caja antigua (ya se repintó)
+        if (!tx && !x0) return;
+        if (x0 && tx === x0.p && rr === x0.r) return;
+        if (tx && repetida(cat, tx, x0)) { aviso('Esa pregunta ya está en la categoría.'); return; }
+        snap(); cat.pqDef = true; cat.preguntas = cat.preguntas || [];
+        if (!tx) cat.preguntas.splice(cat.preguntas.indexOf(x0), 1);
+        else if (x0) Object.assign(x0, { p: tx.slice(0, MAX_P), r: rr, n, w: k });
+        else cat.preguntas.push({ p: tx.slice(0, MAX_P), r: rr, n, w: k });
+        cambio({ grid: true }); render();
+      };
+      tp.addEventListener('change', guardarNivel); tr.addEventListener('change', guardarNivel);
+      blq.append(tp, tr);
+      if (x0 && pareceContener(x0.p, x0.r)) blq.appendChild(el('div', 'on-warn', '⚠ La pregunta parece contener la respuesta.'));
+      delNivel.slice(1).forEach(x => blq.appendChild(editorSuelta(cat, x, 'Otra pregunta de nivel ' + t.toLowerCase() + ' para esta palabra (solo debería haber una):')));
+      panel.appendChild(blq);
+    });
+  };
+  const abierta = () => palAbiertas.has(clavePanel);
+  panel.style.display = abierta() ? 'block' : 'none'; if (abierta()) pinta();
+  r1.addEventListener('click', () => { alternar(palAbiertas, clavePanel); panel.style.display = abierta() ? 'block' : 'none'; if (abierta()) pinta(); });
+  return box;
+}
+// Editor completo de una pregunta (nivel, texto, respuesta y borrar): para las que no están ligadas a una palabra o sobran.
+function editorSuelta(cat, x, titulo) {
+  const blq = el('div', 'ed-preg-nivel'); if (titulo) blq.appendChild(el('div', 'on-warn', titulo));
+  const tp = el('textarea', 'field-inp'), tr = el('input', 'field-inp'), sn = selectNivel(x.n), del = el('button', 'on-kick', '✕');
+  tp.rows = 2; tp.maxLength = MAX_P; tp.value = x.p; tr.maxLength = MAX_R; tr.value = x.r; del.type = 'button'; del.title = 'Quitar pregunta';
+  const viva = () => tp.isConnected && (cat.preguntas || []).includes(x);
+  const guardarX = () => {
+    if (!viva()) return;
+    const t = tp.value.trim(), r = tr.value.trim();
+    if (t === x.p && r === x.r && sn.value === x.n) return;
+    if (!t || !r) { tp.value = x.p; tr.value = x.r; aviso('La pregunta y la respuesta no pueden quedar vacías (usa ✕ para quitarla).'); return; }
+    if (repetida(cat, t, x)) { aviso('Esa pregunta ya está en la categoría.'); tp.value = x.p; return; }
+    snap(); cat.pqDef = true; Object.assign(x, { p: t.slice(0, MAX_P), r: r.slice(0, MAX_R), n: sn.value }); delete x.w; const w = palabraDePregunta(cat, x); if (w) x.w = w;
+    cambio({ grid: true }); render();
+  };
+  [tp, tr, sn].forEach(e => e.addEventListener('change', guardarX));
+  del.addEventListener('click', () => { if (!viva()) return; snap(); cat.pqDef = true; cat.preguntas.splice(cat.preguntas.indexOf(x), 1); cambio({ grid: true }); render(); });
+  const fila2 = el('div', 'ed-row'); fila2.append(tr, sn, del);
+  blq.append(tp, fila2);
+  if (pareceContener(x.p, x.r)) blq.appendChild(el('div', 'on-warn', '⚠ La pregunta parece contener la respuesta.'));
+  return blq;
+}
 // ---------- nueva categoría ----------
 function nueva() {
   const n = q('editor-new-name').value.trim(); if (!n) { aviso('Escribe un nombre.'); return; }
@@ -262,6 +386,7 @@ function enlazar() {
   q('editor-undo').disabled = true;
   q('editor-tab-pal').addEventListener('click', () => { vista = 'palabras'; q('editor-search').value = ''; render(); });
   q('editor-tab-mis').addEventListener('click', () => { vista = 'misiones'; q('editor-search').value = ''; render(); });
+  q('editor-tab-preg').addEventListener('click', () => { vista = 'preguntas'; q('editor-search').value = ''; render(); });
 }
 // Como app instalada: pedir al navegador que NO borre estos datos (listas y misiones) aunque falte espacio.
 function persistencia() {
@@ -279,7 +404,9 @@ persistencia();
 function fusionar(cats, mis) {
   // El QR solo trae las pistas propias: en las categorías que aún no tienes se completan con las de serie (no pisa lo recibido ni resucita pistas que quitaste).
   completarPistasDeSerie(cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name))));
-  completarPreguntasDeSerie(cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name)))); // el QR no lleva preguntas: salen de la lista de serie
+  // El QR solo lleva las preguntas propias: en las categorías nuevas se suman a las de serie.
+  const serieP = preguntasDeSerie();
+  cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name))).forEach(c => { const ya = new Set((c.preguntas || []).map(x => norm(x.p))); c.preguntas = (serieP[c.id] || []).filter(x => !ya.has(norm(x.p))).map(x => Object.assign({}, x)).concat(c.preguntas || []); });
   snap(); let nuevas = 0, palabras = 0, misiones = 0;
   cats.forEach(c => {
     let dest = CATEGORIES.find(x => norm(x.name) === norm(c.name));
@@ -293,6 +420,7 @@ function fusionar(cats, mis) {
     const enDest = new Set(dest.words.map(pistaClave));
     c.words.forEach(w => { const pk = pistaClave(w); if (enDest.has(pk) && tiene(c.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = c.pistas[pk]; } }); // también para palabras que ya tenías sin pista
     Object.keys(c.images || {}).forEach(k => { dest.images = dest.images || {}; if (!dest.images[k]) dest.images[k] = c.images[k]; });
+    if (dest !== c && (c.preguntas || []).length) { dest.preguntas = dest.preguntas || []; const ya = new Set(dest.preguntas.map(x => norm(x.p))); c.preguntas.forEach(x => { if (!ya.has(norm(x.p))) { ya.add(norm(x.p)); dest.preguntas.push(Object.assign({}, x)); dest.pqDef = true; } }); }
   });
   if (mis) {
     const M = Misiones.get();

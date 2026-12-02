@@ -12,7 +12,8 @@ Comprueba que:
   - la categoría existe en index.html;
   - hay texto de pregunta y de respuesta (y no son demasiado largos);
   - el nivel es válido;
-  - no hay preguntas repetidas (en todos los archivos) ni dos preguntas con la misma respuesta en una categoría;
+  - no hay preguntas repetidas (en todos los archivos) ni dos preguntas con la misma respuesta y el mismo nivel en una categoría
+    (una palabra puede tener hasta tres preguntas: una fácil, una media y una difícil);
   - la pregunta no contiene la respuesta.
 Si no hay errores, escribe/reemplaza el campo "preguntas" de cada categoría (repetible) sin tocar nada más.
 Si la respuesta coincide con una palabra de la categoría, la enlaza (campo "w").
@@ -124,14 +125,14 @@ def main():
             if kp in vistas_global:
                 avisos.append('ERROR: %s pregunta repetida (ya está en %s)' % (ref, vistas_global[kp])); errores += 1; continue
             kr = pista_clave(r)
-            if kr in respuestas:
-                avisos.append('ERROR: %s respuesta repetida en la categoría («%s», ya en %s)' % (ref, r, respuestas[kr])); errores += 1; continue
+            if (kr, nv) in respuestas:
+                avisos.append('ERROR: %s ya hay una pregunta de nivel %s con la respuesta «%s» (%s)' % (ref, nv, r, respuestas[(kr, nv)])); errores += 1; continue
             if contiene_respuesta(p, r):
                 avisos.append('ERROR: %s la pregunta contiene la respuesta («%s»)' % (ref, r)); errores += 1; continue
             if not p.endswith('?'):
                 avisos.append('aviso: %s la pregunta no termina en «?»' % ref)
             vistas_global[kp] = '%s #%d' % (cid, n)
-            respuestas[kr] = '#%d' % n
+            respuestas[(kr, nv)] = '#%d' % n
             e = {'p': p, 'r': r, 'n': NIVELES[nv]}
             w = enlazar(kr, claves, it.get('palabra'))
             if w:

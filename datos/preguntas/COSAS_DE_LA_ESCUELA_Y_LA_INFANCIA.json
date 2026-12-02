@@ -1,25 +1,125 @@
 {
   "id": "COSAS_DE_LA_ESCUELA_Y_LA_INFANCIA",
   "preguntas": [
-    {"pregunta": "¿Qué regalo de azúcar se deja a los niños que se han portado mal en la noche de Reyes?", "respuesta": "Carbón dulce", "nivel": "facil", "nota": "Tradición española: carbón hecho de azúcar."},
-    {"pregunta": "¿Qué tarjetas con imágenes para pegar en álbumes popularizó en 1961 la empresa italiana Panini?", "respuesta": "Cromos", "nivel": "facil", "nota": "El primer álbum de Panini fue de fútbol, en 1961, en Módena."},
-    {"pregunta": "¿Qué juego infantil de saltar entre casillas dio título a la novela de Julio Cortázar de 1963?", "respuesta": "Juego de la rayuela", "nivel": "facil", "nota": "«Rayuela», novela de 1963; la estructura imita el juego."},
-    {"pregunta": "¿Qué juego de encajar piezas nació en Londres en 1767 como mapa para enseñar geografía?", "respuesta": "Puzzle", "nivel": "facil", "nota": "John Spilsbury, mapa de mundo troceado."},
-    {"pregunta": "¿Qué útil escolar empezó a fabricarse en Inglaterra tras descubrirse un yacimiento de grafito en el siglo XVI?", "respuesta": "Lápiz", "nivel": "facil", "nota": "Yacimiento de Borrowdale (Cumbria), hacia 1565."},
-    {"pregunta": "¿Qué juguete de figuras articuladas lanzó en 1974 la empresa alemana Geobra Brandstätter?", "respuesta": "Playmobil", "nivel": "facil", "nota": "Fabricado en Zirndorf (Alemania)."},
-    {"pregunta": "¿Qué personajes que el Evangelio de Mateo ni nombra ni cuenta traen los regalos la noche del 5 de enero en España?", "respuesta": "Los reyes magos", "nivel": "facil", "nota": "Mateo 2 dice «magos» sin número ni nombres."},
-    {"pregunta": "¿Qué fábula de Félix María de Samaniego trata de una joven que soñaba con hacerse rica vendiendo leche?", "respuesta": "La lechera", "nivel": "medio", "nota": "Fábulas de Samaniego (1781)."},
-    {"pregunta": "¿Qué arte de doblar papel está ligado a la niña Sadako Sasaki y sus mil grullas?", "respuesta": "Papiroflexia", "nivel": "medio", "nota": "Sadako plegó grullas tras el bombardeo de Hiroshima."},
-    {"pregunta": "¿Qué libro de mapas recibió su nombre del titán que sostenía el cielo, por idea del cartógrafo Mercator?", "respuesta": "Atlas geográfico", "nivel": "medio", "nota": "Mercator publicó su «Atlas» en 1595."},
-    {"pregunta": "¿Qué esfera que representa la Tierra, fabricada en Núremberg en 1492, es el globo más antiguo que se conserva?", "respuesta": "Globo terráqueo", "nivel": "medio", "nota": "Erdapfel, de Martin Behaim."},
-    {"pregunta": "¿Qué útil escolar para afilar lápices se patentó en Francia en 1828?", "respuesta": "Sacapuntas", "nivel": "medio", "nota": "Patente de Bernard Lassimonne y Léon Bard."},
-    {"pregunta": "¿En qué materia escolar se usa el signo «=», que introdujo Robert Recorde en 1557?", "respuesta": "Asignatura de Matemáticas", "nivel": "medio", "nota": "Recorde lo publicó en «The Whetstone of Witte» (1557)."},
-    {"pregunta": "¿Qué útil escolar lleva en inglés el nombre de «rubber», porque un químico británico vio que borraba trazos de lápiz?", "respuesta": "Goma de borrar", "nivel": "medio", "nota": "Joseph Priestley, hacia 1770."},
-    {"pregunta": "¿Qué instrumento de escritura se conoce en Argentina como «birome», apodo derivado del nombre de su inventor húngaro?", "respuesta": "Bolígrafo", "nivel": "dificil", "nota": "László Bíró; patente de 1938."},
-    {"pregunta": "¿Qué prueba escolar debe su nombre a un término latino que significaba «lengüeta de la balanza»?", "respuesta": "Examen", "nivel": "dificil", "nota": "Del latín examen (fiel de la balanza)."},
-    {"pregunta": "¿Qué costumbre escolar empezó en el siglo XVI en un colegio londinense que vestía a sus alumnos con abrigo azul?", "respuesta": "Uniforme escolar", "nivel": "dificil", "nota": "Christ's Hospital, Londres."},
-    {"pregunta": "¿Qué pasta de colores que nunca se seca inventó en 1897 un inglés para modelar?", "respuesta": "Plastilina", "nivel": "dificil", "nota": "William Harbutt, patente de 1897."},
-    {"pregunta": "¿Qué pasatiempo de casillas se publicó por primera vez el 21 de diciembre de 1913 en el New York World?", "respuesta": "Crucigrama", "nivel": "dificil", "nota": "Arthur Wynne lo publicó en el suplemento dominical."},
-    {"pregunta": "¿Qué representación gráfica de hechos en orden cronológico ideó en 1765 un químico británico con un «gráfico de biografías»?", "respuesta": "Línea del tiempo", "nivel": "dificil", "nota": "Joseph Priestley, «A Chart of Biography» (1765)."}
+    {
+      "pregunta": "¿Qué juego de encajar piezas nació en Londres en 1767 como mapa troceado para enseñar geografía?",
+      "respuesta": "Puzzle",
+      "nivel": "facil",
+      "nota": "John Spilsbury, mapa del mundo troceado."
+    },
+    {
+      "pregunta": "¿Qué útil escolar empezó a fabricarse en Inglaterra tras descubrirse un yacimiento de grafito en el siglo XVI?",
+      "respuesta": "Lápiz",
+      "nivel": "facil",
+      "nota": "Yacimiento de Borrowdale (Cumbria), hacia 1565."
+    },
+    {
+      "pregunta": "¿Qué juguete de figuras articuladas lanzó en 1974 la empresa alemana Geobra Brandstätter?",
+      "respuesta": "Playmobil",
+      "nivel": "facil",
+      "nota": "Fabricado en Zirndorf (Alemania)."
+    },
+    {
+      "pregunta": "¿Quiénes eran, según el Evangelio de Mateo, unos «magos» de Oriente de los que no se dice ni cuántos eran ni cómo se llamaban?",
+      "respuesta": "Los reyes magos",
+      "nivel": "facil",
+      "nota": "Mateo 2 dice «magos» sin número ni nombres."
+    },
+    {
+      "pregunta": "¿Qué cuerda con la que saltan los niños en el patio usan también los boxeadores para entrenar?",
+      "respuesta": "Comba",
+      "nivel": "facil",
+      "nota": "Saltar a la comba mejora coordinación y resistencia."
+    },
+    {
+      "pregunta": "¿Qué herramienta para cortar existía ya en el Antiguo Egipto hace unos 3.500 años, en forma de una sola pieza de bronce doblada?",
+      "respuesta": "Tijeras",
+      "nivel": "facil",
+      "nota": "Las tijeras de resorte en U son de hacia 1500 a. C."
+    },
+    {
+      "pregunta": "¿Qué tarjetas con imágenes para pegar en álbumes popularizó en 1961 la empresa italiana Panini?",
+      "respuesta": "Cromos",
+      "nivel": "dificil",
+      "nota": "El primer álbum de Panini fue de fútbol, en 1961, en Módena."
+    },
+    {
+      "pregunta": "¿Qué fábula de Félix María de Samaniego trata de una joven que soñaba con hacerse rica vendiendo leche?",
+      "respuesta": "La lechera",
+      "nivel": "medio",
+      "nota": "Fábulas de Samaniego (1781)."
+    },
+    {
+      "pregunta": "¿Qué arte de doblar papel está ligado a la niña Sadako Sasaki y sus mil grullas?",
+      "respuesta": "Papiroflexia",
+      "nivel": "medio",
+      "nota": "Sadako plegó grullas tras el bombardeo de Hiroshima."
+    },
+    {
+      "pregunta": "¿Qué libro de mapas recibió su nombre por obra del cartógrafo Mercator, que lo usó en 1595 para su colección?",
+      "respuesta": "Atlas geográfico",
+      "nivel": "medio",
+      "nota": "Mercator publicó su «Atlas» en 1595."
+    },
+    {
+      "pregunta": "¿Qué esfera que representa la Tierra, fabricada en Núremberg en 1492, es el globo más antiguo que se conserva?",
+      "respuesta": "Globo terráqueo",
+      "nivel": "medio",
+      "nota": "Erdapfel, de Martin Behaim."
+    },
+    {
+      "pregunta": "¿Qué útil de escritura con punta de fieltro creó en 1962 el japonés Yukio Horie?",
+      "respuesta": "Rotulador",
+      "nivel": "medio",
+      "nota": "Fue el primer rotulador moderno (Tokyo Stationery, hoy Pentel)."
+    },
+    {
+      "pregunta": "¿Qué útil escolar lleva en inglés el nombre de «rubber», porque un químico británico vio que borraba trazos de lápiz?",
+      "respuesta": "Goma de borrar",
+      "nivel": "medio",
+      "nota": "Joseph Priestley, hacia 1770."
+    },
+    {
+      "pregunta": "¿Qué adhesivo sólido ideó en 1969 el empleado de Henkel Wolfgang Dierichs al ver cómo una mujer usaba una barra de labios?",
+      "respuesta": "Pegamento de barra",
+      "nivel": "dificil",
+      "nota": "Nació así el pegamento Pritt."
+    },
+    {
+      "pregunta": "¿Qué instrumento de escritura se conoce en Argentina como «birome», apodo derivado del nombre de su inventor húngaro?",
+      "respuesta": "Bolígrafo",
+      "nivel": "dificil",
+      "nota": "László Bíró; patente de 1938."
+    },
+    {
+      "pregunta": "¿Qué prueba escolar debe su nombre a un término latino que significaba «lengüeta de la balanza»?",
+      "respuesta": "Examen",
+      "nivel": "dificil",
+      "nota": "Del latín examen (fiel de la balanza)."
+    },
+    {
+      "pregunta": "¿Qué costumbre se atribuye al colegio londinense Christ's Hospital, que vestía a sus alumnos con abrigo azul desde el siglo XVI?",
+      "respuesta": "Uniforme escolar",
+      "nivel": "dificil",
+      "nota": "Christ's Hospital, Londres, fundado en 1552."
+    },
+    {
+      "pregunta": "¿Qué pasta de colores que nunca se seca creó en 1897 un artista inglés para modelar?",
+      "respuesta": "Plastilina",
+      "nivel": "dificil",
+      "nota": "William Harbutt; patente de 1899."
+    },
+    {
+      "pregunta": "¿Qué pasatiempo de casillas se publicó por primera vez el 21 de diciembre de 1913 en el New York World?",
+      "respuesta": "Crucigrama",
+      "nivel": "dificil",
+      "nota": "Arthur Wynne lo publicó en el suplemento dominical."
+    },
+    {
+      "pregunta": "¿Qué representación gráfica de hechos en orden cronológico ideó en 1765 un químico británico con un «gráfico de biografías»?",
+      "respuesta": "Línea del tiempo",
+      "nivel": "dificil",
+      "nota": "Joseph Priestley, «A Chart of Biography» (1765)."
+    }
   ]
 }

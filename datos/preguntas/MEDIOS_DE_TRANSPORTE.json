@@ -1,25 +1,125 @@
 {
   "id": "MEDIOS_DE_TRANSPORTE",
   "preguntas": [
-    {"pregunta": "¿Qué vehículo de dos ruedas sin pedales ideó Karl Drais en 1817, antepasado directo del que usamos hoy?", "respuesta": "Bicicleta", "nivel": "facil", "nota": "La draisina (1817), precursora de la bicicleta."},
-    {"pregunta": "¿Qué medio de transporte aéreo se probó por primera vez en 1783 con una oveja, un pato y un gallo?", "respuesta": "Globo aerostático", "nivel": "facil", "nota": "Montgolfier, Versalles, 19 de septiembre de 1783."},
-    {"pregunta": "¿Qué medio de transporte logró su primer vuelo en Kitty Hawk en 1903, durante apenas doce segundos?", "respuesta": "Avión", "nivel": "facil", "nota": "Wright Flyer, 17 de diciembre de 1903, 12 segundos."},
-    {"pregunta": "¿Qué medio de transporte de vapor sobre raíles abrió al público en 1825 la línea Stockton–Darlington?", "respuesta": "Tren", "nivel": "facil", "nota": "Locomotion No. 1, Inglaterra, 1825."},
-    {"pregunta": "¿Qué vehículo de dos ruedas construyó Gottlieb Daimler en 1885, hecho en gran parte de madera?", "respuesta": "Motocicleta", "nivel": "facil", "nota": "Reitwagen, 1885: primera motocicleta con motor de gasolina."},
-    {"pregunta": "¿Qué aeronave de alas rotatorias logró su primer vuelo práctico con el modelo VS-300 de Igor Sikorsky en 1939?", "respuesta": "Helicóptero", "nivel": "facil", "nota": "VS-300, 1939."},
-    {"pregunta": "¿Qué vehículo lanzó en 1957 el primer satélite artificial de la historia, el Sputnik?", "respuesta": "Cohete", "nivel": "facil", "nota": "Lanzador R-7, 4 de octubre de 1957."},
-    {"pregunta": "¿Qué vehículo usó Bertha Benz en 1888 para hacer el primer viaje largo de la historia en automóvil?", "respuesta": "Coche", "nivel": "medio", "nota": "Patent-Motorwagen; viaje de Mannheim a Pforzheim con sus hijos."},
-    {"pregunta": "¿Qué sistema de transporte urbano bajo tierra abrió Londres en 1863 con trenes de vapor?", "respuesta": "Metro", "nivel": "medio", "nota": "Metropolitan Railway, 10 de enero de 1863."},
-    {"pregunta": "¿Qué medio de transporte terrestre se estrenó en Japón en 1964 con el apodo de «bala»?", "respuesta": "Tren de alta velocidad", "nivel": "medio", "nota": "Shinkansen Tokaido, 1 de octubre de 1964."},
-    {"pregunta": "¿Qué vehículo acuático probó Cornelius Drebbel en el Támesis hacia 1620, remado bajo el agua?", "respuesta": "Submarino", "nivel": "medio", "nota": "Remado por doce remeros, con los ojos de buey sobre el agua."},
-    {"pregunta": "¿Qué medio de transporte público inició Blaise Pascal en París en 1662, con tarifa de cinco sueldos?", "respuesta": "Autobús", "nivel": "medio", "nota": "Carrosses à cinq sols."},
-    {"pregunta": "¿Qué dirigible rígido alemán, con armazón metálico, hizo su primer vuelo en 1900 sobre el lago Constanza?", "respuesta": "Zepelín", "nivel": "medio", "nota": "LZ 1, 2 de julio de 1900."},
-    {"pregunta": "¿Qué medio de transporte vertical hizo famoso Elisha Otis en 1854 al cortar el cable ante el público?", "respuesta": "Ascensor", "nivel": "medio", "nota": "Exposición de Nueva York (Crystal Palace), 1854."},
-    {"pregunta": "¿Qué embarcación veneciana debía pintarse de negro por una ley suntuaria de 1562?", "respuesta": "Góndola", "nivel": "dificil", "nota": "La ley de 1562 exigía el negro para frenar el lujo."},
-    {"pregunta": "¿Qué medio de transporte por cable se estrenó en 1936 en Sun Valley (Idaho) para llevar esquiadores?", "respuesta": "Telesilla", "nivel": "dificil", "nota": "Primera silla de telesilla, de James Curran, 1936."},
-    {"pregunta": "¿Qué vehículo cruzó el canal de la Mancha por primera vez en 1959 sin tocar el agua?", "respuesta": "Hovercraft", "nivel": "dificil", "nota": "SR.N1, julio de 1959; se desplaza sobre un colchón de aire."},
-    {"pregunta": "¿Qué embarcación tradicional de los inuit, cubierta de piel de foca, permite volcarse y enderezarse bajo el agua?", "respuesta": "Kayak", "nivel": "dificil", "nota": "Técnica del «roll» o vuelta de campana."},
-    {"pregunta": "¿Qué vehículo de dos ruedas salió al mercado en 2001 y en su desarrollo se llamó en clave «Ginger»?", "respuesta": "Segway", "nivel": "dificil", "nota": "Dean Kamen, 2001."},
-    {"pregunta": "¿Qué tren colgado de una viga circula desde 1901 en la ciudad alemana de Wuppertal?", "respuesta": "Monorraíl", "nivel": "dificil", "nota": "Schwebebahn de Wuppertal, 1901 (monorraíl suspendido)."}
+    {
+      "pregunta": "¿Qué vehículo actual desciende de la «draisina», creada por Karl Drais en 1817, que se impulsaba con los pies?",
+      "respuesta": "Bicicleta",
+      "nivel": "facil",
+      "nota": "Dos ruedas sin pedales."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte logró su primer vuelo en Kitty Hawk en 1903, de apenas doce segundos?",
+      "respuesta": "Avión",
+      "nivel": "facil",
+      "nota": "Hermanos Wright, 12 s y unos 36 m."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte de vapor sobre raíles abrió al público en 1825 la línea Stockton-Darlington?",
+      "respuesta": "Tren",
+      "nivel": "facil",
+      "nota": "Primer ferrocarril público con locomotoras de vapor."
+    },
+    {
+      "pregunta": "¿Qué vehículo de dos ruedas construyó Gottlieb Daimler en 1885, hecho en gran parte de madera?",
+      "respuesta": "Motocicleta",
+      "nivel": "facil",
+      "nota": "Reitwagen."
+    },
+    {
+      "pregunta": "¿Qué vehículo lanzó en 1957 el primer satélite artificial de la historia, el Sputnik?",
+      "respuesta": "Cohete",
+      "nivel": "facil",
+      "nota": "Cohete R-7."
+    },
+    {
+      "pregunta": "¿Qué vehículo usó Bertha Benz en 1888 para hacer el primer viaje largo de la historia en automóvil?",
+      "respuesta": "Coche",
+      "nivel": "facil",
+      "nota": "De Mannheim a Pforzheim."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte aéreo se probó por primera vez en 1783 con una oveja, un pato y un gallo?",
+      "respuesta": "Globo aerostático",
+      "nivel": "facil",
+      "nota": "Versalles, septiembre de 1783."
+    },
+    {
+      "pregunta": "¿Qué aeronave de alas rotatorias logró su primer vuelo práctico con el modelo VS-300 de Igor Sikorsky?",
+      "respuesta": "Helicóptero",
+      "nivel": "medio",
+      "nota": "Vuelo con cables en 1939 y libre en 1940."
+    },
+    {
+      "pregunta": "¿Qué sistema de transporte urbano bajo tierra abrió Londres en 1863 con trenes de vapor?",
+      "respuesta": "Metro",
+      "nivel": "medio",
+      "nota": "Metropolitan Railway."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte terrestre se estrenó en Japón en 1964 con el apodo de «bala»?",
+      "respuesta": "Tren de alta velocidad",
+      "nivel": "medio",
+      "nota": "Shinkansen Tokio-Osaka."
+    },
+    {
+      "pregunta": "¿Qué dirigible rígido alemán, con armazón metálico, hizo su primer vuelo en 1900 sobre el lago Constanza?",
+      "respuesta": "Zepelín",
+      "nivel": "medio",
+      "nota": "LZ 1."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte vertical hizo famoso Elisha Otis en 1854 al cortar el cable ante el público?",
+      "respuesta": "Ascensor",
+      "nivel": "medio",
+      "nota": "Exposición de Nueva York."
+    },
+    {
+      "pregunta": "¿Qué vehículo acuático probó Cornelius Drebbel en el Támesis hacia 1620, remado bajo el agua?",
+      "respuesta": "Submarino",
+      "nivel": "medio",
+      "nota": "Primer submarino navegable documentado."
+    },
+    {
+      "pregunta": "¿Qué vehículo cruzó el canal de la Mancha por primera vez en 1959 sin tocar el agua?",
+      "respuesta": "Hovercraft",
+      "nivel": "medio",
+      "nota": "SR.N1, 25 de julio de 1959."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte público inició Blaise Pascal en París en 1662, con tarifa de cinco sueldos?",
+      "respuesta": "Autobús",
+      "nivel": "dificil",
+      "nota": "Carrosses à cinq sols."
+    },
+    {
+      "pregunta": "¿Qué embarcación veneciana tiene el casco deliberadamente asimétrico, más ancho por un lado, para avanzar recta con un solo remo?",
+      "respuesta": "Góndola",
+      "nivel": "dificil",
+      "nota": "La asimetría compensa el empuje del remero."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte por cable se estrenó en 1936 en Sun Valley (Idaho) para llevar esquiadores?",
+      "respuesta": "Telesilla",
+      "nivel": "dificil",
+      "nota": "Primera telesilla del mundo."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte urbano eléctrico estrenó Werner von Siemens en 1881 en Lichterfelde, cerca de Berlín?",
+      "respuesta": "Tranvía",
+      "nivel": "dificil",
+      "nota": "Primera línea de tranvía eléctrico."
+    },
+    {
+      "pregunta": "¿Qué vehículo de dos ruedas salió al mercado en 2001 y en su desarrollo se llamó en clave «Ginger»?",
+      "respuesta": "Segway",
+      "nivel": "dificil",
+      "nota": "Después se le llamó «IT»."
+    },
+    {
+      "pregunta": "¿Qué tren colgado de una viga circula desde 1901 en la ciudad alemana de Wuppertal?",
+      "respuesta": "Monorraíl",
+      "nivel": "dificil",
+      "nota": "Schwebebahn de Wuppertal."
+    }
   ]
 }

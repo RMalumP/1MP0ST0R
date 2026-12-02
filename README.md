@@ -89,7 +89,8 @@ En secreto, uno (o los que elijas con el contador «Verdaderos») dice la respue
 
 Las preguntas van en el campo `"preguntas"` de cada categoría del bloque `palabras-json` (300 de serie en 15 categorías; las respuestas son palabras de la lista).
 Se añaden desde `datos/preguntas/<ID>.json` con `python3 tools/importar-preguntas.py datos/preguntas/*.json` (primero con `--solo-comprobar`; detalle en `datos/preguntas/FORMATO.md`).
-Guardar/Cargar las conserva; no viajan por QR (son de serie y se completan al recibir una categoría). Las listas guardadas en el navegador antes de existir las preguntas las reciben al cargarse.
+**Editor**: Editar listas → pestaña «🎤 Preguntas». Cada palabra puede tener **hasta tres preguntas, una por nivel** (las píldoras F · M · D indican cuáles tiene); también hay preguntas «sueltas» cuya respuesta no es una palabra de la lista. Al renombrar o mover una palabra, sus preguntas la acompañan.
+Guardar/Cargar las conserva; por QR solo viajan las preguntas propias (las de serie se completan al recibir una categoría). Las listas guardadas en el navegador antes de existir las preguntas las reciben al cargarse.
 
 ## Modo online en breve
 

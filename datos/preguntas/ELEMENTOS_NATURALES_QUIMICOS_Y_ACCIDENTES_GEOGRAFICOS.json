@@ -1,25 +1,125 @@
 {
   "id": "ELEMENTOS_NATURALES_QUIMICOS_Y_ACCIDENTES_GEOGRAFICOS",
   "preguntas": [
-    {"pregunta": "Muchos «diamantes» de bisutería son en realidad un óxido de este elemento. ¿Cuál es?", "respuesta": "Circonio", "nivel": "facil", "nota": "La circonia cúbica es óxido de circonio (ZrO2)."},
-    {"pregunta": "¿Qué territorio chileno del Pacífico alberga las estatuas monumentales llamadas moáis?", "respuesta": "Isla de Pascua", "nivel": "facil", "nota": "Rapa Nui; más de 900 moáis documentados."},
-    {"pregunta": "¿Qué océano es más extenso que todas las tierras emergidas del planeta juntas?", "respuesta": "Océano Pacífico", "nivel": "facil", "nota": "Unos 165 millones de km² frente a unos 149 millones de tierras."},
-    {"pregunta": "¿Qué archipiélago español está más cerca de África que de la península?", "respuesta": "Islas Canarias", "nivel": "facil", "nota": "A unos 100 km de Marruecos y más de 1.000 km de la península."},
-    {"pregunta": "¿Qué zona árida de Almería sirvió de escenario a muchos westerns de los años sesenta, como los de Sergio Leone?", "respuesta": "Desierto de Tabernas", "nivel": "facil", "nota": "Por un puñado de dólares y otras películas se rodaron allí."},
-    {"pregunta": "Diamante y grafito son formas distintas de un mismo elemento. ¿Cuál es?", "respuesta": "Carbono", "nivel": "facil", "nota": "Mismo elemento, distinta estructura cristalina."},
-    {"pregunta": "¿Qué metal precioso no se oxida ni se empaña con el aire?", "respuesta": "Oro", "nivel": "facil", "nota": "No reacciona con el oxígeno del aire en condiciones normales."},
-    {"pregunta": "¿Qué gas, usado como arma química en la Primera Guerra Mundial, también desinfecta las piscinas?", "respuesta": "Cloro", "nivel": "medio", "nota": "Se empleó en Ypres en 1915."},
-    {"pregunta": "¿Qué gas noble es el tercer componente más abundante del aire, tras el nitrógeno y el oxígeno?", "respuesta": "Argón", "nivel": "medio", "nota": "Ronda el 0,93 % del aire seco."},
-    {"pregunta": "¿Qué metal es el menos denso de todos, con algo más de la mitad de la densidad del agua?", "respuesta": "Litio", "nivel": "medio", "nota": "Densidad aproximada de 0,53 g/cm³."},
-    {"pregunta": "¿Qué metal conduce la electricidad mejor que ningún otro?", "respuesta": "Plata", "nivel": "medio", "nota": "Mayor conductividad eléctrica de todos los elementos, por delante del cobre."},
-    {"pregunta": "¿Qué elemento debe su nombre a la palabra griega para «color», por sus compuestos tan vistosos?", "respuesta": "Cromo", "nivel": "medio", "nota": "Del griego chroma."},
-    {"pregunta": "¿Qué gas radiactivo e incoloro es la segunda causa de cáncer de pulmón, tras el tabaco?", "respuesta": "Radón", "nivel": "medio", "nota": "Se acumula en sótanos y lugares mal ventilados; lo dice la OMS."},
-    {"pregunta": "¿Qué volcán es el pico más alto de todo el territorio español, incluidas sus islas?", "respuesta": "Monte Teide", "nivel": "medio", "nota": "Unos 3.718 m en Tenerife."},
-    {"pregunta": "¿Qué elemento se descubrió en el Sol antes que en la Tierra?", "respuesta": "Helio", "nivel": "dificil", "nota": "Se detectó en el espectro solar en 1868 y se aisló en la Tierra en 1895."},
-    {"pregunta": "¿Qué elemento líquido y de color rojizo debe su nombre a una palabra griega que significa «hedor»?", "respuesta": "Bromo", "nivel": "dificil", "nota": "Del griego brómos, mal olor."},
-    {"pregunta": "¿Qué metal tiene el punto de fusión más alto de todos los metales?", "respuesta": "Wolframio", "nivel": "dificil", "nota": "Tungsteno (wolframio): unos 3.422 °C."},
-    {"pregunta": "¿Qué elemento radiactivo bautizó Marie Curie en honor a su país de origen?", "respuesta": "Polonio", "nivel": "dificil", "nota": "Lo descubrió en 1898 con Pierre Curie."},
-    {"pregunta": "¿Qué lago ruso contiene cerca del 20 % del agua dulce superficial no congelada del planeta?", "respuesta": "Lago Baikal", "nivel": "dificil", "nota": "También es el lago más profundo del mundo."},
-    {"pregunta": "¿Qué comarca pirenaica de Lleida es la única de Cataluña cuyas aguas van al océano Atlántico?", "respuesta": "Valle de Arán", "nivel": "dificil", "nota": "Sus ríos desembocan en el Garona, camino del Atlántico."}
+    {
+      "pregunta": "Muchos «diamantes» de bisutería son en realidad un óxido de este elemento. ¿Cuál es?",
+      "respuesta": "Circonio",
+      "nivel": "facil",
+      "nota": "Zirconia cúbica = dióxido de circonio."
+    },
+    {
+      "pregunta": "¿Qué océano es más extenso que todas las tierras emergidas del planeta juntas?",
+      "respuesta": "Océano Pacífico",
+      "nivel": "facil",
+      "nota": "Unos 165 millones de km² frente a unos 149 de tierras emergidas."
+    },
+    {
+      "pregunta": "¿Qué archipiélago español está más cerca de África que de la península?",
+      "respuesta": "Islas Canarias",
+      "nivel": "facil",
+      "nota": "Fuerteventura está a unos 100 km de la costa africana."
+    },
+    {
+      "pregunta": "¿Qué gas, usado como arma química en la Primera Guerra Mundial, también desinfecta las piscinas?",
+      "respuesta": "Cloro",
+      "nivel": "facil",
+      "nota": "Primer ataque con cloro en Ypres, 1915."
+    },
+    {
+      "pregunta": "¿Qué metal conduce la electricidad mejor que ningún otro?",
+      "respuesta": "Plata",
+      "nivel": "facil",
+      "nota": "Conductividad eléctrica máxima entre los metales."
+    },
+    {
+      "pregunta": "¿Qué gas radiactivo e incoloro es la segunda causa de cáncer de pulmón, tras el tabaco?",
+      "respuesta": "Radón",
+      "nivel": "facil",
+      "nota": "Según la OMS y la EPA."
+    },
+    {
+      "pregunta": "¿Qué elemento debe su nombre a la palabra griega para «color», por sus compuestos tan vistosos?",
+      "respuesta": "Cromo",
+      "nivel": "facil",
+      "nota": "Del griego chroma."
+    },
+    {
+      "pregunta": "¿Qué zona árida de Almería sirvió de escenario a muchos westerns de los años sesenta, como los de Sergio Leone?",
+      "respuesta": "Desierto de Tabernas",
+      "nivel": "medio",
+      "nota": "Rodajes de «La muerte tenía un precio» o «El bueno, el feo y el malo»."
+    },
+    {
+      "pregunta": "¿Qué elemento descubrió el alquimista Hennig Brand en 1669 al evaporar grandes cantidades de orina?",
+      "respuesta": "Fósforo",
+      "nivel": "medio",
+      "nota": "Primer elemento descubierto de forma documentada, en 1669."
+    },
+    {
+      "pregunta": "¿Qué metal se puede batir hasta una lámina tan fina que un solo gramo cubre aproximadamente un metro cuadrado?",
+      "respuesta": "Oro",
+      "nivel": "medio",
+      "nota": "Es el metal más maleable."
+    },
+    {
+      "pregunta": "¿Qué gas noble es el tercer componente más abundante del aire, tras el nitrógeno y el oxígeno?",
+      "respuesta": "Argón",
+      "nivel": "medio",
+      "nota": "Cerca del 0,93 % de la atmósfera."
+    },
+    {
+      "pregunta": "¿Qué metal es el menos denso de todos, con algo más de la mitad de la densidad del agua?",
+      "respuesta": "Litio",
+      "nivel": "medio",
+      "nota": "Densidad de unos 0,53 g/cm³."
+    },
+    {
+      "pregunta": "¿Qué pico, y no el Aneto, es el más alto de la península ibérica?",
+      "respuesta": "Mulhacén",
+      "nivel": "medio",
+      "nota": "3.479 m, en Sierra Nevada (Granada); el Aneto tiene 3.404 m."
+    },
+    {
+      "pregunta": "¿Qué elemento radiactivo bautizó Marie Curie en honor a su país de origen?",
+      "respuesta": "Polonio",
+      "nivel": "medio",
+      "nota": "Descubierto en 1898; nombre del latín Polonia."
+    },
+    {
+      "pregunta": "¿Qué elemento se descubrió en el Sol antes que en la Tierra?",
+      "respuesta": "Helio",
+      "nivel": "dificil",
+      "nota": "Detectado en el espectro solar en 1868."
+    },
+    {
+      "pregunta": "¿Qué elemento líquido y de color rojizo debe su nombre a una palabra griega que significa «hedor»?",
+      "respuesta": "Bromo",
+      "nivel": "dificil",
+      "nota": "Del griego bromos."
+    },
+    {
+      "pregunta": "¿Qué metal tiene el punto de fusión más alto de todos los metales?",
+      "respuesta": "Wolframio",
+      "nivel": "dificil",
+      "nota": "Unos 3.422 °C."
+    },
+    {
+      "pregunta": "¿Qué archipiélago del Índico es el país con la menor altitud máxima natural del mundo, de unos 2,4 metros?",
+      "respuesta": "Islas Maldivas",
+      "nivel": "dificil",
+      "nota": "Punto natural más alto: unos 2,4 m."
+    },
+    {
+      "pregunta": "¿Qué lago ruso contiene cerca del 20 % del agua dulce superficial no congelada del planeta?",
+      "respuesta": "Lago Baikal",
+      "nivel": "dificil",
+      "nota": "También es el lago más profundo del mundo."
+    },
+    {
+      "pregunta": "¿Qué comarca pirenaica de Lleida es la única de Cataluña cuyas aguas van al océano Atlántico?",
+      "respuesta": "Valle de Arán",
+      "nivel": "dificil",
+      "nota": "Pertenece a la cuenca del Garona."
+    }
   ]
 }

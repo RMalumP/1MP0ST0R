@@ -1,25 +1,125 @@
 {
   "id": "VEGETALES_ARBOLES_NATURALEZA",
   "preguntas": [
-    {"pregunta": "¿Qué árbol de tronco enorme puede almacenar miles de litros de agua durante la sequía?", "respuesta": "Baobab", "nivel": "facil", "nota": "Su tronco esponjoso puede guardar más de 100.000 litros de agua."},
-    {"pregunta": "¿Qué planta de tallo hueco puede crecer hasta unos 90 centímetros en un solo día?", "respuesta": "Bambú", "nivel": "facil", "nota": "Algunas especies alcanzan cerca de 90 cm diarios en su crecimiento."},
-    {"pregunta": "¿Qué flor bulbosa protagonizó una de las primeras burbujas financieras de la historia, en el siglo XVII?", "respuesta": "Tulipán", "nivel": "facil", "nota": "La «tulipomanía» de los Países Bajos en 1636-1637."},
-    {"pregunta": "¿Qué hortaliza libera al cortarla un gas que irrita los ojos y hace llorar?", "respuesta": "Cebolla", "nivel": "facil", "nota": "Se libera syn-propanethial-S-óxido al romper las células."},
-    {"pregunta": "¿Qué flor amarilla, ya madura, suele dejar de seguir al sol y mirar hacia el este?", "respuesta": "Girasol", "nivel": "facil", "nota": "Los girasoles jóvenes siguen al sol; los maduros se orientan hacia el este."},
-    {"pregunta": "¿Qué fruto seco tiene una forma que recuerda a un cerebro humano?", "respuesta": "Nuez", "nivel": "facil", "nota": "Sus dos lóbulos y arrugas recuerdan a un cerebro."},
-    {"pregunta": "¿Qué hortaliza de hojas verdes produce un jugo lechoso que se usó como sedante?", "respuesta": "Lechuga", "nivel": "facil", "nota": "El látex de la lechuga (lactucarium) tiene efecto sedante leve."},
-    {"pregunta": "¿Qué verdura, famosa por su hierro, debe esa fama a un error de coma decimal en un estudio de 1870?", "respuesta": "Espinaca", "nivel": "medio", "nota": "Un error de coma multiplicó por diez su contenido de hierro en las tablas."},
-    {"pregunta": "¿Qué árbol gigante de California puede vivir más de 3.000 años?", "respuesta": "Sequoia", "nivel": "medio", "nota": "Algunos ejemplares superan los 3.000 años."},
-    {"pregunta": "¿De qué árbol se extrajo originalmente la salicina, precursora de la aspirina?", "respuesta": "Sauce", "nivel": "medio", "nota": "La corteza del sauce contiene salicina, que el organismo convierte en ácido salicílico."},
-    {"pregunta": "¿Qué árbol puede pelarse cada nueve años aproximadamente sin morir para obtener su corteza?", "respuesta": "Alcornoque", "nivel": "medio", "nota": "El corcho se extrae cada 9-10 años de forma sostenible."},
-    {"pregunta": "¿Qué raíz comestible era originalmente morada antes de que se seleccionaran variedades naranjas?", "respuesta": "Zanahoria", "nivel": "medio", "nota": "Las zanahorias silvestres y antiguas eran moradas o amarillas."},
-    {"pregunta": "¿Qué fruto seco es pariente botánico del anacardo o marañón?", "respuesta": "Pistacho", "nivel": "medio", "nota": "Pistacho y anacardo pertenecen a la familia Anacardiaceae."},
-    {"pregunta": "¿Qué árbol frutal, cuyo nombre científico alude a Persia, es originario de China?", "respuesta": "Melocotonero", "nivel": "medio", "nota": "Su nombre científico es Prunus persica, pero su origen es el noreste de China."},
-    {"pregunta": "¿Qué arbusto aromático mediterráneo tiene un nombre latino que significa «rocío del mar»?", "respuesta": "Romero", "nivel": "dificil", "nota": "Del latín ros marinus, rocío del mar."},
-    {"pregunta": "¿Qué árbol australiano puede alcanzar unos 100 metros y es el árbol de flor más alto del mundo?", "respuesta": "Eucalipto", "nivel": "dificil", "nota": "Eucalyptus regnans puede superar los 90 metros."},
-    {"pregunta": "¿Qué árbol tiene sus flores dentro del propio fruto y necesita avispas para polinizarlas?", "respuesta": "Higuera", "nivel": "dificil", "nota": "El higo es un sicono; la avispa de la higuera poliniza las flores interiores."},
-    {"pregunta": "¿Qué árbol produce juglona, una sustancia que impide crecer a muchas plantas cercanas?", "respuesta": "Nogal", "nivel": "dificil", "nota": "La juglona es un compuesto alelopático de los nogales (Juglans)."},
-    {"pregunta": "¿De qué flor exótica procede la vainilla que se usa en repostería?", "respuesta": "Orquídea", "nivel": "dificil", "nota": "Vanilla planifolia es una orquídea trepadora."},
-    {"pregunta": "¿Qué madera de un árbol africano es tan densa que se hunde en el agua?", "respuesta": "Ébano", "nivel": "dificil", "nota": "La madera de ébano tiene una densidad superior a la del agua."}
+    {
+      "pregunta": "¿Qué árbol de tronco enorme puede almacenar miles de litros de agua durante la sequía?",
+      "respuesta": "Baobab",
+      "nivel": "facil",
+      "nota": "Hasta más de 100.000 litros."
+    },
+    {
+      "pregunta": "¿Qué planta de tallo hueco puede crecer hasta unos 90 centímetros en un solo día?",
+      "respuesta": "Bambú",
+      "nivel": "facil",
+      "nota": "Algunas especies como el bambú moso."
+    },
+    {
+      "pregunta": "¿Qué flor bulbosa protagonizó una de las primeras burbujas financieras de la historia, en el siglo XVII?",
+      "respuesta": "Tulipán",
+      "nivel": "facil",
+      "nota": "Tulipomanía neerlandesa, 1637."
+    },
+    {
+      "pregunta": "¿Qué raíz comestible era originalmente morada antes de que se seleccionaran variedades naranjas?",
+      "respuesta": "Zanahoria",
+      "nivel": "facil",
+      "nota": "Las primeras eran moradas o amarillas."
+    },
+    {
+      "pregunta": "¿De qué flor exótica procede la vainilla que se usa en repostería?",
+      "respuesta": "Orquídea",
+      "nivel": "facil",
+      "nota": "Vanilla planifolia."
+    },
+    {
+      "pregunta": "¿Qué árbol gigante de California puede vivir más de 3.000 años?",
+      "respuesta": "Sequoia",
+      "nivel": "facil",
+      "nota": "Sequoiadendron giganteum."
+    },
+    {
+      "pregunta": "¿Qué tubérculo cultivó la NASA en 1995 a bordo del transbordador Columbia, en un experimento en el espacio?",
+      "respuesta": "Patata",
+      "nivel": "medio",
+      "nota": "Experimento con la Universidad de Wisconsin."
+    },
+    {
+      "pregunta": "¿Qué flor amarilla, ya madura, suele dejar de seguir al sol y mirar hacia el este?",
+      "respuesta": "Girasol",
+      "nivel": "medio",
+      "nota": "Ayuda a calentarse antes y atraer polinizadores."
+    },
+    {
+      "pregunta": "¿Qué fruto seco es en realidad la semilla de un fruto de la familia del melocotón?",
+      "respuesta": "Almendra",
+      "nivel": "medio",
+      "nota": "Prunus dulcis."
+    },
+    {
+      "pregunta": "¿Qué hortaliza de hojas verdes produce un jugo lechoso que se usó como sedante?",
+      "respuesta": "Lechuga",
+      "nivel": "medio",
+      "nota": "Lactucarium, «opio de lechuga»."
+    },
+    {
+      "pregunta": "¿Qué cereal americano tiene en cada mazorca unos hilos sedosos, cada uno unido a un grano?",
+      "respuesta": "Maíz",
+      "nivel": "medio",
+      "nota": "Cada hilo es un estigma de un grano."
+    },
+    {
+      "pregunta": "¿De qué árbol se extrajo originalmente la salicina, precursora de la aspirina?",
+      "respuesta": "Sauce",
+      "nivel": "medio",
+      "nota": "Corteza de sauce."
+    },
+    {
+      "pregunta": "¿Qué árbol puede pelarse cada nueve años aproximadamente sin morir para obtener su corteza?",
+      "respuesta": "Alcornoque",
+      "nivel": "medio",
+      "nota": "Mínimo de nueve años entre pelas."
+    },
+    {
+      "pregunta": "¿Qué árbol australiano puede alcanzar unos 100 metros y es el árbol de flor más alto del mundo?",
+      "respuesta": "Eucalipto",
+      "nivel": "dificil",
+      "nota": "Eucalyptus regnans."
+    },
+    {
+      "pregunta": "¿Qué fruto seco es pariente botánico del anacardo o marañón?",
+      "respuesta": "Pistacho",
+      "nivel": "dificil",
+      "nota": "Ambos de la familia de las anacardiáceas."
+    },
+    {
+      "pregunta": "¿Qué árbol frutal, cuyo nombre científico alude a Persia, es originario de China?",
+      "respuesta": "Melocotonero",
+      "nivel": "dificil",
+      "nota": "Prunus persica."
+    },
+    {
+      "pregunta": "¿Qué arbusto aromático mediterráneo tiene un nombre latino que significa «rocío del mar»?",
+      "respuesta": "Romero",
+      "nivel": "dificil",
+      "nota": "Ros marinus."
+    },
+    {
+      "pregunta": "¿Qué árbol tiene sus flores dentro del propio fruto y necesita avispas para polinizarlas?",
+      "respuesta": "Higuera",
+      "nivel": "dificil",
+      "nota": "Higo: infrutescencia con flores internas."
+    },
+    {
+      "pregunta": "¿Qué árbol produce juglona, una sustancia que impide crecer a muchas plantas cercanas?",
+      "respuesta": "Nogal",
+      "nivel": "dificil",
+      "nota": "Alelopatía."
+    },
+    {
+      "pregunta": "¿Qué madera de un árbol africano es tan densa que se hunde en el agua?",
+      "respuesta": "Ébano",
+      "nivel": "dificil",
+      "nota": "Ébano negro (Diospyros)."
+    }
   ]
 }

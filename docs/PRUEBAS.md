@@ -64,6 +64,7 @@ Usa al menos un móvil con **datos móviles** y otro con wifi. Online solo funci
 25. **Preguntas (online): reconexión**: recarga el móvil del preguntador y el de un farolero a mitad de ronda: recuperan su tarjeta; recarga el anfitrión: sigue sabiendo quién es el preguntador y la victoria se calcula bien. Con modo rápido el cronómetro corre pero no abre votación.
 26. **Preguntas (PeerJS)**: repite la prueba 24 forzando PeerJS (prueba 14): el preguntador que no es anfitrión debe poder eliminar (mensaje `pregunta`).
 27. **Preguntas: datos**: Guardar → Cargar conserva las preguntas; una lista guardada en el navegador de antes de esta versión las recibe al abrir; `python3 tools/importar-preguntas.py datos/preguntas/*.json --solo-comprobar` pasa sin errores.
+29. **Editor de preguntas**: Editar listas → «🎤 Preguntas»: abre una categoría, toca una palabra y escribe preguntas de nivel fácil, medio y difícil (las píldoras F · M · D se iluminan); borra el texto de una para quitarla; ↶ Deshacer; renombra y mueve esa palabra en la pestaña de palabras y comprueba que sus preguntas la siguen; añade una pregunta suelta; Guardar → Cargar las conserva; juega con nivel Difícil y comprueba que sale la nueva.
 28. **Reglas sin cambios**: `git diff firebase/database.rules.json` no muestra nada.
 
 ## Limitaciones conocidas (dichas con honestidad)

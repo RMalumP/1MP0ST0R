@@ -1,25 +1,125 @@
 {
   "id": "PERSONAJES_HISTORICOS_REALES",
   "preguntas": [
-    {"pregunta": "¿Qué genio del Renacimiento escribía sus notas en escritura especular, de derecha a izquierda?", "respuesta": "Leonardo da Vinci", "nivel": "facil", "nota": "Sus cuadernos están escritos en espejo; se usaba para ocultar sus ideas."},
-    {"pregunta": "¿Qué caudillo huno llamaban los romanos «azote de Dios»?", "respuesta": "Atila", "nivel": "facil", "nota": "Flagellum Dei, siglo V."},
-    {"pregunta": "¿Qué dictador romano dio nombre a un mes del calendario?", "respuesta": "Julio César", "nivel": "facil", "nota": "Julio (julius) pasó a ser julio, el mes de julio."},
-    {"pregunta": "¿Qué científica guardó cuadernos de laboratorio que aún hoy son radiactivos y se consultan con protección?", "respuesta": "Marie Curie", "nivel": "facil", "nota": "Sus cuadernos se guardan en cajas forradas de plomo."},
-    {"pregunta": "¿Qué presidente mexicano hablaba solo zapoteca hasta los doce años?", "respuesta": "Benito Juárez", "nivel": "facil", "nota": "Zapoteca de nacimiento; aprendió español de niño más tarde."},
-    {"pregunta": "¿Qué reina egipcia era de origen macedonio y fue la primera de su dinastía en aprender egipcio?", "respuesta": "Cleopatra", "nivel": "facil", "nota": "Plutarco. Era descendiente de Ptolomeo, general de Alejandro."},
-    {"pregunta": "¿Qué compositor tenía como nombres de bautismo Johannes Chrysostomus Wolfgangus Theophilus?", "respuesta": "Wolfgang Amadeus Mozart", "nivel": "facil", "nota": "Nombres de pila completos de Mozart en su bautismo."},
-    {"pregunta": "¿Qué científico inglés dedicó más páginas a la alquimia y la teología que a la física?", "respuesta": "Isaac Newton", "nivel": "medio", "nota": "Keynes describió sus escritos de alquimia; mucho más que sus notas de física."},
-    {"pregunta": "¿Qué navegante portugués al servicio de España murió en Filipinas sin completar la primera vuelta al mundo?", "respuesta": "Fernando de Magallanes", "nivel": "medio", "nota": "Murió en 1521 en Mactán; la expedición la terminó Elcano."},
-    {"pregunta": "¿Qué físico recibió el Nobel de 1921 por el efecto fotoeléctrico y no por la relatividad?", "respuesta": "Albert Einstein", "nivel": "medio", "nota": "El premio fue por su explicación del efecto fotoeléctrico."},
-    {"pregunta": "¿Qué compositor alemán compuso su Novena sinfonía casi totalmente sordo?", "respuesta": "Ludwig van Beethoven", "nivel": "medio", "nota": "Estrenada en 1824, casi completamente sordo."},
-    {"pregunta": "¿Qué presidente de Estados Unidos fue el único elegido para cuatro mandatos?", "respuesta": "Franklin D. Roosevelt", "nivel": "medio", "nota": "Elegido en 1932, 1936, 1940 y 1944; la enmienda XXII lo limitó después."},
-    {"pregunta": "¿Qué zar ruso trabajó de incógnito como carpintero de barcos en los astilleros de los Países Bajos?", "respuesta": "Pedro el Grande", "nivel": "medio", "nota": "Gran Embajada de 1697-1698."},
-    {"pregunta": "¿Qué zarina rusa nació en Alemania con el nombre de Sofía de Anhalt-Zerbst?", "respuesta": "Catalina la Grande", "nivel": "medio", "nota": "Llegó a Rusia con 14 años para casarse con el futuro zar Pedro III."},
-    {"pregunta": "¿Qué líder sudafricano tenía el número de preso 466/64 en la prisión de Robben Island?", "respuesta": "Nelson Mandela", "nivel": "dificil", "nota": "Número de prisionero en Robben Island."},
-    {"pregunta": "¿Qué astrónomo alemán vio cómo juzgaban a su madre por brujería?", "respuesta": "Johannes Kepler", "nivel": "dificil", "nota": "Katharina Kepler fue juzgada entre 1615 y 1621; él la defendió."},
-    {"pregunta": "¿Qué científico italiano tuvo una hija monja a la que escribía cartas que aún se conservan?", "respuesta": "Galileo Galilei", "nivel": "dificil", "nota": "Virginia (sor María Celeste) en el convento de San Matteo, Arcetri."},
-    {"pregunta": "¿Qué rey inglés pasó solo unos seis meses de sus diez años de reinado en Inglaterra?", "respuesta": "Ricardo Corazón de León", "nivel": "dificil", "nota": "Reinó de 1189 a 1199 y apenas estuvo en Inglaterra."},
-    {"pregunta": "¿Qué científica británica obtuvo la «Fotografía 51», clave para entender el ADN, sin recibir el Nobel de 1962?", "respuesta": "Rosalind Franklin", "nivel": "dificil", "nota": "Imagen de difracción de rayos X tomada con Raymond Gosling en 1952."},
-    {"pregunta": "¿Qué naturalista escribió su último libro sobre las lombrices de tierra?", "respuesta": "Charles Darwin", "nivel": "dificil", "nota": "The Formation of Vegetable Mould through the Action of Worms (1881)."}
+    {
+      "pregunta": "¿Qué genio del Renacimiento escribía sus notas en escritura especular, de derecha a izquierda?",
+      "respuesta": "Leonardo da Vinci",
+      "nivel": "facil",
+      "nota": "Sus cuadernos están en escritura especular."
+    },
+    {
+      "pregunta": "¿Qué caudillo huno llamaban los romanos «azote de Dios»?",
+      "respuesta": "Atila",
+      "nivel": "facil",
+      "nota": "Flagellum Dei."
+    },
+    {
+      "pregunta": "¿Qué compositor alemán compuso su Novena sinfonía casi totalmente sordo?",
+      "respuesta": "Ludwig van Beethoven",
+      "nivel": "facil",
+      "nota": "Estreno en 1824."
+    },
+    {
+      "pregunta": "¿Qué físico recibió el Nobel de 1921 por el efecto fotoeléctrico y no por la relatividad?",
+      "respuesta": "Albert Einstein",
+      "nivel": "facil",
+      "nota": "Nobel de Física 1921."
+    },
+    {
+      "pregunta": "¿Qué científico inglés dedicó más páginas a la alquimia y la teología que a la física?",
+      "respuesta": "Isaac Newton",
+      "nivel": "facil",
+      "nota": "Escribió más de un millón de palabras sobre alquimia."
+    },
+    {
+      "pregunta": "¿Qué navegante portugués al servicio de España murió en Filipinas sin completar la primera vuelta al mundo?",
+      "respuesta": "Fernando de Magallanes",
+      "nivel": "facil",
+      "nota": "Murió en Mactan en 1521."
+    },
+    {
+      "pregunta": "¿Qué científica guardó cuadernos de laboratorio que aún hoy son radiactivos y se consultan con protección?",
+      "respuesta": "Marie Curie",
+      "nivel": "facil",
+      "nota": "Conservados en cajas forradas de plomo."
+    },
+    {
+      "pregunta": "¿Qué dictador romano alargó el año 46 a. C. hasta 445 días para corregir el calendario?",
+      "respuesta": "Julio César",
+      "nivel": "medio",
+      "nota": "Fue llamado «año de la confusión»."
+    },
+    {
+      "pregunta": "¿Qué presidente mexicano hablaba solo zapoteca hasta los doce años?",
+      "respuesta": "Benito Juárez",
+      "nivel": "medio",
+      "nota": "Aprendió español al llegar a Oaxaca."
+    },
+    {
+      "pregunta": "¿Qué presidente de Estados Unidos fue el único elegido para cuatro mandatos?",
+      "respuesta": "Franklin D. Roosevelt",
+      "nivel": "medio",
+      "nota": "Murió en 1945, al inicio del cuarto."
+    },
+    {
+      "pregunta": "¿Qué zar ruso trabajó de incógnito como carpintero de barcos en los astilleros de los Países Bajos?",
+      "respuesta": "Pedro el Grande",
+      "nivel": "medio",
+      "nota": "Gran Embajada, 1697-1698."
+    },
+    {
+      "pregunta": "¿Qué zarina rusa nació en Alemania con el nombre de Sofía de Anhalt-Zerbst?",
+      "respuesta": "Catalina la Grande",
+      "nivel": "medio",
+      "nota": "Nacida en Stettin, 1729."
+    },
+    {
+      "pregunta": "¿Qué reina egipcia era de origen macedonio y fue la primera de su dinastía en aprender egipcio?",
+      "respuesta": "Cleopatra",
+      "nivel": "medio",
+      "nota": "Según Plutarco."
+    },
+    {
+      "pregunta": "¿Qué compositor tenía como nombres de bautismo Johannes Chrysostomus Wolfgangus Theophilus?",
+      "respuesta": "Wolfgang Amadeus Mozart",
+      "nivel": "dificil",
+      "nota": "Theophilus se tradujo como Amadeus."
+    },
+    {
+      "pregunta": "¿Qué líder sudafricano tenía el número de preso 466/64 en la prisión de Robben Island?",
+      "respuesta": "Nelson Mandela",
+      "nivel": "dificil",
+      "nota": "Ingresó en 1964."
+    },
+    {
+      "pregunta": "¿Qué astrónomo alemán vio cómo juzgaban a su madre por brujería?",
+      "respuesta": "Johannes Kepler",
+      "nivel": "dificil",
+      "nota": "Katharina Kepler, juicio de 1615 a 1621."
+    },
+    {
+      "pregunta": "¿Qué científico italiano tuvo una hija monja cuyas cartas a él se conservan?",
+      "respuesta": "Galileo Galilei",
+      "nivel": "dificil",
+      "nota": "Sor María Celeste."
+    },
+    {
+      "pregunta": "¿Qué rey inglés pasó solo unos seis meses de sus diez años de reinado en Inglaterra?",
+      "respuesta": "Ricardo Corazón de León",
+      "nivel": "dificil",
+      "nota": "Reinó de 1189 a 1199."
+    },
+    {
+      "pregunta": "¿Qué científica británica dirigió el trabajo que logró la «Fotografía 51», clave para entender el ADN, sin recibir el Nobel de 1962?",
+      "respuesta": "Rosalind Franklin",
+      "nivel": "dificil",
+      "nota": "Murió en 1958."
+    },
+    {
+      "pregunta": "¿Qué naturalista escribió su último libro sobre las lombrices de tierra?",
+      "respuesta": "Charles Darwin",
+      "nivel": "dificil",
+      "nota": "Publicado en 1881."
+    }
   ]
 }

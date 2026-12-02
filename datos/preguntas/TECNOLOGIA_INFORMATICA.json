@@ -1,25 +1,125 @@
 {
   "id": "TECNOLOGIA_INFORMATICA",
   "preguntas": [
-    {"pregunta": "¿Qué lenguaje de programación debe su nombre a un grupo de humor británico y no a un reptil?", "respuesta": "Python", "nivel": "facil", "nota": "Guido van Rossum se inspiró en «Monty Python»."},
-    {"pregunta": "¿Qué app de mensajería fue creada por el fundador de la red social rusa VKontakte?", "respuesta": "Telegram", "nivel": "facil", "nota": "Pavel Durov lanzó Telegram en 2013."},
-    {"pregunta": "¿Qué servicio de nube de Microsoft se llamó antes SkyDrive?", "respuesta": "OneDrive", "nivel": "facil", "nota": "Cambió de nombre en 2014."},
-    {"pregunta": "¿Qué asistente de voz de Microsoft toma su nombre de una inteligencia artificial de un videojuego de Halo?", "respuesta": "Cortana", "nivel": "facil", "nota": "Personaje de la saga Halo."},
-    {"pregunta": "¿Qué servicio de correo de Google se anunció el 1 de abril de 2004 y muchos creyeron que era una broma?", "respuesta": "Gmail", "nivel": "facil", "nota": "Se anunció con 1 GB de espacio y al principio solo con invitación."},
-    {"pregunta": "¿En qué sistema operativo móvil las versiones se llamaban con postres como Cupcake o Donut?", "respuesta": "Android", "nivel": "facil", "nota": "Desde Cupcake (1.5) hasta Pie (9)."},
-    {"pregunta": "¿Qué palabra viene del nombre latinizado del matemático persa Al-Juarismi, del siglo IX?", "respuesta": "Algoritmo", "nivel": "facil", "nota": "«Algoritmo» deriva del latín medieval Algorismus."},
-    {"pregunta": "¿Qué lenguaje de programación recibió su nombre de una variedad de café, según su creador James Gosling?", "respuesta": "Java", "nivel": "medio", "nota": "Gosling contó que el nombre salió de un café de Java."},
-    {"pregunta": "¿Qué criptomoneda se usó en 2010 para pagar dos pizzas, que costaron 10.000 unidades?", "respuesta": "Bitcoin", "nivel": "medio", "nota": "Laszlo Hanyecz, 22 de mayo de 2010 («Bitcoin Pizza Day»)."},
-    {"pregunta": "¿Qué tipo de activo digital se vendió en Christie's en 2021 por unos 69 millones de dólares con una obra de Beeple?", "respuesta": "NFT", "nivel": "medio", "nota": "«Everydays: The First 5000 Days», marzo de 2021."},
-    {"pregunta": "¿Qué técnica de fabricación por capas empezó con la estereolitografía patentada por Chuck Hull en 1986?", "respuesta": "Impresión 3D", "nivel": "medio", "nota": "Chuck Hull, patente de 1986."},
-    {"pregunta": "¿Qué sigla popularizó Nvidia en 1999 al presentar la GeForce 256?", "respuesta": "GPU", "nivel": "medio", "nota": "Nvidia la presentó como la primera GPU del mundo."},
-    {"pregunta": "¿Qué tecnología inalámbrica no es, pese a lo que mucha gente cree, la abreviatura de «wireless fidelity»?", "respuesta": "Wi-Fi", "nivel": "medio", "nota": "Es una marca registrada por la Wi-Fi Alliance; no significa nada concreto."},
-    {"pregunta": "¿Qué lenguaje de programación debe su nombre al operador que suma uno a una variable?", "respuesta": "C++", "nivel": "medio", "nota": "Bjarne Stroustrup; «++» es el operador de incremento de C."},
-    {"pregunta": "¿Qué sistema operativo libre se llamaba «Freax» en un primer momento, antes de su nombre definitivo?", "respuesta": "Linux", "nivel": "dificil", "nota": "Torvalds lo llamó Freax; el administrador Ari Lemmke lo bautizó Linux al subirlo a un servidor."},
-    {"pregunta": "¿Qué lenguaje de programación para la web se diseñó en unos diez días en 1995?", "respuesta": "JavaScript", "nivel": "dificil", "nota": "Brendan Eich, en Netscape."},
-    {"pregunta": "¿Qué lenguaje para Android debe su nombre a una isla cercana a San Petersburgo?", "respuesta": "Kotlin", "nivel": "dificil", "nota": "Isla en el golfo de Finlandia."},
-    {"pregunta": "¿Qué placa electrónica libre toma su nombre de un bar de Ivrea (Italia) donde se reunían sus creadores?", "respuesta": "Arduino", "nivel": "dificil", "nota": "Bar di Re Arduino."},
-    {"pregunta": "¿Qué protocolo inalámbrico lleva el nombre de un rey vikingo danés que unió Dinamarca y Noruega?", "respuesta": "Bluetooth", "nivel": "dificil", "nota": "Harald Blåtand («Diente Azul»)."},
-    {"pregunta": "¿Qué tecnología transmite datos con pulsos de luz y su base teórica valió a Charles Kao el Nobel de Física de 2009?", "respuesta": "Fibra óptica", "nivel": "dificil", "nota": "Kao, Nobel de Física 2009, por la transmisión de luz en fibras."}
+    {
+      "pregunta": "¿Qué lenguaje de programación debe su nombre a un grupo de humor británico y no a un reptil?",
+      "respuesta": "Python",
+      "nivel": "facil",
+      "nota": "Monty Python."
+    },
+    {
+      "pregunta": "¿En qué sistema operativo móvil las versiones se llamaban con postres como Cupcake o Donut?",
+      "respuesta": "Android",
+      "nivel": "facil",
+      "nota": "Hasta Android 9."
+    },
+    {
+      "pregunta": "¿Qué servicio de correo de Google se anunció el 1 de abril de 2004 y muchos creyeron que era una broma?",
+      "respuesta": "Gmail",
+      "nivel": "facil",
+      "nota": "Lanzado el Día de los Inocentes anglosajón."
+    },
+    {
+      "pregunta": "¿Qué servicio de nube de Microsoft se llamó antes SkyDrive?",
+      "respuesta": "OneDrive",
+      "nivel": "facil",
+      "nota": "Renombrado en 2014."
+    },
+    {
+      "pregunta": "¿Qué app de mensajería fue creada por el fundador de la red social rusa VKontakte?",
+      "respuesta": "Telegram",
+      "nivel": "facil",
+      "nota": "Pavel Durov."
+    },
+    {
+      "pregunta": "¿Qué criptomoneda se usó en 2010 para pagar dos pizzas, que costaron 10.000 unidades?",
+      "respuesta": "Bitcoin",
+      "nivel": "facil",
+      "nota": "22 de mayo de 2010."
+    },
+    {
+      "pregunta": "¿Qué palabra viene del nombre latinizado del matemático persa Al-Juarismi, del siglo IX?",
+      "respuesta": "Algoritmo",
+      "nivel": "medio",
+      "nota": "Algoritmi."
+    },
+    {
+      "pregunta": "¿Qué asistente de voz de Microsoft toma su nombre de una inteligencia artificial de un videojuego de Halo?",
+      "respuesta": "Cortana",
+      "nivel": "medio",
+      "nota": "Lanzado en 2014."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de programación recibió su nombre de una variedad de café, según su creador James Gosling?",
+      "respuesta": "Java",
+      "nivel": "medio",
+      "nota": "Antes se llamó Oak."
+    },
+    {
+      "pregunta": "¿Qué tipo de activo digital se vendió en Christie's en 2021 por unos 69 millones de dólares con una obra de Beeple?",
+      "respuesta": "NFT",
+      "nivel": "medio",
+      "nota": "«Everydays: The First 5000 Days»."
+    },
+    {
+      "pregunta": "¿Qué técnica de fabricación por capas empezó con la estereolitografía patentada por Chuck Hull en 1986?",
+      "respuesta": "Impresión 3D",
+      "nivel": "medio",
+      "nota": "Hull fundó 3D Systems."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de programación debe su nombre al operador que suma uno a una variable?",
+      "respuesta": "C++",
+      "nivel": "medio",
+      "nota": "Creado por Bjarne Stroustrup."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de programación para la web se diseñó en unos diez días en 1995?",
+      "respuesta": "JavaScript",
+      "nivel": "medio",
+      "nota": "Brendan Eich, en Netscape; se llamó Mocha."
+    },
+    {
+      "pregunta": "¿Qué sigla popularizó Nvidia en 1999 al presentar la GeForce 256?",
+      "respuesta": "GPU",
+      "nivel": "dificil",
+      "nota": "Graphics Processing Unit."
+    },
+    {
+      "pregunta": "¿Qué tecnología inalámbrica no es, pese a lo que mucha gente cree, la abreviatura de «wireless fidelity»?",
+      "respuesta": "Wi-Fi",
+      "nivel": "dificil",
+      "nota": "Es una marca inventada por una consultora."
+    },
+    {
+      "pregunta": "¿Qué sistema operativo libre se llamaba «Freax» en un primer momento, antes de su nombre definitivo?",
+      "respuesta": "Linux",
+      "nivel": "dificil",
+      "nota": "Linus Torvalds, 1991."
+    },
+    {
+      "pregunta": "¿Qué lenguaje para Android debe su nombre a una isla cercana a San Petersburgo?",
+      "respuesta": "Kotlin",
+      "nivel": "dificil",
+      "nota": "Creado por JetBrains."
+    },
+    {
+      "pregunta": "¿Qué placa electrónica libre toma su nombre de un bar de Ivrea (Italia) donde se reunían sus creadores?",
+      "respuesta": "Arduino",
+      "nivel": "dificil",
+      "nota": "Bar di Re Arduino."
+    },
+    {
+      "pregunta": "¿Qué protocolo inalámbrico lleva el nombre de un rey vikingo danés que unió Dinamarca y Noruega?",
+      "respuesta": "Bluetooth",
+      "nivel": "dificil",
+      "nota": "Harald Diente Azul."
+    },
+    {
+      "pregunta": "¿Qué tecnología transmite datos con pulsos de luz y su base teórica valió a Charles Kao el Nobel de Física de 2009?",
+      "respuesta": "Fibra óptica",
+      "nivel": "dificil",
+      "nota": "Compartido con Boyle y Smith."
+    }
   ]
 }

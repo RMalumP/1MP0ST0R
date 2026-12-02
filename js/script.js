@@ -126,7 +126,7 @@ if (m && !shown.querySelector('.mission-note')) { const n = document.createEleme
 const esPreguntas = () => state.gameMode === 'preguntas';
 const NIVEL_PREG = { f: 'fácil', m: 'medio', d: 'difícil' };
 const catTienePreguntas = c => !!c && Array.isArray(c.preguntas) && c.preguntas.length > 0;
-const _preg = { usadas: new Set(), ultima: null, ronda: 0, ultimoPreguntador: null };
+const _preg = { usadas: new Set(), ultima: null, recientes: [], ronda: 0, ultimoPreguntador: null };
 // Nivel de la ronda (1-based): fijo, mixto (null = cualquiera) o progresivo (fácil → medio → difícil y vuelta a empezar).
 function nivelPreguntaRonda(ronda) {
 const n = state.pregNivel; if (n === 'f' || n === 'm' || n === 'd') return n;
@@ -142,9 +142,11 @@ const nv = nivelPreguntaRonda(ronda);
 let base = nv ? todas.filter(q => q.n === nv) : todas; if (!base.length) base = todas;
 let libres = base.filter(q => !_preg.usadas.has(q.p));
 if (!libres.length) { base.forEach(q => _preg.usadas.delete(q.p)); libres = base.filter(q => q.p !== _preg.ultima); if (!libres.length) libres = base; }
+const otraRespuesta = libres.filter(q => !_preg.recientes.includes(imgNorm(q.r))); // una palabra puede tener varias preguntas: no la repitas seguida
+if (otraRespuesta.length) libres = otraRespuesta;
 const cat = fisherYates([...new Set(libres.map(q => q.cat))])[0];
 const q = fisherYates(libres.filter(x => x.cat === cat))[0];
-_preg.usadas.add(q.p); _preg.ultima = q.p;
+_preg.usadas.add(q.p); _preg.ultima = q.p; _preg.recientes = [imgNorm(q.r)].concat(_preg.recientes).slice(0, 5);
 return q;
 }
 // Preguntador: al azar (sin repetir el de la ronda anterior si se puede) o por turnos (el siguiente en el orden de la lista).
@@ -1894,7 +1896,7 @@ seen.add(key); words.push(t);
 const images = {}; Object.keys(c.imagenes || {}).forEach(k => { images[imgNorm(k)] = c.imagenes[k].trim().replace(/^(file|archivo):/i, ''); });
 const pistas = limpiarPistas(c.pistas, label);
 const preguntas = limpiarPreguntas(c.preguntas, label);
-categories.push({ id, name: nombre, words, blocked: c.bloqueada === true, noImages: c.sinImagenes === true, image: c.imagen ? c.imagen.trim().replace(/^(file|archivo):/i, '') : '', images, pistas, preguntas, unsorted: false });
+categories.push({ id, name: nombre, words, blocked: c.bloqueada === true, noImages: c.sinImagenes === true, image: c.imagen ? c.imagen.trim().replace(/^(file|archivo):/i, '') : '', images, pistas, preguntas, pqDef: c.preguntas !== undefined, unsorted: false });
 });
 let misiones = null;
 if (obj.misiones !== undefined) {
@@ -1949,7 +1951,18 @@ return out;
 }
 function completarPreguntasDeSerie(cats) {
 const serie = preguntasDeSerie();
-cats.forEach(c => { if ((!c.preguntas || !c.preguntas.length) && serie[c.id]) c.preguntas = serie[c.id].map(q => Object.assign({}, q)); });
+cats.forEach(c => { if (!c.pqDef && (!c.preguntas || !c.preguntas.length) && serie[c.id]) c.preguntas = serie[c.id].map(q => Object.assign({}, q)); });
+}
+// Preguntas «propias» de una categoría (las que no están, idénticas, en la de serie): son las que viajan por QR.
+function preguntasPropias(cat) {
+const serie = new Set((preguntasDeSerie()[cat.id] || []).map(q => JSON.stringify([q.p, q.r, q.n])));
+return (cat.preguntas || []).filter(q => !serie.has(JSON.stringify([q.p, q.r, q.n])));
+}
+// Clave de la palabra de la lista a la que pertenece una pregunta: la enlazada («w») o, si no, la que coincide con la respuesta.
+function palabraDePregunta(cat, q) {
+const claves = new Set(cat.words.map(pistaClave));
+if (q.w && claves.has(q.w)) return q.w;
+const k = pistaClave(q.r); return claves.has(k) ? k : null;
 }
 // Pistas de la lista de serie por id de categoría (para compartir solo lo que el usuario ha cambiado o añadido).
 let _pistasSerie = null;
@@ -1989,7 +2002,7 @@ lines.push('      "pistas": {');
 ks.forEach((k, n) => lines.push('        ' + JSON.stringify(k) + ': ' + JSON.stringify(cat.pistas[k]) + (n < ks.length - 1 ? ',' : '')));
 lines.push('      },');
 }
-if (cat.preguntas && cat.preguntas.length) {
+if (cat.preguntas && (cat.preguntas.length || cat.pqDef)) { // vacía pero editada: se guarda [] para que no vuelvan las de serie
 lines.push('      "preguntas": [');
 cat.preguntas.forEach((q, n) => lines.push('        ' + JSON.stringify(q) + (n < cat.preguntas.length - 1 ? ',' : '')));
 lines.push('      ],');

@@ -1,25 +1,125 @@
 {
   "id": "DEPORTES",
   "preguntas": [
-    {"pregunta": "¿Qué embarcación cubierta de una sola plaza desarrollaron los pueblos inuit del Ártico?", "respuesta": "Kayak", "nivel": "facil", "nota": "Del inuit qayaq; armazón de madera forrada de piel."},
-    {"pregunta": "¿En qué deporte logró la rumana Nadia Comăneci en 1976 el primer 10 perfecto de la historia olímpica?", "respuesta": "Gimnasia artística", "nivel": "facil", "nota": "Montreal 1976; el marcador electrónico no admitía 10.00 y mostró 1.00."},
-    {"pregunta": "¿Qué arte marcial olímpico creó Jigoro Kano en 1882 a partir de técnicas de jujutsu?", "respuesta": "Judo", "nivel": "facil", "nota": "Fundó el Kodokan en Tokio en 1882."},
-    {"pregunta": "¿Qué arte marcial de Okinawa significa «mano vacía» en japonés?", "respuesta": "Karate", "nivel": "facil", "nota": "«Kara» significa vacío y «te» mano."},
-    {"pregunta": "¿En qué deporte se introdujo en 1919 el maillot amarillo, copiando el color del papel del periódico organizador?", "respuesta": "Ciclismo", "nivel": "facil", "nota": "Lo creó L'Auto para el Tour de Francia de 1919."},
-    {"pregunta": "¿En qué deporte el campo de St Andrews pasó en el siglo XVIII de 22 hoyos a 18?", "respuesta": "Golf", "nivel": "facil", "nota": "Hacia 1764 el recorrido se redujo a 18 hoyos."},
-    {"pregunta": "¿Qué deporte de pala nació en 1969 en Acapulco, a partir de una pista de tenis con paredes?", "respuesta": "Pádel", "nivel": "facil", "nota": "Lo inventó Enrique Corcuera en Acapulco (México)."},
-    {"pregunta": "¿Qué deporte inventó James Naismith en 1891 usando cestas de melocotón?", "respuesta": "Baloncesto", "nivel": "medio", "nota": "Springfield (Massachusetts); las primeras cestas tenían fondo."},
-    {"pregunta": "¿Qué deporte se llamó al principio «mintonette» y se inventó en 1895 en Holyoke, Massachusetts?", "respuesta": "Voleibol", "nivel": "medio", "nota": "William G. Morgan, en una YMCA."},
-    {"pregunta": "¿En qué deporte sobre hielo lleva el nombre de su inventor noruego un salto llamado «axel»?", "respuesta": "Patinaje artístico", "nivel": "medio", "nota": "Axel Paulsen lo ejecutó por primera vez en 1882."},
-    {"pregunta": "¿Qué deporte de raqueta toma su nombre de una mansión inglesa donde se popularizó en 1873?", "respuesta": "Bádminton", "nivel": "medio", "nota": "Badminton House, Gloucestershire."},
-    {"pregunta": "¿Qué variante del billar se inventó en 1875 en un cuartel británico de la India?", "respuesta": "Snooker", "nivel": "medio", "nota": "Oficiales británicos en Jabalpur (Jubbulpore)."},
-    {"pregunta": "¿Qué deporte de nieve surgió en 1965 cuando un padre de Michigan unió dos esquís para su hija?", "respuesta": "Snowboard", "nivel": "medio", "nota": "Sherman Poppen creó el «Snurfer»."},
-    {"pregunta": "¿Qué variante de cinco jugadores por equipo ideó en 1930 en Montevideo el profesor Juan Carlos Ceriani?", "respuesta": "Fútbol sala", "nivel": "medio", "nota": "Ceriani lo creó en la YMCA de Montevideo."},
-    {"pregunta": "¿Qué prueba de atletismo alargó su recorrido en Londres en 1908 para que terminara frente al palco real?", "respuesta": "Maratón", "nivel": "dificil", "nota": "Juegos de 1908; la distancia final se fijó ante el palco de la familia real."},
-    {"pregunta": "¿Qué deporte nacional de Colombia consiste en lanzar un disco hacia una caja de arcilla que explota al golpearla?", "respuesta": "Tejo", "nivel": "dificil", "nota": "Las «mechas» son petardos de pólvora."},
-    {"pregunta": "¿Qué deporte de hielo usa piedras de granito procedentes de la isla escocesa de Ailsa Craig?", "respuesta": "Curling", "nivel": "dificil", "nota": "Las piedras se fabrican con granito de Ailsa Craig."},
-    {"pregunta": "¿Qué deporte olímpico ideó Pierre de Coubertin para medir las cualidades de un militar completo?", "respuesta": "Pentatlón moderno", "nivel": "dificil", "nota": "Introducido en 1912: esgrima, natación, equitación, tiro y carrera."},
-    {"pregunta": "¿Qué deporte de bate y pelota nació en Chicago en 1887 como «béisbol de interior»?", "respuesta": "Sóftbol", "nivel": "dificil", "nota": "George Hancock, Farragut Boat Club, 1887."},
-    {"pregunta": "¿Qué práctica de caza con aves rapaces fue declarada por la UNESCO Patrimonio Inmaterial de la Humanidad en 2010?", "respuesta": "Cetrería", "nivel": "dificil", "nota": "Inscrita en la Lista Representativa de la UNESCO en 2010."}
+    {
+      "pregunta": "¿Qué embarcación cubierta de una sola plaza desarrollaron los pueblos inuit del Ártico?",
+      "respuesta": "Kayak",
+      "nivel": "facil",
+      "nota": "Del inuit qayaq; armazón de madera forrada de piel."
+    },
+    {
+      "pregunta": "¿En qué deporte logró la rumana Nadia Comăneci en 1976 el primer 10 perfecto de la historia olímpica?",
+      "respuesta": "Gimnasia artística",
+      "nivel": "facil",
+      "nota": "Montreal 1976; el marcador electrónico no admitía 10.00 y mostró 1.00."
+    },
+    {
+      "pregunta": "¿En qué deporte se introdujo en 1919 el maillot amarillo, copiando el color del papel del periódico organizador?",
+      "respuesta": "Ciclismo",
+      "nivel": "facil",
+      "nota": "Lo creó L'Auto para el Tour de Francia de 1919."
+    },
+    {
+      "pregunta": "¿Qué deporte de pala nació en 1969 en Acapulco, a partir de una pista de tenis con paredes?",
+      "respuesta": "Pádel",
+      "nivel": "facil",
+      "nota": "Lo inventó Enrique Corcuera en Acapulco (México)."
+    },
+    {
+      "pregunta": "¿Qué deporte de raqueta toma su nombre de la mansión inglesa del duque de Beaufort, en Gloucestershire?",
+      "respuesta": "Bádminton",
+      "nivel": "facil",
+      "nota": "Badminton House, donde se jugó en 1873."
+    },
+    {
+      "pregunta": "¿Qué variante del béisbol se juega con una pelota más grande, de unos 30 cm de circunferencia, lanzada siempre por debajo del hombro?",
+      "respuesta": "Sóftbol",
+      "nivel": "facil",
+      "nota": "Pelota de 12 pulgadas; lanzamiento de molino por debajo."
+    },
+    {
+      "pregunta": "¿Qué arte marcial de Okinawa se estrenó en los Juegos de Tokio 2020 y no está en el programa de París 2024?",
+      "respuesta": "Karate",
+      "nivel": "dificil",
+      "nota": "Presente solo en Tokio 2020 (celebrados en 2021)."
+    },
+    {
+      "pregunta": "¿Qué deporte de combate creado en Japón debutó en los Juegos de Tokio 1964, donde el neerlandés Anton Geesink ganó el oro en la categoría abierta?",
+      "respuesta": "Judo",
+      "nivel": "medio",
+      "nota": "Geesink derrotó a Akio Kaminaga en la final open."
+    },
+    {
+      "pregunta": "¿En qué deporte se usó hasta mediados del siglo XIX la pelota «feathery», rellena de plumas hervidas?",
+      "respuesta": "Golf",
+      "nivel": "medio",
+      "nota": "Sustituida por la de gutapercha hacia 1848."
+    },
+    {
+      "pregunta": "¿Qué deporte se llamó al principio «mintonette» y se inventó en 1895 en Holyoke, Massachusetts?",
+      "respuesta": "Voleibol",
+      "nivel": "medio",
+      "nota": "William G. Morgan, en una YMCA."
+    },
+    {
+      "pregunta": "¿Qué deporte de nieve surgió en 1965 cuando un padre de Michigan unió dos esquís para su hija?",
+      "respuesta": "Snowboard",
+      "nivel": "medio",
+      "nota": "Sherman Poppen creó el «Snurfer»."
+    },
+    {
+      "pregunta": "¿Qué variante del billar se inventó en 1875 en un cuartel británico de la India?",
+      "respuesta": "Snooker",
+      "nivel": "medio",
+      "nota": "Oficiales británicos en Jabalpur (Jubbulpore)."
+    },
+    {
+      "pregunta": "¿Qué prueba de atletismo alargó su recorrido en Londres en 1908 para que terminara frente al palco real?",
+      "respuesta": "Maratón",
+      "nivel": "medio",
+      "nota": "Juegos de 1908; la distancia final se fijó ante el palco de la familia real."
+    },
+    {
+      "pregunta": "¿Qué deporte se jugó en su primer partido, en 1891, con nueve jugadores por equipo y terminó con un solo punto, el 1-0?",
+      "respuesta": "Baloncesto",
+      "nivel": "dificil",
+      "nota": "Primer partido en Springfield (Massachusetts), obra de James Naismith."
+    },
+    {
+      "pregunta": "¿En qué deporte logró el estadounidense Ilia Malinin en 2022 ser el primero en aterrizar un «cuádruple axel» en competición?",
+      "respuesta": "Patinaje artístico",
+      "nivel": "dificil",
+      "nota": "Septiembre de 2022, en Lake Placid."
+    },
+    {
+      "pregunta": "¿Qué variante de cinco jugadores por equipo ideó en 1930 en Montevideo el profesor Juan Carlos Ceriani?",
+      "respuesta": "Fútbol sala",
+      "nivel": "dificil",
+      "nota": "Ceriani lo creó en la YMCA de Montevideo."
+    },
+    {
+      "pregunta": "¿Qué deporte nacional de Colombia consiste en lanzar un disco hacia una caja de arcilla con mechas que explotan al golpearlas?",
+      "respuesta": "Tejo",
+      "nivel": "dificil",
+      "nota": "Las «mechas» son petardos de pólvora."
+    },
+    {
+      "pregunta": "¿Qué deporte de hielo usa piedras de granito procedentes de la isla escocesa de Ailsa Craig?",
+      "respuesta": "Curling",
+      "nivel": "dificil",
+      "nota": "Las piedras se fabrican con granito de Ailsa Craig."
+    },
+    {
+      "pregunta": "¿Qué deporte olímpico ideó Pierre de Coubertin para simular la peripecia de un mensajero militar tras las líneas enemigas?",
+      "respuesta": "Pentatlón moderno",
+      "nivel": "dificil",
+      "nota": "Introducido en 1912: esgrima, natación, equitación, tiro y carrera."
+    },
+    {
+      "pregunta": "¿Qué práctica de caza con aves rapaces fue declarada por la UNESCO Patrimonio Inmaterial de la Humanidad en 2010?",
+      "respuesta": "Cetrería",
+      "nivel": "dificil",
+      "nota": "Inscrita en la Lista Representativa de la UNESCO en 2010."
+    }
   ]
 }

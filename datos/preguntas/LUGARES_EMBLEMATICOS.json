@@ -1,25 +1,125 @@
 {
   "id": "LUGARES_EMBLEMATICOS",
   "preguntas": [
-    {"pregunta": "¿Qué monumento parisino iba a ser desmontado veinte años después de su construcción?", "respuesta": "Torre Eiffel", "nivel": "facil", "nota": "Se levantó para la Exposición de 1889 con un permiso de 20 años."},
-    {"pregunta": "¿Qué ciudad inca fue dada a conocer al mundo en 1911 por un explorador estadounidense?", "respuesta": "Machu Picchu", "nivel": "facil", "nota": "Hiram Bingham; los campesinos locales ya conocían el sitio."},
-    {"pregunta": "¿Qué monumento romano debe su nombre a una estatua colosal de Nerón que había cerca?", "respuesta": "Coliseo Romano", "nivel": "facil", "nota": "Coliseo viene de la estatua colosal de Nerón (Colossus)."},
-    {"pregunta": "¿Qué mausoleo indio mandó construir un emperador en memoria de su esposa favorita?", "respuesta": "Taj Mahal", "nivel": "facil", "nota": "Shah Jahan, para Mumtaz Mahal; construido entre 1632 y 1653."},
-    {"pregunta": "¿Qué estatua de Nueva York pasó de color cobrizo a verde con los años?", "respuesta": "Estatua de la Libertad", "nivel": "facil", "nota": "La pátina de cobre oxidado le dio el verde; regalo de Francia en 1886."},
-    {"pregunta": "¿Qué montaña se llama en nepalí «Sagarmatha», que significa «diosa del cielo»?", "respuesta": "Monte Everest", "nivel": "facil", "nota": "En tibetano se llama Chomolungma."},
-    {"pregunta": "¿Qué ciudad italiana se levanta sobre unas 118 islas unidas por puentes?", "respuesta": "Venecia", "nivel": "facil", "nota": "Unas 118 islas en la laguna y unos 400 puentes."},
-    {"pregunta": "¿Qué muralla china suma unos 21.000 km si se cuentan todos sus tramos?", "respuesta": "Gran Muralla China", "nivel": "medio", "nota": "Encuesta oficial china: unos 21.196 km en total."},
-    {"pregunta": "¿Qué torre italiana empezó a inclinarse durante su construcción por un terreno blando?", "respuesta": "Torre de Pisa", "nivel": "medio", "nota": "Comenzó en 1173; se inclinó al poco de empezar."},
-    {"pregunta": "¿Qué conjunto palaciego de Granada recibe su nombre de un adjetivo árabe que significa «la roja»?", "respuesta": "Alhambra", "nivel": "medio", "nota": "Al-Qal'a al-Hamra; por el color rojizo de sus murallas."},
-    {"pregunta": "¿Qué conjunto de saltos de agua entre Argentina y Brasil tiene unas 275 caídas?", "respuesta": "Cataratas del Iguazú", "nivel": "medio", "nota": "Unas 275 caídas, incluida la Garganta del Diablo."},
-    {"pregunta": "¿Qué monumento megalítico inglés se levantó con piedras traídas desde Gales?", "respuesta": "Stonehenge", "nivel": "medio", "nota": "Las piedras azules vienen de las colinas Preseli, a más de 200 km."},
-    {"pregunta": "¿Qué ciudad andaluza tiene un puente de unos 98 metros de altura sobre un tajo?", "respuesta": "Ronda", "nivel": "medio", "nota": "Puente Nuevo, sobre el Tajo de Ronda (siglo XVIII)."},
-    {"pregunta": "¿Qué ciudad excavada en roca fue la capital de los nabateos?", "respuesta": "Petra", "nivel": "medio", "nota": "Jordania; fue el centro del reino nabateo."},
-    {"pregunta": "¿Qué pirámide maya muestra en cada equinoccio una sombra con forma de serpiente que baja por la escalera?", "respuesta": "Chichén Itzá", "nivel": "dificil", "nota": "El Castillo (Kukulcán), en los equinoccios de primavera y otoño."},
-    {"pregunta": "¿En qué isla chilena se tallaron unos 900 moáis?", "respuesta": "Isla de Pascua", "nivel": "dificil", "nota": "Unos 887 moáis catalogados en Rapa Nui."},
-    {"pregunta": "¿Qué templo camboyano está orientado hacia el oeste, algo poco habitual en su época?", "respuesta": "Angkor Wat", "nivel": "dificil", "nota": "Dedicado a Vishnu; la mayoría de templos jemeres miran al este."},
-    {"pregunta": "¿Qué cañón de Arizona tiene una profundidad máxima de unos 1.800 metros?", "respuesta": "Gran Cañón", "nivel": "dificil", "nota": "Profundidad máxima de unos 1.857 m."},
-    {"pregunta": "¿Qué rascacielos de Dubái tiene 163 plantas y es el edificio más alto del mundo?", "respuesta": "Burj Khalifa", "nivel": "dificil", "nota": "828 m de altura, inaugurado en 2010."},
-    {"pregunta": "¿Qué estatua de Río de Janeiro está hecha de piedra jabón y hormigón?", "respuesta": "Cristo Redentor", "nivel": "dificil", "nota": "Esculpido en esteatita (piedra jabón) sobre una base de hormigón."}
+    {
+      "pregunta": "¿Qué monumento parisino iba a ser desmontado veinte años después de su construcción?",
+      "respuesta": "Torre Eiffel",
+      "nivel": "facil",
+      "nota": "Permiso de 20 años desde 1889; se salvó por su utilidad como antena."
+    },
+    {
+      "pregunta": "¿Qué ciudad inca fue dada a conocer al mundo en 1911 por un explorador estadounidense?",
+      "respuesta": "Machu Picchu",
+      "nivel": "facil",
+      "nota": "Hiram Bingham, 1911."
+    },
+    {
+      "pregunta": "¿Qué anfiteatro de Roma debe su nombre, según la explicación más aceptada, a una estatua colosal de Nerón que había cerca?",
+      "respuesta": "Coliseo Romano",
+      "nivel": "facil",
+      "nota": "Colosso de Nerón junto al anfiteatro Flavio."
+    },
+    {
+      "pregunta": "¿Qué mausoleo indio mandó construir un emperador en memoria de su esposa favorita?",
+      "respuesta": "Taj Mahal",
+      "nivel": "facil",
+      "nota": "Shah Jahan, en memoria de Mumtaz Mahal."
+    },
+    {
+      "pregunta": "¿Qué estatua de Nueva York pasó de color cobrizo a verde con los años?",
+      "respuesta": "Estatua de la Libertad",
+      "nivel": "facil",
+      "nota": "Pátina de óxido de cobre."
+    },
+    {
+      "pregunta": "¿Qué ciudad italiana se levanta sobre unas 118 islotes de una laguna, sin calles para coches?",
+      "respuesta": "Venecia",
+      "nivel": "facil",
+      "nota": "Unas 118 islas según el recuento habitual."
+    },
+    {
+      "pregunta": "¿Qué monumento megalítico inglés se levantó con piedras traídas desde Gales?",
+      "respuesta": "Stonehenge",
+      "nivel": "facil",
+      "nota": "Las piedras azules proceden de las colinas Preseli (Gales)."
+    },
+    {
+      "pregunta": "¿Qué obra humana asiática, que según una leyenda popular se ve desde la Luna, en realidad no se distingue a simple vista desde allí?",
+      "respuesta": "Gran Muralla China",
+      "nivel": "medio",
+      "nota": "Es un mito; mide unos 6 m de ancho."
+    },
+    {
+      "pregunta": "¿Qué torre italiana, cuya construcción duró casi 200 años, empezó a inclinarse en 1178 al levantar el tercer piso?",
+      "respuesta": "Torre de Pisa",
+      "nivel": "medio",
+      "nota": "Obras de 1173 a 1372; suelo blando."
+    },
+    {
+      "pregunta": "¿Qué conjunto palaciego de Granada recibe su nombre de un adjetivo árabe que significa «la roja»?",
+      "respuesta": "Alhambra",
+      "nivel": "medio",
+      "nota": "Del árabe al-ḥamrāʾ."
+    },
+    {
+      "pregunta": "¿Qué conjunto de saltos entre Argentina y Brasil incluye la Garganta del Diablo, un tajo en forma de U de unos 80 metros de altura?",
+      "respuesta": "Cataratas del Iguazú",
+      "nivel": "medio",
+      "nota": "Garganta del Diablo, unos 80 m."
+    },
+    {
+      "pregunta": "¿Qué ciudad andaluza, partida en dos por el Tajo, terminó en 1793 su Puente Nuevo tras unos cuarenta años de obras?",
+      "respuesta": "Ronda",
+      "nivel": "medio",
+      "nota": "Obras entre 1751 y 1793."
+    },
+    {
+      "pregunta": "¿Qué ciudad excavada en roca fue la capital de los nabateos?",
+      "respuesta": "Petra",
+      "nivel": "medio",
+      "nota": "Jordania, siglo IV a. C. en adelante."
+    },
+    {
+      "pregunta": "¿Qué estatua de Río de Janeiro es de hormigón armado recubierto de esteatita, o «piedra jabón»?",
+      "respuesta": "Cristo Redentor",
+      "nivel": "medio",
+      "nota": "Inaugurada en 1931."
+    },
+    {
+      "pregunta": "¿Qué montaña vio fijar su altura oficial en 8.848,86 metros tras la medición conjunta de China y Nepal en 2020?",
+      "respuesta": "Monte Everest",
+      "nivel": "dificil",
+      "nota": "Anuncio de diciembre de 2020."
+    },
+    {
+      "pregunta": "¿Qué pirámide maya muestra en cada equinoccio una sombra con forma de serpiente que baja por la escalera?",
+      "respuesta": "Chichén Itzá",
+      "nivel": "dificil",
+      "nota": "Pirámide de Kukulcán (El Castillo)."
+    },
+    {
+      "pregunta": "¿Qué territorio chileno del Pacífico recibió su nombre europeo del neerlandés Roggeveen, que llegó el día de la Resurrección de 1722?",
+      "respuesta": "Isla de Pascua",
+      "nivel": "dificil",
+      "nota": "Jacob Roggeveen, 5 de abril de 1722."
+    },
+    {
+      "pregunta": "¿Qué templo camboyano está orientado hacia el oeste, algo poco habitual en su época?",
+      "respuesta": "Angkor Wat",
+      "nivel": "dificil",
+      "nota": "La mayoría de los templos jemeres miran al este."
+    },
+    {
+      "pregunta": "¿Qué garganta del río Colorado, en Arizona, deja al descubierto rocas de más de 1.700 millones de años?",
+      "respuesta": "Gran Cañón",
+      "nivel": "dificil",
+      "nota": "Rocas del basamento de Vishnu, entre 1.700 y 1.840 millones de años."
+    },
+    {
+      "pregunta": "¿Qué rascacielos, inaugurado en 2010 en Dubái, mide 828 metros?",
+      "respuesta": "Burj Khalifa",
+      "nivel": "dificil",
+      "nota": "163 plantas."
+    }
   ]
 }
