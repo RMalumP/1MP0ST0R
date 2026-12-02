@@ -85,7 +85,8 @@ En secreto, uno (o los que elijas con el contador «Verdaderos») dice la respue
 - **B · Adivinar**: el preguntador señala una sola vez a quien cree que dice la verdad. Acierta → gana; falla → ganan los faroleros.
 - **Nivel** (lo difícil que es colar un farol): fácil, medio, difícil, mixto o progresivo (fácil → medio → difícil y vuelta a empezar). No se repiten preguntas en la sesión hasta agotar las del nivel.
 - El selector de categorías solo muestra las que tienen preguntas (con el número). Cronómetro y modo rápido funcionan igual (sin votación automática: decide el preguntador).
-- **Online**: el preguntador elimina o señala desde su móvil (o el anfitrión con «Eliminar»). No se combina con Personalizada, Traidor, misiones, pistas ni imágenes.
+- **Online**: el preguntador elimina o señala desde su móvil (o el anfitrión con «Eliminar»). No se combina con Personalizada, Traidor, misiones ni pistas.
+- **Imágenes**: si están activadas, los que ven la respuesta (verdaderos y faroleros) ven también su foto, con las mismas limitaciones que el modo normal (interruptor «Imágenes», categorías sin imágenes, filtro de contenido); el preguntador nunca la ve.
 
 Las preguntas van en el campo `"preguntas"` de cada categoría del bloque `palabras-json` (300 de serie en 15 categorías; las respuestas son palabras de la lista).
 Se añaden desde `datos/preguntas/<ID>.json` con `python3 tools/importar-preguntas.py datos/preguntas/*.json` (primero con `--solo-comprobar`; detalle en `datos/preguntas/FORMATO.md`).

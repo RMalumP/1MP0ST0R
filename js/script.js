@@ -188,10 +188,22 @@ return it;
 }
 const verdadero = !state.impostorSet.has(p), nv = state.numPlayers - 1 - state.impostorSet.size;
 it.push({ k: 'preg', t: q.p }, { k: 'resp', t: q.r });
+const im = imagenPregunta(q); if (im) it.push(im); // foto de la respuesta, como en el modo normal (nunca al preguntador)
 if (verdadero) it.push({ k: 'rolp', v: 1, t: 'Eres el verdadero' }, { k: 'sub', t: 'Di la verdad: la respuesta correcta' + (nv > 1 ? ' (sois ' + nv + ' verdaderos).' : '.'), f: 1 });
 else it.push({ k: 'rolp', v: 0, t: 'Vas de farol' }, { k: 'sub', t: 'Invéntate otra respuesta que cuele. No digas la correcta.', f: 1 });
 it.push({ k: 'hint', t: 'Categoría · ' + (q.cat || state.category || '') });
 return it;
+}
+// Palabra de la lista a la que corresponde la respuesta (con su paréntesis, que ayuda a buscar la imagen); si no está enlazada, la respuesta.
+function palabraRespuesta(q) {
+const cat = catDe(q.cat);
+const w = cat && q.w ? cat.words.find(x => pistaClave(x) === q.w) : null;
+return w || String(q.r || '');
+}
+// Mismas limitaciones que el modo normal: interruptor «Imágenes» y categorías marcadas sin imágenes.
+function imagenPregunta(q) {
+if (!q || !q.r || q.r === '—' || !state.imagesOn || isCatNoPng(q.cat)) return null;
+return { k: 'img', w: palabraRespuesta(q), c: q.cat };
 }
 // Pinta los elementos propios de Preguntas; devuelve false si el tipo no es de esta modalidad.
 function pintarItemPregunta(it, box) {
@@ -1306,7 +1318,7 @@ if (src && isTrustedSrc(src) && isSafeImgSrc(src, word)) { const i = new Image()
 }).catch(() => { delete _imgPre[word]; });
 }
 function precargarRonda() {
-if (esPreguntas()) return;
+if (esPreguntas()) { const im = imagenPregunta(state.pregunta); if (im) precargarImagen(im.w, im.c); return; }
 if (state.word) precargarImagen(state.word, state.category);
 if (state.wordB) precargarImagen(state.wordB, state.categoryB);
 (state.words || []).forEach((w, i) => precargarImagen(w, (state.wordCategories && state.wordCategories[i]) || state.category));
@@ -1352,6 +1364,7 @@ const shown = $('reveal-shown'); shown.innerHTML = '';
 if (esPreguntas()) {
 itemsPregunta(state.currentPlayer).forEach(it => {
 if (pintarItemPregunta(it, shown)) return;
+if (it.k === 'img') { const im = document.createElement('div'); im.className = 'word-img-wrap'; shown.appendChild(im); fetchWordImage(it.w, it.c, im); return; }
 const e = document.createElement('div');
 if (it.k === 'badge') { e.className = 'alcalde-badge'; e.style.display = 'inline-flex'; e.style.margin = '0 auto 8px'; }
 else if (it.k === 'sub') { e.className = 'impostor-sub'; e.style.marginTop = '8px'; e.style.fontSize = '.82rem'; }
