@@ -120,6 +120,66 @@
       "respuesta": "Draco",
       "nivel": "dificil",
       "nota": "Thuban (alfa Draconis) fue polar hacia 2800 a. C."
+    },
+    {
+      "pregunta": "¿En qué constelación brilla Sirio, la estrella más brillante del cielo nocturno?",
+      "respuesta": "Canis Major",
+      "nivel": "facil",
+      "nota": "Sirio es la estrella más brillante vista desde la Tierra."
+    },
+    {
+      "pregunta": "¿Qué signo del zodiaco combina cabeza de cabra con cola de pez?",
+      "respuesta": "Capricornio",
+      "nivel": "dificil",
+      "nota": "Es un animal mitológico llamado capricornio."
+    },
+    {
+      "pregunta": "¿Qué constelación austral alberga Próxima, la estrella conocida más cercana al Sol?",
+      "respuesta": "Centaurus",
+      "nivel": "facil",
+      "nota": "Próxima Centauri está a unos 4,2 años luz."
+    },
+    {
+      "pregunta": "¿En qué constelación se halla el cúmulo globular M13, uno de los más brillantes del cielo?",
+      "respuesta": "Hercules",
+      "nivel": "facil",
+      "nota": "El cúmulo de Hércules es visible con prismáticos."
+    },
+    {
+      "pregunta": "¿Qué signo del zodiaco representa dos peces unidos por una cuerda?",
+      "respuesta": "Piscis",
+      "nivel": "medio",
+      "nota": "Simboliza dos peces atados."
+    },
+    {
+      "pregunta": "¿Qué signo del zodiaco es el único que representa un objeto inanimado?",
+      "respuesta": "Libra",
+      "nivel": "medio",
+      "nota": "Representa una balanza."
+    },
+    {
+      "pregunta": "¿Qué constelación atravesada por la eclíptica se ha propuesto como decimotercer signo del zodiaco?",
+      "respuesta": "Ofiuco",
+      "nivel": "medio",
+      "nota": "Su propuesta se difundió en 2016."
+    },
+    {
+      "pregunta": "¿En qué constelación se encuentra Algol, llamada la estrella del diablo?",
+      "respuesta": "Perseus",
+      "nivel": "medio",
+      "nota": "Algol es una binaria eclipsante."
+    },
+    {
+      "pregunta": "¿Qué constelación zodiacal recuerda al animal de Nemea que mató Hércules?",
+      "respuesta": "Leo",
+      "nivel": "dificil",
+      "nota": "Hércules derrotó al león de Nemea."
+    },
+    {
+      "pregunta": "¿Qué constelación austral es la más pequeña de las 88 oficiales?",
+      "respuesta": "Crux",
+      "nivel": "dificil",
+      "nota": "Es la Cruz del Sur."
     }
   ]
 }

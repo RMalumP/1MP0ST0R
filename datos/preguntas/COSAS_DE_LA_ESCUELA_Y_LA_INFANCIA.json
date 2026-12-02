@@ -120,6 +120,66 @@
       "respuesta": "Línea del tiempo",
       "nivel": "dificil",
       "nota": "Joseph Priestley, «A Chart of Biography» (1765)."
+    },
+    {
+      "pregunta": "¿Qué juego de encajar piezas creó el cartógrafo John Spilsbury en el siglo XVIII para enseñar geografía?",
+      "respuesta": "Puzzle",
+      "nivel": "dificil",
+      "nota": "Eran mapas recortados en piezas."
+    },
+    {
+      "pregunta": "¿Qué objeto de escritura mezcla grafito y arcilla gracias a Nicolas-Jacques Conté en 1795?",
+      "respuesta": "Lápiz",
+      "nivel": "dificil",
+      "nota": "La mezcla permitió minas más resistentes."
+    },
+    {
+      "pregunta": "¿Qué fábula de Tomás de Iriarte trata de una joven que imagina negocios con su cántaro de leche?",
+      "respuesta": "La lechera",
+      "nivel": "dificil",
+      "nota": "Es una fábula del siglo XVIII."
+    },
+    {
+      "pregunta": "¿Cómo se llama la esfera terrestre que Martin Behaim fabricó en 1492, la más antigua conservada?",
+      "respuesta": "Globo terráqueo",
+      "nivel": "facil",
+      "nota": "Su nombre es Erdapfel, «manzana de la Tierra»."
+    },
+    {
+      "pregunta": "¿Qué objeto escolar, llamado «rubber» en inglés, descubrió Joseph Priestley en 1770 para deshacer marcas de lápiz?",
+      "respuesta": "Goma de borrar",
+      "nivel": "facil",
+      "nota": "Priestley observó que el caucho borra el grafito."
+    },
+    {
+      "pregunta": "¿Qué libro de mapas debe su nombre a un titán de la mitología griega que sostiene el mundo?",
+      "respuesta": "Atlas geográfico",
+      "nivel": "facil",
+      "nota": "Mercator usó el nombre Atlas en 1595."
+    },
+    {
+      "pregunta": "¿Qué objeto de escritura patentó László Bíró en 1938?",
+      "respuesta": "Bolígrafo",
+      "nivel": "medio",
+      "nota": "Bíró era periodista húngaro."
+    },
+    {
+      "pregunta": "¿Qué masa moldeable inventó el británico William Harbutt en 1897 para modelar?",
+      "respuesta": "Plastilina",
+      "nivel": "medio",
+      "nota": "Se patentó como masa de modelar."
+    },
+    {
+      "pregunta": "¿Qué pasatiempo inventó Arthur Wynne en 1913 para el suplemento dominical del New York World?",
+      "respuesta": "Crucigrama",
+      "nivel": "medio",
+      "nota": "Fue publicado en 1913 en Estados Unidos."
+    },
+    {
+      "pregunta": "¿Qué juguete de figuras de cabeza redonda y manos en forma de gancho nació en Alemania en 1974?",
+      "respuesta": "Playmobil",
+      "nivel": "medio",
+      "nota": "Lo fabrica la empresa geobra Brandstätter."
     }
   ]
 }

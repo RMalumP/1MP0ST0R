@@ -120,6 +120,66 @@
       "respuesta": "Fibra óptica",
       "nivel": "dificil",
       "nota": "Compartido con Boyle y Smith."
+    },
+    {
+      "pregunta": "¿Qué servicio de almacenamiento en la nube de Microsoft cambió de nombre tras una demanda de una cadena británica de televisión?",
+      "respuesta": "OneDrive",
+      "nivel": "medio",
+      "nota": "Antes se llamaba SkyDrive."
+    },
+    {
+      "pregunta": "¿Qué servicio de correo se anunció el 1 de abril de 2004 y muchos creyeron que era una broma?",
+      "respuesta": "Gmail",
+      "nivel": "medio",
+      "nota": "Google lo presentó como un correo con mucho espacio."
+    },
+    {
+      "pregunta": "¿Qué término tecnológico, creado por una agencia de marketing, no significa nada en concreto?",
+      "respuesta": "Wi-Fi",
+      "nivel": "medio",
+      "nota": "Se buscó un nombre sonoro, no una sigla."
+    },
+    {
+      "pregunta": "¿Qué asistente de Microsoft toma su nombre de una IA de la saga de videojuegos Halo?",
+      "respuesta": "Cortana",
+      "nivel": "facil",
+      "nota": "Cortana es un personaje de la serie Halo."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de programación se llamó originalmente Oak, por un roble de la oficina?",
+      "respuesta": "Java",
+      "nivel": "facil",
+      "nota": "Lo cambiaron por una marca registrada ya existente."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de programación toma su nombre de un operador de incremento?",
+      "respuesta": "C++",
+      "nivel": "facil",
+      "nota": "El nombre alude al operador ++ de C."
+    },
+    {
+      "pregunta": "¿Qué sistema operativo nació como software para cámaras digitales antes de dominar los móviles?",
+      "respuesta": "Android",
+      "nivel": "dificil",
+      "nota": "Andy Rubin fundó Android Inc. en 2003 para cámaras."
+    },
+    {
+      "pregunta": "¿Qué criptomoneda tiene un documento fundacional firmado por el seudónimo Satoshi Nakamoto?",
+      "respuesta": "Bitcoin",
+      "nivel": "dificil",
+      "nota": "El documento se publicó en 2008."
+    },
+    {
+      "pregunta": "¿Qué técnica de fabricación por capas inventó Chuck Hull en 1983 con la estereolitografía?",
+      "respuesta": "Impresión 3D",
+      "nivel": "dificil",
+      "nota": "Hull patentó la estereolitografía en 1986."
+    },
+    {
+      "pregunta": "¿Qué lenguaje de programación creó Brendan Eich en unos diez días en 1995?",
+      "respuesta": "JavaScript",
+      "nivel": "dificil",
+      "nota": "Eich lo desarrolló para Netscape."
     }
   ]
 }

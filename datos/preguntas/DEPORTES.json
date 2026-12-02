@@ -77,7 +77,7 @@
       "pregunta": "¿Qué prueba de atletismo alargó su recorrido en Londres en 1908 para que terminara frente al palco real?",
       "respuesta": "Maratón",
       "nivel": "medio",
-      "nota": "Juegos de 1908; la distancia final se fijó ante el palco de la familia real."
+      "nota": "La distancia oficial de la maratón se fijó en Londres 1908."
     },
     {
       "pregunta": "¿Qué deporte se jugó en su primer partido, en 1891, con nueve jugadores por equipo y terminó con un solo punto, el 1-0?",
@@ -137,13 +137,13 @@
       "pregunta": "¿Qué carrera de larga distancia mide 42,195 km por una decisión de los Juegos de Londres de 1908?",
       "respuesta": "Maratón",
       "nivel": "facil",
-      "nota": "La distancia se fijó en 1908 para que el recorrido llegara al palco real."
+      "nota": "La distancia oficial de la maratón se fijó en Londres 1908."
     },
     {
-      "pregunta": "¿En qué deporte logró Nelia Comăneci la primera puntuación perfecta de 10 en unos Juegos Olímpicos?",
-      "respuesta": "Gimnasia artística",
-      "nivel": "medio",
-      "nota": "Fue en Montreal 1976, con 14 años."
+      "pregunta": "¿Qué arte marcial creó Jigoro Kano y su nombre significa «camino suave»?",
+      "respuesta": "Judo",
+      "nivel": "dificil",
+      "nota": "«Ju» significa suave y «do», camino."
     },
     {
       "pregunta": "¿Qué deporte de raqueta debe su nombre a una mansión de Gloucestershire?",

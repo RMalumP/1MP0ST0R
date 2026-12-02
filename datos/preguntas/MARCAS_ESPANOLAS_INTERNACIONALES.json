@@ -120,6 +120,66 @@
       "respuesta": "Miele",
       "nivel": "dificil",
       "nota": "Fundada en 1899."
+    },
+    {
+      "pregunta": "¿Qué fabricante de automóviles empezó construyendo telares?",
+      "respuesta": "Toyota",
+      "nivel": "facil",
+      "nota": "La empresa familiar nació de fábricas de telares de Sakichi Toyoda."
+    },
+    {
+      "pregunta": "¿Qué fabricante de ordenadores surgió en 1939 en un garaje de Palo Alto?",
+      "respuesta": "HP",
+      "nivel": "facil",
+      "nota": "Hewlett y Packard fundaron la empresa en 1939."
+    },
+    {
+      "pregunta": "¿Qué empresa tecnológica debe su nombre a un número con cien ceros?",
+      "respuesta": "Google",
+      "nivel": "facil",
+      "nota": "Googol es un 1 seguido de cien ceros."
+    },
+    {
+      "pregunta": "¿Qué banco español fue fundado en 1857 en la ciudad cántabra de su nombre?",
+      "respuesta": "Santander",
+      "nivel": "medio",
+      "nota": "Se fundó en la ciudad de Santander."
+    },
+    {
+      "pregunta": "¿Qué marca alemana significa «coche del pueblo» en su nombre?",
+      "respuesta": "Volkswagen",
+      "nivel": "medio",
+      "nota": "El nombre significa «coche del pueblo»."
+    },
+    {
+      "pregunta": "¿Qué marca tecnológica nació en 1976 en un garaje de Los Altos?",
+      "respuesta": "Apple",
+      "nivel": "medio",
+      "nota": "Se fundó en 1976 por Jobs, Wozniak y Wayne."
+    },
+    {
+      "pregunta": "¿Qué empresa empezó vendiendo libros por internet en 1994?",
+      "respuesta": "Amazon",
+      "nivel": "medio",
+      "nota": "Inicialmente solo vendía libros."
+    },
+    {
+      "pregunta": "¿Qué marca de deporte estadounidense pagó 35 dólares por un logotipo que diseñó una estudiante?",
+      "respuesta": "Nike",
+      "nivel": "dificil",
+      "nota": "El logotipo de la marca de la «swoosh» fue diseñado por Carolyn Davidson."
+    },
+    {
+      "pregunta": "¿Qué bebida inventó el farmacéutico John Pemberton en 1886 como remedio medicinal?",
+      "respuesta": "Coca-Cola",
+      "nivel": "dificil",
+      "nota": "Pemberton la creó en Atlanta."
+    },
+    {
+      "pregunta": "¿Qué marca de deportivos italianos empezó fabricando tractores?",
+      "respuesta": "Lamborghini",
+      "nivel": "dificil",
+      "nota": "Ferruccio Lamborghini era fabricante de tractores."
     }
   ]
 }
