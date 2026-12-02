@@ -1,0 +1,806 @@
+{
+  "id": "COMIDAS_BEBIDAS",
+  "name": "COMIDAS BEBIDAS",
+  "words": [
+    {
+      "word": "Pizza (Italia)",
+      "hints": [
+        "Masa redonda cubierta de tomate y queso.",
+        "Se hornea en horno de leña y se corta en porciones triangulares.",
+        "Su origen moderno está en Nápoles; la margarita lleva tomate, mozzarella y albahaca."
+      ]
+    },
+    {
+      "word": "Sushi (Japón)",
+      "hints": [
+        "Bocado japonés de arroz con pescado crudo.",
+        "Se come con palillos y salsa de soja.",
+        "Su nombre alude al arroz avinagrado; el nigiri lleva una loncha de pescado encima."
+      ]
+    },
+    {
+      "word": "Tacos (México)",
+      "hints": [
+        "Tortilla de maíz doblada con relleno.",
+        "Se pliegan con carne asada, cilantro y cebolla, y se bañan en salsa.",
+        "El de pastor se asa en un trompo vertical, herencia de inmigrantes libaneses."
+      ]
+    },
+    {
+      "word": "Paella (España)",
+      "hints": [
+        "Arroz cocinado en una sartén ancha.",
+        "Plato valenciano con azafrán, marisco o pollo.",
+        "Su nombre viene del recipiente (paellera); la valenciana lleva garrofó y conejo."
+      ]
+    },
+    {
+      "word": "Hamburguesa (EE.UU./Alemania)",
+      "hints": [
+        "Carne picada en forma de disco dentro de un pan.",
+        "Se come con queso, lechuga y tomate.",
+        "Su nombre alude a una ciudad portuaria del norte de Europa; la popularizaron los inmigrantes."
+      ]
+    },
+    {
+      "word": "Hot dog (EE.UU.)",
+      "hints": [
+        "Salchicha dentro de un pan alargado.",
+        "Se come con mostaza y ketchup.",
+        "Su nombre significa 'perro caliente'; se popularizó en los estadios de béisbol."
+      ]
+    },
+    {
+      "word": "Croissant (Francia)",
+      "hints": [
+        "Bollo de hojaldre con forma de media luna.",
+        "Se toma en el desayuno con café.",
+        "Su nombre alude a una forma lunar; su antepasado, el kipferl, se vincula a Viena."
+      ]
+    },
+    {
+      "word": "Baguette (Francia)",
+      "hints": [
+        "Pan largo y crujiente típico de Francia.",
+        "Se compra a diario en las panaderías.",
+        "Su nombre significa 'varita'; su corteza crujiente se debe al vapor del horno."
+      ]
+    },
+    {
+      "word": "Queso Camembert (Francia)",
+      "hints": [
+        "Queso blando y cremoso de Normandía.",
+        "Se presenta en una caja redonda de madera.",
+        "Tiene corteza blanca enmohecida; se asocia a una campesina normanda, Marie Harel."
+      ]
+    },
+    {
+      "word": "Fondue (Suiza)",
+      "hints": [
+        "Queso derretido que se moja con pan.",
+        "Plato suizo servido en un recipiente compartido.",
+        "Su nombre significa 'fundida'; se come con un tenedor largo."
+      ]
+    },
+    {
+      "word": "Curry (India)",
+      "hints": [
+        "Guiso especiado de origen indio.",
+        "Se sirve con arroz o pan naan.",
+        "Su nombre deriva del tamil 'kari'; la mezcla de especias se llama masala."
+      ]
+    },
+    {
+      "word": "Tandoori chicken (India)",
+      "hints": [
+        "Pollo marinado en yogur y especias, asado en horno de barro.",
+        "Se asa a alta temperatura en un horno cilíndrico de arcilla.",
+        "Se adoba con yogur y masala; es típico de la cocina punjabí."
+      ]
+    },
+    {
+      "word": "Kimchi (Corea)",
+      "hints": [
+        "Col fermentada con picante, típica de Corea.",
+        "Se sirve como acompañamiento en casi todas las comidas.",
+        "Su nombre significa 'verduras saladas'; se fermenta con gochugaru (chile coreano)."
+      ]
+    },
+    {
+      "word": "Bibimbap (Corea)",
+      "hints": [
+        "Bol de arroz con verduras, carne y huevo.",
+        "Se mezcla antes de comer con salsa gochujang.",
+        "Su nombre alude a mezclar el arroz con todo; a veces llega en un cuenco de piedra caliente."
+      ]
+    },
+    {
+      "word": "Ramen (Japón)",
+      "hints": [
+        "Sopa de fideos con caldo y toppings.",
+        "Se sirve en un bol grande; el caldo puede ser de cerdo o miso.",
+        "Su nombre significa 'fideos chinos estirados'; el tonkotsu es de hueso de cerdo."
+      ]
+    },
+    {
+      "word": "Tempura (Japón)",
+      "hints": [
+        "Fritura ligera de verduras o marisco.",
+        "Se moja en una salsa con rábano y jengibre.",
+        "Los portugueses la introdujeron en el siglo XVI; la masa lleva harina y agua muy fría."
+      ]
+    },
+    {
+      "word": "Pho (Vietnam)",
+      "hints": [
+        "Sopa vietnamita de fideos y caldo.",
+        "Se sirve con hierbas frescas y lima.",
+        "Su nombre se pronuncia 'fo'; el caldo se cuece con huesos y anís estrellado."
+      ]
+    },
+    {
+      "word": "Pad Thai (Tailandia)",
+      "hints": [
+        "Fideos salteados tailandeses.",
+        "Llevan huevo, cacahuete y salsa de tamarindo.",
+        "Se difundió en los años 40 por una campaña del gobierno para crear una identidad nacional."
+      ]
+    },
+    {
+      "word": "Dim sum (China)",
+      "hints": [
+        "Pequeños bocados chinos al vapor.",
+        "Se sirven en cestas de bambú con té.",
+        "Su nombre significa 'tocar el corazón'; incluye dumplings y rollitos."
+      ]
+    },
+    {
+      "word": "Pato laqueado (China)",
+      "hints": [
+        "Ave asada con piel crujiente y brillante.",
+        "Especialidad de Pekín; se sirve con tortitas y salsa hoisin.",
+        "Su nombre alude al barniz de la piel; se infla el pato antes de asarlo."
+      ]
+    },
+    {
+      "word": "Mole poblano (México)",
+      "hints": [
+        "Salsa espesa con chocolate y chiles sobre pollo.",
+        "Plato típico de Puebla.",
+        "Su nombre significa 'salsa'; tiene más de 20 ingredientes, incluido cacao."
+      ]
+    },
+    {
+      "word": "Guacamole (México)",
+      "hints": [
+        "Puré de aguacate con tomate y cebolla.",
+        "Se come con nachos o tortillas.",
+        "Su nombre náhuatl significa 'salsa de aguacate'; se aliña con lima y cilantro."
+      ]
+    },
+    {
+      "word": "Ceviche (Perú)",
+      "hints": [
+        "Pescado crudo marinado en limón.",
+        "Se sirve frío con cebolla y ají.",
+        "El jugo ácido que queda en el plato se bebe y se llama 'leche de tigre'."
+      ]
+    },
+    {
+      "word": "Arepa (Colombia/Venezuela)",
+      "hints": [
+        "Tortita de maíz redonda y rellena.",
+        "Se come en el desayuno o como snack.",
+        "Su nombre viene del cumanagoto 'erepa'; puede llevar queso, carne o huevo."
+      ]
+    },
+    {
+      "word": "Empanada (Argentina/España)",
+      "hints": [
+        "Masa rellena y cerrada en forma de media luna.",
+        "Se hornea o se fríe; puede llevar carne, atún o queso.",
+        "El 'repulgue' es el pliegue que cierra la masa; cada región lo hace distinto."
+      ]
+    },
+    {
+      "word": "Asado (Argentina/Uruguay)",
+      "hints": [
+        "Carne cocinada a la brasa.",
+        "Reunión social alrededor de una parrilla.",
+        "Se cuece despacio sobre carbón o leña; las achuras abren el banquete."
+      ]
+    },
+    {
+      "word": "Feijoada (Brasil)",
+      "hints": [
+        "Guiso de alubias negras con carne de cerdo.",
+        "Se sirve con rodajas de naranja y col salteada, a menudo los sábados.",
+        "Su nombre viene de 'feijão', alubia; se acompaña de farofa de mandioca."
+      ]
+    },
+    {
+      "word": "Poutine (Canadá)",
+      "hints": [
+        "Patatas fritas con queso en granos y salsa.",
+        "Plato típico de Quebec.",
+        "Surgió en los años 50; el queso en grano chirría al morderlo y la salsa es un gravy oscuro."
+      ]
+    },
+    {
+      "word": "Fish and chips (Reino Unido)",
+      "hints": [
+        "Pescado rebozado con patatas fritas.",
+        "Se come con vinagre y sal.",
+        "Su nombre significa 'pescado y patatas'; se popularizó en el siglo XIX."
+      ]
+    },
+    {
+      "word": "Shepherd's pie (Reino Unido)",
+      "hints": [
+        "Pastel de carne cubierto de puré de patata.",
+        "Su nombre significa 'pastel del pastor'.",
+        "Originalmente se hacía con cordero; si es de vaca se llama cottage pie."
+      ]
+    },
+    {
+      "word": "Sunday roast (Reino Unido)",
+      "hints": [
+        "Asado dominical con patatas y verduras.",
+        "Se come tradicionalmente los domingos.",
+        "Incluye Yorkshire pudding y gravy; tradicionalmente se asaba mientras la familia iba a misa."
+      ]
+    },
+    {
+      "word": "Goulash (Hungría)",
+      "hints": [
+        "Guiso de carne con pimentón.",
+        "Plato nacional húngaro.",
+        "Su nombre viene de 'gulyás', pastor de ganado; se cocina con paprika y ternera."
+      ]
+    },
+    {
+      "word": "Schnitzel (Austria/Alemania)",
+      "hints": [
+        "Filete empanado y frito.",
+        "Se sirve con patatas o ensalada.",
+        "La versión vienesa exige ternera; la carne se golpea hasta dejarla fina."
+      ]
+    },
+    {
+      "word": "Bratwurst (Alemania)",
+      "hints": [
+        "Salchicha alemana a la parrilla.",
+        "Se come con mostaza y pan.",
+        "Su nombre une 'carne picada' y 'salchicha'; las de Núremberg son pequeñas y finas."
+      ]
+    },
+    {
+      "word": "Sauerkraut (Alemania)",
+      "hints": [
+        "Col fermentada ácida.",
+        "Acompañamiento típico de salchichas.",
+        "Su nombre significa 'col agria'; se fermenta con sal y bacterias lácticas."
+      ]
+    },
+    {
+      "word": "Moussaka (Grecia)",
+      "hints": [
+        "Lasaña griega con berenjena y carne.",
+        "Se cubre con salsa bechamel.",
+        "Su nombre viene del árabe 'musaqqa'a'; es plato tradicional griego."
+      ]
+    },
+    {
+      "word": "Tzatziki (Grecia)",
+      "hints": [
+        "Salsa de yogur con pepino y ajo.",
+        "Se sirve con pan de pita.",
+        "Su nombre procede del turco 'cacık'; se aliña con aceite de oliva y menta."
+      ]
+    },
+    {
+      "word": "Hummus (Oriente Medio)",
+      "hints": [
+        "Puré de garbanzos con tahini.",
+        "Se come con pan de pita.",
+        "Su nombre en árabe significa 'garbanzo'; se aliña con limón y ajo."
+      ]
+    },
+    {
+      "word": "Falafel (Oriente Medio)",
+      "hints": [
+        "Bolitas fritas de garbanzo.",
+        "Se comen en pita con verduras.",
+        "Su nombre árabe se vincula a 'filfil' (pimienta); en Egipto se hace con habas en vez de garbanzos."
+      ]
+    },
+    {
+      "word": "Kebab (Turquía)",
+      "hints": [
+        "Carne asada en pincho o en pan.",
+        "Se come con verduras y salsa.",
+        "Su nombre significa 'carne asada'; el döner es el más conocido."
+      ]
+    },
+    {
+      "word": "Baklava (Turquía/Grecia)",
+      "hints": [
+        "Postre de hojaldre con miel y frutos secos.",
+        "Se corta en rombos.",
+        "Capas finísimas de masa filo con frutos secos, bañadas en almíbar tras el horno."
+      ]
+    },
+    {
+      "word": "Couscous (Marruecos)",
+      "hints": [
+        "Sémola de trigo con verduras y carne.",
+        "Plato del Magreb.",
+        "Su nombre en árabe significa 'triturar'; se cuece al vapor."
+      ]
+    },
+    {
+      "word": "Tajine (Marruecos)",
+      "hints": [
+        "Guiso cocinado en un recipiente cónico de barro.",
+        "Lleva carne, frutas y especias.",
+        "Su tapa cónica devuelve el vapor al guiso, que se cuece a fuego muy lento."
+      ]
+    },
+    {
+      "word": "Harira (Marruecos)",
+      "hints": [
+        "Sopa de tomate, lentejas y garbanzos.",
+        "Se toma en Ramadán para romper el ayuno.",
+        "Su nombre en árabe significa 'sopa'; lleva cilantro y jengibre."
+      ]
+    },
+    {
+      "word": "Jollof rice (África Occidental)",
+      "hints": [
+        "Arroz cocinado en salsa de tomate y especias.",
+        "Plato típico de Nigeria y Ghana.",
+        "Su nombre alude a los yolof; hay rivalidad entre Nigeria y Ghana por su versión."
+      ]
+    },
+    {
+      "word": "Injera (Etiopía)",
+      "hints": [
+        "Pan plano esponjoso y ácido.",
+        "Se usa como base para guisos.",
+        "Su nombre amárico significa 'pan'; se fermenta con teff."
+      ]
+    },
+    {
+      "word": "Bobotie (Sudáfrica)",
+      "hints": [
+        "Pastel de carne con especias y huevo.",
+        "Plato del Cabo con influencia malaya; se cubre con una mezcla de huevo y leche.",
+        "Su nombre es afrikáans; lleva curry, pasas y chutney."
+      ]
+    },
+    {
+      "word": "Samosa (India)",
+      "hints": [
+        "Empanadilla triangular frita.",
+        "Rellena de patata, guisantes o carne.",
+        "Su nombre procede del persa 'sanbosag'; llegó a Asia del Sur con los mercaderes."
+      ]
+    },
+    {
+      "word": "Naan (India)",
+      "hints": [
+        "Pan plano tierno cocido en horno tandoor.",
+        "Se come con curry.",
+        "Su nombre es persa; puede llevar ajo o queso."
+      ]
+    },
+    {
+      "word": "Biryani (India)",
+      "hints": [
+        "Arroz especiado con carne o verduras.",
+        "Se cocina 'dum': la olla se sella con masa y el arroz se cuece al vapor.",
+        "Su nombre viene del persa 'birian'; se cocina a capas con azafrán."
+      ]
+    },
+    {
+      "word": "Laksa (Malasia/Singapur)",
+      "hints": [
+        "Sopa de fideos con leche de coco.",
+        "Plato picante del sudeste asiático.",
+        "Su nombre es malayo; hay variantes como la de Penang."
+      ]
+    },
+    {
+      "word": "Satay (Indonesia)",
+      "hints": [
+        "Brochetas de carne con salsa de cacahuete.",
+        "Se asan a la parrilla.",
+        "Desciende de los kebabs traídos por mercaderes; se asan en pinchos sobre brasas."
+      ]
+    },
+    {
+      "word": "Nasi goreng (Indonesia)",
+      "hints": [
+        "Arroz frito con especias.",
+        "Se prepara con arroz del día anterior y se corona con un huevo frito.",
+        "Su nombre significa 'arroz frito'; lleva salsa de soja dulce (kecap manis)."
+      ]
+    },
+    {
+      "word": "Adobo (Filipinas)",
+      "hints": [
+        "Guiso de carne con vinagre y soja.",
+        "Se cuece despacio con ajo, laurel y pimienta; suele hacerse con pollo o cerdo.",
+        "Su nombre viene del verbo español 'adobar'; vinagre y sal ayudaban a conservar la carne."
+      ]
+    },
+    {
+      "word": "Lechón (Filipinas)",
+      "hints": [
+        "Cerdo asado entero.",
+        "Se sirve en fiestas.",
+        "Su nombre significa 'cochinillo'; se gira sobre brasas hasta dejar la piel crujiente."
+      ]
+    },
+    {
+      "word": "Pavlova (Australia/Nueva Zelanda)",
+      "hints": [
+        "Postre de merengue con nata y fruta.",
+        "Base de claras batidas con azúcar, crujiente por fuera y blanda por dentro.",
+        "Lleva el nombre de una bailarina rusa; dos países vecinos se disputan su autoría."
+      ]
+    },
+    {
+      "word": "Vegemite (Australia)",
+      "hints": [
+        "Pasta oscura de levadura para untar.",
+        "Se come en tostadas.",
+        "Su nombre alude a 'vegetable'; es muy salada y tiene sabor umami."
+      ]
+    },
+    {
+      "word": "Haggis (Escocia)",
+      "hints": [
+        "Pastel de vísceras de cordero dentro de un estómago.",
+        "Se sirve con nabo y patata (neeps and tatties).",
+        "Protagoniza la Noche de Burns, donde se recita un poema a su llegada a la mesa."
+      ]
+    },
+    {
+      "word": "Smørrebrød (Dinamarca)",
+      "hints": [
+        "Sándwich abierto con pan de centeno.",
+        "Se cubre con pescado, carne o queso.",
+        "Su nombre significa 'pan con mantequilla'; es típico del almuerzo danés."
+      ]
+    },
+    {
+      "word": "Cinnamon roll (Suecia/EE.UU.)",
+      "hints": [
+        "Bollo enrollado con canela y azúcar.",
+        "Se glasea con azúcar glas.",
+        "En su tierra nórdica se celebra cada octubre el día del 'kanelbulle'."
+      ]
+    },
+    {
+      "word": "Waffle (Bélgica)",
+      "hints": [
+        "Masa cocida en una plancha con cuadros.",
+        "Se come con azúcar, nata o chocolate.",
+        "Su nombre es neerlandés; el gofre de Bruselas es más ligero."
+      ]
+    },
+    {
+      "word": "Chocolate belga (Bélgica)",
+      "hints": [
+        "Dulce de cacao de alta calidad.",
+        "Se vende en bombones y tabletas.",
+        "Sus bombones rellenos de praliné nacieron en Bruselas en 1912."
+      ]
+    },
+    {
+      "word": "Pasta carbonara (Italia)",
+      "hints": [
+        "Pasta con huevo, queso y panceta.",
+        "Plato romano.",
+        "La salsa se liga con yema y queso curado, sin nata; lleva guanciale."
+      ]
+    },
+    {
+      "word": "Lasagna (Italia)",
+      "hints": [
+        "Pasta en capas con carne y bechamel.",
+        "Se hornea y se corta en porciones.",
+        "Su nombre viene del griego 'laganon'; es típica de la Emilia-Romaña."
+      ]
+    },
+    {
+      "word": "Risotto (Italia)",
+      "hints": [
+        "Arroz cremoso cocido con caldo.",
+        "Se remueve constantemente.",
+        "Su nombre viene de 'riso' (arroz); el milanés lleva azafrán."
+      ]
+    },
+    {
+      "word": "Tiramisú (Italia)",
+      "hints": [
+        "Postre de bizcochos, café y mascarpone.",
+        "Se espolvorea con cacao.",
+        "Su nombre significa 'levántame'; es típico del Véneto."
+      ]
+    },
+    {
+      "word": "Gelato (Italia)",
+      "hints": [
+        "Helado italiano artesanal.",
+        "Se sirve en cucurucho o tarrina.",
+        "Su nombre significa 'helado'; tiene menos grasa que el americano."
+      ]
+    },
+    {
+      "word": "Café espresso (Italia)",
+      "hints": [
+        "Café concentrado servido en taza pequeña.",
+        "Se hace con presión y agua caliente.",
+        "Su nombre significa 'exprimido'; la crema es señal de calidad."
+      ]
+    },
+    {
+      "word": "Vino tinto (España/Francia/Italia)",
+      "hints": [
+        "Bebida alcohólica de uva fermentada.",
+        "Se sirve en copa y acompaña carnes.",
+        "Su color viene del hollejo; los taninos aportan amargor."
+      ]
+    },
+    {
+      "word": "Cerveza (Alemania/Bélgica/República Checa)",
+      "hints": [
+        "Bebida alcohólica de cebada fermentada.",
+        "Se sirve fría y con espuma.",
+        "Su ley de pureza de 1516 solo permitía agua, cebada y lúpulo."
+      ]
+    },
+    {
+      "word": "Té verde (Japón/China)",
+      "hints": [
+        "Infusión de hojas de té sin fermentar.",
+        "Se sirve caliente en tazas pequeñas.",
+        "El matcha es su versión en polvo; se calienta tras la cosecha para evitar la oxidación."
+      ]
+    },
+    {
+      "word": "Mate (Argentina/Uruguay/Paraguay/Brasil)",
+      "hints": [
+        "Infusión de yerba mate en un recipiente.",
+        "Se bebe con bombilla.",
+        "Su nombre es quechua; es símbolo de amistad en el Cono Sur."
+      ]
+    },
+    {
+      "word": "Horchata (España/México)",
+      "hints": [
+        "Bebida dulce de chufa o arroz.",
+        "Se toma fría en verano.",
+        "Su nombre procede del latín 'hordeata', hecha de cebada; la de chufa se sirve muy fría."
+      ]
+    },
+    {
+      "word": "Agua de jamaica (México)",
+      "hints": [
+        "Bebida roja de flor de hibisco.",
+        "Se toma fría y con hielo.",
+        "Su nombre alude a la flor; es refrescante y ligeramente ácida."
+      ]
+    },
+    {
+      "word": "Atole (México)",
+      "hints": [
+        "Bebida espesa de maíz.",
+        "Se toma caliente, a veces con chocolate.",
+        "Su nombre es náhuatl; se espesa con maíz nixtamalizado."
+      ]
+    },
+    {
+      "word": "Chocolate caliente (México/España)",
+      "hints": [
+        "Bebida de cacao con leche caliente.",
+        "Se sirve con churros o bizcochos.",
+        "Los aztecas la tomaban amarga y con chile; en la corte la endulzaron con azúcar."
+      ]
+    },
+    {
+      "word": "Churros (España)",
+      "hints": [
+        "Masa frita en forma de cilindro.",
+        "Se espolvorean con azúcar o se mojan en chocolate.",
+        "La masa solo lleva agua, harina y sal, y se fríe en aceite muy caliente."
+      ]
+    },
+    {
+      "word": "Flan (España/Latinoamérica)",
+      "hints": [
+        "Postre de huevo y leche con caramelo.",
+        "Se hace al baño María.",
+        "Su nombre es francés; se sirve frío y desmoldado."
+      ]
+    },
+    {
+      "word": "Dulce de leche (Argentina/Uruguay/Chile/Paraguay)",
+      "hints": [
+        "Crema de leche y azúcar caramelizada.",
+        "Se usa en alfajores y tostadas.",
+        "Cuenta la leyenda que nació por el descuido de una criada de Juan Manuel de Rosas."
+      ]
+    },
+    {
+      "word": "Brigadeiro (Brasil)",
+      "hints": [
+        "Bombón de chocolate y leche condensada.",
+        "Se cubre de granillo de chocolate.",
+        "Nació en los años 40 en la campaña de un militar candidato a presidente; se enrolla a mano."
+      ]
+    },
+    {
+      "word": "Pastel de nata (Portugal)",
+      "hints": [
+        "Tartaleta de crema con masa hojaldrada.",
+        "Se espolvorea con canela.",
+        "Las elaboraban monjes del monasterio de los Jerónimos, en Lisboa."
+      ]
+    },
+    {
+      "word": "Bacalao a la vizcaína (España)",
+      "hints": [
+        "Guiso de bacalao con salsa roja de pimientos y cebolla.",
+        "Plato vasco de pescado en salazón con salsa de pimiento choricero y cebolla.",
+        "Se liga con la pulpa del pimiento choricero; la receta clásica no lleva tomate."
+      ]
+    },
+    {
+      "word": "Gazpacho (España)",
+      "hints": [
+        "Sopa fría de tomate y verduras.",
+        "Se sirve en verano.",
+        "Su versión blanca lleva almendras y se llama ajoblanco; este se tritura con pan, aceite y vinagre."
+      ]
+    },
+    {
+      "word": "Salmorejo (España)",
+      "hints": [
+        "Crema fría de tomate y pan.",
+        "Se sirve con taquitos de jamón y huevo duro.",
+        "Más espeso que su pariente andaluz; lleva ajo, aceite y pan, y es típico de Córdoba."
+      ]
+    },
+    {
+      "word": "Fabada asturiana (España)",
+      "hints": [
+        "Guiso de alubias blancas con embutidos.",
+        "Plato norteño de cuchara; el compango es su conjunto de embutidos.",
+        "Su nombre viene de 'fabes'; lleva chorizo, morcilla y panceta."
+      ]
+    },
+    {
+      "word": "Cocido madrileño (España)",
+      "hints": [
+        "Guiso de garbanzos con carne y verduras.",
+        "Se sirve en varios vuelcos.",
+        "Se sirve en tres vuelcos: sopa, garbanzos con verduras y, al final, las carnes."
+      ]
+    },
+    {
+      "word": "Tortilla de patatas (España)",
+      "hints": [
+        "Tortilla gruesa de huevo y patata.",
+        "Huevos batidos con tubérculo frito, cuajados en sartén.",
+        "Gran dilema nacional: con cebolla o sin ella; se vuelca con un plato."
+      ]
+    },
+    {
+      "word": "Pulpo a la gallega (España)",
+      "hints": [
+        "Pulpo cocido con patata y pimentón.",
+        "Se sirve en plato de madera.",
+        "Se cuece 'asustándolo' en agua hirviendo; en las pulperías se corta con tijera."
+      ]
+    },
+    {
+      "word": "Caldo gallego (España)",
+      "hints": [
+        "Sopa de grelos y alubias.",
+        "Plato del noroeste peninsular, típico del invierno.",
+        "Lleva unto, patata y chorizo; la hoja del nabo le da su carácter."
+      ]
+    },
+    {
+      "word": "Pimientos del padrón (España)",
+      "hints": [
+        "Pimientos verdes pequeños fritos.",
+        "Se fríen enteros y se espolvorean con sal gruesa; juego de azar picante.",
+        "Lleva el nombre de un municipio coruñés; el refrán dice que unos pican y otros no."
+      ]
+    },
+    {
+      "word": "Jamón ibérico (España)",
+      "hints": [
+        "Jamón curado de cerdo ibérico.",
+        "Se corta en lonchas finas.",
+        "Se cura durante años; el de bellota viene de cerdos engordados en la dehesa."
+      ]
+    },
+    {
+      "word": "Queso manchego (España)",
+      "hints": [
+        "Queso curado de leche de oveja.",
+        "Tiene la corteza con dibujos de pleita.",
+        "Se elabora con leche de oveja de una raza propia, en tierra de molinos de viento."
+      ]
+    },
+    {
+      "word": "Mojito (Cuba)",
+      "hints": [
+        "Cóctel de ron, lima y menta.",
+        "Se sirve con hielo y soda.",
+        "Se machaca hierbabuena con azúcar en el fondo del vaso; se asocia a La Bodeguita del Medio."
+      ]
+    },
+    {
+      "word": "Margarita (México)",
+      "hints": [
+        "Cóctel de tequila, lima y triple seco.",
+        "Se sirve en copa con sal en el borde.",
+        "Su origen es disputado, con varias mujeres como supuestas inspiradoras; el vaso lleva escarcha de sal."
+      ]
+    },
+    {
+      "word": "Caipirinha (Brasil)",
+      "hints": [
+        "Cóctel de cachaça, lima y azúcar.",
+        "Se sirve con hielo picado.",
+        "Su nombre remite al campesino del interior; la lima se machaca con azúcar."
+      ]
+    },
+    {
+      "word": "Pisco sour (Perú/Chile)",
+      "hints": [
+        "Cóctel de pisco, limón y clara de huevo.",
+        "Se sirve en copa corta con una espuma blanca encima.",
+        "Dos naciones andinas se disputan su invención; la espuma de clara lleva unas gotas de amargo."
+      ]
+    },
+    {
+      "word": "Tequila (México)",
+      "hints": [
+        "Destilado de agave azul.",
+        "Se toma en chupitos con sal y limón.",
+        "Su nombre procede de un pueblo de Jalisco; solo con denominación de origen puede llamarse así."
+      ]
+    },
+    {
+      "word": "Mezcal (México)",
+      "hints": [
+        "Destilado de agave con gusano.",
+        "Se bebe a sorbos.",
+        "Su nombre significa 'agave cocido'; se produce en Oaxaca."
+      ]
+    },
+    {
+      "word": "Saké (Japón)",
+      "hints": [
+        "Bebida alcohólica de arroz.",
+        "Se bebe en tacitas llamadas ochoko, frío o caliente.",
+        "Su nombre significa 'bebida alcohólica'; se fermenta con koji."
+      ]
+    },
+    {
+      "word": "Agua (universal)",
+      "hints": [
+        "Líquido transparente e inodoro.",
+        "Es esencial para la vida.",
+        "Su fórmula es H₂O; cubre el 71% de la Tierra."
+      ]
+    }
+  ]
+}

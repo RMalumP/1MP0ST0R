@@ -1,0 +1,806 @@
+{
+  "id": "PERSONAJES_FICCION",
+  "name": "PERSONAJES FICCION",
+  "words": [
+    {
+      "word": "Enola Holmes",
+      "hints": [
+        "Hermana pequeña del famoso detective Sherlock Holmes.",
+        "Protagonista de una saga juvenil de misterio; huye de un internado para buscar a su madre.",
+        "Su nombre leído al revés da 'alone' en inglés; la interpreta Millie Bobby Brown en Netflix."
+      ]
+    },
+    {
+      "word": "Profesor Moriarty (Serlock Holmes)",
+      "hints": [
+        "Profesor Moriarty, el némesis de Sherlock Holmes.",
+        "Genio criminal que cae con su rival por las cataratas de Reichenbach en 'El problema final'.",
+        "Lo llaman 'el Napoleón del crimen' y escribió un tratado sobre el teorema del binomio."
+      ]
+    },
+    {
+      "word": "Sancho Panza (Don Quijote)",
+      "hints": [
+        "Escudero de don Quijote, montado en su burro Rucio.",
+        "Labrador que abandona su aldea con la promesa de gobernar una ínsula.",
+        "Su esposa se llama Teresa; gobierna la ínsula Barataria y habla con refranes."
+      ]
+    },
+    {
+      "word": "Q (Antagonista de Star Trek:Nueva generacion)",
+      "hints": [
+        "Ser omnipotente del continuo Q que juzga a la humanidad.",
+        "Entidad todopoderosa que pone a prueba a los humanos y fastidia al capitán Picard.",
+        "Se llama como una letra; lo interpreta John de Lancie y chasquea los dedos para alterar la realidad."
+      ]
+    },
+    {
+      "word": "Ron Weasley",
+      "hints": [
+        "Mejor amigo pelirrojo de Harry Potter.",
+        "Pertenece a una familia numerosa y es muy bueno en el ajedrez mágico.",
+        "Se casa con Hermione Granger; su patronus es un terrier."
+      ]
+    },
+    {
+      "word": "Albus Dumbledore",
+      "hints": [
+        "Director de Hogwarts y mentor de Harry Potter.",
+        "Sabio mago de barba blanca y gafas de media luna; adora los caramelos de limón.",
+        "Posee la Varita de Saúco y cae desde la torre de Astronomía por un hechizo de Snape."
+      ]
+    },
+    {
+      "word": "Pluto",
+      "hints": [
+        "Perro amarillo de Disney, mascota de Mickey Mouse.",
+        "Es un sabueso mestizo de orejas negras que, a diferencia de Goofy, no habla.",
+        "Comparte nombre con un planeta enano y con el dios romano del inframundo."
+      ]
+    },
+    {
+      "word": "Katniss Everdeeen (Los Juegos del Hambre)",
+      "hints": [
+        "Protagonista de Los juegos del hambre, interpretada por Jennifer Lawrence.",
+        "Arquera del Distrito 12 que se ofrece voluntaria para salvar a su hermana Prim.",
+        "Su apodo es 'la chica en llamas' y su símbolo es un sinsajo."
+      ]
+    },
+    {
+      "word": "Peeta (Los juegos del hambre)",
+      "hints": [
+        "Panadero del Distrito 12, compañero de tributo de Katniss.",
+        "Hijo de un panadero, decora tartas y está enamorado de la arquera desde niño.",
+        "Su apellido es Mellark; de niño lanzó pan a una niña famélica bajo la lluvia."
+      ]
+    },
+    {
+      "word": "Capitan Picard (Star Trek:Nueva generacion)",
+      "hints": [
+        "Capitán de la Enterprise-D, interpretado por Patrick Stewart.",
+        "Calvo, francés y amante del té Earl Grey; ordena 'Engage' y 'Make it so'.",
+        "Se llama Jean-Luc; fue asimilado por los Borg y se convirtió en Locutus."
+      ]
+    },
+    {
+      "word": "L (Death Note)",
+      "hints": [
+        "Detective genio que persigue a Kira en Death Note.",
+        "Se sienta en cuclillas, tiene ojeras y come dulces sin parar.",
+        "Su verdadero nombre es Lawliet; trabaja en la sombra y adora la tarta de fresa."
+      ]
+    },
+    {
+      "word": "Presidente Snow (Los juegos del hambre)",
+      "hints": [
+        "Tirano de Panem en Los juegos del hambre.",
+        "Dictador de Panem que lleva una rosa blanca en la solapa y huele a sangre.",
+        "Se llama Coriolanus y de joven fue mentor de Lucy Gray Baird."
+      ]
+    },
+    {
+      "word": "Don Quijote",
+      "hints": [
+        "Hidalgo manchego que se cree caballero andante.",
+        "Ataca molinos de viento creyéndolos gigantes; su caballo es Rocinante.",
+        "Enloquece leyendo novelas de caballerías; su dama es Dulcinea y su escudero Sancho."
+      ]
+    },
+    {
+      "word": "Truman (Show de Truman)",
+      "hints": [
+        "Protagonista de 'El show de Truman', interpretado por Jim Carrey.",
+        "Vive sin saberlo en un plató gigante donde cada instante se emite por televisión.",
+        "Vive en Seahaven, su apellido es Burbank y teme el mar desde que murió su padre."
+      ]
+    },
+    {
+      "word": "Robinson Crusoe",
+      "hints": [
+        "Náufrago de la novela de Daniel Defoe.",
+        "Pasa 28 años en una isla desierta y tiene como compañero a un hombre llamado Viernes.",
+        "Su apellido familiar era Kreutznaer y naufraga cerca de la desembocadura del Orinoco."
+      ]
+    },
+    {
+      "word": "Dr. Frankenstein (y su monstruo)",
+      "hints": [
+        "Científico creador de un monstruo con partes de cadáveres.",
+        "Estudia en Ingolstadt y da vida a una criatura que luego lo persigue hasta el Ártico.",
+        "Se llama Victor; su prometida Elizabeth muere la noche de bodas."
+      ]
+    },
+    {
+      "word": "Dr. Jekyll (y Mr. Hyde)",
+      "hints": [
+        "Médico londinense con doble personalidad.",
+        "Bebe una poción que libera a su yo malvado; novela de Robert Louis Stevenson.",
+        "Se llama Henry; su amigo el abogado Utterson descubre su secreto."
+      ]
+    },
+    {
+      "word": "Dorian Gray",
+      "hints": [
+        "Joven aristócrata cuyo retrato envejece en su lugar.",
+        "Protagonista de la novela de Oscar Wilde; lord Henry lo empuja al hedonismo.",
+        "Mata al pintor Basil Hallward y acaba apuñalando su propio retrato."
+      ]
+    },
+    {
+      "word": "Ebenezer Scrooge",
+      "hints": [
+        "Avaro protagonista de 'Canción de Navidad' de Dickens.",
+        "Lo visitan el fantasma de su socio Marley y tres espíritus navideños.",
+        "Su empleado es Bob Cratchit y desprecia la Navidad con un 'Bah, paparruchas'."
+      ]
+    },
+    {
+      "word": "Capitán Nemo",
+      "hints": [
+        "Comandante del Nautilus en 'Veinte mil leguas de viaje submarino'.",
+        "Misterioso marino de Julio Verne que desprecia a la sociedad y vive bajo el mar.",
+        "En realidad es el príncipe indio Dakkar; su alias en latín significa 'nadie'."
+      ]
+    },
+    {
+      "word": "Edmond Dantés (Conde de Montecristo)",
+      "hints": [
+        "Marinero marsellés encarcelado injustamente en el castillo de If.",
+        "Marinero que, tras escapar de una cárcel isleña, ejecuta una elaborada venganza.",
+        "Un abate preso le enseña idiomas y le revela un tesoro oculto en una isla."
+      ]
+    },
+    {
+      "word": "Romeo Montesco",
+      "hints": [
+        "Amante de Julieta en la tragedia de Shakespeare.",
+        "Joven de Verona que se casa en secreto con la hija de la familia rival; lo asiste fray Lorenzo.",
+        "Desterrado a Mantua por matar a Teobaldo, bebe veneno en el panteón de su amada."
+      ]
+    },
+    {
+      "word": "Julieta Capuleto",
+      "hints": [
+        "Amante de Romeo en la tragedia de Shakespeare.",
+        "Se casa en secreto con su enamorado y finge su muerte con una poción.",
+        "Su padre la quiere casar con el conde Paris; se apuñala con la daga de su amado."
+      ]
+    },
+    {
+      "word": "Hamlet",
+      "hints": [
+        "Príncipe de Dinamarca de Shakespeare.",
+        "Finge locura tras ver el fantasma de su padre y duda sobre vengarlo.",
+        "Sostiene la calavera de Yorick y es sobrino del rey Claudio."
+      ]
+    },
+    {
+      "word": "Otelo",
+      "hints": [
+        "General moro de Venecia que mata a su esposa Desdémona.",
+        "Tragedia de Shakespeare sobre los celos, manipulada por su alférez Yago.",
+        "Un pañuelo bordado, regalo de su madre, es la falsa 'prueba' de una infidelidad inexistente."
+      ]
+    },
+    {
+      "word": "Batman (Bruce Wayne)",
+      "hints": [
+        "Caballero oscuro de Gotham, alias Bruce Wayne.",
+        "Millonario huérfano de Gotham que combate el crimen con gadgets y una cueva secreta.",
+        "Sus padres murieron en el Crime Alley; su fiel mayordomo se llama Alfred."
+      ]
+    },
+    {
+      "word": "Joker",
+      "hints": [
+        "Archienemigo de Batman con sonrisa permanente.",
+        "Payaso criminal de Gotham, con pelo verde y cara pálida, que adora el caos.",
+        "Cuenta orígenes distintos de sí mismo y tiene una cómplice llamada Harley Quinn."
+      ]
+    },
+    {
+      "word": "Superman (Clark Kent)",
+      "hints": [
+        "Último hijo de Krypton, reportero Clark Kent.",
+        "Periodista del Daily Planet de capa roja; la kriptonita lo debilita.",
+        "Nació como Kal-El; su archienemigo es Lex Luthor."
+      ]
+    },
+    {
+      "word": "Wonder Woman (Diana Prince)",
+      "hints": [
+        "Amazona de Themyscira, también llamada Diana Prince.",
+        "Guerrera amazona con lazo de la verdad y brazaletes que desvían balas.",
+        "Nació del barro modelado por su madre Hipólita; su avión es invisible."
+      ]
+    },
+    {
+      "word": "Spider-Man (Peter Parker)",
+      "hints": [
+        "Chico de Queens picado por una araña radiactiva.",
+        "Lanza telarañas desde las muñecas y trabaja de fotógrafo en el Daily Bugle.",
+        "Lo cría su tía May; el asesinato de su tío Ben lo marcó para siempre."
+      ]
+    },
+    {
+      "word": "Iron Man (Tony Stark)",
+      "hints": [
+        "Armadura roja y dorada del multimillonario Tony Stark.",
+        "Inventor genio con un reactor arc en el pecho; su asistente virtual se llama Jarvis.",
+        "Se casa con Pepper Potts y muere tras usar las Gemas del Infinito en Endgame."
+      ]
+    },
+    {
+      "word": "Capitán América (Steve Rogers)",
+      "hints": [
+        "Supersoldado con escudo que lidera a los Vengadores.",
+        "Se congela en 1945 y despierta en el siglo XXI; su escudo es de vibranium.",
+        "Su amigo de infancia es Bucky; levanta el martillo Mjolnir en Endgame."
+      ]
+    },
+    {
+      "word": "Los alcantara (Cuentame como paso)",
+      "hints": [
+        "Familia de la serie de TVE 'Cuéntame cómo pasó'.",
+        "Familia madrileña del barrio de San Genaro cuya vida refleja la Historia de España desde 1968.",
+        "Antonio y Mercedes son los padres; el hijo Carlos narra la historia."
+      ]
+    },
+    {
+      "word": "Gonzalo (Aguila roja)",
+      "hints": [
+        "Maestro que de noche es el justiciero enmascarado Águila Roja.",
+        "Maestro de escuela del Madrid del siglo XVII que combate la injusticia de noche.",
+        "Lo interpreta David Janer en la serie de TVE ambientada en el Siglo de Oro."
+      ]
+    },
+    {
+      "word": "Dulcinea del Toboso (Don Quijote)",
+      "hints": [
+        "Amada imaginaria del caballero de La Mancha.",
+        "Labradora de aldea a la que un hidalgo idealiza como dama de sus pensamientos.",
+        "En la realidad es Aldonza Lorenzo, hija de labradores, famosa por salar puercos."
+      ]
+    },
+    {
+      "word": "Doctor Strange (Stephen Strange)",
+      "hints": [
+        "Antiguo neurocirujano, ahora Hechicero Supremo de Marvel.",
+        "Cirujano arruinado por un accidente de coche que estudia magia en Kamar-Taj.",
+        "Lleva la Capa de Levitación y guarda el Ojo de Agamotto; vive en Greenwich Village."
+      ]
+    },
+    {
+      "word": "Black Widow (Natasha Romanoff)",
+      "hints": [
+        "Espía rusa de los Vengadores, aliada de Hawkeye.",
+        "Agente entrenada desde niña en la Habitación Roja que se une a los Vengadores.",
+        "Se sacrifica en Vormir para obtener la Gema del Alma."
+      ]
+    },
+    {
+      "word": "Linterna Verde (Hal Jordan)",
+      "hints": [
+        "Piloto de pruebas con un anillo esmeralda de los Guardianes del Universo.",
+        "Su anillo crea construcciones de luz verde, alimentadas por la fuerza de voluntad.",
+        "Sinestro, su mentor, se pasó al lado del miedo; él es de Coast City."
+      ]
+    },
+    {
+      "word": "Flash (Barry Allen)",
+      "hints": [
+        "Velocista de DC, científico forense de Central City.",
+        "Un rayo y unos productos químicos le dieron velocidad sobrehumana.",
+        "Su ciudad es Central City; su enemigo Eobard Thawne viaja desde el siglo XXV."
+      ]
+    },
+    {
+      "word": "Aquaman (Arthur Curry)",
+      "hints": [
+        "Rey de Atlantis, mitad humano y mitad atlante.",
+        "Habla con los animales marinos y blande un tridente poderoso.",
+        "Hijo de la reina Atlanna y de un farero; su medio hermano es Orm."
+      ]
+    },
+    {
+      "word": "Hellboy (Anung Un Rama)",
+      "hints": [
+        "Demonio rojo de cuernos limados, investigador de lo paranormal.",
+        "Creado por Mike Mignola; trabaja para la Agencia de Investigación y Defensa Paranormal.",
+        "Invocado por los nazis en 1944 y criado por el profesor Bruttenholm; su mano derecha es de piedra."
+      ]
+    },
+    {
+      "word": "John Constantine",
+      "hints": [
+        "Exorcista británico con gabardina y cigarrillo, de Hellblazer.",
+        "Mago rubio de Liverpool que engaña a demonios y fuma sin parar.",
+        "Su aspecto se basó en el músico Sting; Keanu Reeves lo interpretó en 2005."
+      ]
+    },
+    {
+      "word": "V (de V de Vendetta)",
+      "hints": [
+        "Anarquista enmascarado de Guy Fawkes que quiere derribar un régimen fascista.",
+        "Protagonista de una novela gráfica de Alan Moore y David Lloyd, y de una película de 2005.",
+        "Lo interpreta Hugo Weaving; el 5 de noviembre es su fecha clave."
+      ]
+    },
+    {
+      "word": "Rorschach (Walter Kovacs)",
+      "hints": [
+        "Vigilante de Watchmen con máscara de manchas cambiantes.",
+        "Detective extremista que escribe un diario y no acepta compromisos.",
+        "Su máscara se hizo con tela de un vestido que encargó Kitty Genovese."
+      ]
+    },
+    {
+      "word": "Sandman (Morfeo)",
+      "hints": [
+        "Rey de los sueños en la obra de Neil Gaiman.",
+        "Uno de los Eternos; controla el mundo onírico y tiene seis hermanos.",
+        "Es hermano de Muerte y Delirio; su reino está en el Sueño."
+      ]
+    },
+    {
+      "word": "Tintín",
+      "hints": [
+        "Reportero belga de Hergé con tupé rubio.",
+        "Viaja con el capitán Haddock y su perro blanco, incluso a la Luna.",
+        "Lo acompañan los detectives Hernández y Fernández; su cabello es un tupé rubio."
+      ]
+    },
+    {
+      "word": "Milú",
+      "hints": [
+        "Fox terrier blanco de Tintín.",
+        "Perro blanco que siente debilidad por el whisky aunque lo dice en pensamientos.",
+        "En inglés se llama Snowy; viaja a la Luna con su amo de tupé."
+      ]
+    },
+    {
+      "word": "Asterix",
+      "hints": [
+        "Guerrero galo de poción mágica y casco alado.",
+        "Su aldea resiste a los romanos; su druida se llama Panoramix.",
+        "Creado por Goscinny y Uderzo en 1959; su mejor amigo cayó en una marmita."
+      ]
+    },
+    {
+      "word": "Obelix",
+      "hints": [
+        "Gigante galo repartidor de menhires.",
+        "Cayó de niño en la marmita de poción mágica y adora el jabalí asado.",
+        "Se enfada si lo llaman gordo y su perro se llama Ideafix."
+      ]
+    },
+    {
+      "word": "Mortadelo",
+      "hints": [
+        "Agente de la TIA, maestro del disfraz.",
+        "Se disfraza hasta de lavadora y su jefe es el superintendente Vicente.",
+        "Su compañero es Filemón; lo creó Francisco Ibáñez."
+      ]
+    },
+    {
+      "word": "Filemón",
+      "hints": [
+        "Agente de la TIA, jefe de su compañero calvo.",
+        "Alto y delgado, de pelo negro; siempre carga con los problemas de su compañero.",
+        "Creado por Ibáñez en 1958; el superintendente Vicente le asigna misiones."
+      ]
+    },
+    {
+      "word": "Mafalda",
+      "hints": [
+        "Niña argentina de Quino que odia la sopa.",
+        "Se preocupa por el mundo y sus problemas; su amiga Susanita sueña con casarse.",
+        "Su amigo Manolito tiene un almacén; su hermano pequeño es Guille."
+      ]
+    },
+    {
+      "word": "Garfield",
+      "hints": [
+        "Gato naranja de Jim Davis, adicto a las lasañas.",
+        "Odia los lunes, adora la lasaña y desprecia a su dueño.",
+        "Vive con Jon y el perro Odie; Jim Davis lo creó en 1978."
+      ]
+    },
+    {
+      "word": "Snoopy",
+      "hints": [
+        "Beagle de Charlie Brown con caseta.",
+        "Se imagina piloto de guerra y escribe novelas en su máquina.",
+        "Su compañero es un pajarito llamado Woodstock; lo creó Charles Schulz."
+      ]
+    },
+    {
+      "word": "Mario",
+      "hints": [
+        "Fontanero de Nintendo con gorra roja.",
+        "Salta sobre goombas y rescata a una princesa del Reino Champiñón.",
+        "Debutó en Donkey Kong como Jumpman; su hermano es Luigi."
+      ]
+    },
+    {
+      "word": "Luigi",
+      "hints": [
+        "Hermano menor del famoso fontanero de Nintendo.",
+        "Alto, delgado y miedoso; lleva gorra y mono verdes.",
+        "Caza fantasmas con una aspiradora llamada Poltergust."
+      ]
+    },
+    {
+      "word": "Princesa Peach",
+      "hints": [
+        "Gobernante del Reino Champiñón, rubia y vestida de rosa.",
+        "Suele ser secuestrada por un rey Koopa y rescatada por un fontanero.",
+        "En versiones antiguas de Occidente se la llamó Toadstool."
+      ]
+    },
+    {
+      "word": "Bowser",
+      "hints": [
+        "Rey de los Koopas, némesis del fontanero.",
+        "Tortuga gigante con caparazón de pinchos que escupe fuego.",
+        "Su hijo, Júnior, hereda su caparazón; su ejército son goombas y koopas."
+      ]
+    },
+    {
+      "word": "Link",
+      "hints": [
+        "Héroe de Hyrule con gorro verde y Espada Maestra.",
+        "Elegido por la Trifuerza del Valor, salva a una princesa rubia.",
+        "Su compañera hada es Navi; toca la ocarina del tiempo."
+      ]
+    },
+    {
+      "word": "Zelda",
+      "hints": [
+        "Princesa de Hyrule que da nombre a la saga de Nintendo.",
+        "Posee la Trifuerza de la Sabiduría y a menudo es rehén de Ganon.",
+        "En Ocarina of Time se disfraza de ninja Sheik."
+      ]
+    },
+    {
+      "word": "Ganon (Ganondorf)",
+      "hints": [
+        "Rey del mal de Hyrule, némesis de Link.",
+        "Líder de los gerudo que roba la Trifuerza del Poder.",
+        "Su forma bestial es un cerdo demoníaco; nació como único varón gerudo en cien años."
+      ]
+    },
+    {
+      "word": "Samus Aran",
+      "hints": [
+        "Cazarrecompensas de Metroid, mujer bajo la armadura.",
+        "Su traje tiene un cañón en el brazo y se transforma en una morfosfera.",
+        "Criada por los chozo del planeta Zebes; su rival es el dragón Ridley."
+      ]
+    },
+    {
+      "word": "Capitan Kirk (Star Trek: Original)",
+      "hints": [
+        "Capitán de la Enterprise original, con Spock y McCoy.",
+        "Su primer oficial es un vulcaniano de orejas puntiagudas; su médico es McCoy.",
+        "Es el único cadete que superó el test Kobayashi Maru, haciendo trampa."
+      ]
+    },
+    {
+      "word": "Kirby",
+      "hints": [
+        "Bolita rosa de HAL Laboratory que se traga a sus enemigos.",
+        "Copia las habilidades de quienes aspira; vive en Dream Land.",
+        "Lo creó Masahiro Sakurai y su rival es el rey Dedede."
+      ]
+    },
+    {
+      "word": "Sonic the Hedgehog",
+      "hints": [
+        "Erizo azul de Sega que corre más rápido que el sonido.",
+        "Recoge anillos dorados y detiene los planes de un científico bigotudo.",
+        "Lo acompaña Tails, un zorro de dos colas; su zona inicial es Green Hill."
+      ]
+    },
+    {
+      "word": "Dr. Eggman (Robotnik)",
+      "hints": [
+        "Científico calvo y bigotudo, némesis de Sonic.",
+        "Construye máquinas para encerrar animales y convertirlos en esbirros mecánicos.",
+        "Su coeficiente intelectual es de 300 y su apodo alude a un huevo."
+      ]
+    },
+    {
+      "word": "Lara Croft (Tomb Raider)",
+      "hints": [
+        "Arqueóloga británica de Tomb Raider.",
+        "Aristócrata británica que explora tumbas con dos pistolas y una trenza.",
+        "Vive en una mansión con su mayordomo Winston; la interpretó Angelina Jolie."
+      ]
+    },
+    {
+      "word": "Kratos (God of War)",
+      "hints": [
+        "Espartano de God of War, hijo de Zeus.",
+        "Fantasma de Esparta de piel blanca y cadenas; mató a Ares.",
+        "Su hijo es Atreus y empuña el hacha Leviatán."
+      ]
+    },
+    {
+      "word": "Nathan Drake (Uncharted)",
+      "hints": [
+        "Cazatesoros de Uncharted, heredero de un famoso corsario.",
+        "Aventurero sarcástico que escala ruinas buscando tesoros legendarios.",
+        "Su mentor Sully fuma puros; su esposa es la periodista Elena."
+      ]
+    },
+    {
+      "word": "Ellie (The Last of Us)",
+      "hints": [
+        "Joven inmune a la infección fúngica de The Last of Us.",
+        "Adolescente sarcástica que toca la guitarra; Joel la escolta por el país.",
+        "Tiene una mordedura en el brazo y es inmune; su madre se llamaba Anna."
+      ]
+    },
+    {
+      "word": "Joel (The Last of Us)",
+      "hints": [
+        "Contrabandista tejano que escolta a Ellie.",
+        "Padre que pierde a su hija Sarah en el primer brote y sobrevive veinte años.",
+        "Su hermano se llama Tommy; ambos son de Texas."
+      ]
+    },
+    {
+      "word": "Cloud Strife (Final Fantasy VII)",
+      "hints": [
+        "Exsoldado de Shinra con espada gigante.",
+        "Mercenario rubio con una espada enorme, al servicio de Avalancha en Midgar.",
+        "Su enemigo es Sephiroth y su amiga de infancia es Tifa."
+      ]
+    },
+    {
+      "word": "Sephiroth (Final Fantasy VII)",
+      "hints": [
+        "Villano de pelo plateado y katana Masamune.",
+        "Antiguo soldado héroe de leyenda que ansía ser un dios con Meteoro.",
+        "Es el 'Ángel de un ala'; incendia Nibelheim."
+      ]
+    },
+    {
+      "word": "Geralt de Rivia (The Witcher)",
+      "hints": [
+        "Brujo de pelo blanco y ojos de gato que caza monstruos.",
+        "Cazador de bestias con dos espadas, una de plata y otra de acero, con mutaciones.",
+        "Su amor es la hechicera Yennefer y su yegua se llama Sardinilla."
+      ]
+    },
+    {
+      "word": "Ciri (The Witcher)",
+      "hints": [
+        "Princesa de Cintra de pelo ceniza y cicatriz en la mejilla.",
+        "Joven de ojos verdes con sangre élfica que viaja a otros mundos mediante portales.",
+        "Es la Leona de Cintra y heredera de la Sangre Antigua."
+      ]
+    },
+    {
+      "word": "Master Chief (Halo)",
+      "hints": [
+        "Spartan II con armadura Mjolnir y casco verde.",
+        "Soldado de élite sin rostro que lucha contra un imperio alienígena.",
+        "Su nombre real es John-117; su inteligencia artificial es Cortana."
+      ]
+    },
+    {
+      "word": "Doomguy (Doom Slayer)",
+      "hints": [
+        "Marine espacial de id Software que masacra demonios.",
+        "Su lema es 'rip and tear'; mata demonios con una escopeta.",
+        "Su mascota era una conejita llamada Daisy."
+      ]
+    },
+    {
+      "word": "Solid Snake (Metal Gear Solid)",
+      "hints": [
+        "Espía sigiloso de Konami, clon de Big Boss.",
+        "Se infiltra en bases escondido en una caja de cartón; trabaja para FOXHOUND.",
+        "Su voz es la de David Hayter; usa el alias Iroquois Pliskin."
+      ]
+    },
+    {
+      "word": "Big Boss (Metal Gear Solid)",
+      "hints": [
+        "Soldado legendario, creador de Outer Heaven y padre de Snake.",
+        "Mercenario legendario con parche y cuerno que fundó un ejército sin patria.",
+        "Antes fue Naked Snake y su mentora murió por orden de su país."
+      ]
+    },
+    {
+      "word": "Gordon Freeman (Half-Life)",
+      "hints": [
+        "Físico del laboratorio Black Mesa, protagonista de Half-Life.",
+        "Científico mudo con palanca y traje HEV que enfrenta alienígenas.",
+        "Es doctor en física del MIT; el misterioso G-Man lo recluta."
+      ]
+    },
+    {
+      "word": "Chell (Portal)",
+      "hints": [
+        "Sujeto de pruebas del laboratorio Aperture Science.",
+        "Prisionera muda que resuelve puzles con una pistola de agujeros dimensionales.",
+        "Una IA sádica llamada GLaDOS le promete una tarta que es mentira."
+      ]
+    },
+    {
+      "word": "Padme Amidale (Star Wars I)",
+      "hints": [
+        "Senadora de Naboo, madre de Luke y Leia, esposa de Anakin.",
+        "Antigua reina y senadora que se enamora de un Jedi en la precuela.",
+        "Interpretada por Natalie Portman; muere tras dar a luz a mellizos."
+      ]
+    },
+    {
+      "word": "Crash Bandicoot",
+      "hints": [
+        "Marsupial naranja de Naughty Dog.",
+        "Gira como una peonza y recoge frutas wumpa; su hermana es Coco.",
+        "Su archienemigo es el doctor Neo Cortex; su máscara protectora es Aku Aku."
+      ]
+    },
+    {
+      "word": "Spyro the Dragon",
+      "hints": [
+        "Dragoncito morado que escupe fuego en PlayStation.",
+        "Pequeño y morado, con alas doradas; recorre mundos para liberar a sus semejantes.",
+        "Su amiga libélula Sparx indica su salud según el color."
+      ]
+    },
+    {
+      "word": "Steve (Minecraft)",
+      "hints": [
+        "Avatar cúbico del juego de Mojang que mina bloques.",
+        "Construye casas, lucha contra creepers y se refugia por la noche.",
+        "Su compañera de skin por defecto es Alex; vive en el Overworld."
+      ]
+    },
+    {
+      "word": "Leon S. Kennedy (Resident Evil)",
+      "hints": [
+        "Policía novato que sobrevive en Raccoon City.",
+        "Agente que rescata a la hija del presidente en una aldea española.",
+        "Combate con cuchillo y escopeta; su amor imposible es la espía Ada Wong."
+      ]
+    },
+    {
+      "word": "Jill Valentine (Resident Evil)",
+      "hints": [
+        "Miembro de S.T.A.R.S. especialista en cerraduras.",
+        "Cuando la mansión se llena de zombis, lucha junto a Chris Redfield.",
+        "Una criatura con lanzacohetes la persigue por Raccoon City."
+      ]
+    },
+    {
+      "word": "Albert Wesker (Resident Evil)",
+      "hints": [
+        "Villano con gafas de sol de Umbrella.",
+        "Traiciona a S.T.A.R.S., se infecta con un virus y gana superfuerza.",
+        "Lidera el equipo Alpha de S.T.A.R.S.; su plan final es el virus Uroboros."
+      ]
+    },
+    {
+      "word": "Dante (Devil May Cry)",
+      "hints": [
+        "Cazademonios de pelo blanco y abrigo rojo.",
+        "Mitad humano y mitad demonio; su arma estrella es la espada Rebellion.",
+        "Su hermano gemelo es Vergil; su madre se llamaba Eva."
+      ]
+    },
+    {
+      "word": "Vergil (Devil May Cry)",
+      "hints": [
+        "Gemelo de Dante, de pelo peinado hacia atrás y katana.",
+        "Rival ambicioso que busca el poder de su padre, el caballero Sparda.",
+        "Su katana Yamato corta dimensiones."
+      ]
+    },
+    {
+      "word": "Bayonetta",
+      "hints": [
+        "Bruja de PlatinumGames con pistolas en los tacones.",
+        "Su pelo la viste y derrota ángeles con combos espectaculares.",
+        "De niña se llamaba Cereza; su rival es la bruja Jeanne."
+      ]
+    },
+    {
+      "word": "Charlie y la fabrica de chocolate",
+      "hints": [
+        "Niño pobre que gana un billete dorado de Willy Wonka.",
+        "Vive en una casa humilde con cuatro abuelos que comparten una sola cama.",
+        "Hereda el negocio de un excéntrico confitero con trabajadores oompa-loompas."
+      ]
+    },
+    {
+      "word": "Winnie the Pooh",
+      "hints": [
+        "Osito amarillo de Disney que adora la miel.",
+        "Vive en el Bosque de los Cien Acres con Piglet y Tigger.",
+        "Creado por A. A. Milne; su amigo humano es Christopher Robin."
+      ]
+    },
+    {
+      "word": "Pippi Calzaslargas (Pippi Langstrumpf)",
+      "hints": [
+        "Niña sueca de Astrid Lindgren con trenzas rojas.",
+        "Vive sin padres con un mono y un caballo; es la niña más fuerte del mundo.",
+        "Su padre es un capitán que es rey de una isla; su casa es Villa Mamaloca."
+      ]
+    },
+    {
+      "word": "Heidi (Heidi)",
+      "hints": [
+        "Niña huérfana de los Alpes suizos que vive con su abuelo.",
+        "Hace amistad con Clara y con Pedro el cabrero en las montañas.",
+        "Su tía Dete la lleva a Fráncfort; la novela es de Johanna Spyri."
+      ]
+    },
+    {
+      "word": "El Principito (Le Petit Prince)",
+      "hints": [
+        "Niño rubio del asteroide B-612, de Saint-Exupéry.",
+        "Conoce a un zorro y a un aviador varado en el desierto.",
+        "Cuida una rosa con cuatro espinas y tres volcanes en su pequeño mundo."
+      ]
+    },
+    {
+      "word": "Mary Poppins",
+      "hints": [
+        "Niñera mágica de los Banks con paraguas.",
+        "Llega con el viento del este y canta 'Supercalifragilisticoespialidoso'.",
+        "Su bolso sin fondo guarda un perchero y una lámpara; cuida a Jane y Michael."
+      ]
+    },
+    {
+      "word": "Peter Pan",
+      "hints": [
+        "Niño que no quiere crecer y vuela al País de Nunca Jamás.",
+        "Pierde su sombra y se la cose Wendy; lo guía un hada de polvo.",
+        "Su archienemigo teme al cocodrilo; su fiel hada es Campanilla."
+      ]
+    },
+    {
+      "word": "Capitán Garfio (Captain Hook)",
+      "hints": [
+        "Pirata enemigo de Peter Pan, con un gancho en la mano.",
+        "Un cocodrilo que se tragó un reloj lo persigue desde que le cortó la mano.",
+        "Su barco se llama Jolly Roger; su fiel ayudante es el señor Smee."
+      ]
+    },
+    {
+      "word": "Dr. Who",
+      "hints": [
+        "Señor del Tiempo de Gallifrey que viaja en una cabina azul.",
+        "Se regenera en nuevos cuerpos; su nave es más grande por dentro.",
+        "Sus enemigos son los Daleks y su nave se llama TARDIS."
+      ]
+    }
+  ]
+}

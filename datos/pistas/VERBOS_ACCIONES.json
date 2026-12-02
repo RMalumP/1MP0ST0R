@@ -1,0 +1,806 @@
+{
+  "id": "VERBOS_ACCIONES",
+  "name": "VERBOS ACCIONES",
+  "words": [
+    {
+      "word": "Correr",
+      "hints": [
+        "Desplazarse a pie rápidamente.",
+        "Acción típica de un atleta en una maratón.",
+        "Dorsal en el pecho, zapatillas ligeras y un cronómetro que marca el ritmo de cada kilómetro."
+      ]
+    },
+    {
+      "word": "Caminar",
+      "hints": [
+        "Desplazarse a pie a paso normal.",
+        "Lo hace quien pasea por el parque o va a la tienda de la esquina sin coche ni bus.",
+        "Un peregrino con bastón y mochila lo hace durante semanas hacia Santiago."
+      ]
+    },
+    {
+      "word": "Saltar",
+      "hints": [
+        "Impulsarse hacia arriba con las piernas.",
+        "Lo hace el conejo, el canguro o quien pasa por encima de un charco.",
+        "Pértiga, vallas y comba: cada una exige despegar los pies del suelo."
+      ]
+    },
+    {
+      "word": "Nadar",
+      "hints": [
+        "Desplazarse en el agua con los brazos y las piernas.",
+        "Se aprende con flotador y manguitos; estilos: crol, braza, espalda y mariposa.",
+        "Gorro, gafas y calles marcadas con corchos en una piscina olímpica."
+      ]
+    },
+    {
+      "word": "Volar",
+      "hints": [
+        "Desplazarse por el aire.",
+        "Lo hace un avión tras despegar, o una cometa cuando sopla el viento.",
+        "Ícaro lo intentó con cera y plumas, y el sol le estropeó el plan."
+      ]
+    },
+    {
+      "word": "Caer",
+      "hints": [
+        "Bajar o desplazarse hacia abajo por la gravedad.",
+        "Lo que le pasó a una manzana ante Newton, según la anécdota.",
+        "Cáscara de plátano en la acera, un resbalón y el trasero al suelo."
+      ]
+    },
+    {
+      "word": "Levantarse",
+      "hints": [
+        "Ponerse de pie después de estar sentado o acostado.",
+        "Acción de salir de la cama por la mañana.",
+        "Lo hace quien oye el despertador y deja el colchón."
+      ]
+    },
+    {
+      "word": "Sentarse",
+      "hints": [
+        "Ponerse en una silla o asiento.",
+        "Lo haces al llegar al cine, al subir a un banco del parque o al llegar a la mesa.",
+        "Se doblan rodillas y caderas hasta que el trasero encuentra apoyo; las sillas musicales giran en torno a esto."
+      ]
+    },
+    {
+      "word": "Acostarse",
+      "hints": [
+        "Tumbarse en la cama para dormir.",
+        "Lo haces tras ponerte el pijama y apagar la luz, antes de cerrar los ojos.",
+        "Pijama, cuento y beso de buenas noches al final del día."
+      ]
+    },
+    {
+      "word": "Dormir",
+      "hints": [
+        "Descansar con los ojos cerrados y perdida de consciencia.",
+        "Lo hacen los osos en invierno y tú con almohada, en la noche.",
+        "Contar ovejas es el remedio clásico para lograrlo."
+      ]
+    },
+    {
+      "word": "Despertarse",
+      "hints": [
+        "Salir del sueño.",
+        "Lo provoca un reloj con alarma, o el canto del gallo al amanecer.",
+        "Un pitido insistente en la mesilla y el mundo vuelve a existir tras la noche."
+      ]
+    },
+    {
+      "word": "Soñar",
+      "hints": [
+        "Imaginar historias mientras se duerme.",
+        "Ocurre en la fase REM; a veces es una pesadilla, a veces algo feliz.",
+        "Una película que solo ve quien tiene los párpados cerrados y la cabeza en la almohada."
+      ]
+    },
+    {
+      "word": "Comer",
+      "hints": [
+        "Ingerir alimentos.",
+        "Se hace con cubiertos en la mesa; a mediodía se llama almuerzo.",
+        "Tenedor, cuchillo y mantel: tres platos y postre en Navidad."
+      ]
+    },
+    {
+      "word": "Beber",
+      "hints": [
+        "Ingerir líquidos.",
+        "Lo hace el sediento con un vaso o una botella tras hacer deporte.",
+        "Brindis con copas alzadas y un sorbo final: ¡chin chin!"
+      ]
+    },
+    {
+      "word": "Cocinar",
+      "hints": [
+        "Preparar alimentos con calor.",
+        "Lo hace el chef con fuego, sartén y ollas.",
+        "Con delantal, fogón y receta, se prepara la comida."
+      ]
+    },
+    {
+      "word": "Freír",
+      "hints": [
+        "Cocinar alimentos en aceite caliente.",
+        "Convierte la patata cruda en crujiente y el huevo en puntilla.",
+        "Sartén, chisporroteo de aceite y croquetas doradas a punto de salir."
+      ]
+    },
+    {
+      "word": "Hervir",
+      "hints": [
+        "Cocinar en agua a alta temperatura.",
+        "Acción de calentar un líquido hasta que borbotee.",
+        "Burbujas en una olla de agua puesta al fuego, a 100 grados."
+      ]
+    },
+    {
+      "word": "Asar",
+      "hints": [
+        "Cocinar alimentos al horno o a la brasa.",
+        "Se hace al cordero en Castilla, a las castañas en otoño y a las sardinas en verano.",
+        "Barbacoa del domingo: carbón, humo y chuletas sobre las brasas."
+      ]
+    },
+    {
+      "word": "Picar (trocear con cuchillo)",
+      "hints": [
+        "Cortar alimentos en trozos pequeños.",
+        "Lo hace quien corta cebolla en dados menudos sobre una tabla.",
+        "Tabla de madera, filo afilado y lágrimas con la cebolla."
+      ]
+    },
+    {
+      "word": "Mezclar",
+      "hints": [
+        "Unir varios ingredientes o cosas.",
+        "Acción de remover para que se integren.",
+        "Cuchara en un bol, harina y huevos que acaban formando una masa."
+      ]
+    },
+    {
+      "word": "Lavar",
+      "hints": [
+        "Limpiar con agua y jabón.",
+        "Se hace con detergente en el tambor de un electrodoméstico, o con champú en el pelo.",
+        "Enjabonar, aclarar y centrifugar: tres pasos para que la ropa huela a limpio."
+      ]
+    },
+    {
+      "word": "Limpiar",
+      "hints": [
+        "Quitar la suciedad de un lugar.",
+        "Acción de dejar una superficie reluciente.",
+        "Con fregona, bayeta y jabón, desaparecen el polvo y las manchas."
+      ]
+    },
+    {
+      "word": "Barrer",
+      "hints": [
+        "Limpiar el suelo con una escoba.",
+        "Se hace con una escoba y un recogedor, juntando el polvo en un montón.",
+        "Hojas secas del otoño en la acera y alguien con un utensilio de cerdas largas."
+      ]
+    },
+    {
+      "word": "Fregar",
+      "hints": [
+        "Limpiar el suelo o los platos con agua y jabón.",
+        "Lo hace quien, tras la cena, restriega la vajilla con estropajo y espuma.",
+        "Estropajo, lavavajillas y montones de platos sucios tras una comilona."
+      ]
+    },
+    {
+      "word": "Secar",
+      "hints": [
+        "Quitar la humedad.",
+        "Lo hace el sol con la ropa colgada, o una toalla con las manos mojadas.",
+        "Tendedero, pinzas y un día de viento: la colada pierde el agua."
+      ]
+    },
+    {
+      "word": "Planchar",
+      "hints": [
+        "Alisar la ropa con una plancha caliente.",
+        "Acción de quitar las arrugas a una camisa.",
+        "Tabla, vapor y calor para dejar lisa una camisa arrugada."
+      ]
+    },
+    {
+      "word": "Coser",
+      "hints": [
+        "Unir telas con hilo y aguja.",
+        "Se hace con dedal, hilo y aguja para arreglar un botón o un dobladillo.",
+        "Un sastre con metro al cuello y pespuntes en la manga de un traje."
+      ]
+    },
+    {
+      "word": "Tejer",
+      "hints": [
+        "Entrelazar hilos para hacer tela o prendas.",
+        "Se hace con ganchillo o dos agujas para crear bufandas y jerséis de lana.",
+        "Penélope lo hacía de día y lo deshacía de noche para esperar a Ulises."
+      ]
+    },
+    {
+      "word": "Pintar (aplicar pintura)",
+      "hints": [
+        "Cubrir una superficie con pintura.",
+        "Acción de dar color a una pared o un cuadro.",
+        "Pincel, rodillo y bote de color; lo haces con una brocha en la fachada."
+      ]
+    },
+    {
+      "word": "Dibujar (hacer trazos)",
+      "hints": [
+        "Hacer trazos con lápiz o rotulador.",
+        "Acción de crear imágenes sobre papel.",
+        "Con lápiz, goma y folio, un boceto va tomando forma."
+      ]
+    },
+    {
+      "word": "Escribir",
+      "hints": [
+        "Representar palabras con letras.",
+        "Acción de plasmar texto en papel o pantalla.",
+        "Bolígrafo, teclado o tiza para formar frases en un cuaderno."
+      ]
+    },
+    {
+      "word": "Leer",
+      "hints": [
+        "Interpretar lo escrito.",
+        "Se hace con libros, periódicos o menús, siguiendo las líneas con la vista.",
+        "Gafas puestas, lomo de un libro y una página que se pasa con el dedo."
+      ]
+    },
+    {
+      "word": "Hablar",
+      "hints": [
+        "Expresarse con palabras.",
+        "Acción de comunicarse oralmente.",
+        "Lo hacen los labios y la lengua cuando dialogas por teléfono."
+      ]
+    },
+    {
+      "word": "Escuchar",
+      "hints": [
+        "Prestar atención a un sonido.",
+        "Lo hace quien atiende en silencio a un amigo, a la radio o a una melodía.",
+        "Auriculares puestos, o la oreja atenta a una conversación."
+      ]
+    },
+    {
+      "word": "Mirar",
+      "hints": [
+        "Dirigir la vista hacia algo.",
+        "Lo haces hacia el cielo para ver estrellas, o hacia el reloj para saber la hora.",
+        "Ojos clavados en un escaparate, un paisaje o una pantalla, sin tocar nada."
+      ]
+    },
+    {
+      "word": "Ver",
+      "hints": [
+        "Percibir con los ojos.",
+        "Lo que se hace con una película en el cine o con un paisaje al abrir la ventana.",
+        "Lo que hace cualquiera con vista cuando abre los párpados y entra la luz."
+      ]
+    },
+    {
+      "word": "Observar",
+      "hints": [
+        "Mirar con atención y detenimiento.",
+        "Lo hace un biólogo con una lupa, o un detective que vigila una casa.",
+        "Lo hace un científico con prismáticos o con un microscopio."
+      ]
+    },
+    {
+      "word": "Oler (olfatear)",
+      "hints": [
+        "Percibir olores con la nariz.",
+        "Lo haces ante una flor, un perfume o un guiso que hierve en la cocina.",
+        "Un perro lo hace con el hocico pegado al suelo para seguir un rastro."
+      ]
+    },
+    {
+      "word": "Tocar (palpar)",
+      "hints": [
+        "Percibir con la piel.",
+        "Lo haces con la mano sobre algo para saber si está caliente, áspero o suave.",
+        "Lo que hacen las yemas de los dedos al recorrer los puntos del braille."
+      ]
+    },
+    {
+      "word": "Saborear (gustar)",
+      "hints": [
+        "Percibir el sabor de un alimento.",
+        "Acción de degustar despacio la comida.",
+        "Lengua, paladar y un bocado exquisito que se disfruta sin prisa."
+      ]
+    },
+    {
+      "word": "Morder",
+      "hints": [
+        "Cortar con los dientes.",
+        "Lo hace el perro con un hueso o tú con una manzana crujiente.",
+        "Colmillos de un vampiro o de un perro enfadado sobre la piel."
+      ]
+    },
+    {
+      "word": "Masticar",
+      "hints": [
+        "Triturar la comida con los dientes.",
+        "Acción de mover la comida en la boca.",
+        "Las muelas trabajan sobre un bocado antes de tragar."
+      ]
+    },
+    {
+      "word": "Tragar",
+      "hints": [
+        "Hacer pasar la comida al estómago.",
+        "Lo haces con una pastilla y un poco de agua; es el paso final al comer.",
+        "Una nuez que sube y baja en el cuello de quien deja pasar el bocado."
+      ]
+    },
+    {
+      "word": "Respirar",
+      "hints": [
+        "Tomar aire y expulsarlo.",
+        "Acción de inhalar y exhalar.",
+        "Pulmones que se llenan y vacían sin que lo pienses, día y noche."
+      ]
+    },
+    {
+      "word": "Tosar",
+      "hints": [
+        "Expulsar aire con fuerza de los pulmones.",
+        "Lo provoca un catarro, el humo o una miga que se va por mal sitio.",
+        "Jarabe, pañuelo y carraspeo en la sala de cine en pleno silencio."
+      ]
+    },
+    {
+      "word": "Estornudar",
+      "hints": [
+        "Expulsar aire por nariz y boca de forma brusca.",
+        "Acción refleja típica de los resfriados.",
+        "Un '¡achís!' seguido de un '¡Jesús!' de quien está cerca."
+      ]
+    },
+    {
+      "word": "Bostezar",
+      "hints": [
+        "Abrir la boca ampliamente por sueño o aburrimiento.",
+        "Acción involuntaria al estar cansado.",
+        "Se contagia en clase o en una reunión larga y aburrida."
+      ]
+    },
+    {
+      "word": "Reír (reírse)",
+      "hints": [
+        "Expresar alegría con sonidos y gestos.",
+        "Un chiste, una cosquilla o un tropiezo ajeno la provocan, a veces hasta llorar.",
+        "Las comisuras suben, los ojos se arrugan y la barriga duele de tanto chiste."
+      ]
+    },
+    {
+      "word": "Llorar",
+      "hints": [
+        "Derramar lágrimas por emoción o dolor.",
+        "Lo hace un bebé con hambre o quien pela cebolla sin cuidado.",
+        "Pañuelo, ojos rojos y una película triste que rompe el corazón."
+      ]
+    },
+    {
+      "word": "Gritar",
+      "hints": [
+        "Hablar muy alto.",
+        "Se hace en un estadio al marcar un gol, o por susto en una casa del terror.",
+        "Garganta en carne viva tras un concierto, un estadio o una pelea de vecinos."
+      ]
+    },
+    {
+      "word": "Susurrar",
+      "hints": [
+        "Hablar en voz muy baja.",
+        "Acción de decir algo al oído.",
+        "Secretos dichos en voz bajita junto a la oreja, en una biblioteca."
+      ]
+    },
+    {
+      "word": "Cantar",
+      "hints": [
+        "Producir sonidos melodiosos con la voz.",
+        "Lo hace un tenor en la ópera o un grupo de niños en un coro.",
+        "Gallo al amanecer, ruiseñor en la rama y tú en la ducha desafinando."
+      ]
+    },
+    {
+      "word": "Bailar",
+      "hints": [
+        "Mover el cuerpo al ritmo de la música.",
+        "Se hace en pareja con tango o en solitario; a veces se pisa el pie sin querer.",
+        "Pista con luces, zapatos y un compás que obliga a mover las caderas."
+      ]
+    },
+    {
+      "word": "Tocar instrumento (musical)",
+      "hints": [
+        "Interpretar música con un instrumento.",
+        "Lo hace un pianista con las teclas o un guitarrista con las cuerdas.",
+        "Cuerdas, teclas o aire ante un atril con la partitura abierta."
+      ]
+    },
+    {
+      "word": "Trepar (escalar)",
+      "hints": [
+        "Subir por una superficie agarrando y pisando.",
+        "Acción de ascender por un árbol o una pared.",
+        "Lo hace un niño en un árbol, o un gato por una cuerda."
+      ]
+    },
+    {
+      "word": "Gatear",
+      "hints": [
+        "Desplazarse a cuatro patas.",
+        "Ocurre hacia los ocho meses, antes de los primeros pasos; el suelo es su pista.",
+        "Rodillas y palmas en el suelo del salón y mamá detrás con la cámara."
+      ]
+    },
+    {
+      "word": "Rodar",
+      "hints": [
+        "Moverse girando sobre sí mismo.",
+        "Lo hace una bola de nieve por una ladera, ganando tamaño.",
+        "Una piedra que no se detiene no cría musgo, dice el refrán."
+      ]
+    },
+    {
+      "word": "Girar",
+      "hints": [
+        "Dar vueltas alrededor de un eje.",
+        "Lo hace la Tierra sobre su eje, o el volante al tomar una curva.",
+        "Veleta, trompo y tiovivo: tres cosas que dan vueltas."
+      ]
+    },
+    {
+      "word": "Doblar (plegar)",
+      "hints": [
+        "Dar forma curva a algo.",
+        "Papel, camisetas o sábanas que se hacen más pequeños con pliegues.",
+        "Hacer una avioneta de papel o ordenar la colada exige esto."
+      ]
+    },
+    {
+      "word": "Estirar (tensar)",
+      "hints": [
+        "Alargar o extender algo.",
+        "Lo hacen los gatos al despertar y los atletas antes de correr.",
+        "Chicle que se alarga en un hilo entre los dedos, o un muelle antes de recogerse."
+      ]
+    },
+    {
+      "word": "Empujar",
+      "hints": [
+        "Hacer fuerza para mover algo hacia delante.",
+        "Se hace a una puerta con el cartel 'push' o a un carrito de supermercado.",
+        "Coche sin gasolina, varios amigos detrás y la fuerza de todos en la carretera."
+      ]
+    },
+    {
+      "word": "Tirar (halar o jalar)",
+      "hints": [
+        "Hacer fuerza para atraer algo hacia sí.",
+        "Se hace a la cadena de la cisterna, a la cuerda del timbre y a una soga en el juego de equipos.",
+        "Cuerda, bando contrario y línea central marcada en el suelo: gana quien arrastre al otro."
+      ]
+    },
+    {
+      "word": "Levantar (alzar un peso)",
+      "hints": [
+        "Mover algo hacia arriba.",
+        "Lo hace un atleta con una barra cargada de discos sobre la cabeza.",
+        "Pesas, magnesio en las manos y un gemido de esfuerzo antes de dejarlas caer."
+      ]
+    },
+    {
+      "word": "Sostener (mantener agarrado)",
+      "hints": [
+        "Mantener algo agarrado sin que se caiga.",
+        "Acción de sujetar un objeto con las manos.",
+        "Un camarero con una bandeja llena evita que se caiga."
+      ]
+    },
+    {
+      "word": "Agarrar (asir)",
+      "hints": [
+        "Coger algo con fuerza.",
+        "Lo hace la mano que se aferra al pasamanos del autobús.",
+        "Un náufrago a un tronco, un niño a la mano de su madre, un trapecista a la barra."
+      ]
+    },
+    {
+      "word": "Soltar (dejar libre)",
+      "hints": [
+        "Dejar de sujetar algo.",
+        "Lo hace quien abre la mano y deja ir el globo, la cuerda o el perro atado.",
+        "Candado abierto, grilletes fuera y un preso que sale a la calle."
+      ]
+    },
+    {
+      "word": "Abrir",
+      "hints": [
+        "Descubrir o separar lo que estaba cerrado.",
+        "Se hace con llave a una cerradura, con abrelatas a una conserva o a una ventana para ventilar.",
+        "'Sésamo', dijo Alí Babá ante la cueva de los cuarenta ladrones, y la roca cedió."
+      ]
+    },
+    {
+      "word": "Cerrar",
+      "hints": [
+        "Tapar o asegurar algo con llave o pestillo.",
+        "Acción de echar la llave a una puerta.",
+        "Lo haces con una puerta, un grifo o un cajón al terminar."
+      ]
+    },
+    {
+      "word": "Encender (prender fuego o electricidad)",
+      "hints": [
+        "Hacer que algo empiece a funcionar o arder.",
+        "Acción de dar al interruptor de la luz.",
+        "Con cerilla o con un interruptor, hay llama o luz donde antes no había."
+      ]
+    },
+    {
+      "word": "Apagar (extinguir)",
+      "hints": [
+        "Hacer que algo deje de funcionar o arder.",
+        "Se hace a una vela soplando, al móvil con un botón o a un incendio con agua.",
+        "Bomberos con manguera, un soplido sobre las velas de tarta y botón rojo en la tele."
+      ]
+    },
+    {
+      "word": "Conectar",
+      "hints": [
+        "Unir dos cosas para que funcionen.",
+        "Se hace con el wifi, un cable USB o una videollamada con un amigo lejano.",
+        "Bluetooth, auricular y emparejamiento: un pitido y ya suena la música."
+      ]
+    },
+    {
+      "word": "Desconectar",
+      "hints": [
+        "Separar lo que estaba unido.",
+        "Lo hace quien tira del enchufe, o quien guarda el móvil durante sus vacaciones.",
+        "Quitar la clavija de la pared; o dejar de leer el correo en vacaciones."
+      ]
+    },
+    {
+      "word": "Cargar (una batería)",
+      "hints": [
+        "Dar energía a una batería.",
+        "Acción de enchufar el móvil para que tenga energía.",
+        "Un cable y un enchufe para el móvil por la noche."
+      ]
+    },
+    {
+      "word": "Guardar (almacenar)",
+      "hints": [
+        "Poner algo en un lugar para conservarlo.",
+        "Acción de archivar un documento.",
+        "Pulsar el disquete del programa, o meter juguetes en un baúl."
+      ]
+    },
+    {
+      "word": "Buscar (tratar de hallar)",
+      "hints": [
+        "Intentar encontrar algo o a alguien.",
+        "Lo haces con las llaves perdidas, revolviendo cajones y cojines.",
+        "Lo hacen los sabuesos con el olfato, o tú al teclear en Google."
+      ]
+    },
+    {
+      "word": "Encontrar (hallar)",
+      "hints": [
+        "Descubrir algo que se buscaba.",
+        "Acción de toparse con lo perdido.",
+        "¡Eureka! Aparecen las gafas que estaban en tu frente."
+      ]
+    },
+    {
+      "word": "Perder (extraviar)",
+      "hints": [
+        "Dejar de tener algo por descuido.",
+        "Lo haces con las llaves, un paraguas o un partido con goles en contra.",
+        "Cartel de 'se busca' con la foto de un gato y un dueño con ojos tristes."
+      ]
+    },
+    {
+      "word": "Recordar (traer a la memoria)",
+      "hints": [
+        "Volver a tener en la mente algo pasado.",
+        "Acción de acordarse de un hecho o una persona.",
+        "Una foto antigua o una canción te devuelve a la infancia."
+      ]
+    },
+    {
+      "word": "Olvidar (no recordar)",
+      "hints": [
+        "Dejar de tener en la memoria.",
+        "Acción de no acordarse de algo.",
+        "Se te escapa dónde dejaste las llaves o el cumpleaños de alguien."
+      ]
+    },
+    {
+      "word": "Pensar (reflexionar)",
+      "hints": [
+        "Usar la mente para formar ideas.",
+        "Acción de meditar antes de decidir.",
+        "La frente arrugada y un dedo en la sien, dándole vueltas a algo."
+      ]
+    },
+    {
+      "word": "Reflexionar (meditar profundamente)",
+      "hints": [
+        "Pensar con calma y detenimiento.",
+        "Acción de considerar algo con atención.",
+        "Lo hace un filósofo en silencio, con calma, ante un dilema difícil."
+      ]
+    },
+    {
+      "word": "Decidir (tomar una decisión)",
+      "hints": [
+        "Elegir una opción entre varias.",
+        "Acción de resolver qué hacer.",
+        "Lo haces cuando dejas de dudar entre dos caminos y te mojas."
+      ]
+    },
+    {
+      "word": "Elegir (seleccionar)",
+      "hints": [
+        "Escoger entre varias opciones.",
+        "Ante varios menús o candidatos, te quedas con uno y descartas el resto.",
+        "Urna, papeleta y cabina con cortina un domingo de votación."
+      ]
+    },
+    {
+      "word": "Comparar (contrastar)",
+      "hints": [
+        "Examinar dos cosas para ver sus diferencias.",
+        "Acción de poner algo frente a otra cosa para evaluarlo.",
+        "Dos precios o dos móviles puestos lado a lado antes de pagar."
+      ]
+    },
+    {
+      "word": "Calcular (hacer operaciones matemáticas)",
+      "hints": [
+        "Hacer cuentas con números.",
+        "Sumas, restas y divisiones hechas con lápiz o con una máquina de teclas.",
+        "Lo hace un contable con cifras antes de pagar la cuenta."
+      ]
+    },
+    {
+      "word": "Medir (determinar una magnitud)",
+      "hints": [
+        "Averiguar la longitud, peso o cantidad de algo.",
+        "Se hace con una cinta métrica, un metro de sastre o un termómetro.",
+        "Marcas en el marco de la puerta con la altura de cada hijo cada año."
+      ]
+    },
+    {
+      "word": "Pesar (determinar la masa)",
+      "hints": [
+        "Averiguar cuánto pesa algo.",
+        "Se hace con una báscula en el baño o con una romana en la frutería.",
+        "Plato, aguja que oscila y la frutera diciendo cuántos kilos llevas."
+      ]
+    },
+    {
+      "word": "Contar (enumerar)",
+      "hints": [
+        "Decir los números en orden.",
+        "Lo haces con los dedos, 'uno, dos, tres...', o al narrar un cuento.",
+        "Lo hace un pastor con sus ovejas, o el abuelo con una historia."
+      ]
+    },
+    {
+      "word": "Sumar (añadir numéricamente)",
+      "hints": [
+        "Añadir una cantidad a otra.",
+        "Dos más tres igual a cinco: el signo '+' en la pizarra.",
+        "Si juntas dos montones de monedas, esto te da el total."
+      ]
+    },
+    {
+      "word": "Restar (sustraer)",
+      "hints": [
+        "Quitar una cantidad de otra.",
+        "Acción de calcular la diferencia entre números.",
+        "El signo '-' en la pizarra: de diez manzanas te comes tres."
+      ]
+    },
+    {
+      "word": "Multiplicar (repetir una suma)",
+      "hints": [
+        "Sumar un número tantas veces como indica otro.",
+        "Acción de calcular el producto de dos números.",
+        "Las tablas del colegio: siete por ocho, cincuenta y seis."
+      ]
+    },
+    {
+      "word": "Dividir (partir en partes)",
+      "hints": [
+        "Separar en partes iguales.",
+        "Se hace con el signo ÷ y con una barra en las fracciones.",
+        "Una pizza, ocho porciones y cuatro comensales: a cada uno le tocan dos."
+      ]
+    },
+    {
+      "word": "Aprender (adquirir conocimiento)",
+      "hints": [
+        "Adquirir nuevos conocimientos o habilidades.",
+        "Acción de estudiar para saber algo.",
+        "Lo hace el alumno al saber hoy lo que ayer ignoraba."
+      ]
+    },
+    {
+      "word": "Enseñar (transmitir conocimiento)",
+      "hints": [
+        "Mostrar o explicar algo a alguien.",
+        "Acción de un profesor en clase.",
+        "Pizarra, tiza y un maestro ante sus alumnos."
+      ]
+    },
+    {
+      "word": "Estudiar (aplicarse para aprender)",
+      "hints": [
+        "Dedicar tiempo a aprender una materia.",
+        "Acción de leer y memorizar para un examen.",
+        "Libros, apuntes y subrayador la noche antes del examen."
+      ]
+    },
+    {
+      "word": "Trabajar (ejercer una labor)",
+      "hints": [
+        "Realizar una actividad laboral.",
+        "Acción de desempeñar un empleo.",
+        "Fichar, oficina y sueldo a fin de mes."
+      ]
+    },
+    {
+      "word": "Descansar (reposar)",
+      "hints": [
+        "Dejar de hacer esfuerzo para recuperar fuerzas.",
+        "Acción de relajarse después de trabajar.",
+        "Sofá, siesta y vacaciones tras una jornada agotadora."
+      ]
+    },
+    {
+      "word": "Jugar (realizar una actividad lúdica)",
+      "hints": [
+        "Participar en un juego o entretenimiento.",
+        "Lo hacen los niños en el recreo con balón, cartas o videoconsola.",
+        "Fichas, tablero y dados: gana quien llegue primero a la casilla final."
+      ]
+    },
+    {
+      "word": "Viajar (desplazarse de un lugar a otro)",
+      "hints": [
+        "Ir de un lugar a otro.",
+        "Maleta, billete y pasaporte rumbo a un país lejano.",
+        "Mochila al hombro, guía en mano y fotos de monumentos lejos del hogar."
+      ]
+    },
+    {
+      "word": "Imaginar (crear imágenes mentales)",
+      "hints": [
+        "Crear ideas o imágenes en la mente.",
+        "Acción de fantasear con situaciones.",
+        "Lo hace un niño ante un dragón que solo existe en su cabeza."
+      ]
+    }
+  ]
+}

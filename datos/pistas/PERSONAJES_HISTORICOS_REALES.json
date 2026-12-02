@@ -1,0 +1,806 @@
+{
+  "id": "PERSONAJES_HISTORICOS_REALES",
+  "name": "PERSONAJES HISTORICOS REALES",
+  "words": [
+    {
+      "word": "Napoleón Bonaparte",
+      "hints": [
+        "Emperador francés famoso por su sombrero bicornio.",
+        "Líder militar y político francés de principios del siglo XIX, derrotado en Waterloo.",
+        "Fue exiliado a Elba y luego a Santa Elena; impulsó el Código Civil francés."
+      ]
+    },
+    {
+      "word": "Julio César",
+      "hints": [
+        "General y político romano asesinado en los Idus de marzo.",
+        "Conquistó la Galia y fue dictador de Roma antes del Imperio.",
+        "Cruzó el Rubicón diciendo 'alea iacta est'; fue apuñalado en el Senado."
+      ]
+    },
+    {
+      "word": "Alejandro Magno",
+      "hints": [
+        "Rey macedonio que conquistó un gran imperio en la Antigüedad.",
+        "Discípulo de Aristóteles; creó un imperio desde Grecia hasta la India.",
+        "Murió en Babilonia a los 32 años; su caballo se llamaba Bucéfalo."
+      ]
+    },
+    {
+      "word": "Cleopatra",
+      "hints": [
+        "Última reina del Egipto ptolemaico.",
+        "Sedujo a Julio César y Marco Antonio; famosa por su belleza e inteligencia.",
+        "Se suicidó con una serpiente; su nombre significa 'gloria de su padre'."
+      ]
+    },
+    {
+      "word": "Albert Einstein",
+      "hints": [
+        "Físico alemán autor de la teoría de la relatividad.",
+        "Ganó el Nobel por el efecto fotoeléctrico; famoso por E=mc².",
+        "Nació en Ulm en 1879; trabajó en la oficina de patentes de Berna."
+      ]
+    },
+    {
+      "word": "Marie Curie",
+      "hints": [
+        "Científica polaca-francesa pionera en radiactividad.",
+        "Primera persona en ganar dos Nobel en distintas ciencias.",
+        "Descubrió el polonio y el radio; murió por anemia aplásica."
+      ]
+    },
+    {
+      "word": "Isaac Newton",
+      "hints": [
+        "Físico inglés de la ley de la gravedad.",
+        "Formuló las leyes del movimiento y la gravitación universal.",
+        "Escribió 'Principia'; también estudió alquimia y teología."
+      ]
+    },
+    {
+      "word": "Charles Darwin",
+      "hints": [
+        "Naturalista inglés autor de 'El origen de las especies'.",
+        "Propuso la teoría de la evolución por selección natural.",
+        "Viajó en el Beagle; estudió los pinzones de las Galápagos."
+      ]
+    },
+    {
+      "word": "Leonardo da Vinci",
+      "hints": [
+        "Genio renacentista autor de la Mona Lisa.",
+        "Pintor, inventor y anatomista italiano del Renacimiento.",
+        "Escribió sus cuadernos en escritura especular; diseñó máquinas voladoras."
+      ]
+    },
+    {
+      "word": "Miguel Ángel",
+      "hints": [
+        "Escultor y pintor renacentista autor del David.",
+        "Pintó la Capilla Sixtina y esculpió el Moisés.",
+        "Esculpió la Piedad vaticana con poco más de 20 años; pintó el Juicio Final."
+      ]
+    },
+    {
+      "word": "William Shakespeare",
+      "hints": [
+        "Dramaturgo inglés autor de Romeo y Julieta.",
+        "Escribió Hamlet, Macbeth y El rey Lear.",
+        "Se le apodó 'el bardo de Avon'; hay debate sobre su autoría."
+      ]
+    },
+    {
+      "word": "Johann Sebastian Bach",
+      "hints": [
+        "Compositor barroco alemán de fugas y cantatas.",
+        "Maestro del contrapunto; tuvo 20 hijos.",
+        "Fue organista en Leipzig; compuso la Pasión según San Mateo."
+      ]
+    },
+    {
+      "word": "Wolfgang Amadeus Mozart",
+      "hints": [
+        "Compositor austriaco prodigio del clasicismo.",
+        "Escribió 'La flauta mágica' y 'Don Giovanni'.",
+        "Nació en Salzburgo en 1756; murió a los 35 años."
+      ]
+    },
+    {
+      "word": "Ludwig van Beethoven",
+      "hints": [
+        "Compositor alemán sordo que escribió la Novena Sinfonía.",
+        "Transición del clasicismo al romanticismo; compuso 'Para Elisa'.",
+        "Su Himno a la Alegría es el himno de la UE; nació en Bonn."
+      ]
+    },
+    {
+      "word": "Friedrich Nietzsche",
+      "hints": [
+        "Filósofo alemán autor de 'Así habló Zaratustra'.",
+        "Proclamó la 'muerte de Dios' y el superhombre.",
+        "Escribió 'La genealogía de la moral'; murió en 1900 tras enfermedad mental."
+      ]
+    },
+    {
+      "word": "Platón",
+      "hints": [
+        "Filósofo griego discípulo de Sócrates.",
+        "Fundó la Academia de Atenas y escribió diálogos como 'La República'.",
+        "Su alumno más célebre fue Aristóteles; en una alegoría, unos prisioneros solo ven sombras."
+      ]
+    },
+    {
+      "word": "Aristóteles",
+      "hints": [
+        "Filósofo griego maestro de Alejandro Magno.",
+        "Escribió sobre lógica, ética y política; fundó el Liceo.",
+        "Su obra 'Ética a Nicómaco'; fue tutor de Alejandro."
+      ]
+    },
+    {
+      "word": "Sócrates",
+      "hints": [
+        "Filósofo griego condenado a beber cicuta.",
+        "Maestro de Platón; no dejó escritos.",
+        "Su método es la mayéutica; murió en Atenas en 399 a.C. tras ser juzgado por impiedad."
+      ]
+    },
+    {
+      "word": "Confucio",
+      "hints": [
+        "Filósofo chino de la armonía social.",
+        "Sus enseñanzas, recogidas en las Analectas, dieron origen a una doctrina china milenaria.",
+        "Su nombre en chino es Kong Fuzi; vivió en el siglo VI a.C."
+      ]
+    },
+    {
+      "word": "Mahatma Gandhi",
+      "hints": [
+        "Líder indio de la independencia no violenta.",
+        "Promovió la desobediencia civil y la Marcha de la Sal.",
+        "Estudió Derecho en Londres y vivió en Sudáfrica; fue asesinado en Nueva Delhi en 1948."
+      ]
+    },
+    {
+      "word": "Martin Luther King Jr.",
+      "hints": [
+        "Líder estadounidense de los derechos civiles.",
+        "Pronunció el discurso 'I Have a Dream'.",
+        "Ganó el Nobel de la Paz en 1964; fue asesinado en Memphis en 1968."
+      ]
+    },
+    {
+      "word": "Nelson Mandela",
+      "hints": [
+        "Líder sudafricano contra el apartheid.",
+        "Estuvo 27 años en prisión y fue presidente de Sudáfrica.",
+        "Ganó el Nobel de la Paz en 1993; su nombre de clan era Madiba."
+      ]
+    },
+    {
+      "word": "Winston Churchill",
+      "hints": [
+        "Primer ministro británico durante la II Guerra Mundial.",
+        "Lideró el Reino Unido frente a la Alemania nazi.",
+        "Ganó el Nobel de Literatura en 1953; pronunció 'sangre, sudor y lágrimas'."
+      ]
+    },
+    {
+      "word": "Abraham Lincoln",
+      "hints": [
+        "Presidente estadounidense que abolió la esclavitud.",
+        "Lideró la Unión en la Guerra Civil y pronunció el discurso de Gettysburg.",
+        "Fue asesinado en 1865 en el teatro Ford por John Wilkes Booth."
+      ]
+    },
+    {
+      "word": "George Washington",
+      "hints": [
+        "Primer presidente de Estados Unidos.",
+        "Comandante del Ejército Continental en la independencia.",
+        "Presidió la Convención Constitucional de 1787; nació en Virginia en 1732."
+      ]
+    },
+    {
+      "word": "Simón Bolívar",
+      "hints": [
+        "Libertador de varias naciones sudamericanas.",
+        "Nacido en Caracas, liberó el norte de Sudamérica y soñó con una Gran Colombia.",
+        "Murió en 1830 cerca de Santa Marta; un país andino lleva su nombre."
+      ]
+    },
+    {
+      "word": "José de San Martín",
+      "hints": [
+        "Libertador argentino de Sudamérica.",
+        "Cruzó los Andes para liberar Chile y Perú.",
+        "Fue gobernador de Cuyo; se retiró a Europa y murió en Boulogne-sur-Mer."
+      ]
+    },
+    {
+      "word": "Benito Juárez",
+      "hints": [
+        "Presidente mexicano de origen indígena.",
+        "Promulgó las Leyes de Reforma y resistió la intervención francesa.",
+        "Su frase 'Entre los individuos, como entre las naciones, el respeto al derecho ajeno es la paz'."
+      ]
+    },
+    {
+      "word": "Juana de Arco",
+      "hints": [
+        "Doncella francesa que lideró tropas en la Guerra de los Cien Años.",
+        "Fue quemada en la hoguera acusada de herejía.",
+        "Conocida como la Doncella de Orleans; canonizada en 1920."
+      ]
+    },
+    {
+      "word": "Cristóbal Colón",
+      "hints": [
+        "Navegante que llegó a América en 1492.",
+        "Almirante genovés al servicio de los Reyes Católicos.",
+        "Hizo cuatro viajes; murió en Valladolid en 1506."
+      ]
+    },
+    {
+      "word": "Fernando de Magallanes",
+      "hints": [
+        "Navegante portugués que inició la primera vuelta al mundo.",
+        "Descubrió el estrecho que lleva su nombre.",
+        "Murió en Filipinas; la expedición la completó Elcano."
+      ]
+    },
+    {
+      "word": "James Cook",
+      "hints": [
+        "Explorador británico del Pacífico.",
+        "Cartografió Nueva Zelanda y la costa oriental de Australia.",
+        "Murió en Hawái en 1779; realizó tres viajes al Pacífico."
+      ]
+    },
+    {
+      "word": "Marco Polo",
+      "hints": [
+        "Viajero veneciano que viajó a China.",
+        "Escribió 'Il Milione' sobre sus viajes a Asia.",
+        "Dictó su relato en una cárcel de Génova; sirvió al gran jan Kublai."
+      ]
+    },
+    {
+      "word": "Hernán Cortés",
+      "hints": [
+        "Conquistador español del imperio azteca.",
+        "Derrotó a Moctezuma II y tomó Tenochtitlán.",
+        "Nació en Medellín en 1485; quemó sus naves al llegar a México."
+      ]
+    },
+    {
+      "word": "Francisco Pizarro",
+      "hints": [
+        "Conquistador español del imperio inca.",
+        "Capturó y ejecutó a Atahualpa en Cajamarca.",
+        "Fundó Lima en 1535; murió asesinado en 1541."
+      ]
+    },
+    {
+      "word": "Carlomagno",
+      "hints": [
+        "Emperador franco coronado en el año 800.",
+        "Unificó gran parte de Europa occidental y promovió el Renacimiento carolingio.",
+        "Fue coronado por el papa León III; fijó su corte en Aquisgrán."
+      ]
+    },
+    {
+      "word": "Genghis Khan",
+      "hints": [
+        "Fundador del Imperio mongol.",
+        "Unificó las tribus mongolas y conquistó gran parte de Asia.",
+        "Su nombre real era Temuyín; murió en 1227."
+      ]
+    },
+    {
+      "word": "Atila",
+      "hints": [
+        "Rey de los hunos conocido como 'el azote de Dios'.",
+        "Invadió el Imperio romano de Occidente en el siglo V.",
+        "Fue derrotado en los Campos Cataláunicos; murió en 453."
+      ]
+    },
+    {
+      "word": "Ricardo Corazón de León",
+      "hints": [
+        "Rey inglés de la Tercera Cruzada.",
+        "Rival de Saladino; a su regreso fue retenido por el duque de Austria y rescatado.",
+        "Hijo de la duquesa de Aquitania; pasó apenas meses en su reino; murió en 1199 por una herida de ballesta."
+      ]
+    },
+    {
+      "word": "Isabel I de Inglaterra",
+      "hints": [
+        "Reina inglesa apodada la Reina Virgen.",
+        "Derrotó a la Armada Invencible y promovió el teatro de Shakespeare.",
+        "Fue la última monarca de la dinastía Tudor; nunca se casó."
+      ]
+    },
+    {
+      "word": "Catalina la Grande",
+      "hints": [
+        "Emperatriz rusa de origen alemán.",
+        "Gobernó Rusia en el siglo XVIII y expandió su territorio.",
+        "Su nombre de nacimiento era Sofía de Anhalt-Zerbst; mantuvo correspondencia con Voltaire."
+      ]
+    },
+    {
+      "word": "Pedro el Grande",
+      "hints": [
+        "Zar ruso que modernizó Rusia.",
+        "Fundó San Petersburgo y abrió Rusia a Europa.",
+        "Viajó de incógnito por Europa y trabajó en astilleros holandeses; derrotó a Suecia en 1721."
+      ]
+    },
+    {
+      "word": "Luis XIV de Francia",
+      "hints": [
+        "Rey francés conocido como el Rey Sol.",
+        "Construyó Versalles y gobernó como monarca absoluto.",
+        "Reinó 72 años, el más largo de un monarca europeo; revocó el Edicto de Nantes en 1685."
+      ]
+    },
+    {
+      "word": "María Antonieta",
+      "hints": [
+        "Reina francesa guillotinada en la Revolución.",
+        "Esposa de Luis XVI y famosa por su lujo en Versalles.",
+        "Nació en Viena, hija de una emperatriz austriaca; se le atribuye falsamente 'que coman pasteles'."
+      ]
+    },
+    {
+      "word": "Emiliano Zapata",
+      "hints": [
+        "Revolucionario mexicano líder agrarista.",
+        "Luchó por la reforma agraria en la Revolución Mexicana.",
+        "Su lema 'Tierra y Libertad'; fue emboscado y asesinado en 1919."
+      ]
+    },
+    {
+      "word": "Pancho Villa",
+      "hints": [
+        "Revolucionario mexicano del norte.",
+        "Lideró la División del Norte en la Revolución Mexicana.",
+        "Su nombre real era José Doroteo Arango; atacó Columbus en 1916."
+      ]
+    },
+    {
+      "word": "Fidel Castro",
+      "hints": [
+        "Líder cubano de la Revolución de 1959.",
+        "Gobernó Cuba como primer ministro y presidente.",
+        "Sobrevivió al desembarco del Granma en 1956; cedió el poder a su hermano Raúl; murió en 2016."
+      ]
+    },
+    {
+      "word": "Che Guevara",
+      "hints": [
+        "Guerrillero argentino-cubano compañero de Fidel Castro.",
+        "Participó en la Revolución Cubana y luchó en Bolivia.",
+        "Nació en Rosario y estudió Medicina; fue capturado y ejecutado en La Higuera en 1967."
+      ]
+    },
+    {
+      "word": "Vladimir Lenin",
+      "hints": [
+        "Líder bolchevique de la Revolución Rusa.",
+        "Fundó la Unión Soviética y gobernó tras 1917.",
+        "Su hermano mayor fue ahorcado en 1887; impulsó la NEP; murió en 1924 y su cuerpo fue embalsamado."
+      ]
+    },
+    {
+      "word": "Iósif Stalin",
+      "hints": [
+        "Dictador soviético tras Lenin.",
+        "Gobernó la URSS con mano dura durante la II Guerra Mundial.",
+        "Nació en Georgia; su sobrenombre significa 'hombre de acero'; murió en 1953."
+      ]
+    },
+    {
+      "word": "Adolf Hitler",
+      "hints": [
+        "Dictador nazi de Alemania.",
+        "Lideró el Tercer Reich y provocó la II Guerra Mundial.",
+        "Nació en Braunau am Inn, Austria; escribió 'Mein Kampf'; se suicidó en Berlín en 1945."
+      ]
+    },
+    {
+      "word": "Benito Mussolini",
+      "hints": [
+        "Dictador fascista italiano.",
+        "Lideró Italia durante la II Guerra Mundial junto a Hitler.",
+        "Fue llamado 'Il Duce'; ejecutado en 1945."
+      ]
+    },
+    {
+      "word": "Francisco Franco",
+      "hints": [
+        "Dictador español tras la Guerra Civil.",
+        "Gobernó España entre 1939 y 1975.",
+        "Nació en Ferrol; su régimen se llamó 'franquismo'."
+      ]
+    },
+    {
+      "word": "Indira Gandhi",
+      "hints": [
+        "Primera ministra india.",
+        "Hija de Nehru; gobernó India entre 1966 y 1984, con una pausa de tres años.",
+        "Fue asesinada por sus guardaespaldas sijs en 1984; sin parentesco con el Mahatma."
+      ]
+    },
+    {
+      "word": "Margaret Thatcher",
+      "hints": [
+        "Primera ministra británica conocida como la Dama de Hierro.",
+        "Gobernó el Reino Unido de 1979 a 1990, incluida la Guerra de las Malvinas.",
+        "Fue la primera mujer en ese cargo; privatizó empresas públicas y se enfrentó a los mineros."
+      ]
+    },
+    {
+      "word": "Franklin D. Roosevelt",
+      "hints": [
+        "Presidente estadounidense del New Deal.",
+        "Lideró EE.UU. durante la Gran Depresión y la II Guerra Mundial.",
+        "Fue elegido cuatro veces; murió en 1945 antes de la rendición alemana."
+      ]
+    },
+    {
+      "word": "John F. Kennedy",
+      "hints": [
+        "Presidente estadounidense asesinado en Dallas.",
+        "Lideró la crisis de los misiles de Cuba.",
+        "Fue el primer presidente católico de EE.UU.; murió en 1963 con 46 años."
+      ]
+    },
+    {
+      "word": "Desmond Tutu",
+      "hints": [
+        "Arzobispo sudafricano contra el apartheid.",
+        "Ganó el Nobel de la Paz en 1984.",
+        "Fue presidente de la Comisión de la Verdad y la Reconciliación."
+      ]
+    },
+    {
+      "word": "Rigoberta Menchú",
+      "hints": [
+        "Activista guatemalteca de los derechos indígenas.",
+        "Ganó el Nobel de la Paz en 1992.",
+        "De etnia quiché; su padre murió en el incendio de la embajada de España en 1980."
+      ]
+    },
+    {
+      "word": "Hipatia de Alejandría",
+      "hints": [
+        "Filósofa y matemática de la Antigüedad.",
+        "Hija del matemático Teón, enseñó astronomía y filosofía neoplatónica en la ciudad del Faro.",
+        "Fue asesinada por una turba en el siglo V; símbolo del saber pagano."
+      ]
+    },
+    {
+      "word": "Rosalind Franklin",
+      "hints": [
+        "Científica británica clave en el ADN.",
+        "Sus imágenes de difracción de rayos X ayudaron a descubrir la doble hélice.",
+        "Su 'Fotografía 51' fue vista por Watson sin su conocimiento; murió en 1958 de cáncer."
+      ]
+    },
+    {
+      "word": "Nikola Tesla",
+      "hints": [
+        "Inventor serbio-estadounidense de la corriente alterna.",
+        "Desarrolló el motor de inducción y la bobina que lleva su nombre.",
+        "Rivalizó con Edison; murió pobre en Nueva York en 1943."
+      ]
+    },
+    {
+      "word": "Thomas Alva Edison",
+      "hints": [
+        "Inventor estadounidense que perfeccionó la bombilla incandescente.",
+        "Desarrolló la lámpara incandescente y el fonógrafo.",
+        "Fundó Menlo Park; tenía más de 1.000 patentes."
+      ]
+    },
+    {
+      "word": "Galileo Galilei",
+      "hints": [
+        "Astrónomo italiano que mejoró el telescopio.",
+        "Defendió el heliocentrismo y fue condenado por la Inquisición.",
+        "Descubrió cuatro lunas de Júpiter en 1610; murió en 1642, el año en que nació Newton."
+      ]
+    },
+    {
+      "word": "Johannes Kepler",
+      "hints": [
+        "Astrónomo alemán de las leyes del movimiento planetario.",
+        "Formuló las tres leyes que llevan su nombre.",
+        "Colaboró con Tycho Brahe; descubrió que las órbitas son elipses."
+      ]
+    },
+    {
+      "word": "Nicolás Copérnico",
+      "hints": [
+        "Astrónomo polaco que propuso el heliocentrismo.",
+        "Escribió 'De revolutionibus orbium coelestium'.",
+        "Era canónigo en Frombork; su obra se publicó en 1543, el año de su muerte."
+      ]
+    },
+    {
+      "word": "Charles Dickens",
+      "hints": [
+        "Novelista inglés autor de 'Oliver Twist'.",
+        "Escribió 'Cuento de Navidad' y 'David Copperfield'.",
+        "Retrató la Inglaterra victoriana; trabajó en una fábrica de niño."
+      ]
+    },
+    {
+      "word": "Fiódor Dostoyevski",
+      "hints": [
+        "Novelista ruso autor de 'Crimen y castigo'.",
+        "Escribió 'Los hermanos Karamázov' y 'El idiota'.",
+        "Fue condenado a muerte y indultado; sufrió epilepsia."
+      ]
+    },
+    {
+      "word": "Jane Austen",
+      "hints": [
+        "Novelista inglesa autora de 'Orgullo y prejuicio'.",
+        "Escribió 'Sentido y sensibilidad' y 'Emma'.",
+        "Retrató a la pequeña nobleza rural inglesa; publicó anónimamente y murió en 1817."
+      ]
+    },
+    {
+      "word": "Gabriel García Márquez",
+      "hints": [
+        "Escritor colombiano autor de 'Cien años de soledad'.",
+        "Ganó el Nobel de Literatura en 1982.",
+        "Impulsor del realismo mágico; nació en Aracataca."
+      ]
+    },
+    {
+      "word": "Pablo Picasso",
+      "hints": [
+        "Pintor español autor del 'Guernica'.",
+        "Cofundador del cubismo.",
+        "Tuvo etapas azul y rosa; nació en Málaga en 1881 y murió en Mougins en 1973."
+      ]
+    },
+    {
+      "word": "Vincent van Gogh",
+      "hints": [
+        "Pintor neerlandés autor de 'La noche estrellada'.",
+        "Postimpresionista famoso por sus girasoles y su oreja cortada.",
+        "Vendió poco en vida; murió en Auvers-sur-Oise en 1890."
+      ]
+    },
+    {
+      "word": "Frida Kahlo",
+      "hints": [
+        "Pintora mexicana de autorretratos.",
+        "Esposa de Diego Rivera; sufrió un accidente que marcó su obra.",
+        "Usó un corsé ortopédico; nació en Coyoacán en 1907 y murió en 1954."
+      ]
+    },
+    {
+      "word": "Diego Rivera",
+      "hints": [
+        "Muralista mexicano.",
+        "Pintó grandes murales sobre la historia de México.",
+        "Nació en Guanajuato; su mural del Rockefeller Center fue destruido por incluir a Lenin."
+      ]
+    },
+    {
+      "word": "Salvador Dalí",
+      "hints": [
+        "Pintor surrealista español de los relojes blandos.",
+        "Autor de 'La persistencia de la memoria'.",
+        "Nació en Figueras en 1904, fue amigo de Lorca y Buñuel; murió en 1989."
+      ]
+    },
+    {
+      "word": "Andy Warhol",
+      "hints": [
+        "Artista pop estadounidense de las latas de sopa.",
+        "Retrató a Marilyn Monroe y fundó 'The Factory'.",
+        "Sobrevivió a un disparo en 1968; dijo que todos tendrían 15 minutos de fama."
+      ]
+    },
+    {
+      "word": "Charlie Chaplin",
+      "hints": [
+        "Actor cómico británico de cine mudo.",
+        "Su personaje vagabundo, con bigotito, bombín y bastón, es icono del cine mudo.",
+        "Dirigió 'El gran dictador'; en 1952 se le impidió volver a EE.UU."
+      ]
+    },
+    {
+      "word": "Marilyn Monroe",
+      "hints": [
+        "Actriz estadounidense símbolo sexual de los 50.",
+        "Protagonizó 'Con faldas y a lo loco' y 'Los caballeros las prefieren rubias'.",
+        "Su nombre real era Norma Jeane Mortenson; murió en 1962."
+      ]
+    },
+    {
+      "word": "Cervantes",
+      "hints": [
+        "Escritor español autor de 'Don Quijote'.",
+        "Fue cautivo en Argel cinco años y escribió las 'Novelas ejemplares'.",
+        "Herido en Lepanto, perdió el uso de la mano izquierda; murió en Madrid en 1616."
+      ]
+    },
+    {
+      "word": "John Lennon",
+      "hints": [
+        "Músico británico de The Beatles.",
+        "Compuso 'Imagine' y 'Strawberry Fields Forever'.",
+        "Fue asesinado ante el edificio Dakota de Nueva York en 1980; su viuda fue Yoko Ono."
+      ]
+    },
+    {
+      "word": "Julio Iglesias",
+      "hints": [
+        "Cantante español de baladas románticas.",
+        "Fue portero en las categorías inferiores del Real Madrid.",
+        "Un accidente en 1963 truncó su carrera deportiva y empezó a cantar; es padre de Enrique."
+      ]
+    },
+    {
+      "word": "Freddie Mercury",
+      "hints": [
+        "Cantante británico de Queen.",
+        "Interpretó 'Bohemian Rhapsody' y 'We Are the Champions'.",
+        "Su nombre real era Farrokh Bulsara; nació en Zanzíbar."
+      ]
+    },
+    {
+      "word": "Carlos III (Rey de España)",
+      "hints": [
+        "Rey español del siglo XVIII.",
+        "Ilustrado: embelleció Madrid (Puerta de Alcalá, Paseo del Prado); lo llamaron 'el mejor alcalde'.",
+        "Antes de reinar en Madrid gobernó Nápoles y Sicilia; expulsó a los jesuitas en 1767."
+      ]
+    },
+    {
+      "word": "Malcolm X",
+      "hints": [
+        "Activista estadounidense por los derechos de los afroamericanos.",
+        "Líder de la Nación del Islam y luego defensor del panafricanismo.",
+        "Nació con otro apellido, Little; viajó a La Meca en 1964; asesinado en Harlem en 1965."
+      ]
+    },
+    {
+      "word": "Rosa Parks",
+      "hints": [
+        "Activista estadounidense que se negó a ceder su asiento en un autobús.",
+        "Su arresto en 1955 inició el boicot de autobuses de Montgomery.",
+        "Recibió la Medalla Presidencial de la Libertad en 1996; fue llamada 'madre' del movimiento de derechos civiles."
+      ]
+    },
+    {
+      "word": "Ana Frank",
+      "hints": [
+        "Niña judía autora de un famoso diario.",
+        "Se escondió en Ámsterdam durante la ocupación nazi.",
+        "Su diario se publicó gracias a su padre, Otto; ella murió en Bergen-Belsen en 1945."
+      ]
+    },
+    {
+      "word": "Tutankamón",
+      "hints": [
+        "Faraón egipcio de la tumba famosa.",
+        "Su tumba fue descubierta por Howard Carter en 1922.",
+        "Fue un faraón niño de la dinastía XVIII; su nombre significa 'imagen viva de Amón'."
+      ]
+    },
+    {
+      "word": "Ramsés II",
+      "hints": [
+        "Faraón egipcio de la batalla de Kadesh.",
+        "Construyó Abu Simbel y gobernó durante 66 años.",
+        "Firmó el primer tratado de paz conocido con los hititas; tenía el título de 'el Grande'."
+      ]
+    },
+    {
+      "word": "Hammurabi",
+      "hints": [
+        "Rey de Babilonia famoso por su código legal.",
+        "Promulgó un conjunto de leyes escritas en una estela.",
+        "Su código sigue el principio de 'ojo por ojo'; vivió en el siglo XVIII a.C."
+      ]
+    },
+    {
+      "word": "Moisés",
+      "hints": [
+        "Líder bíblico que sacó a los israelitas de Egipto.",
+        "Recibió los Diez Mandamientos en el monte Sinaí.",
+        "Su nombre significa 'sacado de las aguas'; guió el éxodo por el desierto."
+      ]
+    },
+    {
+      "word": "Jesús de Nazaret",
+      "hints": [
+        "Figura central del cristianismo.",
+        "Predicó en Galilea y fue crucificado por los romanos.",
+        "Nació en Belén; sus seguidores lo consideran el Mesías."
+      ]
+    },
+    {
+      "word": "Mahoma",
+      "hints": [
+        "Profeta fundador del islam.",
+        "Recibió el Corán y huyó de La Meca a Medina.",
+        "Su nombre significa 'el alabado'; murió en 632 en Medina."
+      ]
+    },
+    {
+      "word": "Buda (Siddhartha Gautama)",
+      "hints": [
+        "Fundador del budismo.",
+        "Alcanzó la iluminación bajo el árbol bodhi.",
+        "Nació en el siglo VI a.C. en Lumbini; predicó las Cuatro Nobles Verdades."
+      ]
+    },
+    {
+      "word": "Carl Jung",
+      "hints": [
+        "Psiquiatra suizo fundador de la psicología analítica.",
+        "Introdujo los conceptos de inconsciente colectivo y arquetipos.",
+        "Fue discípulo y luego rival de Freud; nació en Kesswil, Suiza, y murió en 1961."
+      ]
+    },
+    {
+      "word": "Sigmund Freud",
+      "hints": [
+        "Padre del psicoanálisis.",
+        "Desarrolló la teoría del inconsciente y el complejo de Edipo.",
+        "Nació en Moravia y murió en Londres en 1939; escribió 'La interpretación de los sueños'."
+      ]
+    },
+    {
+      "word": "Friedrich Engels",
+      "hints": [
+        "Filósofo alemán colaborador de Karl Marx.",
+        "Cofundador del marxismo y autor de 'El origen de la familia'.",
+        "Su familia tenía una fábrica textil en Mánchester, con la que financió a su amigo."
+      ]
+    },
+    {
+      "word": "Karl Marx",
+      "hints": [
+        "Filósofo alemán autor de 'El capital'.",
+        "Coautor del Manifiesto Comunista junto a su amigo Engels.",
+        "Nació en Tréveris en 1818; murió en Londres en 1883."
+      ]
+    },
+    {
+      "word": "Adam Smith",
+      "hints": [
+        "Economista escocés autor de 'La riqueza de las naciones'.",
+        "Considerado padre del liberalismo económico.",
+        "Introdujo la idea de la 'mano invisible'; nació en Kirkcaldy."
+      ]
+    },
+    {
+      "word": "Stephen Hawking",
+      "hints": [
+        "Físico británico de los agujeros negros.",
+        "Escribió 'Breve historia del tiempo'.",
+        "Padeció ELA; ocupó la cátedra lucasiana en Cambridge."
+      ]
+    },
+    {
+      "word": "Hipócrates",
+      "hints": [
+        "Médico griego considerado padre de la medicina.",
+        "A él se atribuye un juramento ético que aún evocan los médicos.",
+        "Nació en la isla de Cos; propuso que las enfermedades tienen causas naturales."
+      ]
+    }
+  ]
+}
