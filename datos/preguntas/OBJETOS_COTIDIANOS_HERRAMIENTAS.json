@@ -120,6 +120,66 @@
       "respuesta": "Aspiradora",
       "nivel": "dificil",
       "nota": "Funcionaba con motor de gasolina."
+    },
+    {
+      "pregunta": "¿Qué invento de oficina nació de un adhesivo débil que nadie sabía usar?",
+      "respuesta": "Post-it",
+      "nivel": "facil",
+      "nota": "Spencer Silver creó el adhesivo en 3M sin una aplicación clara."
+    },
+    {
+      "pregunta": "¿Qué adhesivo se descubrió por accidente al buscar plástico transparente para miras de armas en la Segunda Guerra Mundial?",
+      "respuesta": "Pegamento instantáneo",
+      "nivel": "facil",
+      "nota": "Harry Coover lo descubrió en 1942."
+    },
+    {
+      "pregunta": "¿Qué herramienta ajustable fue patentada en 1891 por el sueco Johan Petter Johansson?",
+      "respuesta": "Llave inglesa",
+      "nivel": "facil",
+      "nota": "Johansson patentó una llave ajustable en Suecia."
+    },
+    {
+      "pregunta": "¿Qué electrodoméstico nació tras derretirse una barra de chocolate en el bolsillo de un ingeniero?",
+      "respuesta": "Microondas",
+      "nivel": "medio",
+      "nota": "Percy Spencer lo descubrió hacia 1945."
+    },
+    {
+      "pregunta": "¿Qué herramienta de escritura, pese a su nombre, no lleva plomo en su mina?",
+      "respuesta": "Lápiz",
+      "nivel": "medio",
+      "nota": "Su mina es de grafito y arcilla."
+    },
+    {
+      "pregunta": "¿Qué utensilio antiadherente debe su revestimiento a un descubrimiento accidental de 1938?",
+      "respuesta": "Sartén",
+      "nivel": "medio",
+      "nota": "Roy Plunkett descubrió el PTFE trabajando con gases refrigerantes."
+    },
+    {
+      "pregunta": "¿Qué aparato de cocina italiano de aluminio patentó Alfonso Bialetti en 1933?",
+      "respuesta": "Cafetera",
+      "nivel": "medio",
+      "nota": "Es la conocida cafetera moka."
+    },
+    {
+      "pregunta": "¿Qué objeto del hogar lleva encendido desde 1901 en un cuartel de bomberos de California?",
+      "respuesta": "Bombilla",
+      "nivel": "dificil",
+      "nota": "Es la llamada «Centennial Light» de Livermore."
+    },
+    {
+      "pregunta": "¿Qué dispositivo mostró Douglas Engelbart en 1968 en la llamada «madre de todas las demos»?",
+      "respuesta": "Ratón de ordenador",
+      "nivel": "dificil",
+      "nota": "Fue presentado en San Francisco en diciembre de 1968."
+    },
+    {
+      "pregunta": "¿Qué aparato presentado en 1973 por Martin Cooper hizo la primera llamada desde un dispositivo portátil?",
+      "respuesta": "Teléfono móvil",
+      "nivel": "dificil",
+      "nota": "El prototipo era el DynaTAC de Motorola."
     }
   ]
 }

@@ -120,6 +120,66 @@
       "respuesta": "Sitar",
       "nivel": "dificil",
       "nota": "Cuerdas simpáticas bajo las principales."
+    },
+    {
+      "pregunta": "¿Qué instrumento aborigen de Australia se fabrica con un tronco hueco que han roído las termitas?",
+      "respuesta": "Didgeridoo",
+      "nivel": "facil",
+      "nota": "Se fabrica tradicionalmente con troncos ahuecados por termitas."
+    },
+    {
+      "pregunta": "¿Qué instrumento chino de dos cuerdas tenía tradicionalmente la caja de resonancia cubierta de piel de serpiente?",
+      "respuesta": "Erhu",
+      "nivel": "facil",
+      "nota": "Muchos ejemplares usan piel de pitón."
+    },
+    {
+      "pregunta": "¿Qué instrumento de viento fue patentado en 1846 por el belga Adolphe Sax?",
+      "respuesta": "Saxofón",
+      "nivel": "facil",
+      "nota": "Sax lo patentó en Francia."
+    },
+    {
+      "pregunta": "¿Qué instrumento de cuerda es el símbolo nacional de Paraguay?",
+      "respuesta": "Arpa",
+      "nivel": "medio",
+      "nota": "El arpa paraguaya es el instrumento nacional."
+    },
+    {
+      "pregunta": "¿Qué instrumento de percusión suena al agitar una calabaza llena de semillas?",
+      "respuesta": "Maracas",
+      "nivel": "medio",
+      "nota": "Pueden ser de calabaza seca o de plástico."
+    },
+    {
+      "pregunta": "¿Qué teclado de cintas magnéticas aparece en el «Strawberry Fields Forever» de los Beatles?",
+      "respuesta": "Mellotron",
+      "nivel": "medio",
+      "nota": "Reproduce grabaciones de instrumentos reales en cinta."
+    },
+    {
+      "pregunta": "¿Qué instrumento de madera fue perfeccionado hacia 1700 por el fabricante alemán Johann Christoph Denner?",
+      "respuesta": "Clarinete",
+      "nivel": "dificil",
+      "nota": "Denner es el nombre asociado al clarinete moderno."
+    },
+    {
+      "pregunta": "¿Qué instrumento inventó Bartolomeo Cristofori hacia 1700 como evolución del clave?",
+      "respuesta": "Piano",
+      "nivel": "dificil",
+      "nota": "Lo presentó en Florencia."
+    },
+    {
+      "pregunta": "¿Qué instrumento electrónico se toca sin contacto, moviendo las manos entre dos antenas?",
+      "respuesta": "Theremin",
+      "nivel": "dificil",
+      "nota": "Lo inventó Léon Theremin en 1920."
+    },
+    {
+      "pregunta": "¿Qué instrumento andino se hacía tradicionalmente con el caparazón de un armadillo?",
+      "respuesta": "Charango",
+      "nivel": "dificil",
+      "nota": "Hoy se fabrica también con madera."
     }
   ]
 }

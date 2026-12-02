@@ -120,6 +120,66 @@
       "respuesta": "Monorraíl",
       "nivel": "dificil",
       "nota": "Schwebebahn de Wuppertal."
+    },
+    {
+      "pregunta": "¿Qué sistema de transporte subterráneo se inauguró en Londres en 1863 como el primero del mundo?",
+      "respuesta": "Metro",
+      "nivel": "facil",
+      "nota": "La primera línea de la Metropolitan Railway se abrió en 1863."
+    },
+    {
+      "pregunta": "¿Qué vehículo sumergible ideó el catalán Narcís Monturiol, al que llamó Ictíneo?",
+      "respuesta": "Submarino",
+      "nivel": "facil",
+      "nota": "El Ictíneo se botó en Barcelona en 1859."
+    },
+    {
+      "pregunta": "¿Qué vehículo se desliza sobre un colchón de aire y fue ideado por el británico Christopher Cockerell?",
+      "respuesta": "Hovercraft",
+      "nivel": "facil",
+      "nota": "Cockerell lo patentó en 1955."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte voló por primera vez en 1903 en Kitty Hawk durante apenas 12 segundos?",
+      "respuesta": "Avión",
+      "nivel": "medio",
+      "nota": "El primer vuelo de los Wright duró unos 12 segundos."
+    },
+    {
+      "pregunta": "¿Qué vehículo patentó Karl Benz en 1886 y se considera el primer automóvil práctico?",
+      "respuesta": "Coche",
+      "nivel": "medio",
+      "nota": "Era el Patent-Motorwagen."
+    },
+    {
+      "pregunta": "¿Qué vehículo de dos ruedas paralelas presentó Dean Kamen en 2001?",
+      "respuesta": "Segway",
+      "nivel": "medio",
+      "nota": "Se anunció en 2001 con gran expectación."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte sobre raíles ganó el concurso de Rainhill de 1829 con la locomotora Rocket?",
+      "respuesta": "Tren",
+      "nivel": "medio",
+      "nota": "Rocket fue diseñada por George Stephenson."
+    },
+    {
+      "pregunta": "¿Qué medio de transporte llevó en 1783 a los primeros humanos en vuelo tripulado, gracias a los Montgolfier?",
+      "respuesta": "Globo aerostático",
+      "nivel": "dificil",
+      "nota": "Pilâtre de Rozier y el marqués d'Arlandes volaron en noviembre de 1783."
+    },
+    {
+      "pregunta": "¿Qué aeronave de rotor horizontal, el VS-300 de Sikorsky, fue un hito en 1939?",
+      "respuesta": "Helicóptero",
+      "nivel": "dificil",
+      "nota": "El VS-300 fue uno de los primeros helicópteros prácticos."
+    },
+    {
+      "pregunta": "¿Qué aparato de elevación con freno de seguridad presentó Elisha Otis en Nueva York en 1854?",
+      "respuesta": "Ascensor",
+      "nivel": "dificil",
+      "nota": "Otis demostró su freno en la Exposición de Nueva York."
     }
   ]
 }

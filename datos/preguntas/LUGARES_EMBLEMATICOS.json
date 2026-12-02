@@ -41,7 +41,7 @@
       "pregunta": "¿Qué monumento megalítico inglés se levantó con piedras traídas desde Gales?",
       "respuesta": "Stonehenge",
       "nivel": "facil",
-      "nota": "Las piedras azules proceden de las colinas Preseli (Gales)."
+      "nota": "Las piedras azules proceden de las colinas de Preseli, en Gales."
     },
     {
       "pregunta": "¿Qué obra humana asiática, que según una leyenda popular se ve desde la Luna, en realidad no se distingue a simple vista desde allí?",
@@ -120,6 +120,66 @@
       "respuesta": "Burj Khalifa",
       "nivel": "dificil",
       "nota": "163 plantas."
+    },
+    {
+      "pregunta": "¿Qué campanario italiano se inclina porque su cimentación se hunde en terreno blando?",
+      "respuesta": "Torre de Pisa",
+      "nivel": "facil",
+      "nota": "Empezó a inclinarse durante su construcción en el siglo XII."
+    },
+    {
+      "pregunta": "¿Qué isla chilena del Pacífico tiene el rapanui como lengua propia?",
+      "respuesta": "Isla de Pascua",
+      "nivel": "facil",
+      "nota": "Sus moáis son las estatuas más famosas de la Polinesia."
+    },
+    {
+      "pregunta": "¿Qué palacio granadino se llama así por el tono rojizo de sus murallas?",
+      "respuesta": "Alhambra",
+      "nivel": "facil",
+      "nota": "Su nombre significa «la roja» en árabe."
+    },
+    {
+      "pregunta": "¿Qué ciudadela inca fue redescubierta por el explorador Hiram Bingham en 1911?",
+      "respuesta": "Machu Picchu",
+      "nivel": "medio",
+      "nota": "Bingham la presentó al mundo en 1911."
+    },
+    {
+      "pregunta": "¿Qué anfiteatro de la capital italiana llegó a inundarse para simular batallas navales?",
+      "respuesta": "Coliseo Romano",
+      "nivel": "medio",
+      "nota": "Las naumaquias se representaban con agua en la arena."
+    },
+    {
+      "pregunta": "¿Qué ciudad italiana se levanta sobre 118 islas unidas por canales?",
+      "respuesta": "Venecia",
+      "nivel": "medio",
+      "nota": "Sus islas están unidas por unos 400 puentes."
+    },
+    {
+      "pregunta": "¿Qué pirámide maya tiene un eco que imita el canto del quetzal?",
+      "respuesta": "Chichén Itzá",
+      "nivel": "medio",
+      "nota": "El efecto ocurre al pie de la escalera de El Castillo."
+    },
+    {
+      "pregunta": "¿Qué mausoleo de mármol blanco de Agra fue encargado por un emperador mogol en memoria de su esposa?",
+      "respuesta": "Taj Mahal",
+      "nivel": "dificil",
+      "nota": "Shah Jahan lo mandó construir por Mumtaz Mahal."
+    },
+    {
+      "pregunta": "¿Qué monumento megalítico inglés tiene piedras azuladas traídas desde Gales?",
+      "respuesta": "Stonehenge",
+      "nivel": "dificil",
+      "nota": "Las piedras azules proceden de las colinas de Preseli, en Gales."
+    },
+    {
+      "pregunta": "¿Qué ciudad excavada en roca fue redescubierta en 1812 por Johann Ludwig Burckhardt?",
+      "respuesta": "Petra",
+      "nivel": "dificil",
+      "nota": "Burckhardt la localizó haciéndose pasar por musulmán."
     }
   ]
 }

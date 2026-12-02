@@ -120,6 +120,66 @@
       "respuesta": "Charles Darwin",
       "nivel": "dificil",
       "nota": "Publicado en 1881."
+    },
+    {
+      "pregunta": "¿Qué genio del Renacimiento escribía sus cuadernos de derecha a izquierda, en espejo?",
+      "respuesta": "Leonardo da Vinci",
+      "nivel": "dificil",
+      "nota": "Escribía en escritura especular en muchas de sus notas."
+    },
+    {
+      "pregunta": "¿Qué científica polaca tiene cuadernos que aún hoy son radiactivos y se guardan con protección?",
+      "respuesta": "Marie Curie",
+      "nivel": "dificil",
+      "nota": "Sus cuadernos se conservan en cajas de plomo."
+    },
+    {
+      "pregunta": "¿Qué zar ruso impuso un impuesto a quienes llevaran barba?",
+      "respuesta": "Pedro el Grande",
+      "nivel": "dificil",
+      "nota": "El impuesto de la barba se introdujo en 1698."
+    },
+    {
+      "pregunta": "¿Qué físico inglés dirigió la Casa de la Moneda y persiguió a falsificadores?",
+      "respuesta": "Isaac Newton",
+      "nivel": "medio",
+      "nota": "Fue Warden y luego Master of the Mint."
+    },
+    {
+      "pregunta": "¿Qué navegante murió en Filipinas sin completar la primera vuelta al mundo?",
+      "respuesta": "Fernando de Magallanes",
+      "nivel": "medio",
+      "nota": "Juan Sebastián Elcano terminó el viaje."
+    },
+    {
+      "pregunta": "¿Qué astrónomo alemán escribió una de las primeras obras de ciencia ficción, «Somnium»?",
+      "respuesta": "Johannes Kepler",
+      "nivel": "medio",
+      "nota": "Somnium se publicó póstumamente en 1634."
+    },
+    {
+      "pregunta": "¿Qué líder sudafricano llevaba el número 466/64 en la prisión de Robben Island?",
+      "respuesta": "Nelson Mandela",
+      "nivel": "medio",
+      "nota": "Ese era su número de preso."
+    },
+    {
+      "pregunta": "¿Qué gobernante ptolemaica fue la primera de su dinastía en aprender el idioma egipcio?",
+      "respuesta": "Cleopatra",
+      "nivel": "facil",
+      "nota": "Hablaba varias lenguas, entre ellas el egipcio."
+    },
+    {
+      "pregunta": "¿Qué compositor vienés nacido en Salzburgo fue bautizado como Joannes Chrysostomus?",
+      "respuesta": "Wolfgang Amadeus Mozart",
+      "nivel": "facil",
+      "nota": "Su nombre de pila completo fue Joannes Chrysostomus Wolfgangus Theophilus."
+    },
+    {
+      "pregunta": "¿Qué científico italiano tiene su dedo medio exhibido en un museo de Florencia?",
+      "respuesta": "Galileo Galilei",
+      "nivel": "facil",
+      "nota": "El dedo se conserva en el Museo Galileo de Florencia."
     }
   ]
 }
