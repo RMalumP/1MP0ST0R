@@ -2056,6 +2056,7 @@ const msg = err instanceof SyntaxError
 showLoadFeedback('No se cargó: ' + msg + ' Se mantiene la lista actual.', 'error');
 return;
 }
+completarPreguntasDeSerie(result.categories); // un JSON sin "preguntas" (anterior a la modalidad) recibe las de serie
 applyCategories(result.categories);
 if (typeof Misiones !== 'undefined' && result.misiones) Misiones.set(result.misiones);
 if (typeof Editor !== "undefined") Editor.guardar();
