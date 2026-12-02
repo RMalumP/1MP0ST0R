@@ -1690,6 +1690,12 @@ const tag = document.createElement('div'); tag.className = 'btn-ver-rol eliminat
 row.appendChild(tag); container.appendChild(row);
 continue;
 }
+if (esPreguntas() && containerId === 'victoria-players-list') { // al final se ven los roles, sin botones
+row.appendChild(nameEl);
+const tag = document.createElement('div'); tag.className = 'btn-ver-rol eliminated'; tag.textContent = (state.impostorSet.has(i) ? '🃏 Farolero' : '✅ Verdadero') + (isElim ? ' ✕' : '');
+row.appendChild(tag); container.appendChild(row);
+continue;
+}
 const btn = document.createElement('button');
 btn.className = 'btn-ver-rol' + (isElim ? ' eliminated' : '');
 btn.textContent = isElim ? 'Eliminado' : (esPreguntas() ? (state.pregModo === 'B' ? '¿Es este?' : 'Eliminar') : 'Ver rol');
