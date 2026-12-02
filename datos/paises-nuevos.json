@@ -5,8 +5,8 @@
       "enano": true,
       "pistas": [
         "El Estado más pequeño del mundo, enclavado dentro de Roma y gobernado por el papa.",
-        "Es la sede de la Iglesia católica y tiene la basílica de San Pedro.",
-        "Su bandera es amarilla y blanca, con las llaves de San Pedro y la tiara papal."
+        "Es la sede de la Iglesia católica y tiene la basílica de San Pedro y la Capilla Sixtina.",
+        "Su ejército es la Guardia Suiza y su bandera es amarilla y blanca, con las llaves de San Pedro."
       ]
     },
     {
@@ -15,7 +15,7 @@
       "pistas": [
         "Principado de la Costa Azul, junto a Francia, famoso por su casino y su Gran Premio de F1.",
         "Es el segundo país más pequeño del mundo, tras el Vaticano.",
-        "Lo gobierna la familia Grimaldi desde el siglo XIII, en apenas 2 kilómetros cuadrados."
+        "Principado mediterráneo rodeado por Francia, gobernado por la familia Grimaldi, con el barrio de Montecarlo."
       ]
     },
     {
@@ -23,8 +23,8 @@
       "enano": true,
       "pistas": [
         "Microestado de Europa rodeado totalmente por Italia, cuya capital es la ciudad del mismo nombre.",
-        "Es una de las repúblicas más antiguas del mundo, fundada según la tradición en el siglo IV.",
-        "Tiene tres torres medievales sobre el monte Titano y su bandera es blanca y celeste."
+        "Es una de las repúblicas más antiguas del mundo, fundada según la tradición en el año 301.",
+        "Microestado italiano con tres torres medievales sobre el monte Titano y bandera blanca y celeste."
       ]
     },
     {
@@ -33,7 +33,7 @@
       "pistas": [
         "Pequeño principado alpino entre Suiza y Austria, cuya capital es Vaduz.",
         "Es famoso por sus sellos postales y por su banca privada.",
-        "Su bandera tiene franjas azul y roja, con una corona dorada en la esquina superior izquierda."
+        "Pequeño principado de los Alpes, entre Suiza y Austria, con un príncipe como jefe de Estado y una bandera azul y roja con corona."
       ]
     },
     {
@@ -42,7 +42,7 @@
       "pistas": [
         "Archipiélago mediterráneo al sur de Sicilia, cuya capital es La Valeta.",
         "Su lengua oficial es de origen semítico y se escribe con alfabeto latino.",
-        "Fue sede de la Orden de San Juan, cuyos caballeros resistieron el asedio otomano de 1565."
+        "Isla mediterránea al sur de Italia, antigua colonia británica, donde resistieron los caballeros hospitalarios en 1565."
       ]
     },
     {
@@ -51,7 +51,7 @@
       "pistas": [
         "Diminuto gran ducado europeo entre Bélgica, Alemania y Francia.",
         "Tiene una de las rentas por habitante más altas del mundo y alberga instituciones europeas.",
-        "Su bandera tiene tres franjas horizontales: roja, blanca y azul celeste."
+        "Pequeño país de la UE sin costa, entre Bélgica, Francia y Alemania, con bandera roja, blanca y azul celeste."
       ]
     },
     {
@@ -60,7 +60,7 @@
       "pistas": [
         "Diminuto Estado insular del Pacífico, cuya capital es Yaren.",
         "Fue uno de los países más ricos del mundo gracias al fosfato, hoy casi agotado.",
-        "Es el tercer país más pequeño del mundo y su única carretera rodea toda la isla."
+        "Es el tercer país más pequeño del mundo, una isla de Micronesia cerca del ecuador, con una sola carretera que la rodea."
       ]
     },
     {
@@ -69,7 +69,7 @@
       "pistas": [
         "Diminuto archipiélago del Pacífico cuya capital es Funafuti.",
         "Pequeño país de Oceanía, entre Hawái y Australia, de los más amenazados por la subida del mar.",
-        "Isla del Pacífico que gana dinero vendiendo su dominio de internet .tv."
+        "Diminuta isla del Pacífico que gana dinero vendiendo su dominio de internet .tv."
       ]
     },
     {
@@ -77,8 +77,8 @@
       "enano": true,
       "pistas": [
         "Archipiélago del Pacífico occidental, en Micronesia, cuya capital es Ngerulmud.",
-        "Pequeño país insular del Pacífico, famoso por sus arrecifes y su lago de medusas.",
-        "Tiene un lago de medusas en el que se puede nadar entre miles de ellas."
+        "Pequeño país insular al este de Filipinas, famoso por sus arrecifes y el buceo.",
+        "Pequeño archipiélago al este de Filipinas con un lago donde se nada entre miles de medusas inofensivas."
       ]
     },
     {
@@ -86,8 +86,8 @@
       "enano": true,
       "pistas": [
         "Diminuto archipiélago de atolones en el Pacífico, cuya capital es Majuro.",
-        "Fue escenario de pruebas nucleares de Estados Unidos tras la Segunda Guerra Mundial.",
-        "Su bandera azul tiene una franja diagonal y una estrella de 24 rayos."
+        "Fue escenario de pruebas nucleares de Estados Unidos en el atolón de Bikini tras la Segunda Guerra Mundial.",
+        "Pequeños atolones del Pacífico entre Hawái y Australia, con bandera azul, una franja diagonal y una estrella de 24 rayos."
       ]
     },
     {
@@ -96,7 +96,7 @@
       "pistas": [
         "Estado federado de islas del Pacífico occidental, cuya capital es Palikir.",
         "Está formado por cuatro estados: Yap, Chuuk, Pohnpei y Kosrae.",
-        "Su bandera azul claro tiene cuatro estrellas blancas, una por cada estado federado."
+        "Islas del Pacífico al norte de Papúa Nueva Guinea, con bandera azul claro y cuatro estrellas blancas."
       ]
     },
     {
@@ -105,16 +105,16 @@
       "pistas": [
         "Pequeño Estado insular del Caribe, formado por dos islas, cuya capital es Basseterre.",
         "Tiene fortalezas coloniales británicas, como la de Brimstone Hill, en la isla principal.",
-        "Su bandera tiene dos estrellas blancas que representan sus dos islas principales."
+        "Dos islas de las Antillas Menores, en el Caribe; su bandera tiene dos estrellas blancas sobre una franja negra diagonal."
       ]
     },
     {
       "palabra": "Santa Lucía",
       "enano": true,
       "pistas": [
-        "Pequeño Estado insular del Caribe cuya capital es Castries.",
-        "Es una isla volcánica de las Antillas Menores, famosa por sus picos gemelos, los Pitones.",
-        "Su nombre honra a una santa mártir siciliana del siglo IV."
+        "Pequeño Estado insular del Caribe, en las Antillas Menores, cuya capital es Castries.",
+        "Es una isla volcánica famosa por los Pitones, dos picos gemelos que son Patrimonio Mundial.",
+        "Isla caribeña entre Martinica y San Vicente, de bandera azul con triángulos negro, blanco y amarillo."
       ]
     },
     {
@@ -123,7 +123,7 @@
       "pistas": [
         "Pequeño Estado insular del Caribe cuya capital es Kingstown.",
         "Tiene playas de arena negra de origen volcánico y un grupo de cayos hacia el sur.",
-        "Su bandera tiene tres franjas y una cadena de diamantes verdes en forma de V."
+        "Islas de las Antillas Menores entre Santa Lucía y Granada, con bandera de tres franjas y tres rombos verdes en V."
       ]
     },
     {
@@ -132,7 +132,7 @@
       "pistas": [
         "Archipiélago de más de cien islas del océano Índico, cuya capital es Victoria.",
         "Es famoso por sus playas de granito y por el coco de mer, una palma de semilla gigante.",
-        "Su nombre honra a un ministro de finanzas de Luis XV; su moneda es la rupia."
+        "Islas del Índico al noreste de Madagascar, destino de lujo para lunas de miel, con la rupia como moneda."
       ]
     },
     {
@@ -141,7 +141,7 @@
       "pistas": [
         "Archipiélago de atolones coralinos del océano Índico, cuya capital es Malé.",
         "Es uno de los países más bajos del planeta y su economía depende del turismo.",
-        "Su bandera roja, con borde verde y una media luna blanca, es muy reconocible."
+        "Islas del Índico al suroeste de India y Sri Lanka, famosas por sus bungalós sobre el agua y su bandera roja con media luna."
       ]
     },
     {
@@ -150,16 +150,16 @@
       "pistas": [
         "Diminuto archipiélago africano del golfo de Guinea, antigua colonia portuguesa.",
         "Es uno de los países más pequeños de África y su lengua oficial es el portugués.",
-        "Su bandera tiene dos estrellas negras, y su cacao es muy apreciado."
+        "Islas africanas atravesadas por el ecuador, en el golfo de Guinea, con bandera de dos estrellas negras y cacao."
       ]
     },
     {
       "palabra": "Samoa",
       "enano": true,
       "pistas": [
-        "Archipiélago polinésico del Pacífico Sur cuya capital es Apia.",
+        "Archipiélago polinesio del Pacífico Sur cuya capital es Apia.",
         "En 2011 se saltó un día entero del calendario al cambiar de huso horario.",
-        "Su bandera tiene un cuadro azul con la Cruz del Sur sobre fondo rojo."
+        "Nación polinesia del Pacífico Sur, al norte de Tonga, con bandera roja y la Cruz del Sur en un cuadro azul."
       ]
     },
     {
@@ -167,8 +167,8 @@
       "enano": true,
       "pistas": [
         "Reino insular de la Polinesia en el Pacífico Sur, cuya capital es Nuku'alofa.",
-        "Es uno de los pocos países del Pacífico que nunca fue colonia formal.",
-        "Sus aguas acogen ballenas jorobadas, que se pueden ver desde la costa en invierno austral."
+        "Es el único reino de la Polinesia y nunca fue colonia formal.",
+        "Archipiélago del Pacífico Sur al este de Fiyi, donde se puede nadar con ballenas jorobadas."
       ]
     },
     {
@@ -177,7 +177,7 @@
       "pistas": [
         "Ciudad-Estado insular del sudeste asiático, en el extremo sur de la península malaya.",
         "Es uno de los centros financieros más importantes del mundo y tiene un gran puerto.",
-        "Su bandera roja y blanca tiene una media luna y cinco estrellas."
+        "Ciudad-Estado junto a Malasia, con el Merlion como emblema y una bandera roja y blanca con media luna y cinco estrellas."
       ]
     },
     {
@@ -185,8 +185,8 @@
       "enano": true,
       "pistas": [
         "Archipiélago de Melanesia, en el Pacífico Sur, cuya capital es Honiara.",
-        "Tiene la batalla de Guadalcanal en su historia y muchas islas de origen volcánico.",
-        "Su nombre recuerda al rey bíblico de la sabiduría; su bandera tiene cinco estrellas blancas."
+        "Fue escenario de la batalla de Guadalcanal en la Segunda Guerra Mundial y tiene un paisaje de origen volcánico.",
+        "Archipiélago al este de Papúa Nueva Guinea, con bandera azul y verde, franja amarilla y cinco estrellas blancas."
       ]
     },
     {
@@ -195,16 +195,16 @@
       "pistas": [
         "Archipiélago de origen volcánico del Pacífico Sur, al este de Australia, cuya capital es Port Vila.",
         "Tiene volcanes activos, como el Yasur, uno de los más accesibles del mundo.",
-        "Hasta 1980 fue un condominio franco-británico conocido como Nuevas Hébridas."
+        "Hasta 1980 fue un condominio franco-británico conocido como Nuevas Hébridas, al noreste de Nueva Caledonia."
       ]
     },
     {
       "palabra": "Mauricio",
       "enano": true,
       "pistas": [
-        "Isla del océano Índico cuya capital es Port Louis.",
-        "Es una isla volcánica cerca de Madagascar, famosa por el dodo, ave hoy extinta.",
-        "Su bandera tiene cuatro franjas horizontales: roja, azul, amarilla y verde."
+        "Isla del océano Índico al este de Madagascar, cuya capital es Port Louis.",
+        "Es una isla volcánica famosa por el dodo, ave hoy extinta.",
+        "Isla del Índico cerca de Reunión, con bandera de cuatro franjas horizontales: roja, azul, amarilla y verde."
       ]
     },
     {
@@ -222,7 +222,7 @@
       "pistas": [
         "País de África Central cuya capital es Brazzaville.",
         "Su capital está frente a la de su vecino, al otro lado del río, y ambas están entre las más cercanas del mundo.",
-        "Tiene una costa atlántica de apenas unos 170 km y fue colonia francesa."
+        "Tiene una costa atlántica de apenas unos 170 km, con el puerto de Pointe-Noire, y fue colonia francesa."
       ]
     },
     {
@@ -231,23 +231,23 @@
       "pistas": [
         "País de África Central cuya capital es Bangui.",
         "No tiene salida al mar, y su territorio es sobre todo sabana y selva.",
-        "Su bandera tiene cuatro franjas de color, una estrella amarilla y una franja vertical roja."
+        "Su bandera tiene cuatro franjas de color, una franja vertical roja y una estrella amarilla."
       ]
     },
     {
       "palabra": "Liberia",
       "enano": false,
       "pistas": [
-        "País de África Occidental cuya capital es Monrovia.",
-        "Fue fundado en el siglo XIX por esclavos liberados llegados desde Estados Unidos.",
-        "Su bandera tiene once franjas, y su nombre viene del latín y significa 'libertad'."
+        "País de África Occidental cuya capital es Monrovia, llamada así por un presidente estadounidense.",
+        "Fue fundado en el siglo XIX por antiguos esclavos afroamericanos y es de los pocos países africanos que no fueron colonia europea.",
+        "Su bandera se parece a la de Estados Unidos: once franjas rojas y blancas y una estrella blanca en un cuadro azul."
       ]
     },
     {
       "palabra": "Libia",
       "enano": false,
       "pistas": [
-        "País del norte de África cuya capital es Trípoli.",
+        "País del norte de África, al oeste de Egipto, cuya capital es Trípoli.",
         "Tiene una enorme franja de desierto del Sáhara y costa en el mar Mediterráneo.",
         "Su historia reciente estuvo marcada por el coronel Gadafi, derrocado y muerto en 2011."
       ]
@@ -258,7 +258,7 @@
       "pistas": [
         "Gran isla del océano Índico cuya capital es Antananarivo.",
         "Es la cuarta isla más grande del mundo y tiene lémures que viven de forma natural solo allí.",
-        "Su lengua oficial es de origen austronesio, como las de Indonesia y Filipinas."
+        "Su lengua oficial es de origen austronesio, como las de Indonesia y Filipinas, pese a estar junto a África."
       ]
     },
     {
@@ -267,7 +267,7 @@
       "pistas": [
         "País de África Austral cuya capital es Lilongüe.",
         "No tiene salida al mar, y un gran lago ocupa buena parte de su frontera oriental.",
-        "Se conoce como 'el corazón cálido de África' y su nombre recuerda a un antiguo imperio regional."
+        "Se conoce como 'el corazón cálido de África' y limita con Tanzania, Mozambique y Zambia."
       ]
     },
     {
@@ -276,7 +276,7 @@
       "pistas": [
         "País del Sahel cuya capital es Bamako.",
         "No tiene costa, y gran parte de su territorio es desierto del Sáhara.",
-        "Fue cuna del imperio de Mansa Musa, considerado uno de los hombres más ricos de la historia."
+        "Fue cuna del imperio de Mansa Musa, considerado uno de los hombres más ricos de la historia, y de la ciudad de Tombuctú."
       ]
     },
     {
@@ -285,7 +285,7 @@
       "pistas": [
         "País del norte de África cuya capital es Rabat.",
         "Tiene costa en el Atlántico y en el Mediterráneo, y frontera con Argelia.",
-        "Su nombre en árabe, Al-Magreb, significa 'el oeste'; su antigua capital imperial fue Marrakech."
+        "Su nombre en árabe, Al-Magreb, significa 'el oeste'; tiene ciudades imperiales como Marrakech y Fez."
       ]
     },
     {
@@ -294,7 +294,7 @@
       "pistas": [
         "País de África Occidental cuya capital es Nuakchot.",
         "Gran parte de su territorio es desierto y tiene costa en el océano Atlántico.",
-        "Exporta hierro desde Zouérat por un ferrocarril de cerca de 700 km hasta la costa."
+        "Exporta hierro por un largo ferrocarril minero desde Zouérat hasta la costa; limita con Senegal y el Sáhara Occidental."
       ]
     },
     {
@@ -303,16 +303,16 @@
       "pistas": [
         "País de África Austral cuya capital es Maputo.",
         "Tiene casi 2.500 km de costa en el océano Índico y fue colonia portuguesa.",
-        "Su bandera lleva en el centro un fusil AK-47, recuerdo de su guerra de independencia."
+        "Su bandera lleva en el centro un fusil AK-47, recuerdo de su lucha por la independencia."
       ]
     },
     {
       "palabra": "Namibia",
       "enano": false,
       "pistas": [
-        "País de África Austral cuya capital es Windhoek.",
-        "Tiene el desierto del Namib, con algunas de las dunas más altas del mundo, junto a su costa.",
-        "Fue colonia alemana y después sudafricana; tiene el parque nacional de Etosha."
+        "País de África Austral, en la costa atlántica, cuya capital es Windhoek.",
+        "Tiene uno de los desiertos más antiguos del mundo junto a la costa y el parque nacional de Etosha.",
+        "Fue colonia alemana y después administrada por Sudáfrica hasta su independencia en 1990."
       ]
     },
     {
@@ -330,7 +330,7 @@
       "pistas": [
         "País de África Occidental cuya capital es Abuya.",
         "Es el país más poblado de África y tiene una gran industria de cine conocida como Nollywood.",
-        "Su nombre, de origen colonial británico, procede del río que atraviesa el país."
+        "Su nombre, de origen colonial británico, procede del gran río que atraviesa el país."
       ]
     },
     {
@@ -348,7 +348,7 @@
       "pistas": [
         "País de África Occidental cuya capital es Dakar.",
         "Tiene costa atlántica y la isla de Gorée, un puerto clave de la trata de esclavos.",
-        "Su bandera es verde, amarilla y roja, con una estrella verde en el centro."
+        "Rodea casi por completo a Gambia y su bandera es verde, amarilla y roja, con una estrella verde."
       ]
     },
     {
@@ -356,8 +356,8 @@
       "enano": false,
       "pistas": [
         "País de África Occidental cuya capital es Freetown.",
-        "Es famoso por sus diamantes y por la guerra civil que sufrió en los años 90.",
-        "Fue colonia británica; su capital se fundó como refugio para esclavos liberados."
+        "Es famoso por sus diamantes y por la guerra civil que sufrió entre 1991 y 2002.",
+        "Fue colonia británica; su capital se fundó como refugio para antiguos esclavos."
       ]
     },
     {
@@ -374,8 +374,8 @@
       "enano": false,
       "pistas": [
         "País del extremo sur de África cuya capital administrativa es Pretoria.",
-        "Tiene tres capitales y fue escenario del fin del apartheid en 1994.",
-        "Tiene doce lenguas oficiales y una bandera con forma de Y en seis colores."
+        "Tiene tres capitales y fue escenario del fin del apartheid, con Nelson Mandela como primer presidente negro.",
+        "Su bandera tiene forma de Y horizontal y seis colores, y sus ciudades más famosas son Johannesburgo y El Cabo."
       ]
     },
     {
@@ -410,7 +410,7 @@
       "enano": false,
       "pistas": [
         "País de África Occidental cuya capital es Lomé.",
-        "Es un país estrecho y alargado, con costa en el golfo de Guinea.",
+        "Es un país estrecho y alargado, con costa en el golfo de Guinea, entre Ghana y Benín.",
         "Su bandera tiene cinco franjas horizontales verdes y amarillas, y un cuadro rojo con una estrella blanca."
       ]
     },
@@ -429,7 +429,7 @@
       "pistas": [
         "País de África Oriental cuya capital es Kampala.",
         "Tiene el lago Victoria en su frontera sur y es famoso por sus gorilas de montaña.",
-        "Su territorio incluye el punto de Jinja, donde el Nilo sale del lago Victoria."
+        "Tiene Jinja, el lugar donde el Nilo sale del lago Victoria."
       ]
     },
     {
@@ -447,7 +447,7 @@
       "pistas": [
         "País de África Austral cuya capital es Harare.",
         "No tiene salida al mar y comparte las cataratas Victoria con Zambia.",
-        "En 2008 llegó a emitir billetes de cien billones de dólares durante su hiperinflación."
+        "A finales de la década de 2000 llegó a emitir billetes de cien billones de dólares por su hiperinflación."
       ]
     },
     {
@@ -465,7 +465,7 @@
       "pistas": [
         "País del sudeste asiático cuya capital es Kuala Lumpur.",
         "Se divide en dos partes separadas por el mar de la China Meridional.",
-        "Tuvo las Torres Petronas, los rascacielos más altos del mundo entre 1998 y 2004."
+        "Sus Torres Petronas fueron los rascacielos más altos del mundo entre 1998 y 2004."
       ]
     },
     {
@@ -474,7 +474,7 @@
       "pistas": [
         "País sin salida al mar de Asia Oriental cuya capital es Ulán Bator.",
         "Está entre China y Rusia, con grandes estepas y pueblos nómadas que viven en yurtas.",
-        "Gengis Kan fundó el mayor imperio terrestre de la historia, y su bandera tiene un soyombo."
+        "Gengis Kan fundó aquí el mayor imperio terrestre de la historia, y su bandera tiene un soyombo."
       ]
     },
     {
@@ -491,8 +491,8 @@
       "enano": false,
       "pistas": [
         "País de la península arábiga cuya capital es Mascate.",
-        "Tiene costa en el mar Arábigo y en el estrecho de Ormuz, clave para el petróleo.",
-        "Fue gobernado durante casi cincuenta años por el sultán Qabús."
+        "Tiene costa en el mar Arábigo y el estrecho de Ormuz, clave para el petróleo.",
+        "Fue gobernado durante cinco décadas por el sultán Qabús."
       ]
     },
     {
@@ -508,7 +508,7 @@
       "palabra": "Palestina",
       "enano": false,
       "pistas": [
-        "Territorio de Oriente Medio cuya sede de gobierno es Ramala.",
+        "Territorio de Oriente Medio cuya sede de gobierno es Ramala, junto a Israel y Jordania.",
         "Tiene la Franja de Gaza y Cisjordania, separadas entre sí.",
         "Su bandera tiene tres franjas horizontales negra, blanca y verde, y un triángulo rojo."
       ]
@@ -517,8 +517,8 @@
       "palabra": "Sri Lanka",
       "enano": false,
       "pistas": [
-        "Isla del sur de la India cuya ciudad más grande es Colombo.",
-        "Fue llamada Ceilán por los británicos y es famosa por su té.",
+        "Isla al sur de la India, antes llamada Ceilán, cuya ciudad más grande es Colombo.",
+        "Es famosa por su té y por sus elefantes y playas.",
         "Su bandera tiene un león que sostiene una espada."
       ]
     },
@@ -535,9 +535,9 @@
       "palabra": "Tailandia",
       "enano": false,
       "pistas": [
-        "País del sudeste asiático cuya capital es Bangkok.",
+        "País del sudeste asiático, antes llamado Siam, cuya capital es Bangkok.",
         "Nunca fue colonizado por una potencia europea y es famoso por sus templos y playas.",
-        "Antes se llamó Siam y su bandera tiene cinco franjas, con la central azul."
+        "Su bandera tiene cinco franjas, con la central azul, y el elefante es su animal nacional."
       ]
     },
     {
@@ -553,8 +553,8 @@
       "palabra": "Timor Oriental",
       "enano": false,
       "pistas": [
-        "País insular del sudeste asiático cuya capital es Dili.",
-        "Se independizó de Indonesia en 2002, tras un largo conflicto.",
+        "País que ocupa la mitad oriental de una isla del sudeste asiático, cuya capital es Dili.",
+        "Fue colonia portuguesa y se independizó formalmente de Indonesia en 2002, tras un largo conflicto.",
         "Es uno de los pocos países mayoritariamente católicos de Asia."
       ]
     },
@@ -591,7 +591,7 @@
       "pistas": [
         "País de la península arábiga cuya capital es Saná.",
         "Tiene costa en el mar Rojo y en el golfo de Adén, y la isla de Socotra.",
-        "Su isla de Socotra tiene árboles con forma de paraguas, como el drago."
+        "Su puerto de Moca dio nombre a un tipo de café; limita con Arabia Saudí y Omán."
       ]
     },
     {
@@ -627,16 +627,16 @@
       "pistas": [
         "País de Europa Oriental sin salida al mar cuya capital es Chisináu.",
         "Tiene la región separatista de Transnistria y vinos muy apreciados.",
-        "Su bandera tricolor vertical incluye un escudo con un águila negra."
+        "Su bandera azul, amarilla y roja con escudo central es casi idéntica a la de Rumanía, su vecino."
       ]
     },
     {
       "palabra": "Montenegro",
-      "enano": false,
+      "enano": true,
       "pistas": [
         "País de los Balcanes con costa en el Adriático, cuya capital es Podgorica.",
         "Tiene la bahía de Kotor, un fiordo mediterráneo de gran belleza.",
-        "Su nombre significa 'montaña negra' en italiano; se independizó de Serbia en 2006."
+        "País balcánico entre Croacia y Albania, independizado en 2006 de su unión con Serbia."
       ]
     },
     {
@@ -652,9 +652,9 @@
       "palabra": "Países Bajos",
       "enano": false,
       "pistas": [
-        "País de Europa Occidental cuya capital es Ámsterdam.",
+        "País de Europa Occidental cuya capital es Ámsterdam, aunque el gobierno está en La Haya.",
         "Gran parte de su superficie está bajo el nivel del mar, protegida por diques.",
-        "Su familia real pertenece a la casa de Orange-Nassau, y su bandera es tricolor horizontal."
+        "Es famoso por sus tulipanes, molinos y bicicletas; su bandera es tricolor horizontal."
       ]
     },
     {
@@ -689,7 +689,7 @@
       "enano": false,
       "pistas": [
         "País de Europa Central cuya capital es Praga.",
-        "Su capital tiene el reloj astronómico de la plaza del Ayuntamiento y el Puente de Carlos.",
+        "Su capital tiene el reloj astronómico de la plaza de la Ciudad Vieja y el Puente de Carlos.",
         "Antes formó país con Eslovaquia, hasta la 'separación de terciopelo' de 1993."
       ]
     },
@@ -698,8 +698,8 @@
       "enano": false,
       "pistas": [
         "País de Europa del Este cuya capital es Bucarest.",
-        "Tiene el delta del Danubio y los Cárpatos, y su capital alberga el Palacio del Parlamento.",
-        "Es el único país de Europa del Este de lengua romance, y su bandera es azul, amarilla y roja."
+        "Tiene el delta del Danubio, los Cárpatos y Transilvania, la tierra de la leyenda de Drácula.",
+        "Su lengua procede del latín, algo poco común entre sus vecinos, y su bandera es azul, amarilla y roja."
       ]
     },
     {
@@ -753,7 +753,7 @@
       "pistas": [
         "País de Europa del Este cuya capital es Kiev.",
         "Tiene vastas llanuras fértiles, conocidas como el granero de Europa, y costa en el mar Negro.",
-        "Su nombre significa 'en la frontera' o 'tierra fronteriza' en su lengua."
+        "Su bandera es azul y amarilla, por el cielo y los trigales; en su territorio está Chernóbil."
       ]
     },
     {
@@ -761,7 +761,7 @@
       "enano": false,
       "pistas": [
         "País centroamericano cuya capital es Managua.",
-        "Tiene el mayor lago de Centroamérica, con un volcán en una isla.",
+        "Tiene el mayor lago de Centroamérica, con una isla de dos volcanes.",
         "Su escudo muestra volcanes, un gorro frigio y un arcoíris."
       ]
     },
@@ -771,7 +771,7 @@
       "pistas": [
         "País del istmo centroamericano famoso por su canal, cuya capital tiene un skyline de rascacielos.",
         "Su canal, inaugurado en 1914, une el Atlántico y el Pacífico.",
-        "Su bandera tiene dos cuadrantes de color, uno azul y otro rojo, cada uno con una estrella."
+        "Su bandera tiene cuatro cuadrantes, con una estrella azul y otra roja."
       ]
     },
     {
@@ -779,8 +779,8 @@
       "enano": false,
       "pistas": [
         "País sudamericano sin salida al mar cuya capital es Asunción.",
-        "Es famoso por el ñandutí, el arpa y el mate.",
-        "Tiene escudos distintos en cada cara de su bandera, y el río Paraná lo atraviesa."
+        "Tiene dos lenguas oficiales, el español y el guaraní, y es famoso por el arpa, el ñandutí y el tereré.",
+        "Su bandera tiene escudos distintos en cada cara, y comparte con Brasil la gran presa de Itaipú."
       ]
     },
     {
@@ -806,8 +806,8 @@
       "enano": false,
       "pistas": [
         "País caribeño que comparte la isla de La Española con Haití, cuya capital es Santo Domingo.",
-        "Tiene playas como las de Punta Cana y es uno de los destinos turísticos más visitados del Caribe.",
-        "Su capital, Santo Domingo, es considerada la ciudad europea más antigua de América."
+        "Su capital es considerada la ciudad europea más antigua de América.",
+        "Tiene playas como las de Punta Cana, y es cuna del merengue, la bachata y del béisbol."
       ]
     },
     {
@@ -816,16 +816,16 @@
       "pistas": [
         "País sudamericano cuya capital es Paramaribo y que antes fue colonia neerlandesa.",
         "Es el único país de Sudamérica de habla neerlandesa.",
-        "Su bandera tiene una estrella amarilla sobre una franja roja central."
+        "Al norte de Brasil, entre Guyana y la Guayana Francesa, con una estrella amarilla en su bandera."
       ]
     },
     {
       "palabra": "Trinidad y Tobago",
-      "enano": false,
+      "enano": true,
       "pistas": [
         "País insular caribeño cuya capital es Puerto España.",
         "Es famoso por su carnaval y por el steelpan, un instrumento de acero nacido en sus barrios.",
-        "Su bandera es roja con una franja diagonal negra bordeada de blanco."
+        "Islas caribeñas frente a la costa de Venezuela, con bandera roja y una franja diagonal negra."
       ]
     },
     {
@@ -871,7 +871,7 @@
       "pistas": [
         "Diminuto principado de los Pirineos, situado entre España y Francia.",
         "Su economía vive del turismo de compras y de la nieve de sus altas cumbres.",
-        "Sus dos jefes de Estado son el presidente francés y el obispo de Urgel."
+        "Principado pirenaico entre España y Francia, cuyos dos copríncipes son el presidente francés y el obispo de Urgel."
       ]
     },
     {
@@ -879,15 +879,15 @@
       "pistas": [
         "Estado insular del Caribe formado por dos islas principales, cuya capital es Saint John's.",
         "Es miembro de la Mancomunidad de Naciones y su moneda es el dólar del Caribe Oriental.",
-        "Se dice que tiene una playa por cada día del año."
+        "Islas de las Antillas Menores, cerca de Guadalupe, que presumen de tener una playa por cada día del año."
       ]
     },
     {
       "palabra": "Bahamas",
       "pistas": [
-        "Archipiélago del Atlántico al norte de Cuba, cuya capital es Nasáu.",
+        "Archipiélago del Atlántico frente a Florida y al noreste de Cuba, cuya capital es Nasáu.",
         "Es famoso por sus playas turquesas y por la leyenda del pirata Barbanegra.",
-        "Tiene unas 700 islas, aunque solo unas 30 están habitadas."
+        "Archipiélago de unas 700 islas frente a Florida, solo unas 30 habitadas, famoso por sus aguas turquesas."
       ]
     },
     {
@@ -895,15 +895,15 @@
       "pistas": [
         "Estado insular del Caribe, el más oriental de las Antillas Menores, cuya capital es Bridgetown.",
         "Es famoso por su ron y por la cueva de Harrison, con ríos subterráneos.",
-        "Es una de las cunas del cricket en el Caribe, y se convirtió en república en 2021."
+        "Isla caribeña de las Antillas Menores, cuna del cricket en el Caribe y de la cantante Rihanna."
       ]
     },
     {
       "palabra": "Baréin",
       "pistas": [
-        "Pequeño reino insular del golfo Pérsico, unido por un puente a Arabia Saudí.",
+        "Pequeño reino insular del golfo Pérsico, unido por un puente a Arabia Saudí, cuya capital es Manama.",
         "Es famoso por su Gran Premio de Fórmula 1 nocturno, celebrado en el desierto.",
-        "Su nombre significa 'dos mares' en árabe, y fue el primer país del golfo con petróleo."
+        "Pequeño reino insular del golfo Pérsico; su nombre significa 'dos mares' en árabe."
       ]
     },
     {
@@ -911,15 +911,15 @@
       "pistas": [
         "Pequeño sultanato de la isla de Borneo, cuya capital es Bandar Seri Begawan.",
         "Es uno de los países más ricos de Asia gracias al petróleo y el gas, y tiene una mezquita dorada.",
-        "Su escudo en la bandera lleva dos alas."
+        "Pequeño sultanato en la costa norte de Borneo, rodeado por territorio malasio, famoso por su riqueza petrolera."
       ]
     },
     {
       "palabra": "Cabo Verde",
       "pistas": [
         "Archipiélago de islas volcánicas en el Atlántico, frente a la costa de Senegal, cuya capital es Praia.",
-        "Tiene una música tradicional muy conocida, la morna, y es destino de sol y playa.",
-        "Su bandera tiene diez estrellas amarillas formando un círculo."
+        "Tiene una música tradicional muy conocida, la morna, que popularizó Cesária Évora, la diva de los pies descalzos.",
+        "Islas atlánticas frente a Senegal, antigua colonia portuguesa, con bandera de diez estrellas amarillas en círculo."
       ]
     },
     {
@@ -927,7 +927,7 @@
       "pistas": [
         "Archipiélago del océano Índico entre Madagascar y África, cuya capital es Moroni.",
         "Está formado por cuatro islas volcánicas y es uno de los mayores productores de ylang-ylang.",
-        "Su bandera tiene cuatro estrellas blancas, una por cada isla, y una media luna."
+        "Islas del Índico entre Madagascar y Mozambique; su bandera tiene cuatro estrellas blancas, una media luna y franjas."
       ]
     },
     {
@@ -935,7 +935,7 @@
       "pistas": [
         "Pequeño Estado insular del Caribe, entre Guadalupe y Martinica, cuya capital es Roseau.",
         "Se la conoce como la isla de la naturaleza, por sus selvas y sus aguas termales.",
-        "En el centro de su bandera hay un loro nacional, el sisserou, sobre un círculo rojo."
+        "Isla caribeña entre Guadalupe y Martinica; en su bandera hay un loro, el sisserou, sobre un círculo rojo."
       ]
     },
     {
@@ -943,15 +943,15 @@
       "pistas": [
         "Pequeño Estado insular del Caribe, cuya capital es San Jorge.",
         "Se la conoce como la isla de las especias, sobre todo por la nuez moscada.",
-        "Su bandera lleva en el centro una nuez moscada."
+        "Isla caribeña al norte de Trinidad y Tobago, invadida por Estados Unidos en 1983, con una nuez moscada en su bandera."
       ]
     },
     {
       "palabra": "Kiribati",
       "pistas": [
         "Estado insular del Pacífico Central formado por atolones, cuya capital es Tarawa del Sur.",
-        "Está partido por la línea internacional de cambio de fecha.",
-        "Su bandera muestra un ave fragata sobre un sol naciente."
+        "Sus islas, como Kiritimati, están entre las primeras del mundo en recibir cada año nuevo.",
+        "Atolones del Pacífico central entre Hawái y Fiyi, cruzados por el ecuador, con un ave fragata sobre un sol naciente en su bandera."
       ]
     }
   ]
