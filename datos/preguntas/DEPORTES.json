@@ -120,6 +120,66 @@
       "respuesta": "Cetrería",
       "nivel": "dificil",
       "nota": "Inscrita en la Lista Representativa de la UNESCO en 2010."
+    },
+    {
+      "pregunta": "¿Qué deporte de hielo se juega con piedras de granito de la isla escocesa de Ailsa Craig?",
+      "respuesta": "Curling",
+      "nivel": "facil",
+      "nota": "Las piedras se fabrican con granito de Ailsa Craig."
+    },
+    {
+      "pregunta": "¿Qué deporte escocés fue prohibido en 1457 por el rey Jacobo II, que temía que distrajera a sus soldados?",
+      "respuesta": "Golf",
+      "nivel": "facil",
+      "nota": "La prohibición afectó a los súbditos del reino."
+    },
+    {
+      "pregunta": "¿Qué carrera de larga distancia mide 42,195 km por una decisión de los Juegos de Londres de 1908?",
+      "respuesta": "Maratón",
+      "nivel": "facil",
+      "nota": "La distancia se fijó en 1908 para que el recorrido llegara al palco real."
+    },
+    {
+      "pregunta": "¿En qué deporte logró Nelia Comăneci la primera puntuación perfecta de 10 en unos Juegos Olímpicos?",
+      "respuesta": "Gimnasia artística",
+      "nivel": "medio",
+      "nota": "Fue en Montreal 1976, con 14 años."
+    },
+    {
+      "pregunta": "¿Qué deporte de raqueta debe su nombre a una mansión de Gloucestershire?",
+      "respuesta": "Bádminton",
+      "nivel": "medio",
+      "nota": "El juego se practicaba en la casa Badminton."
+    },
+    {
+      "pregunta": "¿Qué deporte inventó James Naismith en 1891 usando cestas de melocotón?",
+      "respuesta": "Baloncesto",
+      "nivel": "medio",
+      "nota": "Las cestas originales eran cestos de melocotones."
+    },
+    {
+      "pregunta": "¿Qué deporte de lanzamiento es el nacional de Colombia y usa mechas con pólvora?",
+      "respuesta": "Tejo",
+      "nivel": "medio",
+      "nota": "Se juega con discos de metal y explosivos de pólvora."
+    },
+    {
+      "pregunta": "¿Qué deporte acuático deriva de una embarcación inuit de piel de foca?",
+      "respuesta": "Kayak",
+      "nivel": "dificil",
+      "nota": "El término procede del inuit."
+    },
+    {
+      "pregunta": "¿Qué deporte de raqueta y pared fue inventado en 1969 en Acapulco por Enrique Corcuera?",
+      "respuesta": "Pádel",
+      "nivel": "dificil",
+      "nota": "Corcuera lo creó en Acapulco."
+    },
+    {
+      "pregunta": "¿Qué deporte ideó William G. Morgan en 1895 con el nombre de «mintonette»?",
+      "respuesta": "Voleibol",
+      "nivel": "dificil",
+      "nota": "Morgan era profesor de educación física."
     }
   ]
 }
