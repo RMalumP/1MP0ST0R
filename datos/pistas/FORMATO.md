@@ -21,6 +21,8 @@ Transformar cada palabra del archivo `words.json` en un objeto con:
     }
   ]
 }
+```
+
 ---
 
 ## Cómo se incorporan al juego (para quien mantiene el repositorio)
@@ -31,7 +33,8 @@ Transformar cada palabra del archivo `words.json` en un objeto con:
    (repetible; la palabra de la lista no se toca, así que lo que va entre paréntesis se conserva).
 
 Reglas que comprueba la herramienta: exactamente 3 pistas con texto, máximo 120 caracteres cada una, la palabra debe existir en la categoría
-(se compara sin acentos, mayúsculas ni paréntesis) y avisa si una pista (la 2 o la 3) contiene el nombre de la propia palabra.
+(se compara sin acentos, mayúsculas ni paréntesis; «C++» y «C#» se distinguen). **Es un error** que la pista media o la difícil contenga el nombre de la palabra o su alias entre paréntesis (la fácil sí puede, p. ej. la capital); `--permitir` lo deja pasar como aviso.
+Cuidado con la exactitud: las pistas deben ser ciertas (se revisaron a mano las de PAISES) y la difícil debe ser más críptica que la media.
 
 Orden de las pistas: `hints[0]` = fácil (la más reveladora, normalmente la capital/definición), `hints[1]` = media, `hints[2]` = difícil (la más críptica).
 En `index.html` quedan en el mapa `"pistas"` de cada categoría: `"afganistan": ["fácil", "media", "difícil"]`.

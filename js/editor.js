@@ -45,12 +45,12 @@ function completarPistasDeSerie(cats) {
   let serie; try { serie = parseWordsData(JSON.parse(el.textContent), { dedupe: false }).categories; } catch (e) { return; }
   serie.forEach(sc => {
     const c = cats.find(x => x.id === sc.id); if (!c) return;
-    const claves = new Set(c.words.map(clave)); c.pistas = c.pistas || {};
-    Object.keys(sc.pistas || {}).forEach(k => { if (claves.has(k) && !(k in c.pistas)) c.pistas[k] = sc.pistas[k]; });
+    const claves = new Set(c.words.map(pistaClave)); c.pistas = c.pistas || {};
+    Object.keys(sc.pistas || {}).forEach(k => { if (claves.has(k) && !tiene(c.pistas, k)) c.pistas[k] = sc.pistas[k]; });
   });
 }
 // Una palabra «tiene pista propia» si hay texto global o al menos un nivel con texto.
-function tienePista(cat, w) { const v = (cat.pistas || {})[clave(w)]; return (typeof v === 'string' && !!v.trim()) || (Array.isArray(v) && v.some(x => String(x || '').trim())); }
+function tienePista(cat, w) { const v = pistaDe(cat, pistaClave(w)); return (typeof v === 'string' && !!v.trim()) || (Array.isArray(v) && v.some(x => String(x || '').trim())); }
 
 // ---------- deshacer ----------
 const plano = () => JSON.stringify({ c: CATEGORIES.map(c => ({ id: c.id, name: c.name, words: c.words.slice(), blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: JSON.parse(JSON.stringify(c.pistas || {})) })), m: Misiones.get() });
@@ -141,6 +141,8 @@ function cuerpo(b, ci, f) {
   del.addEventListener('click', () => { if (!confirm('¿Eliminar la categoría «' + cat.name + '»? Se puede deshacer con ↶.')) return; snap(); state.selectedCats.delete(cat.id); CATEGORIES.splice(ci, 1); abiertas.delete(cat.id); cambio({ grid: true }); render(); });
   b.appendChild(del);
 }
+// Quita la pista de una palabra salvo que otra palabra de la misma categoría comparta su clave.
+function quitarPista(cat, w, i) { const k = pistaClave(w); if (!tiene(cat.pistas, k) || cat.words.some((x, j) => j !== i && pistaClave(x) === k)) return; delete cat.pistas[k]; }
 function fila(cat, ci, i, rep) {
   const w = cat.words[i], { p, d } = partir(w), box = el('div', 'ed-word');
   const r1 = el('div', 'ed-row');
@@ -153,13 +155,14 @@ function fila(cat, ci, i, rep) {
     const nuevo = unir(np, nd); if (nuevo === w) return;
     snap(); const k0 = clave(w); cat.words[i] = nuevo;
     if (cat.images && cat.images[k0] && clave(nuevo) !== k0) { cat.images[clave(nuevo)] = cat.images[k0]; delete cat.images[k0]; }
-    if (cat.pistas && k0 in cat.pistas && clave(nuevo) !== k0) { cat.pistas[clave(nuevo)] = cat.pistas[k0]; delete cat.pistas[k0]; }
+    const p0 = pistaClave(w), p1 = pistaClave(nuevo);
+    if (p0 !== p1 && tiene(cat.pistas, p0)) { cat.pistas[p1] = cat.pistas[p0]; if (!cat.words.some((x, j) => j !== i && pistaClave(x) === p0)) delete cat.pistas[p0]; }
     cambio(); render();
   };
   ip.addEventListener('change', guardarPal); idd.addEventListener('change', guardarPal);
-  x.addEventListener('click', () => { snap(); delete (cat.images || {})[clave(w)]; delete (cat.pistas || {})[clave(w)]; cat.words.splice(i, 1); cambio(); render(); });
-  const k = clave(w), bp = el('button', 'on-kick', '💡'); bp.type = 'button'; bp.style.marginLeft = '0'; bp.title = 'Pistas de esta palabra';
-  const pintaBp = () => { const v = (cat.pistas || {})[k]; bp.style.opacity = v === undefined ? '.45' : '1'; bp.style.outline = tienePista(cat, w) ? '1px solid var(--gold)' : 'none'; };
+  x.addEventListener('click', () => { snap(); delete (cat.images || {})[clave(w)]; quitarPista(cat, w, i); cat.words.splice(i, 1); cambio(); render(); });
+  const k = pistaClave(w), bp = el('button', 'on-kick', '💡'); bp.type = 'button'; bp.style.marginLeft = '0'; bp.title = 'Pistas de esta palabra';
+  const pintaBp = () => { const v = pistaDe(cat, k); bp.style.opacity = v === undefined ? '.45' : '1'; bp.style.outline = tienePista(cat, w) ? '1px solid var(--gold)' : 'none'; };
   pintaBp();
   r1.append(ip, idd, bp, mas, x); box.appendChild(r1);
   const clavePanel = cat.id + '|' + k, panel = panelPistas(cat, w, pintaBp);
@@ -170,15 +173,15 @@ function fila(cat, ci, i, rep) {
   ii.addEventListener('change', () => { snap(); cat.images = cat.images || {}; const v = ii.value.trim().replace(/^(file|archivo):/i, ''); if (v) cat.images[clave(w)] = v; else delete cat.images[clave(w)]; cambio(); });
   const mv = el('select', 'field-inp'); mv.appendChild(el('option', '', 'Mover a…')).value = '';
   CATEGORIES.forEach((c, j) => { if (j !== ci) { const o = el('option', '', c.name); o.value = j; mv.appendChild(o); } });
-  mv.addEventListener('change', () => { if (mv.value === '') return; const dest = CATEGORIES[+mv.value]; snap(); const ya = new Set(dest.words.map(clave)); const k1 = clave(w); if (!ya.has(k1)) { dest.words.push(w); if (cat.pistas && k1 in cat.pistas) { dest.pistas = dest.pistas || {}; dest.pistas[k1] = cat.pistas[k1]; } } delete (cat.pistas || {})[k1]; cat.words.splice(i, 1); cambio(); render(); aviso('Movida a «' + dest.name + '».'); });
+  mv.addEventListener('change', () => { if (mv.value === '') return; const dest = CATEGORIES[+mv.value]; snap(); const ya = new Set(dest.words.map(clave)); const k1 = clave(w), pk = pistaClave(w); if (!ya.has(k1)) { dest.words.push(w); if (tiene(cat.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = cat.pistas[pk]; } } quitarPista(cat, w, i); cat.words.splice(i, 1); cambio(); render(); aviso('Movida a «' + dest.name + '».'); });
   r2.append(ii, mv); box.appendChild(r2);
   mas.addEventListener('click', () => { r2.style.display = r2.style.display === 'none' ? 'flex' : 'none'; });
   return box;
 }
 // Panel de pistas de una palabra: Niveles (fácil/media/difícil) · Global (un texto para los tres niveles) · Categoría (a propósito) · En blanco (se usa la categoría con aviso).
 function panelPistas(cat, w, pinta) {
-  const k = clave(w), box = el('div', 'ed-pistas'); box.style.cssText = 'margin:6px 0 4px;padding:8px;border:1px solid var(--border);border-radius:10px;';
-  const L = WORDS_LIMITS.maxHintLen, get = () => (cat.pistas || {})[k];
+  const k = pistaClave(w), box = el('div', 'ed-pistas'); box.style.cssText = 'margin:6px 0 4px;padding:8px;border:1px solid var(--border);border-radius:10px;';
+  const L = WORDS_LIMITS.maxHintLen, get = () => pistaDe(cat, k);
   const modoDe = v => v === undefined ? 'blanco' : v === null ? 'categoria' : typeof v === 'string' ? 'global' : 'niveles';
   const textoBase = v => typeof v === 'string' ? v : Array.isArray(v) ? (v.find(x => String(x || '').trim()) || '') : '';
   function pon(v) { snap(); cat.pistas = cat.pistas || {}; if (v === undefined) delete cat.pistas[k]; else cat.pistas[k] = v; cambio(); pinta(); }
@@ -281,7 +284,8 @@ function fusionar(cats, mis) {
       CATEGORIES.push(dest); nuevas++; if (!dest.blocked) state.selectedCats.add(dest.id);
     }
     const ya = new Set(dest.words.map(clave));
-    c.words.forEach(w => { if (!ya.has(clave(w))) { ya.add(clave(w)); dest.words.push(w); palabras++; if (c.pistas && clave(w) in c.pistas) { dest.pistas = dest.pistas || {}; dest.pistas[clave(w)] = c.pistas[clave(w)]; } } });
+    c.words.forEach(w => { if (!ya.has(clave(w))) { ya.add(clave(w)); dest.words.push(w); palabras++; } });
+    c.words.forEach(w => { const pk = pistaClave(w); if (tiene(c.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = c.pistas[pk]; } }); // también para palabras que ya tenías sin pista
     Object.keys(c.images || {}).forEach(k => { dest.images = dest.images || {}; if (!dest.images[k]) dest.images[k] = c.images[k]; });
   });
   if (mis) {

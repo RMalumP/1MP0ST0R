@@ -536,12 +536,20 @@ function hostComenzarTodos(auto) {
   if (qk) ini.timer = { running: true, remaining: qk, at: Transport.ahora() }; // modo rápido: el cronómetro arranca solo
   Transport.enviar('todos', ini).then(() => { if (!auto) vibrate(25); }).catch(errorEnvio).finally(() => { O.starting = false; });
 }
+// Aviso de pista nueva bajo «Toca para ver tu rol». Se decide por los AJUSTES de la sala (iguales para todos), no por el contenido de la carta:
+// así un civil no puede saber, mirando el móvil de otro, quién tiene pista.
+function avisoPista() {
+  if (O.revealed || !O.myRole) return '';
+  const s = ajustes(); if (!s.hint) return '';
+  if (s.hs) return O.stageShown > 0 ? ' · 💡 hay más pista' : '';
+  return s.hm === 'real' && s.hl === 'prog' && O.elim.size > 0 ? ' · 💡 pista de la ronda ' + (O.elim.size + 1) : '';
+}
 function renderCard() {
   const card = $('on-reveal-card'), shown = $('on-reveal-shown'); if (!card) return;
   const ver = !!(O.revealed && O.myRole);
   const vista = vistaActual();
   card.classList.toggle('revealed', ver);
-  $('on-tap-text').textContent = O.myRole ? (vista.compartido ? 'Toca para ver el rol de ' + vista.nombre : 'Toca para ver tu rol') + (O.stageShown > 0 && !O.revealed && String(O.myRole.card).indexOf('hintstages') >= 0 ? ' · 💡 hay más pista' : '') + (O.elim.size > 0 && !O.revealed && String(O.myRole.card).indexOf('hintprog') >= 0 ? ' · 💡 pista de la ronda ' + (O.elim.size + 1) : '') : 'Esperando tu rol…';
+  $('on-tap-text').textContent = O.myRole ? (vista.compartido ? 'Toca para ver el rol de ' + vista.nombre : 'Toca para ver tu rol') + avisoPista() : 'Esperando tu rol…';
   const pass = $('on-btn-pass');
   if (pass) { pass.style.display = vista.compartido ? 'block' : 'none'; pass.textContent = 'Pasar el móvil a ' + vista.otro + ' ➜'; }
   const sig = ver ? O.myRole.round + '|' + vista.idx + '|' + (O.decoyDone[claveSenuelo()] ? 1 : 0) + '|' + etapaPista() + '|' + O.elim.size + '|' + vista.card : '';
@@ -958,7 +966,10 @@ function rolDoc(i, ronda) {
   if (tr) items = [...items, { k: 'traidor' }];
   const mision = state.missions && state.missions[i];
   if (mision && !(items[0] && items[0].k === 'keyinput')) items = [...items, { k: 'mision', t: mision }];
-  const doc = { round: ronda, role: isImp ? 'impostor' : 'civil', card: JSON.stringify(items), res: res.slice(0, 280) };
+  // Firebase admite cartas de hasta 2500 caracteres: si se pasa (p. ej. Múltiple con muchas pistas largas y comillas), se acortan las pistas.
+  let card = JSON.stringify(items);
+  for (const n of [100, 70, 45, 25]) { if (card.length <= 2400) break; card = JSON.stringify(items.map(x => x.k === 'hintprog' ? Object.assign({}, x, { l: x.l.map(t => String(t).slice(0, n)) }) : x.k === 'hint' ? Object.assign({}, x, { t: String(x.t).slice(0, n + 10) }) : x)); }
+  const doc = { round: ronda, role: isImp ? 'impostor' : 'civil', card, res: res.slice(0, 280) };
   if (tr) doc.tr = true;
   return { uid, res, doc };
 }
@@ -1207,6 +1218,6 @@ return {
   get active() { return O.active; }, get isHost() { return O.host; },
   prepareStart, onAlcaldeChosen, sendWords, dealRound,
   hostSeat() { return O.order.indexOf(O.uid) + 1; }, seatId(i) { return O.order[i - 1]; }, _mantenimiento: mantenimiento,
-  _O: O, _buildCardView: buildCardView, _renderCardView: renderCardView
+  _O: O, _buildCardView: buildCardView, _renderCardView: renderCardView, _rolDoc: rolDoc, _avisoPista: avisoPista
 };
 })();

@@ -101,12 +101,17 @@ if (m && !shown.querySelector('.mission-note')) { const n = document.createEleme
 // ---- Pistas reales por niveles (en la lista: cat.pistas[clave]) ----
 // Nivel 0 = fácil (la más reveladora), 1 = media, 2 = difícil. Valor guardado: [fácil, media, difícil] | texto único (global) | null (categoría a propósito) | sin entrada (en blanco).
 const NIVEL_NOMBRE = ['Fácil', 'Media', 'Difícil'];
+// Clave de pista de una palabra: como imgNorm pero conserva «+» y «#» (así «C++» y «C#» no comparten pista).
+const pistaClave = w => imgNorm(String(w || '').replace(/\+/g, ' plus ').replace(/#/g, ' sharp '));
+// Acceso seguro al mapa de pistas (sin propiedades heredadas de Object: una palabra como «Constructor» no es una pista).
+const tiene = (o, k) => !!o && Object.prototype.hasOwnProperty.call(o, k);
+const pistaDe = (cat, k) => (cat && tiene(cat.pistas, k)) ? cat.pistas[k] : undefined;
 const catDe = nombre => CATEGORIES.find(c => c.name.trim() === String(nombre || '').trim());
 // Índice de nivel según la opción elegida. «prog» (progresiva): empieza en difícil y baja un nivel en cada ronda (cada eliminación).
 function pistaIdx(nivel, ronda) { return nivel === 'facil' ? 0 : nivel === 'media' ? 1 : nivel === 'dificil' ? 2 : Math.max(0, 2 - (ronda || 0)); }
 // → { t: texto, aviso: true si la palabra no tiene pista propia y se usa la categoría }
 function pistaNivel(word, catName, idx) {
-const cat = catDe(catName), v = cat && cat.pistas ? cat.pistas[imgNorm(word)] : undefined, cn = String(catName || '').trim();
+const v = pistaDe(catDe(catName), pistaClave(word)), cn = String(catName || '').trim();
 if (v === null) return { t: cn, aviso: false };
 if (typeof v === 'string' && v.trim()) return { t: v.trim(), aviso: false };
 if (Array.isArray(v)) {
@@ -128,7 +133,7 @@ const pistaParaCiviles = () => pistaRealOn() && state.hintWho === 'todos';
 // Cuántas palabras de las categorías elegidas tienen pista propia (para avisar antes de empezar).
 function coberturaPistas() {
 let total = 0, con = 0;
-CATEGORIES.forEach(c => { if (!state.selectedCats.has(c.id)) return; c.words.forEach(w => { total++; const v = c.pistas && c.pistas[imgNorm(w)]; if ((typeof v === 'string' && v.trim()) || (Array.isArray(v) && v.some(x => typeof x === 'string' && x.trim()))) con++; }); });
+CATEGORIES.forEach(c => { if (!state.selectedCats.has(c.id)) return; c.words.forEach(w => { total++; const v = pistaDe(c, pistaClave(w)); if ((typeof v === 'string' && v.trim()) || (Array.isArray(v) && v.some(x => typeof x === 'string' && x.trim()))) con++; }); });
 return { total, con };
 }
 function pistaTexto(word, cat, modo, ronda) {
@@ -1708,7 +1713,7 @@ return { categories, dupCount, dupInfo, misiones };
 function limpiarPistas(obj, label) {
 const out = {};
 Object.keys(obj || {}).forEach(k => {
-const v = obj[k], key = imgNorm(k), L = WORDS_LIMITS.maxHintLen;
+const v = obj[k], key = pistaClave(k), L = WORDS_LIMITS.maxHintLen;
 if (!key) return;
 if (v === null) out[key] = null;
 else if (typeof v === 'string') { if (v.trim()) out[key] = v.trim().slice(0, L); }
@@ -1719,6 +1724,20 @@ if (a.some(Boolean)) out[key] = a;
 } else throw new Error(label + ': pista no válida para "' + k.slice(0, 40) + '".');
 });
 return out;
+}
+// Pistas de la lista de serie por id de categoría (para compartir solo lo que el usuario ha cambiado o añadido).
+let _pistasSerie = null;
+function pistasDeSerie() {
+if (_pistasSerie) return _pistasSerie;
+_pistasSerie = {};
+try { const el = document.getElementById('palabras-json'); if (el) parseWordsData(JSON.parse(el.textContent), { dedupe: false }).categories.forEach(c => { _pistasSerie[c.id] = c.pistas || {}; }); } catch (e) { /* sin lista de serie */ }
+return _pistasSerie;
+}
+// Pistas «propias» de una categoría: las que no están, idénticas, en la lista de serie.
+function pistasPropias(cat) {
+const serie = pistasDeSerie()[cat.id] || {}, o = {};
+Object.keys(cat.pistas || {}).forEach(k => { if (!tiene(serie, k) || JSON.stringify(serie[k]) !== JSON.stringify(cat.pistas[k])) o[k] = cat.pistas[k]; });
+return o;
 }
 function applyCategories(cats) {
 CATEGORIES = cats;
@@ -1739,7 +1758,7 @@ lines.push('      "sinImagenes": ' + (cat.noImages ? 'true' : 'false') + ',');
 if (cat.image) lines.push('      "imagen": ' + JSON.stringify(cat.image) + ',');
 if (cat.images && Object.keys(cat.images).length) lines.push('      "imagenes": ' + JSON.stringify(cat.images) + ',');
 if (cat.pistas && Object.keys(cat.pistas).length) {
-const ks = Object.keys(cat.pistas);
+const ks = Object.keys(cat.pistas).filter(k => { const v = cat.pistas[k]; return Object.prototype.hasOwnProperty.call(cat.pistas, k) && (v === null || typeof v === 'string' || Array.isArray(v)); });
 lines.push('      "pistas": {');
 ks.forEach((k, n) => lines.push('        ' + JSON.stringify(k) + ': ' + JSON.stringify(cat.pistas[k]) + (n < ks.length - 1 ? ',' : '')));
 lines.push('      },');
