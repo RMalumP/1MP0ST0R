@@ -15,7 +15,7 @@ return parts;
 const state = {
 numPlayers: 4, numImpostors: 1,
 selectedCats: new Set(),
-hintOn: false, vibrateOn: true, soundOn: true, voteOn: true, quickOn: false, quickSecs: 60, hintStaged: false, wordB: null, categoryB: null, traitorOn: false, traitor: null, missionOn: false, missionSpicy: true, missionWho: 'todos', missions: {}, hintMode: 'cat', impKnows: true, keyCat: 'otra', timerOn: false, timerSeconds: 180,
+hintOn: false, vibrateOn: true, soundOn: true, voteOn: true, quickOn: false, quickSecs: 60, hintStaged: false, hintLevel: 'media', hintWho: 'imp', wordB: null, categoryB: null, traitorOn: false, traitor: null, missionOn: false, missionSpicy: true, missionWho: 'todos', missions: {}, hintMode: 'cat', impKnows: true, keyCat: 'otra', timerOn: false, timerSeconds: 180,
 currentPlayer: 0, revealed: false,
 word: null, category: null, impostorSet: new Set(),
 timerRemaining: 180, timerInterval: null, timerRunning: false,
@@ -98,8 +98,47 @@ if (state.traitor === p && !shown.querySelector('.traitor-note')) { const n = do
 const m = state.missions && state.missions[p];
 if (m && !shown.querySelector('.mission-note')) { const n = document.createElement('div'); n.className = 'mission-note'; n.textContent = '📋 Misión secreta: ' + m; shown.appendChild(n); }
 }
-function pistaTexto(word, cat, modo) {
+// ---- Pistas reales por niveles (en la lista: cat.pistas[clave]) ----
+// Nivel 0 = fácil (la más reveladora), 1 = media, 2 = difícil. Valor guardado: [fácil, media, difícil] | texto único (global) | null (categoría a propósito) | sin entrada (en blanco).
+const NIVEL_NOMBRE = ['Fácil', 'Media', 'Difícil'];
+// Clave de pista de una palabra: como imgNorm pero conserva «+» y «#» (así «C++» y «C#» no comparten pista).
+const pistaClave = w => imgNorm(String(w || '').replace(/\+/g, ' plus ').replace(/#/g, ' sharp '));
+// Acceso seguro al mapa de pistas (sin propiedades heredadas de Object: una palabra como «Constructor» no es una pista).
+const tiene = (o, k) => !!o && Object.prototype.hasOwnProperty.call(o, k);
+const pistaDe = (cat, k) => (cat && tiene(cat.pistas, k)) ? cat.pistas[k] : undefined;
+const catDe = nombre => CATEGORIES.find(c => c.name.trim() === String(nombre || '').trim());
+// Índice de nivel según la opción elegida. «prog» (progresiva): empieza en difícil y baja un nivel en cada ronda (cada eliminación).
+function pistaIdx(nivel, ronda) { return nivel === 'facil' ? 0 : nivel === 'media' ? 1 : nivel === 'dificil' ? 2 : Math.max(0, 2 - (ronda || 0)); }
+// → { t: texto, aviso: true si la palabra no tiene pista propia y se usa la categoría }
+function pistaNivel(word, catName, idx) {
+const v = pistaDe(catDe(catName), pistaClave(word)), cn = String(catName || '').trim();
+if (v === null) return { t: cn, aviso: false };
+if (typeof v === 'string' && v.trim()) return { t: v.trim(), aviso: false };
+if (Array.isArray(v)) {
+for (const d of [0, -1, 1, -2, 2]) { const x = v[idx + d]; if (typeof x === 'string' && x.trim()) return { t: x.trim(), aviso: false }; }
+}
+return { t: cn, aviso: true };
+}
+const textoAviso = r => r.t + (r.aviso ? ' · sin pista propia' : '');
+// Texto de pista real para una palabra en la ronda indicada (0 = primera).
+function pistaReal(word, catName, ronda) { return textoAviso(pistaNivel(word, catName, pistaIdx(state.hintLevel, ronda))); }
+// Elemento de tarjeta (online) con la pista real: fija, o los 3 niveles de difícil a fácil si es progresiva.
+function itemPistaReal(word, catName, etiqueta) {
+const et = etiqueta || 'Pista';
+if (state.hintLevel === 'prog') return { k: 'hintprog', p: et, l: [2, 1, 0].map(i => textoAviso(pistaNivel(word, catName, i)).slice(0, 160)) };
+return { k: 'hint', t: et + ' · ' + pistaReal(word, catName, 0).slice(0, 160) };
+}
+const pistaRealOn = () => state.hintOn && !state.hintStaged && state.hintMode === 'real';
+const pistaParaCiviles = () => pistaRealOn() && state.hintWho === 'todos';
+// Cuántas palabras de las categorías elegidas tienen pista propia (para avisar antes de empezar).
+function coberturaPistas() {
+let total = 0, con = 0;
+CATEGORIES.forEach(c => { if (!state.selectedCats.has(c.id)) return; c.words.forEach(w => { total++; const v = pistaDe(c, pistaClave(w)); if ((typeof v === 'string' && v.trim()) || (Array.isArray(v) && v.some(x => typeof x === 'string' && x.trim()))) con++; }); });
+return { total, con };
+}
+function pistaTexto(word, cat, modo, ronda) {
 modo = modo || state.hintMode;
+if (modo === 'real') return pistaReal(word, cat, ronda);
 const m = String(word || '').match(/^(.*?)\s*\((.+)\)\s*$/);
 const limpia = (m ? m[1] : String(word || '')).trim(), desc = m ? m[2].trim() : '';
 const letras = limpia.replace(/[^A-Za-zÀ-ÿ0-9]/g, '').length, palabras = limpia.split(/\s+/).filter(Boolean).length;
@@ -536,8 +575,23 @@ bindSwitch('sw-hint', 'hintOn', () => updateHintUI());
 function updateHintUI() {
 $('hint-mode-row').style.display = state.hintOn && !state.hintStaged ? 'block' : 'none';
 document.querySelectorAll('[data-hm]').forEach(b => b.classList.toggle('selected', b.dataset.hm === state.hintMode));
+document.querySelectorAll('[data-hl]').forEach(b => b.classList.toggle('selected', b.dataset.hl === state.hintLevel));
+document.querySelectorAll('[data-hw]').forEach(b => b.classList.toggle('selected', b.dataset.hw === state.hintWho));
+const real = state.hintOn && !state.hintStaged && state.hintMode === 'real';
+$('hint-real-cfg').style.display = real ? 'block' : 'none';
+if (!real) return;
+$('hint-real-help').textContent = (state.hintLevel === 'prog'
+? 'Empieza con la pista difícil y se vuelve más fácil con cada eliminación (botón «💡 Pista de la ronda» en la pantalla de juego; online, al tocar tu carta).'
+: 'Siempre la pista de nivel ' + NIVEL_NOMBRE[pistaIdx(state.hintLevel, 0)].toLowerCase() + ', en la carta.') + (state.hintWho === 'todos' ? ' La ven todos los jugadores.' : ' La ve solo el impostor.');
+const cv = coberturaPistas(), w = $('hint-real-warn');
+if (state.customOn) { w.style.display = 'none'; return; }
+const sin = cv.total - cv.con;
+w.style.display = cv.total && sin > 0 ? 'block' : 'none';
+w.textContent = '⚠ ' + (cv.con === 0 ? 'Ninguna palabra de las categorías elegidas tiene pista propia' : sin + ' de ' + cv.total + ' palabras de las categorías elegidas no tienen pista propia') + ': de esas se mostrará la categoría (con la nota «sin pista propia»).';
 }
 document.querySelectorAll('[data-hm]').forEach(b => b.addEventListener('click', () => { state.hintMode = b.dataset.hm; updateHintUI(); vibrate(10); }));
+document.querySelectorAll('[data-hl]').forEach(b => b.addEventListener('click', () => { state.hintLevel = b.dataset.hl; updateHintUI(); vibrate(10); }));
+document.querySelectorAll('[data-hw]').forEach(b => b.addEventListener('click', () => { state.hintWho = b.dataset.hw; updateHintUI(); vibrate(10); }));
 bindSwitch('sw-images', 'imagesOn');
 bindSwitch('sw-vibrate', 'vibrateOn');
 try { if (localStorage.getItem('impostor.sound') === '0') { state.soundOn = false; $('sw-sound').classList.remove('on'); } } catch (e) { /* nada */ }
@@ -633,6 +687,7 @@ catGrid.appendChild(btn);
 });
 }
 function updateAllBtn() {
+if (typeof updateHintUI === 'function') updateHintUI();
 const nonBlocked = CATEGORIES.filter(cat => !isCatBlocked(cat));
 const allSelected = nonBlocked.length > 0 && nonBlocked.every(cat => state.selectedCats.has(cat.id));
 $('btn-all').classList.toggle('active', allSelected && !state.customOn);
@@ -1134,6 +1189,9 @@ const w = document.createElement('div'); w.className = 'word-text';
 if (match) { w.textContent = match[1].trim(); shown.appendChild(w); const d = document.createElement('div'); d.className = 'word-desc'; d.textContent = match[2].trim(); shown.appendChild(d); }
 else { w.textContent = rawWord; shown.appendChild(w); }
 }
+function lineaPista(shown, texto) { const h = document.createElement('div'); h.className = 'hint-line'; h.textContent = texto; shown.appendChild(h); }
+// Pista real para quien conoce la palabra (opción «Todos»).
+function pistaCivilLocal(shown, word, cat) { if (pistaParaCiviles()) lineaPista(shown, 'Pista · ' + pistaReal(word, cat, 0)); }
 function buildRevealContent() {
 buildRevealContentBase();
 const shown = $('reveal-shown');
@@ -1262,18 +1320,21 @@ if (state.hintOn) { const h = document.createElement('div'); h.className = 'hint
 } else {
 renderWord(state.word, shown);
 const catLine=document.createElement('div');catLine.className='hint-line';catLine.textContent='Categoría · '+state.category;shown.appendChild(catLine);
+pistaCivilLocal(shown, state.word, state.category);
 const imgN=document.createElement('div');imgN.className='word-img-wrap';shown.appendChild(imgN);fetchWordImage(state.word,state.category,imgN);
 }
 } else if (state.gameMode === 'multiple') {
 if (isImpostor) {
 const t = document.createElement('div'); t.className = 'impostor-text'; t.textContent = 'Eres el Impostor'; shown.appendChild(t);
 const s = document.createElement('div'); s.className = 'impostor-sub'; s.textContent = `Hay ${state.multiWordCount} palabras distintas`; shown.appendChild(s);
-if (state.hintOn) { const h = document.createElement('div'); h.className = 'hint-line'; h.textContent = `Pista · ${state.category}`; shown.appendChild(h); }
+if (pistaRealOn()) { state.words.forEach((w, i) => lineaPista(shown, 'Pista ' + (i + 1) + ' · ' + pistaReal(w, (state.wordCategories && state.wordCategories[i]) || state.category, 0))); }
+else if (state.hintOn) { const h = document.createElement('div'); h.className = 'hint-line'; h.textContent = `Pista · ${state.category}`; shown.appendChild(h); }
 } else {
 const wIdx = state.playerWordIdx[state.currentPlayer] ?? 0;
 renderWord(state.words[wIdx], shown);
 const catForWord=state.wordCategories[wIdx]||state.category;
 const catLineM=document.createElement('div');catLineM.className='hint-line';catLineM.textContent='Categoría · '+catForWord;shown.appendChild(catLineM);
+pistaCivilLocal(shown, state.words[wIdx], catForWord);
 const imgM=document.createElement('div');imgM.className='word-img-wrap';shown.appendChild(imgM);fetchWordImage(state.words[wIdx],catForWord,imgM);
 if (state.multiWordCount > 2) {
 const g = document.createElement('div'); g.className = 'impostor-sub'; g.style.marginTop='8px'; g.style.color='var(--text-faded)'; g.textContent = `Grupo ${wIdx + 1} de ${state.multiWordCount}`; shown.appendChild(g);
@@ -1294,6 +1355,7 @@ if (state.hintOn) { const h = document.createElement('div'); h.className = 'hint
 } else {
 renderWord(state.word, shown);
 const catLineE=document.createElement('div');catLineE.className='hint-line';catLineE.textContent='Categoría · '+state.category;shown.appendChild(catLineE);
+pistaCivilLocal(shown, state.word, state.category);
 const imgE=document.createElement('div');imgE.className='word-img-wrap';shown.appendChild(imgE);fetchWordImage(state.word,state.category,imgE);
 }
 }
@@ -1325,6 +1387,7 @@ vibrate(40);
 function goToGame() {
 state.eliminated = new Set();
 buildGamePlayersList('game-players-list');
+actualizarBotonPista();
 showScreen('screen-game');
 // Determinar quién comienza
 let startingPlayer;
@@ -1343,6 +1406,50 @@ renderTimer(); $('btn-timer-start').textContent = 'Iniciar';
 if (state.quickOn) startTimer(); // modo rápido: el cronómetro arranca solo
 } else { $('timer-area').style.display = 'none'; $('no-timer-area').style.display = 'block'; }
 }
+// ---- Pista progresiva en el modo de un solo móvil: cada eliminación es una ronda; la pista se vuelve más fácil (difícil → media → fácil). ----
+function pistaProgresivaLocal() { return !!(pistaRealOn() && state.hintLevel === 'prog' && !state.customOn && state.gameMode !== 'bandos'); }
+function actualizarBotonPista() {
+const b = $('btn-pista-ronda'); if (!b) return;
+b.style.display = pistaProgresivaLocal() ? 'block' : 'none';
+b.textContent = '💡 Pista de la ronda ' + (state.eliminated.size + 1) + ' (' + NIVEL_NOMBRE[pistaIdx('prog', state.eliminated.size)].toLowerCase() + ')';
+}
+// Textos de pista que le tocan a un jugador en la ronda actual (vacío si no le corresponde).
+function pistasDeJugador(p) {
+const imp = state.impostorSet.has(p), r = state.eliminated.size;
+if (!imp && state.hintWho !== 'todos') return [];
+if (state.gameMode === 'multiple' && state.words.length > 1) {
+const cat = i => (state.wordCategories && state.wordCategories[i]) || state.category;
+if (imp) return state.words.map((w, i) => 'Pista ' + (i + 1) + ' · ' + pistaReal(w, cat(i), r));
+const i = state.playerWordIdx[p] ?? 0; return ['Pista · ' + pistaReal(state.words[i], cat(i), r)];
+}
+return state.word ? ['Pista · ' + pistaReal(state.word, state.category, r)] : [];
+}
+function mostrarPistaRonda() {
+const r = state.eliminated.size, ov = document.createElement('div'); ov.className = 'rol-overlay';
+const card = document.createElement('div'); card.className = 'rol-card'; ov.appendChild(card);
+const cerrar = () => { if (ov.parentNode) ov.parentNode.removeChild(ov); };
+const lista = () => {
+card.innerHTML = '';
+const t = document.createElement('div'); t.className = 'rol-player-label'; t.textContent = 'Ronda ' + (r + 1) + ' · pista ' + NIVEL_NOMBRE[pistaIdx('prog', r)].toLowerCase(); card.appendChild(t);
+const m = document.createElement('div'); m.className = 'rol-sub'; m.textContent = 'Que cada jugador toque su nombre y mire su pista sin que le vean los demás.'; card.appendChild(m);
+for (let i = 1; i <= state.numPlayers; i++) {
+if (state.eliminated.has(i)) continue;
+const b = document.createElement('button'); b.className = 'btn-secondary'; b.style.cssText = 'width:100%;margin-top:8px;'; b.textContent = playerNames[i - 1] || ('Jugador ' + i);
+b.addEventListener('click', e => { e.stopPropagation(); ver(i); }); card.appendChild(b);
+}
+const x = document.createElement('button'); x.className = 'btn-secondary btn-ghost'; x.style.cssText = 'width:100%;margin-top:12px;'; x.textContent = 'Cerrar'; x.addEventListener('click', cerrar); card.appendChild(x);
+};
+const ver = p => {
+card.innerHTML = '';
+const l = pistasDeJugador(p), n = document.createElement('div'); n.className = 'rol-player-name'; n.textContent = playerNames[p - 1] || ('Jugador ' + p); card.appendChild(n);
+if (l.length) l.forEach(x => lineaPista(card, x)); else { const e = document.createElement('div'); e.className = 'rol-sub'; e.textContent = 'No tienes pista: solo la recibe el impostor.'; card.appendChild(e); }
+const h = document.createElement('div'); h.className = 'rol-tap-hint'; h.textContent = 'Toca para ocultar y pasar el móvil'; card.appendChild(h);
+card.onclick = () => { card.onclick = null; lista(); };
+vibrate(20);
+};
+lista(); document.body.appendChild(ov);
+}
+$('btn-pista-ronda').addEventListener('click', () => { mostrarPistaRonda(); vibrate(15); });
 function fmtTime(s) { if (s<0)s=0; return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`; }
 function renderTimer() {
 const el = $('timer-time'); el.textContent = fmtTime(state.timerRemaining);
@@ -1431,6 +1538,7 @@ overlay.innerHTML = `<div class="rol-card">
 overlay.addEventListener('click', () => {
 state.eliminated.add(playerNum);
 document.body.removeChild(overlay);
+actualizarBotonPista();
 buildGamePlayersList('game-players-list');
 buildGamePlayersList('victoria-players-list');
 checkVictory();
@@ -1536,7 +1644,7 @@ return map;
 // La pantalla «Archivo de palabras» la pinta js/editor.js (editar, mover, imágenes, deshacer…).
 function buildArchivoScreen() { if (typeof Editor !== 'undefined') Editor.render(); }
 // ===== Lista de palabras: formato JSON (bloque #palabras-json de index.html) =====
-const WORDS_LIMITS = { maxFileBytes: 2 * 1024 * 1024, maxCats: 300, maxWordsPerCat: 5000, maxNameLen: 80, maxWordLen: 200 };
+const WORDS_LIMITS = { maxFileBytes: 2 * 1024 * 1024, maxCats: 300, maxWordsPerCat: 5000, maxNameLen: 80, maxWordLen: 200, maxHintLen: 120 };
 function escapeHtml(s) {
 return String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 }
@@ -1569,6 +1677,7 @@ if (c.imagenes !== undefined) {
 if (!c.imagenes || typeof c.imagenes !== 'object' || Array.isArray(c.imagenes)) throw new Error(label + ': "imagenes" debe ser un objeto {"palabra": "Archivo.jpg"}.');
 Object.keys(c.imagenes).forEach(k => { if (!okFile(c.imagenes[k])) throw new Error(label + ': imagen no válida para "' + k.slice(0, 40) + '".'); });
 }
+if (c.pistas !== undefined && (!c.pistas || typeof c.pistas !== 'object' || Array.isArray(c.pistas))) throw new Error(label + ': "pistas" debe ser un objeto {"palabra": ["fácil", "media", "difícil"]}.');
 if (!Array.isArray(c.palabras)) throw new Error(label + ': falta la lista "palabras".');
 if (c.palabras.length > WORDS_LIMITS.maxWordsPerCat) throw new Error(label + ': demasiadas palabras (máximo ' + WORDS_LIMITS.maxWordsPerCat + ').');
 const seen = new Set(); const words = [];
@@ -1585,7 +1694,8 @@ if (dedupe) return;
 seen.add(key); words.push(t);
 });
 const images = {}; Object.keys(c.imagenes || {}).forEach(k => { images[imgNorm(k)] = c.imagenes[k].trim().replace(/^(file|archivo):/i, ''); });
-categories.push({ id, name: nombre, words, blocked: c.bloqueada === true, noImages: c.sinImagenes === true, image: c.imagen ? c.imagen.trim().replace(/^(file|archivo):/i, '') : '', images, unsorted: false });
+const pistas = limpiarPistas(c.pistas, label);
+categories.push({ id, name: nombre, words, blocked: c.bloqueada === true, noImages: c.sinImagenes === true, image: c.imagen ? c.imagen.trim().replace(/^(file|archivo):/i, '') : '', images, pistas, unsorted: false });
 });
 let misiones = null;
 if (obj.misiones !== undefined) {
@@ -1599,6 +1709,36 @@ misiones[k] = obj.misiones[k];
 }
 return { categories, dupCount, dupInfo, misiones };
 }
+// Pistas de una categoría: { clave: [fácil, media, difícil] | "texto global" | null }. Los textos se recortan; lo que no encaja se descarta.
+function limpiarPistas(obj, label) {
+const out = {};
+Object.keys(obj || {}).forEach(k => {
+const v = obj[k], key = pistaClave(k), L = WORDS_LIMITS.maxHintLen;
+if (!key) return;
+if (v === null) out[key] = null;
+else if (typeof v === 'string') { if (v.trim()) out[key] = v.trim().slice(0, L); }
+else if (Array.isArray(v)) {
+if (v.length > 3 || v.some(x => typeof x !== 'string')) throw new Error(label + ': las pistas de "' + k.slice(0, 40) + '" deben ser hasta 3 textos.');
+const a = [0, 1, 2].map(i => String(v[i] || '').trim().slice(0, L));
+if (a.some(Boolean)) out[key] = a;
+} else throw new Error(label + ': pista no válida para "' + k.slice(0, 40) + '".');
+});
+return out;
+}
+// Pistas de la lista de serie por id de categoría (para compartir solo lo que el usuario ha cambiado o añadido).
+let _pistasSerie = null;
+function pistasDeSerie() {
+if (_pistasSerie) return _pistasSerie;
+_pistasSerie = {};
+try { const el = document.getElementById('palabras-json'); if (el) parseWordsData(JSON.parse(el.textContent), { dedupe: false }).categories.forEach(c => { _pistasSerie[c.id] = c.pistas || {}; }); } catch (e) { /* sin lista de serie */ }
+return _pistasSerie;
+}
+// Pistas «propias» de una categoría: las que no están, idénticas, en la lista de serie.
+function pistasPropias(cat) {
+const serie = pistasDeSerie()[cat.id] || {}, o = {};
+Object.keys(cat.pistas || {}).forEach(k => { if (!tiene(serie, k) || JSON.stringify(serie[k]) !== JSON.stringify(cat.pistas[k])) o[k] = cat.pistas[k]; });
+return o;
+}
 function applyCategories(cats) {
 CATEGORIES = cats;
 state.selectedCats.clear();
@@ -1608,7 +1748,7 @@ updateAllBtn();
 }
 // Exporta la lista actual como palabras.json (mismo formato que el bloque de index.html)
 function buildWordsJson() {
-const lines = ['{', '  "version": 2,', '  "categorias": ['];
+const lines = ['{', '  "version": 3,', '  "categorias": ['];
 CATEGORIES.forEach((cat, i) => {
 lines.push('    {');
 lines.push('      "id": ' + JSON.stringify(cat.id) + ',');
@@ -1617,6 +1757,12 @@ lines.push('      "bloqueada": ' + (cat.blocked ? 'true' : 'false') + ',');
 lines.push('      "sinImagenes": ' + (cat.noImages ? 'true' : 'false') + ',');
 if (cat.image) lines.push('      "imagen": ' + JSON.stringify(cat.image) + ',');
 if (cat.images && Object.keys(cat.images).length) lines.push('      "imagenes": ' + JSON.stringify(cat.images) + ',');
+if (cat.pistas && Object.keys(cat.pistas).length) {
+const ks = Object.keys(cat.pistas).filter(k => { const v = cat.pistas[k]; return Object.prototype.hasOwnProperty.call(cat.pistas, k) && (v === null || typeof v === 'string' || Array.isArray(v)); });
+lines.push('      "pistas": {');
+ks.forEach((k, n) => lines.push('        ' + JSON.stringify(k) + ': ' + JSON.stringify(cat.pistas[k]) + (n < ks.length - 1 ? ',' : '')));
+lines.push('      },');
+}
 lines.push('      "palabras": [');
 cat.words.forEach((w, j) => { lines.push('        ' + JSON.stringify(w) + (j < cat.words.length - 1 ? ',' : '')); });
 lines.push('      ]');
@@ -1739,7 +1885,7 @@ $('alc-host').addEventListener('click', () => { state.alcaldeMode = 'host'; upda
 // Palabra propuesta por un jugador (online): se guarda en la categoría «Propuestas» de la lista del anfitrión.
 function anadirPalabraPropuesta(w) {
 let cat = CATEGORIES.find(c => c.id === 'PROPUESTAS');
-if (!cat) { cat = { id: 'PROPUESTAS', name: 'Propuestas', words: [], blocked: false, noImages: false, image: '', images: {}, unsorted: false }; CATEGORIES.push(cat); }
+if (!cat) { cat = { id: 'PROPUESTAS', name: 'Propuestas', words: [], blocked: false, noImages: false, image: '', images: {}, pistas: {}, unsorted: false }; CATEGORIES.push(cat); }
 const key = w.toLowerCase().replace(/\s+/g, ' ');
 if (cat.words.some(x => x.toLowerCase().replace(/\s+/g, ' ') === key)) return false;
 cat.words.push(w); state.selectedCats.add(cat.id);

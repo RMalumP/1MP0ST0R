@@ -50,7 +50,7 @@ function nombreDe(uid) {
 }
 function ajustes() { return parse(O.pub.settings, {}); }
 function settingsObj() {
-  return { mode: state.gameMode, imp: state.numImpostors, hint: !!state.hintOn, timer: !!(state.timerOn || state.quickOn), secs: state.quickOn ? state.quickSecs : state.timerSeconds, qk: state.quickOn ? state.quickSecs : 0, custom: !!state.customOn, multi: state.multiWordCount, alc: state.alcaldeMode === 'host' ? 'host' : state.alcaldeMode === 'rotate' ? 'rot' : 'rand', vote: !!(state.voteOn || state.quickOn), hm: state.hintMode, hs: state.hintStaged ? 1 : 0, tr: state.traitorOn ? 1 : 0, mi: state.missionOn ? state.missionWho : '', mp: state.missionSpicy ? 1 : 0, ik: state.impKnows ? 1 : 0, kc: state.keyCat };
+  return { mode: state.gameMode, imp: state.numImpostors, hint: !!state.hintOn, timer: !!(state.timerOn || state.quickOn), secs: state.quickOn ? state.quickSecs : state.timerSeconds, qk: state.quickOn ? state.quickSecs : 0, custom: !!state.customOn, multi: state.multiWordCount, alc: state.alcaldeMode === 'host' ? 'host' : state.alcaldeMode === 'rotate' ? 'rot' : 'rand', vote: !!(state.voteOn || state.quickOn), hm: state.hintMode, hl: state.hintLevel, hw: state.hintWho, hs: state.hintStaged ? 1 : 0, tr: state.traitorOn ? 1 : 0, mi: state.missionOn ? state.missionWho : '', mp: state.missionSpicy ? 1 : 0, ik: state.impKnows ? 1 : 0, kc: state.keyCat };
 }
 
 // ---------- sesión guardada (para volver tras recargar) ----------
@@ -383,7 +383,7 @@ function renderHostPanel() {
 }
 function settingsLines() {
   const s = ajustes(); if (!s.mode) return ['Esperando los ajustes del anfitrión…'];
-  const l = ['Modo: ' + (MODOS[s.mode] || s.mode) + (s.custom ? ' · 👑 Alcalde (' + (s.alc === 'host' ? 'el anfitrión' : s.alc === 'rot' ? 'sin repetir' : 'aleatorio') + ')' : ''), 'Impostores: ' + s.imp, 'Pista: ' + (s.hint ? (s.hs ? 'sí, escalonada' : 'sí (' + ({ cat: 'categoría', inicial: 'inicial y letras', desc: 'descripción' }[s.hm] || 'categoría') + ')') : 'no')];
+  const l = ['Modo: ' + (MODOS[s.mode] || s.mode) + (s.custom ? ' · 👑 Alcalde (' + (s.alc === 'host' ? 'el anfitrión' : s.alc === 'rot' ? 'sin repetir' : 'aleatorio') + ')' : ''), 'Impostores: ' + s.imp, 'Pista: ' + (s.hint ? (s.hs ? 'sí, escalonada' : 'sí (' + (s.hm === 'real' ? 'pistas ' + ({ facil: 'fáciles', media: 'medias', dificil: 'difíciles', prog: 'progresivas por ronda' }[s.hl] || 'medias') + ', ' + (s.hw === 'todos' ? 'para todos' : 'solo impostor') : ({ cat: 'categoría', inicial: 'inicial y letras', desc: 'descripción' }[s.hm] || 'categoría')) + ')') : 'no')];
   l.push('Cronómetro: ' + (s.timer ? fmtTime(s.secs) : 'no'));
   if (s.mode === 'escondite') l.push('Impostores: ' + (s.ik === 0 ? 'no conocen la palabra de la gente' : 'conocen la palabra de la gente') + (s.custom ? '' : ' · su palabra es de ' + (s.kc === 'misma' ? 'la misma categoría' : 'otra categoría')));
   if (s.qk) l.push('Modo rápido: ' + s.qk + ' s por ronda');
@@ -536,15 +536,23 @@ function hostComenzarTodos(auto) {
   if (qk) ini.timer = { running: true, remaining: qk, at: Transport.ahora() }; // modo rápido: el cronómetro arranca solo
   Transport.enviar('todos', ini).then(() => { if (!auto) vibrate(25); }).catch(errorEnvio).finally(() => { O.starting = false; });
 }
+// Aviso de pista nueva bajo «Toca para ver tu rol». Se decide por los AJUSTES de la sala (iguales para todos), no por el contenido de la carta:
+// así un civil no puede saber, mirando el móvil de otro, quién tiene pista.
+function avisoPista() {
+  if (O.revealed || !O.myRole) return '';
+  const s = ajustes(); if (!s.hint) return '';
+  if (s.hs) return etapaPista() > 0 ? ' · 💡 hay más pista' : '';
+  return s.hm === 'real' && s.hl === 'prog' && O.elim.size > 0 ? ' · 💡 pista de la ronda ' + (O.elim.size + 1) : '';
+}
 function renderCard() {
   const card = $('on-reveal-card'), shown = $('on-reveal-shown'); if (!card) return;
   const ver = !!(O.revealed && O.myRole);
   const vista = vistaActual();
   card.classList.toggle('revealed', ver);
-  $('on-tap-text').textContent = O.myRole ? (vista.compartido ? 'Toca para ver el rol de ' + vista.nombre : 'Toca para ver tu rol') + (O.stageShown > 0 && !O.revealed && String(O.myRole.card).indexOf('hintstages') >= 0 ? ' · 💡 hay más pista' : '') : 'Esperando tu rol…';
+  $('on-tap-text').textContent = O.myRole ? (vista.compartido ? 'Toca para ver el rol de ' + vista.nombre : 'Toca para ver tu rol') + avisoPista() : 'Esperando tu rol…';
   const pass = $('on-btn-pass');
   if (pass) { pass.style.display = vista.compartido ? 'block' : 'none'; pass.textContent = 'Pasar el móvil a ' + vista.otro + ' ➜'; }
-  const sig = ver ? O.myRole.round + '|' + vista.idx + '|' + (O.decoyDone[claveSenuelo()] ? 1 : 0) + '|' + etapaPista() + '|' + vista.card : '';
+  const sig = ver ? O.myRole.round + '|' + vista.idx + '|' + (O.decoyDone[claveSenuelo()] ? 1 : 0) + '|' + etapaPista() + '|' + O.elim.size + '|' + vista.card : '';
   if (sig === O.cardSig && sig !== '') return; // sin cambios: no se toca (así no se borra la clave que se está escribiendo)
   O.cardSig = sig;
   shown.innerHTML = '';
@@ -580,6 +588,7 @@ function renderCardView(items, box) {
       case 'img': { const w = el('div', 'word-img-wrap'); box.appendChild(w); fetchWordImage(String(it.w || ''), String(it.c || ''), w, true); break; }
       case 'keyinput': box.appendChild(crearEntradaClave()); break;
       case 'hintstages': { const e = etapaPista(); (Array.isArray(it.l) ? it.l : []).slice(0, e + 1).forEach((x, i) => box.appendChild(el('div', 'hint-line', (e > 0 ? 'Pista ' + (i + 1) + ' · ' : 'Pista · ') + String(x).slice(0, 200)))); break; }
+      case 'hintprog': { const l = Array.isArray(it.l) ? it.l : [], e = Math.min(l.length - 1, O.elim.size); if (e >= 0) box.appendChild(el('div', 'hint-line', String(it.p || 'Pista').slice(0, 20) + ' · ' + String(l[e]).slice(0, 200) + (l.length > 1 ? ' (ronda ' + (O.elim.size + 1) + ')' : ''))); break; }
       case 'mision': box.appendChild(el('div', 'mission-note', '📋 Misión secreta: ' + t)); break;
       case 'traidor': box.appendChild(el('div', 'traitor-note', '🕶 Eres el Traidor: ganas si ganan los impostores. Tú no sabes quiénes son.')); break;
       default: break;
@@ -681,7 +690,8 @@ function etapaPista() {
   return Math.min(2, Math.floor((Date.now() - O.stageT.t) / 1000 / iv));
 }
 function chequearEtapa() {
-  if (!O.myRole || String(O.myRole.card).indexOf('hintstages') < 0) return;
+  // Para TODOS los móviles si la sala usa pista escalonada (no solo los que tienen 'hintstages' en la carta): así no se nota quién es el impostor.
+  if (!O.myRole || !ajustes().hs) return;
   const e = etapaPista(); if (e === O.stageShown) return;
   const sube = e > O.stageShown && O.stageShown >= 0; O.stageShown = e;
   O.cardSig = ''; renderCard();
@@ -892,7 +902,8 @@ function buildCardView(p) {
   const img = (w, c) => { if (state.imagesOn && !isCatNoPng(c)) it.push({ k: 'img', w, c }); };
   if (mode === 'bandos') { const w = isImp ? state.wordB : state.word, c = isImp ? state.categoryB : state.category; it.push({ k: 'word', t: w }); hint('Categoría · ' + c); it.push({ k: 'sub', t: 'No digas tu palabra: puede que otros tengan una parecida pero distinta.', f: 1 }); img(w, c); return it; }
   const hints = state.alcaldeHints || [];
-  const pistaItem = (w, c) => it.push(state.hintStaged ? { k: 'hintstages', l: [pistaTexto(w, c, 'cat'), pistaTexto(w, c, 'inicial'), pistaTexto(w, c, 'desc')] } : { k: 'hint', t: 'Pista · ' + pistaTexto(w, c) });
+  const pistaItem = (w, c) => it.push(state.hintStaged ? { k: 'hintstages', l: [pistaTexto(w, c, 'cat'), pistaTexto(w, c, 'inicial'), pistaTexto(w, c, 'desc')] } : (state.hintMode === 'real' ? itemPistaReal(w, c) : { k: 'hint', t: 'Pista · ' + pistaTexto(w, c) }));
+  const pistaCiv = (w, c) => { if (pistaParaCiviles() && !state.hintStaged) it.push(itemPistaReal(w, c)); }; // opción «Todos»: quien conoce la palabra también ve la pista
   if (state.customOn) {
     if (mode === 'escondite' && isImp && p === state.firstImpostor && !state.esconditeKeyWritten) { it.push({ k: 'keyinput' }); return it; }
     if (isImp) {
@@ -920,11 +931,11 @@ function buildCardView(p) {
     return it;
   }
   if (mode === 'multiple') {
-    if (isImp) { imp(); sub('Hay ' + state.multiWordCount + ' palabras distintas'); if (state.hintOn) hint('Pista · ' + state.category); }
+    if (isImp) { imp(); sub('Hay ' + state.multiWordCount + ' palabras distintas'); if (pistaRealOn() && !state.hintStaged) state.words.forEach((w, i) => it.push(itemPistaReal(w, (state.wordCategories && state.wordCategories[i]) || state.category, 'Pista ' + (i + 1)))); else if (state.hintOn) hint('Pista · ' + state.category); }
     else {
       const w = state.playerWordIdx[p] !== undefined ? state.playerWordIdx[p] : 0;
       const cat = (state.wordCategories && state.wordCategories[w]) || state.category;
-      it.push({ k: 'word', t: state.words[w] || '—' }); hint('Categoría · ' + cat); img(state.words[w], cat);
+      it.push({ k: 'word', t: state.words[w] || '—' }); hint('Categoría · ' + cat); pistaCiv(state.words[w], cat); img(state.words[w], cat);
       if (state.multiWordCount > 2) sub('Grupo ' + (w + 1) + ' de ' + state.multiWordCount, true);
     }
   } else if (mode === 'escondite') {
@@ -934,11 +945,11 @@ function buildCardView(p) {
       if (state.esconditeKey) it.push({ k: 'key', l: 'Clave secreta', t: state.esconditeKey });
       if (state.hintOn) pistaItem(state.word, state.category);
     } else {
-      it.push({ k: 'word', t: state.word }); hint('Categoría · ' + state.category);
+      it.push({ k: 'word', t: state.word }); hint('Categoría · ' + state.category); pistaCiv(state.word, state.category);
       img(state.word, state.category);
     }
   } else if (isImp) { imp(); sub('No reveles tu identidad'); if (state.hintOn) pistaItem(state.word, state.category); }
-  else { it.push({ k: 'word', t: state.word }); hint('Categoría · ' + state.category); img(state.word, state.category); }
+  else { it.push({ k: 'word', t: state.word }); hint('Categoría · ' + state.category); pistaCiv(state.word, state.category); img(state.word, state.category); }
   return it;
 }
 function resText(i) {
@@ -956,7 +967,10 @@ function rolDoc(i, ronda) {
   if (tr) items = [...items, { k: 'traidor' }];
   const mision = state.missions && state.missions[i];
   if (mision && !(items[0] && items[0].k === 'keyinput')) items = [...items, { k: 'mision', t: mision }];
-  const doc = { round: ronda, role: isImp ? 'impostor' : 'civil', card: JSON.stringify(items), res: res.slice(0, 280) };
+  // Firebase admite cartas de hasta 2500 caracteres: si se pasa (p. ej. Múltiple con muchas pistas largas y comillas), se acortan las pistas.
+  let card = JSON.stringify(items);
+  for (const n of [100, 70, 45, 25]) { if (card.length <= 2400) break; card = JSON.stringify(items.map(x => x.k === 'hintprog' ? Object.assign({}, x, { l: x.l.map(t => String(t).slice(0, n)) }) : x.k === 'hint' ? Object.assign({}, x, { t: String(x.t).slice(0, n + 10) }) : x)); }
+  const doc = { round: ronda, role: isImp ? 'impostor' : 'civil', card, res: res.slice(0, 280) };
   if (tr) doc.tr = true;
   return { uid, res, doc };
 }
@@ -1205,6 +1219,6 @@ return {
   get active() { return O.active; }, get isHost() { return O.host; },
   prepareStart, onAlcaldeChosen, sendWords, dealRound,
   hostSeat() { return O.order.indexOf(O.uid) + 1; }, seatId(i) { return O.order[i - 1]; }, _mantenimiento: mantenimiento,
-  _O: O
+  _O: O, _buildCardView: buildCardView, _renderCardView: renderCardView, _rolDoc: rolDoc, _avisoPista: avisoPista
 };
 })();

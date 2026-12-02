@@ -3,7 +3,7 @@
 const Editor = (function () {
 'use strict';
 const KEY = 'impostor.lista.v1', PAGE = 40, MAX_UNDO = 25;
-const undo = [], abiertas = new Set(), pagina = {}, abiertasM = new Set(['palabras']);
+const undo = [], abiertas = new Set(), pagina = {}, abiertasM = new Set(['palabras']), pistasAbiertas = new Set(), soloSin = new Set();
 let vista = 'palabras';
 let guardarT = null;
 const q = id => document.getElementById(id);
@@ -29,6 +29,8 @@ function cargarGuardada() {
   const raw = ls(s => s.getItem(KEY)); if (!raw) return false;
   try {
     const d = JSON.parse(raw), r = parseWordsData(JSON.parse(d.json), { dedupe: false });
+    // Listas guardadas antes de las pistas (versión < 3): se les añaden las pistas de la lista de serie (solo esta vez).
+    if (!(JSON.parse(d.json).version >= 3)) completarPistasDeSerie(r.categories);
     applyCategories(r.categories);
     Misiones.set(r.misiones || null);
     const b = q('archivo-lista-estado');
@@ -37,8 +39,21 @@ function cargarGuardada() {
   } catch (e) { olvidar(); return false; }
 }
 
+// Copia a las categorías (mismo id) las pistas de serie que les falten, para palabras que existan en ellas.
+function completarPistasDeSerie(cats) {
+  const el = document.getElementById('palabras-json'); if (!el) return;
+  let serie; try { serie = parseWordsData(JSON.parse(el.textContent), { dedupe: false }).categories; } catch (e) { return; }
+  serie.forEach(sc => {
+    const c = cats.find(x => x.id === sc.id); if (!c) return;
+    const claves = new Set(c.words.map(pistaClave)); c.pistas = c.pistas || {};
+    Object.keys(sc.pistas || {}).forEach(k => { if (claves.has(k) && !tiene(c.pistas, k)) c.pistas[k] = sc.pistas[k]; });
+  });
+}
+// Una palabra «tiene pista propia» si hay texto global o al menos un nivel con texto.
+function tienePista(cat, w) { const v = pistaDe(cat, pistaClave(w)); return (typeof v === 'string' && !!v.trim()) || (Array.isArray(v) && v.some(x => String(x || '').trim())); }
+
 // ---------- deshacer ----------
-const plano = () => JSON.stringify({ c: CATEGORIES.map(c => ({ id: c.id, name: c.name, words: c.words.slice(), blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}) })), m: Misiones.get() });
+const plano = () => JSON.stringify({ c: CATEGORIES.map(c => ({ id: c.id, name: c.name, words: c.words.slice(), blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: JSON.parse(JSON.stringify(c.pistas || {})) })), m: Misiones.get() });
 function snap() { undo.push(plano()); if (undo.length > MAX_UNDO) undo.shift(); q('editor-undo').disabled = false; }
 function deshacer() {
   const s = undo.pop(); if (!s) return;
@@ -66,7 +81,7 @@ function render() {
     visibles++;
     const card = el('div', 'cat-card' + (abiertas.has(cat.id) || (f && coincidePal && !coincideCat) ? ' open' : ''));
     const h = el('div', 'cat-card-header');
-    h.append(el('span', 'cat-card-name', cat.name), el('span', 'cat-card-count', (cat.blocked ? '🔒 ' : '') + (cat.noImages ? '🚫🖼 ' : '') + cat.words.length));
+    h.append(el('span', 'cat-card-name', cat.name), el('span', 'cat-card-count', (cat.blocked ? '🔒 ' : '') + (cat.noImages ? '🚫🖼 ' : '') + cat.words.length + (cat.words.some(w => tienePista(cat, w)) ? ' · 💡' + cat.words.filter(w => tienePista(cat, w)).length : '')));
     h.appendChild(el('span', 'cat-card-chevron', '▼'));
     h.addEventListener('click', () => { if (abiertas.has(cat.id)) abiertas.delete(cat.id); else abiertas.add(cat.id); render(); });
     card.appendChild(h);
@@ -116,7 +131,8 @@ function cuerpo(b, ci, f) {
   const rep = repetidas(cat), nrep = [...rep.values()].filter(n => n > 1).length;
   if (nrep) b.appendChild(el('div', 'on-warn', '⚠ ' + nrep + ' palabra(s) repetida(s) en esta categoría (marcadas con ⚠).'));
   // palabras
-  const idx = cat.words.map((w, i) => i).filter(i => !f || norm(cat.words[i]).includes(f) || norm(cat.name).includes(f));
+  b.appendChild(interruptor('Solo palabras sin pista', 'Para ver qué palabras aún no tienen pista propia (' + cat.words.filter(w => !tienePista(cat, w)).length + ')', soloSin.has(cat.id), v => { if (v) soloSin.add(cat.id); else soloSin.delete(cat.id); pagina[cat.id] = PAGE; render(); }));
+  const idx = cat.words.map((w, i) => i).filter(i => (!f || norm(cat.words[i]).includes(f) || norm(cat.name).includes(f)) && !(soloSin.has(cat.id) && tienePista(cat, cat.words[i])));
   const lim = pagina[cat.id] || PAGE, ver = idx.slice(0, lim);
   b.appendChild(el('div', 'section-title', 'Palabras (' + idx.length + ')')).style.marginTop = '14px';
   ver.forEach(i => b.appendChild(fila(cat, ci, i, rep)));
@@ -125,6 +141,8 @@ function cuerpo(b, ci, f) {
   del.addEventListener('click', () => { if (!confirm('¿Eliminar la categoría «' + cat.name + '»? Se puede deshacer con ↶.')) return; snap(); state.selectedCats.delete(cat.id); CATEGORIES.splice(ci, 1); abiertas.delete(cat.id); cambio({ grid: true }); render(); });
   b.appendChild(del);
 }
+// Quita la pista de una palabra salvo que otra palabra de la misma categoría comparta su clave.
+function quitarPista(cat, w, i) { const k = pistaClave(w); if (!tiene(cat.pistas, k) || cat.words.some((x, j) => j !== i && pistaClave(x) === k)) return; delete cat.pistas[k]; }
 function fila(cat, ci, i, rep) {
   const w = cat.words[i], { p, d } = partir(w), box = el('div', 'ed-word');
   const r1 = el('div', 'ed-row');
@@ -137,20 +155,55 @@ function fila(cat, ci, i, rep) {
     const nuevo = unir(np, nd); if (nuevo === w) return;
     snap(); const k0 = clave(w); cat.words[i] = nuevo;
     if (cat.images && cat.images[k0] && clave(nuevo) !== k0) { cat.images[clave(nuevo)] = cat.images[k0]; delete cat.images[k0]; }
+    const p0 = pistaClave(w), p1 = pistaClave(nuevo);
+    if (p0 !== p1 && tiene(cat.pistas, p0) && !tiene(cat.pistas, p1)) { cat.pistas[p1] = cat.pistas[p0]; if (!cat.words.some((x, j) => j !== i && pistaClave(x) === p0)) delete cat.pistas[p0]; }
     cambio(); render();
   };
   ip.addEventListener('change', guardarPal); idd.addEventListener('change', guardarPal);
-  x.addEventListener('click', () => { snap(); delete (cat.images || {})[clave(w)]; cat.words.splice(i, 1); cambio(); render(); });
-  r1.append(ip, idd, mas, x); box.appendChild(r1);
+  x.addEventListener('click', () => { snap(); delete (cat.images || {})[clave(w)]; quitarPista(cat, w, i); cat.words.splice(i, 1); cambio(); render(); });
+  const k = pistaClave(w), bp = el('button', 'on-kick', '💡'); bp.type = 'button'; bp.style.marginLeft = '0'; bp.title = 'Pistas de esta palabra';
+  const pintaBp = () => { const v = pistaDe(cat, k); bp.style.opacity = v === undefined ? '.45' : '1'; bp.style.outline = tienePista(cat, w) ? '1px solid var(--gold)' : 'none'; };
+  pintaBp();
+  r1.append(ip, idd, bp, mas, x); box.appendChild(r1);
+  const clavePanel = cat.id + '|' + k, panel = panelPistas(cat, w, pintaBp);
+  panel.style.display = pistasAbiertas.has(clavePanel) ? 'block' : 'none'; box.appendChild(panel);
+  bp.addEventListener('click', () => { const abre = panel.style.display === 'none'; panel.style.display = abre ? 'block' : 'none'; if (abre) pistasAbiertas.add(clavePanel); else pistasAbiertas.delete(clavePanel); });
   const r2 = el('div', 'ed-row ed-more'); r2.style.display = 'none';
   const ii = el('input', 'field-inp'); ii.placeholder = 'Imagen (archivo de Commons)'; ii.value = (cat.images && cat.images[clave(w)]) || ''; ii.maxLength = 200;
   ii.addEventListener('change', () => { snap(); cat.images = cat.images || {}; const v = ii.value.trim().replace(/^(file|archivo):/i, ''); if (v) cat.images[clave(w)] = v; else delete cat.images[clave(w)]; cambio(); });
   const mv = el('select', 'field-inp'); mv.appendChild(el('option', '', 'Mover a…')).value = '';
   CATEGORIES.forEach((c, j) => { if (j !== ci) { const o = el('option', '', c.name); o.value = j; mv.appendChild(o); } });
-  mv.addEventListener('change', () => { if (mv.value === '') return; const dest = CATEGORIES[+mv.value]; snap(); const ya = new Set(dest.words.map(clave)); if (!ya.has(clave(w))) dest.words.push(w); cat.words.splice(i, 1); cambio(); render(); aviso('Movida a «' + dest.name + '».'); });
+  mv.addEventListener('change', () => { if (mv.value === '') return; const dest = CATEGORIES[+mv.value]; snap(); const ya = new Set(dest.words.map(clave)); const k1 = clave(w), pk = pistaClave(w); if (!ya.has(k1)) { dest.words.push(w); if (tiene(cat.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = cat.pistas[pk]; } } quitarPista(cat, w, i); cat.words.splice(i, 1); cambio(); render(); aviso('Movida a «' + dest.name + '».'); });
   r2.append(ii, mv); box.appendChild(r2);
   mas.addEventListener('click', () => { r2.style.display = r2.style.display === 'none' ? 'flex' : 'none'; });
   return box;
+}
+// Panel de pistas de una palabra: Niveles (fácil/media/difícil) · Global (un texto para los tres niveles) · Categoría (a propósito) · En blanco (se usa la categoría con aviso).
+function panelPistas(cat, w, pinta) {
+  const k = pistaClave(w), box = el('div', 'ed-pistas'); box.style.cssText = 'margin:6px 0 4px;padding:8px;border:1px solid var(--border);border-radius:10px;';
+  const L = WORDS_LIMITS.maxHintLen, get = () => pistaDe(cat, k);
+  const modoDe = v => v === undefined ? 'blanco' : v === null ? 'categoria' : typeof v === 'string' ? 'global' : 'niveles';
+  const textoBase = v => typeof v === 'string' ? v : Array.isArray(v) ? (v.find(x => String(x || '').trim()) || '') : '';
+  function pon(v) { snap(); cat.pistas = cat.pistas || {}; if (v === undefined) delete cat.pistas[k]; else cat.pistas[k] = v; cambio(); pinta(); }
+  function pinto() {
+    box.innerHTML = ''; const v = get(), modo = modoDe(v);
+    const seg = el('div', 'multi-word-btns compact');
+    [['niveles', 'Niveles'], ['global', 'Global'], ['categoria', 'Categoría'], ['blanco', 'En blanco']].forEach(([m, t]) => {
+      const b = el('button', 'multi-word-btn' + (m === modo ? ' selected' : ''), t); b.type = 'button';
+      b.addEventListener('click', () => {
+        if (m === modo) return; const base = textoBase(v);
+        pon(m === 'niveles' ? [base, base, base] : m === 'global' ? base : m === 'categoria' ? null : undefined); pinto();
+      });
+      seg.appendChild(b);
+    });
+    box.appendChild(seg);
+    const campo = (rot, val, fn) => { const r = el('div', 'ed-row'); r.style.marginTop = '6px'; const l = el('span', 'multi-word-label', rot); l.style.cssText = 'min-width:56px;margin:0;align-self:center;'; const i = el('input', 'field-inp'); i.value = val; i.maxLength = L; i.placeholder = rot === 'Global' ? 'Pista para los tres niveles' : 'Pista ' + rot.toLowerCase(); i.addEventListener('change', () => fn(i.value.trim())); r.append(l, i); box.appendChild(r); };
+    if (modo === 'niveles') ['Fácil', 'Media', 'Difícil'].forEach((n, j) => campo(n, v[j] || '', t => { const a = (get() || ['', '', '']).slice(); a[j] = t; pon(a); }));
+    else if (modo === 'global') campo('Global', v, t => pon(t));
+    else box.appendChild(el('div', 'on-msg', modo === 'categoria' ? 'Se mostrará la categoría («' + cat.name + '») en todos los niveles, sin aviso.' : 'Sin pista propia: se mostrará la categoría («' + cat.name + '») con la nota «sin pista propia».')).style.marginTop = '6px';
+    const ayuda = el('div', 'on-msg', 'Fácil = la más reveladora; difícil = la más críptica. Máximo ' + L + ' caracteres.'); ayuda.style.cssText = 'margin-top:6px;font-size:.75rem;'; if (modo === 'niveles') box.appendChild(ayuda);
+  }
+  pinto(); return box;
 }
 function aviso(m) { const a = q('editor-msg'); a.textContent = m; clearTimeout(aviso._t); aviso._t = setTimeout(() => { a.textContent = ''; }, 3500); }
 
@@ -195,7 +248,7 @@ function nueva() {
   const n = q('editor-new-name').value.trim(); if (!n) { aviso('Escribe un nombre.'); return; }
   if (CATEGORIES.some(c => norm(c.name) === norm(n))) { aviso('Ya existe una categoría con ese nombre.'); return; }
   let id = n.toUpperCase().replace(/\s+/g, '_').replace(/[^A-Z0-9_ÁÉÍÓÚÑÜ]/g, '') || 'CATEGORIA'; while (CATEGORIES.some(c => c.id === id)) id += '_';
-  snap(); CATEGORIES.push({ id, name: n, words: [], blocked: false, noImages: false, image: '', images: {}, unsorted: false }); abiertas.add(id);
+  snap(); CATEGORIES.push({ id, name: n, words: [], blocked: false, noImages: false, image: '', images: {}, pistas: {}, unsorted: false }); abiertas.add(id);
   q('editor-new-name').value = ''; cambio({ grid: true }); render();
 }
 
@@ -222,16 +275,20 @@ enlazar();
 persistencia();
 // Fusiona categorías recibidas (por QR/enlace): si ya existe una con el mismo nombre se le añaden las palabras nuevas; si no, se crea.
 function fusionar(cats, mis) {
+  // El QR solo trae las pistas propias: en las categorías que aún no tienes se completan con las de serie (no pisa lo recibido ni resucita pistas que quitaste).
+  completarPistasDeSerie(cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name))));
   snap(); let nuevas = 0, palabras = 0, misiones = 0;
   cats.forEach(c => {
     let dest = CATEGORIES.find(x => norm(x.name) === norm(c.name));
     if (!dest) {
       let id = c.id || 'IMPORTADA'; while (CATEGORIES.some(x => x.id === id)) id += '_';
-      dest = { id, name: c.name, words: [], blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), unsorted: false };
+      dest = { id, name: c.name, words: [], blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: {}, unsorted: false };
       CATEGORIES.push(dest); nuevas++; if (!dest.blocked) state.selectedCats.add(dest.id);
     }
     const ya = new Set(dest.words.map(clave));
     c.words.forEach(w => { if (!ya.has(clave(w))) { ya.add(clave(w)); dest.words.push(w); palabras++; } });
+    const enDest = new Set(dest.words.map(pistaClave));
+    c.words.forEach(w => { const pk = pistaClave(w); if (enDest.has(pk) && tiene(c.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = c.pistas[pk]; } }); // también para palabras que ya tenías sin pista
     Object.keys(c.images || {}).forEach(k => { dest.images = dest.images || {}; if (!dest.images[k]) dest.images[k] = c.images[k]; });
   });
   if (mis) {
