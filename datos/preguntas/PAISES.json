@@ -1,0 +1,125 @@
+{
+  "id": "PAISES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué país africano es el único del continente donde el español es idioma oficial?",
+      "respuesta": "Guinea Ecuatorial",
+      "nivel": "facil",
+      "nota": "Junto al francés y al portugués."
+    },
+    {
+      "pregunta": "¿Qué país caribeño es conocido como «la isla de las especias» por su nuez moscada?",
+      "respuesta": "Granada",
+      "nivel": "facil",
+      "nota": "Capital: Saint George's."
+    },
+    {
+      "pregunta": "¿Qué país europeo tiene más de 180.000 lagos?",
+      "respuesta": "Finlandia",
+      "nivel": "facil",
+      "nota": "Unos 188.000."
+    },
+    {
+      "pregunta": "¿Qué país sudamericano es tan largo que se extiende unos 4.300 km de norte a sur?",
+      "respuesta": "Chile",
+      "nivel": "facil",
+      "nota": "Unos 4.270 km."
+    },
+    {
+      "pregunta": "¿Qué país del sudeste asiático es el único sin costa al mar?",
+      "respuesta": "Laos",
+      "nivel": "facil",
+      "nota": "Entre Tailandia, Vietnam, Camboya, China y Birmania."
+    },
+    {
+      "pregunta": "¿Qué país, que se extiende por cinco husos horarios, usa oficialmente solo uno?",
+      "respuesta": "China",
+      "nivel": "facil",
+      "nota": "Hora de Pekín en todo el país."
+    },
+    {
+      "pregunta": "¿Qué país tiene la mayor población de camellos salvajes del mundo?",
+      "respuesta": "Australia",
+      "nivel": "facil",
+      "nota": "Más de un millón de camellos."
+    },
+    {
+      "pregunta": "¿Qué país africano debe su nombre a unos crustáceos que vieron navegantes portugueses en su río?",
+      "respuesta": "Camerún",
+      "nivel": "medio",
+      "nota": "Rio dos Camarões."
+    },
+    {
+      "pregunta": "¿Qué país africano produce cerca del 40 % del cacao del mundo?",
+      "respuesta": "Costa de Marfil",
+      "nivel": "medio",
+      "nota": "Primer productor mundial."
+    },
+    {
+      "pregunta": "¿Qué país centroamericano es el único sin costa en el mar Caribe?",
+      "respuesta": "El Salvador",
+      "nivel": "medio",
+      "nota": "Solo tiene costa en el Pacífico."
+    },
+    {
+      "pregunta": "¿Qué país sin costa al mar es el más extenso del mundo?",
+      "respuesta": "Kazajistán",
+      "nivel": "medio",
+      "nota": "Unos 2,7 millones de km²."
+    },
+    {
+      "pregunta": "¿En qué país de Oriente Medio, cuna de la antigua Sumeria, se inventó la escritura cuneiforme?",
+      "respuesta": "Irak",
+      "nivel": "medio",
+      "nota": "Mesopotamia, hacia 3300 a. C."
+    },
+    {
+      "pregunta": "¿Qué país sudamericano es el único con el inglés como idioma oficial?",
+      "respuesta": "Guyana",
+      "nivel": "medio",
+      "nota": "Antigua colonia británica."
+    },
+    {
+      "pregunta": "¿Qué país báltico fue pionero en el voto nacional por internet en 2005?",
+      "respuesta": "Estonia",
+      "nivel": "medio",
+      "nota": "Elecciones locales de 2005."
+    },
+    {
+      "pregunta": "¿Qué país europeo, durante la dictadura de Enver Hoxha, levantó más de cien mil búnkeres de hormigón?",
+      "respuesta": "Albania",
+      "nivel": "dificil",
+      "nota": "Estimaciones en torno a 170.000."
+    },
+    {
+      "pregunta": "¿Qué país del Pacífico es el único que tiene territorio en los cuatro hemisferios: norte, sur, este y oeste?",
+      "respuesta": "Kiribati",
+      "nivel": "dificil",
+      "nota": "Cruza el ecuador y el meridiano 180."
+    },
+    {
+      "pregunta": "¿Qué país africano tiene todo su territorio situado a más de 1.000 metros de altitud?",
+      "respuesta": "Lesoto",
+      "nivel": "dificil",
+      "nota": "Su punto más bajo está a unos 1.400 m."
+    },
+    {
+      "pregunta": "¿Qué país del Cáucaso fue el primero en declarar el cristianismo religión de Estado, hacia el año 301?",
+      "respuesta": "Armenia",
+      "nivel": "dificil",
+      "nota": "Fecha tradicional: 301."
+    },
+    {
+      "pregunta": "¿Qué país africano tiene un nombre que, en sus lenguas locales, significa «tierra de hombres íntegros»?",
+      "respuesta": "Burkina Faso",
+      "nivel": "dificil",
+      "nota": "Cambió su nombre en 1984."
+    },
+    {
+      "pregunta": "¿Qué país africano cambió oficialmente su nombre en 2018 por decisión de su rey, Mswati III?",
+      "respuesta": "Eswatini",
+      "nivel": "dificil",
+      "nota": "Antes se llamaba Suazilandia."
+    }
+  ]
+}

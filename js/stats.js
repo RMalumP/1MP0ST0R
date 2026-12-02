@@ -24,7 +24,7 @@ function pintar() {
   box.innerHTML = '';
   const fila = (a, b) => { const d = document.createElement('div'); d.className = 'on-setting'; d.style.display = 'flex'; d.style.justifyContent = 'space-between'; const x = document.createElement('span'), y = document.createElement('strong'); x.textContent = a; y.textContent = b; d.append(x, y); box.appendChild(d); };
   const pct = (a, b) => b ? Math.round(a * 100 / b) + ' %' : '—';
-  const MODOS = { normal: 'Normal', multiple: 'Múltiple', escondite: 'Escondite', bandos: 'Bandos' };
+  const MODOS = { normal: 'Normal', multiple: 'Múltiple', escondite: 'Escondite', bandos: 'Bandos', preguntas: 'Preguntas' };
   fila('Rondas jugadas', s.rondas); fila('· en un solo móvil', s.local); fila('· online', s.online);
   fila('Han ganado los civiles', s.civiles + ' (' + pct(s.civiles, s.civiles + s.impostores) + ')'); fila('Han ganado los impostores', s.impostores + ' (' + pct(s.impostores, s.civiles + s.impostores) + ')');
   if (s.bandoA + s.bandoB) { fila('Bandos: ganó el bando A', s.bandoA); fila('Bandos: ganó el bando B', s.bandoB); }

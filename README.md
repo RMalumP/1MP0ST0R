@@ -76,6 +76,22 @@ En el JSON son un mapa por categoría, como las imágenes (la clave es la palabr
 
 `[…]` = niveles, texto = global, `null` = categoría a propósito, sin entrada = en blanco. Para incorporar categorías nuevas desde el JSON de pistas: `python3 tools/importar-pistas.py datos/pistas/<ID>.json` (detalle en `datos/pistas/FORMATO.md`). Las listas guardadas en el navegador antes de existir las pistas reciben las de serie la primera vez que se cargan.
 
+## Modalidad «Preguntas» 🎤
+
+Un jugador es el **preguntador** (al azar o por turnos) y lee en voz alta una curiosidad poco conocida. Él **no ve la respuesta**; los demás sí.
+En secreto, uno (o los que elijas con el contador «Verdaderos») dice la respuesta correcta y el resto son **faroleros**, que se inventan otra que cuele.
+
+- **A · Eliminación**: el preguntador va eliminando a quien cree que va de farol. Gana si solo quedan verdaderos; pierde si elimina a un verdadero.
+- **B · Adivinar**: el preguntador señala una sola vez a quien cree que dice la verdad. Acierta → gana; falla → ganan los faroleros.
+- **Nivel** (lo difícil que es colar un farol): fácil, medio, difícil, mixto o progresivo (fácil → medio → difícil y vuelta a empezar). No se repiten preguntas en la sesión hasta agotar las del nivel.
+- El selector de categorías solo muestra las que tienen preguntas (con el número). Cronómetro y modo rápido funcionan igual (sin votación automática: decide el preguntador).
+- **Online**: el preguntador elimina o señala desde su móvil (o el anfitrión con «Eliminar»). No se combina con Personalizada, Traidor, misiones, pistas ni imágenes.
+
+Las preguntas van en el campo `"preguntas"` de cada categoría del bloque `palabras-json` (300 de serie en 15 categorías; las respuestas son palabras de la lista).
+Se añaden desde `datos/preguntas/<ID>.json` con `python3 tools/importar-preguntas.py datos/preguntas/*.json` (primero con `--solo-comprobar`; detalle en `datos/preguntas/FORMATO.md`).
+**Editor**: Editar listas → pestaña «🎤 Preguntas». Cada palabra puede tener **hasta tres preguntas, una por nivel** (las píldoras F · M · D indican cuáles tiene); también hay preguntas «sueltas» cuya respuesta no es una palabra de la lista. Al renombrar o mover una palabra, sus preguntas la acompañan.
+Guardar/Cargar las conserva; por QR solo viajan las preguntas propias (las de serie se completan al recibir una categoría). Las listas guardadas en el navegador antes de existir las preguntas las reciben al cargarse.
+
 ## Modo online en breve
 
 - La sala se identifica por SHA-256(nombre + contraseña): no hay listado de salas y la contraseña nunca se guarda ni se envía.
@@ -85,7 +101,7 @@ En el JSON son un mapa por categoría, como las imágenes (la clave es la palabr
 - **Votación integrada** (opcional), **palabras propuestas** por los jugadores, **resumen final** para todos, hasta 2 invitados por móvil y orden de jugadores editable.
 - **Ronda rápida**, **historial de rondas** y **pista** con tres tipos (categoría, inicial y letras, descripción) y, nuevo, **💡 Pistas reales por niveles** (fácil, media, difícil o progresiva por ronda; ver «Pistas por niveles»).
 - **Escondite configurable**: los impostores pueden conocer o no la palabra de la gente, y su palabra común puede ser de la misma categoría o de otra.
-- **Más modalidades** (todas opcionales): modo **Bandos**, **Traidor**, **Misiones secretas**, **Pista escalonada**, **Modo rápido**, Alcalde **sin repetir** con desempate por voto de gracia, **estadísticas** y **lista de palabras por QR** (con lector de cámara).
+- **Más modalidades** (todas opcionales): modo **Bandos**, modo **🎤 Preguntas**, **Traidor**, **Misiones secretas**, **Pista escalonada**, **Modo rápido**, Alcalde **sin repetir** con desempate por voto de gracia, **estadísticas** y **lista de palabras por QR** (con lector de cámara).
 - **Compartir sala** con un enlace o **código QR**; **sonidos** (se pueden apagar en Opciones); app **instalable** y modo local **sin conexión**.
 - El anfitrión puede **expulsar** a un jugador desde el panel de la sala (en el lobby).
 - Si Firebase no responde en ~5 s, el anfitrión crea la sala por PeerJS (su móvil hace de servidor: no debe cerrar ni recargar la pestaña).

@@ -37,6 +37,14 @@ decoyDone: {},// jugadores (no impostor inicial) que ya escribieron su palabra s
 firstImpostor: null, // primer impostor en orden de turno
 allSeen: false, // todos los jugadores han visto su carta
 eliminated: new Set(), // jugadores eliminados (1-based)
+// Modalidad «Preguntas»: el contador de impostores (numImpostors) es aquí el nº de VERDADEROS; impostorSet = faroleros.
+pregModo: 'A', // 'A' = eliminación, 'B' = adivinar a la primera
+pregTurno: 'azar', // 'azar' | 'turnos'
+pregNivel: 'mix', // 'f' | 'm' | 'd' | 'mix' | 'prog'
+preguntador: null, // asiento (1-based) del preguntador
+pregSeatId: '', // id del asiento del preguntador (online)
+pregunta: null, // { p, r, n, w?, cat }
+turnOrder: [], // orden de las tarjetas (local): primero el preguntador
 };
 // ---- Sonidos sencillos con WebAudio (sin archivos). Se activan/desactivan en Opciones y se recuerdan en el navegador.
 let _ac = null;
@@ -60,6 +68,18 @@ function sfx(name) {
 // Texto de la pista del impostor según el tipo elegido: categoría (general), categoría + inicial y nº de letras, o la descripción entre paréntesis de la lista.
 // Escondite: ¿los impostores ven la palabra de la gente? (opción del anfitrión) y de qué categoría sale su palabra común (la clave).
 const subImpEscondite = () => state.impKnows ? 'Conoces la palabra · Encuéntrate con tus aliados' : 'No conoces la palabra de la gente · Encuéntrate con tus aliados';
+function updatePreguntasCfg() {
+const c = $('preguntas-config'); if (!c) return;
+c.style.display = esPreguntas() ? 'block' : 'none';
+const ex = document.querySelector('.mode-extras'); if (ex) ex.style.display = esPreguntas() ? 'none' : ''; // Traidor y misiones no se usan aquí
+document.querySelectorAll('[data-pm]').forEach(b => b.classList.toggle('selected', b.dataset.pm === state.pregModo));
+document.querySelectorAll('[data-pt]').forEach(b => b.classList.toggle('selected', b.dataset.pt === state.pregTurno));
+document.querySelectorAll('[data-pn]').forEach(b => b.classList.toggle('selected', b.dataset.pn === state.pregNivel));
+const info = $('preguntas-info'); if (!info || !esPreguntas()) return;
+let total = 0; const nv = { f: 0, m: 0, d: 0 };
+CATEGORIES.forEach(k => { if (state.selectedCats.has(k.id) && catTienePreguntas(k)) k.preguntas.forEach(q => { total++; nv[q.n] = (nv[q.n] || 0) + 1; }); });
+info.textContent = total ? total + ' preguntas en las categorías marcadas (fácil ' + nv.f + ' · medio ' + nv.m + ' · difícil ' + nv.d + ').' : 'Marca alguna categoría con preguntas (abajo, en «Categorías individuales»).';
+}
 function updateEscCfg() {
 const c = $('escondite-config'); if (!c) return;
 c.style.display = state.gameMode === 'escondite' ? 'block' : 'none';
@@ -68,8 +88,11 @@ document.querySelectorAll('[data-kc]').forEach(b => b.classList.toggle('selected
 }
 // ---- Roles: etiquetas según el modo (Bandos usa «Bando A/B») y el Traidor (un civil secreto que juega para los impostores).
 const esBandos = () => state.gameMode === 'bandos';
-function textosRol(rol, bandos) {
-if (bandos === undefined ? esBandos() : bandos) return rol === 'impostor'
+// `modo`: texto con el modo ('preguntas', 'bandos'…), o true/false (= Bandos sí/no, como antes); sin indicar, el modo local. `pm`: variante A/B de Preguntas.
+function textosRol(rol, modo, pm) {
+const m = typeof modo === 'string' ? modo : (modo === undefined ? state.gameMode : (modo ? 'bandos' : 'normal'));
+if (m === 'preguntas') return textosPreguntas(rol, pm || state.pregModo);
+if (m === 'bandos') return rol === 'impostor'
 ? { icon: '🅱️', cls: 'impostor', verdict: 'BANDO B ELIMINADO', msg: 'Se ha eliminado a alguien del bando B.', nombre: 'Bando B' }
 : { icon: '🅰️', cls: 'civil', verdict: 'BANDO A ELIMINADO', msg: 'Se ha eliminado a alguien del bando A.', nombre: 'Bando A' };
 if (rol === 'traidor') return { icon: '🕶', cls: 'impostor', verdict: 'TRAIDOR ELIMINADO', msg: 'Era el Traidor: jugaba con los impostores.', nombre: 'Traidor' };
@@ -77,18 +100,18 @@ return rol === 'impostor'
 ? { icon: '🎭', cls: 'impostor', verdict: 'IMPOSTOR ELIMINADO', msg: 'Se ha eliminado a un Impostor.<br>Se ha hecho justicia.', nombre: 'Impostor' }
 : { icon: '👤', cls: 'civil', verdict: 'CIVIL ELIMINADO', msg: 'Habéis matado un inocente.<br>Era un Civil.', nombre: 'Civil' };
 }
-const rolLocal = p => state.impostorSet.has(p) ? 'impostor' : (state.traitor === p ? 'traidor' : 'civil');
+const rolLocal = p => state.impostorSet.has(p) ? 'impostor' : (state.traitor === p ? 'traidor' : (esPreguntas() && p === state.preguntador ? 'preguntador' : 'civil'));
 // Elige al Traidor entre los civiles (no el Alcalde). Hacen falta al menos 3 civiles para que tenga sentido.
 function asignarTraidor() {
 state.traitor = null;
-if (!state.traitorOn || esBandos()) return;
+if (!state.traitorOn || esBandos() || esPreguntas()) return;
 const civ = []; for (let i = 1; i <= state.numPlayers; i++) if (!state.impostorSet.has(i) && !(state.customOn && i === state.alcaldePlayer)) civ.push(i);
 if (civ.length >= 3) state.traitor = fisherYates(civ)[0];
 }
 // Misiones secretas (opción): se reparte una por jugador al empezar la ronda.
 function asignarMisiones() {
 state.missions = {};
-if (!state.missionOn || typeof Misiones === 'undefined') return;
+if (!state.missionOn || typeof Misiones === 'undefined' || esPreguntas()) return;
 const asientos = []; for (let i = 1; i <= state.numPlayers; i++) asientos.push({ id: i, rol: rolLocal(i) });
 state.missions = Misiones.repartir(asientos, state.missionWho, esBandos(), state.missionSpicy);
 }
@@ -97,6 +120,108 @@ function notasExtra(shown, p) {
 if (state.traitor === p && !shown.querySelector('.traitor-note')) { const n = document.createElement('div'); n.className = 'traitor-note'; n.textContent = '🕶 Eres el Traidor: ganas si ganan los impostores. Tú no sabes quiénes son.'; shown.appendChild(n); }
 const m = state.missions && state.missions[p];
 if (m && !shown.querySelector('.mission-note')) { const n = document.createElement('div'); n.className = 'mission-note'; n.textContent = '📋 Misión secreta: ' + m; shown.appendChild(n); }
+}
+// ===== Modalidad «Preguntas» =====
+// Un preguntador lee una curiosidad (no ve la respuesta); los verdaderos dicen la respuesta real y los faroleros se inventan otra.
+const esPreguntas = () => state.gameMode === 'preguntas';
+const NIVEL_PREG = { f: 'fácil', m: 'medio', d: 'difícil' };
+const catTienePreguntas = c => !!c && Array.isArray(c.preguntas) && c.preguntas.length > 0;
+const _preg = { usadas: new Set(), ultima: null, recientes: [], ronda: 0, ultimoPreguntador: null };
+// Nivel de la ronda (1-based): fijo, mixto (null = cualquiera) o progresivo (fácil → medio → difícil y vuelta a empezar).
+function nivelPreguntaRonda(ronda) {
+const n = state.pregNivel; if (n === 'f' || n === 'm' || n === 'd') return n;
+if (n === 'prog') return ['f', 'm', 'd'][(Math.max(1, ronda) - 1) % 3];
+return null;
+}
+// Elige una pregunta de las categorías marcadas, sin repetir en la sesión hasta agotar las del nivel; reparte entre categorías.
+function elegirPregunta(ronda) {
+const todas = [];
+CATEGORIES.forEach(c => { if (state.selectedCats.has(c.id) && catTienePreguntas(c)) c.preguntas.forEach(q => todas.push(Object.assign({}, q, { cat: c.name }))); });
+if (!todas.length) return null;
+const nv = nivelPreguntaRonda(ronda);
+let base = nv ? todas.filter(q => q.n === nv) : todas; if (!base.length) base = todas;
+let libres = base.filter(q => !_preg.usadas.has(q.p));
+if (!libres.length) { base.forEach(q => _preg.usadas.delete(q.p)); libres = base.filter(q => q.p !== _preg.ultima); if (!libres.length) libres = base; }
+const otraRespuesta = libres.filter(q => !_preg.recientes.includes(imgNorm(q.r))); // una palabra puede tener varias preguntas: no la repitas seguida
+if (otraRespuesta.length) libres = otraRespuesta;
+const cat = fisherYates([...new Set(libres.map(q => q.cat))])[0];
+const q = fisherYates(libres.filter(x => x.cat === cat))[0];
+_preg.usadas.add(q.p); _preg.ultima = q.p; _preg.recientes = [imgNorm(q.r)].concat(_preg.recientes).slice(0, 5);
+return q;
+}
+// Preguntador: al azar (sin repetir el de la ronda anterior si se puede) o por turnos (el siguiente en el orden de la lista).
+function elegirPreguntador(n, claveDe) {
+const ids = []; for (let i = 1; i <= n; i++) ids.push(claveDe(i));
+let p;
+if (state.pregTurno === 'turnos' && _preg.ultimoPreguntador !== null) { const j = ids.indexOf(_preg.ultimoPreguntador); p = j < 0 ? 1 : ((j + 1) % n) + 1; }
+else { const cand = ids.map((x, i) => i + 1).filter(i => n < 3 || ids[i - 1] !== _preg.ultimoPreguntador); p = fisherYates(cand)[0]; }
+_preg.ultimoPreguntador = ids[p - 1];
+return p;
+}
+// Reparte la ronda (local y online): pregunta, preguntador, verdaderos (civiles) y faroleros (impostorSet).
+function empezarPreguntas(err) {
+const n = state.numPlayers, online = typeof Online !== 'undefined' && Online.active;
+if (n < 3) { err.textContent = 'Preguntas necesita al menos 3 jugadores (el preguntador y dos más).'; return false; }
+const v = Math.max(1, Math.min(state.numImpostors, n - 2));
+const q = elegirPregunta(_preg.ronda + 1);
+if (!q) { err.textContent = 'Ninguna de las categorías elegidas tiene preguntas. Marca alguna (solo aparecen las que tienen).'; return false; }
+_preg.ronda++;
+const clave = i => online ? Online.seatId(i) : 'p' + i;
+const pq = elegirPreguntador(n, clave);
+const resto = []; for (let i = 1; i <= n; i++) if (i !== pq) resto.push(i);
+const verd = new Set(fisherYates(resto).slice(0, v));
+state.impostorSet = new Set(resto.filter(i => !verd.has(i)));
+state.preguntador = pq; state.pregSeatId = online ? String(clave(pq)) : ''; state.pregunta = q;
+state.word = q.r; state.category = q.cat; state.wordB = null; state.categoryB = null;
+state.words = []; state.wordCategories = []; state.playerWordIdx = {}; state.esconditeKey = null;
+state.traitor = null; state.missions = {}; state.firstImpostor = null;
+state.turnOrder = []; for (let k = 0; k < n; k++) state.turnOrder.push(((pq - 1 + k) % n) + 1);
+return true;
+}
+// Elementos de la tarjeta (mismo formato que online: lista de {k, t…}).
+function itemsPregunta(p) {
+const q = state.pregunta || { p: '—', r: '—' }, it = [], B = state.pregModo === 'B';
+if (p === state.preguntador) {
+it.push({ k: 'badge', t: '🎤 Preguntador' }, { k: 'preg', t: q.p });
+it.push({ k: 'sub', t: 'Léela en voz alta. Tú no ves la respuesta: escucha a todos y ' + (B ? 'señala a quien creas que dice la verdad (una sola oportunidad).' : 've eliminando a quien creas que va de farol.'), f: 1 });
+return it;
+}
+const verdadero = !state.impostorSet.has(p), nv = state.numPlayers - 1 - state.impostorSet.size;
+it.push({ k: 'preg', t: q.p }, { k: 'resp', t: q.r });
+if (verdadero) it.push({ k: 'rolp', v: 1, t: 'Eres el verdadero' }, { k: 'sub', t: 'Di la verdad: la respuesta correcta' + (nv > 1 ? ' (sois ' + nv + ' verdaderos).' : '.'), f: 1 });
+else it.push({ k: 'rolp', v: 0, t: 'Vas de farol' }, { k: 'sub', t: 'Invéntate otra respuesta que cuele. No digas la correcta.', f: 1 });
+it.push({ k: 'hint', t: 'Categoría · ' + (q.cat || state.category || '') });
+return it;
+}
+// Pinta los elementos propios de Preguntas; devuelve false si el tipo no es de esta modalidad.
+function pintarItemPregunta(it, box) {
+const t = typeof it.t === 'string' ? it.t.slice(0, 300) : '';
+const d = (cls, txt) => { const e = document.createElement('div'); e.className = cls; e.textContent = txt; return e; };
+if (it.k === 'preg') { box.appendChild(d('pregunta-text', t)); return true; }
+if (it.k === 'resp') { const b = d('respuesta-box', ''); b.appendChild(d('respuesta-label', 'Respuesta correcta')); b.appendChild(d('respuesta-word', t)); box.appendChild(b); return true; }
+if (it.k === 'rolp') { box.appendChild(d(it.v ? 'verdad-text' : 'farol-text', t)); return true; }
+return false;
+}
+// Resultado. lista: [{ rol: 'v' | 'f', elim }] sin el preguntador. A: pierde al eliminar a un verdadero, gana si no quedan faroleros.
+// B: la primera eliminación decide (verdadero = acierto del preguntador).
+function ganadorPreguntas(lista, pm) {
+const verdElim = lista.some(x => x.rol === 'v' && x.elim), farElim = lista.some(x => x.rol === 'f' && x.elim);
+if (pm === 'B') return verdElim ? 'civiles' : (farElim ? 'impostores' : null);
+if (verdElim) return 'impostores';
+if (!lista.some(x => x.rol === 'f' && !x.elim)) return 'civiles';
+return null;
+}
+function textosPreguntas(rol, pm) {
+const B = pm === 'B';
+if (rol === 'preguntador') return { icon: '🎤', cls: 'civil', verdict: 'PREGUNTADOR', msg: 'Es quien pregunta: no se elimina.', nombre: '🎤 Preguntador' };
+if (rol === 'impostor') return { icon: '🃏', cls: 'impostor', verdict: B ? 'IBA DE FAROL' : 'FAROLERO ELIMINADO', msg: B ? 'Te la ha colado: no decía la verdad.' : 'Iba de farol. ¡Bien visto!', nombre: 'Farolero' };
+return { icon: '✅', cls: 'civil', verdict: B ? '¡DECÍA LA VERDAD!' : 'ERA EL VERDADERO', msg: B ? '¡Acierto! Has encontrado a quien decía la verdad.' : 'Decía la verdad… y lo has eliminado. Gana el farol.', nombre: 'Verdadero' };
+}
+function htmlVictoriaPreguntas(winner, pm) {
+const B = pm === 'B';
+return winner === 'civiles'
+? '<div class="victory-emoji">🎤</div><div class="victory-title civiles">Ha ganado el preguntador</div><div class="victory-sub">' + (B ? 'Ha encontrado a quien decía la verdad.' : 'Ha eliminado a todos los faroleros.') + '</div>'
+: '<div class="victory-emoji">🃏</div><div class="victory-title impostores">Ha colado el farol</div><div class="victory-sub">' + (B ? 'El preguntador ha señalado a un farolero.' : 'El preguntador ha eliminado a quien decía la verdad.') + '</div>';
 }
 // ---- Pistas reales por niveles (en la lista: cat.pistas[clave]) ----
 // Nivel 0 = fácil (la más reveladora), 1 = media, 2 = difícil. Valor guardado: [fácil, media, difícil] | texto único (global) | null (categoría a propósito) | sin entrada (en blanco).
@@ -458,9 +583,10 @@ $('names-collapsible-header').addEventListener('click', () => {
 $('names-collapsible').classList.toggle('names-collapsible-open');
 vibrate(10);
 });
-function clampImpostors(v) { const n = getNumPlayers(), tope = state.gameMode === 'bandos' ? Math.max(1, Math.floor((n - 1) / 2)) : n; return Math.max(1, Math.min(tope, v || 1)); }
+function topeImpostores() { const n = getNumPlayers(); return state.gameMode === 'bandos' ? Math.max(1, Math.floor((n - 1) / 2)) : state.gameMode === 'preguntas' ? Math.max(1, n - 2) : n; }
+function clampImpostors(v) { return Math.max(1, Math.min(topeImpostores(), v || 1)); }
 function updateImpostorCap() {
-const cap = state.gameMode === 'bandos' ? Math.max(1, Math.floor((getNumPlayers() - 1) / 2)) : getNumPlayers();
+const cap = topeImpostores();
 if (state.numImpostors > cap) setImpostors(cap);
 }
 function setImpostors(v) {
@@ -485,6 +611,11 @@ title: 'Bandos',
 text: 'Dos bandos con palabras parecidas de la misma categoría. Nadie sabe de qué bando es: cada uno cree que tiene la palabra «normal» y que los otros se equivocan.',
 bullets: ['Requiere 4+ jugadores', 'Los jugadores del bando B son siempre menos que los del A', 'Nadie dice su palabra: hay que descubrir quién tiene otra', 'Gana el bando que elimina al otro (el B también gana si iguala en número)']
 },
+preguntas: {
+title: 'Preguntas',
+text: 'Un preguntador lee una curiosidad poco conocida. Todos ven la respuesta menos él. En secreto, uno dice la verdad y los demás se tiran un farol.',
+bullets: ['Requiere 3+ jugadores', 'El contador de arriba es el nº de verdaderos (1 por defecto)', 'A · Eliminación: gana el preguntador si elimina a todos los faroleros; pierde si elimina a un verdadero', 'B · Adivinar: gana si señala a un verdadero a la primera', 'Sin pistas, imágenes, Traidor ni misiones']
+},
 escondite: {
 title: 'Escondite',
 text: 'Los impostores conocen la palabra común y además tienen una clave secreta para reconocerse entre ellos sin ser descubiertos.',
@@ -500,8 +631,9 @@ var cls = state.gameMode;
 box.innerHTML = '<div class="mode-desc ' + cls + '"><div class="mode-desc-title">' + d.title + '</div><div class="mode-desc-text">' + d.text + '</div><ul class="mode-desc-bullets">' + d.bullets.map(function(b){ return '<li>' + b + '</li>'; }).join('') + '</ul></div>';
 }
 function updateModeUI() {
-if (state.gameMode === 'bandos' && state.customOn) setCustomOn(false);
-const lblImp = $('lbl-impostors'); if (lblImp) lblImp.textContent = state.gameMode === 'bandos' ? 'Jugadores del bando B (los menos)' : 'Impostores';
+if ((state.gameMode === 'bandos' || state.gameMode === 'preguntas') && state.customOn) setCustomOn(false);
+const lblImp = $('lbl-impostors'); if (lblImp) lblImp.textContent = state.gameMode === 'bandos' ? 'Jugadores del bando B (los menos)' : state.gameMode === 'preguntas' ? 'Verdaderos (dicen la respuesta real)' : 'Impostores';
+updatePreguntasCfg();
 const n = state.numPlayers;
 const imp = state.numImpostors;
 const canMultiple = n >= 8;
@@ -554,7 +686,7 @@ multiCfg.style.display = 'none';
 }
 renderModeDesc();
 const lbl = $('mode-details-label');
-if (lbl) { const names = {normal:'Normal',multiple:'Múltiple',escondite:'Escondite'}; lbl.textContent = 'Ver detalles · ' + (names[state.gameMode] || ''); }
+if (lbl) { const names = {normal:'Normal',multiple:'Múltiple',escondite:'Escondite',bandos:'Bandos',preguntas:'Preguntas'}; lbl.textContent = 'Ver detalles · ' + (names[state.gameMode] || ''); }
 }
 setPlayers(4);
 setImpostors(1);
@@ -649,19 +781,23 @@ if (state.multiWordCount > max) state.multiWordCount = max;
 }
 document.querySelectorAll('.mode-btn').forEach(btn => {
 btn.addEventListener('click', () => {
-const mode = btn.dataset.mode;
+const mode = btn.dataset.mode, antes = state.gameMode;
 state.gameMode = mode;
 updateImpostorCap();
 updateModeUI();
+if ((antes === 'preguntas') !== (mode === 'preguntas')) { buildCatGrid(); updateAllBtn(); }
 vibrate(15);
 });
 });
 updateModeUI();
 function isCatBlocked(cat) { return !!cat.blocked; }
+// Categorías que se ven en el selector: en Preguntas, solo las que tienen preguntas.
+const catVisible = cat => !esPreguntas() || catTienePreguntas(cat);
 function buildCatGrid() {
 const catGrid = $('cat-grid');
 catGrid.innerHTML = '';
 CATEGORIES.forEach(cat => {
+if (!catVisible(cat)) return;
 const blocked = isCatBlocked(cat);
 const isSelected = state.selectedCats.has(cat.id);
 let cls = 'cat-btn';
@@ -669,7 +805,7 @@ if (blocked) cls += ' blocked';
 if (isSelected) cls += ' selected';
 const btn = document.createElement('button');
 btn.className = cls;
-btn.textContent = cat.name;
+btn.textContent = cat.name + (esPreguntas() ? ' · ' + cat.preguntas.length : '');
 btn.dataset.id = cat.id;
 btn.addEventListener('click', () => {
 if (state.customOn) return;
@@ -688,7 +824,8 @@ catGrid.appendChild(btn);
 }
 function updateAllBtn() {
 if (typeof updateHintUI === 'function') updateHintUI();
-const nonBlocked = CATEGORIES.filter(cat => !isCatBlocked(cat));
+if (typeof updatePreguntasCfg === 'function') updatePreguntasCfg();
+const nonBlocked = CATEGORIES.filter(cat => !isCatBlocked(cat) && catVisible(cat));
 const allSelected = nonBlocked.length > 0 && nonBlocked.every(cat => state.selectedCats.has(cat.id));
 $('btn-all').classList.toggle('active', allSelected && !state.customOn);
 }
@@ -705,7 +842,7 @@ updateAllBtn();
 vibrate(20);
 return;
 }
-const nonBlocked = CATEGORIES.filter(cat => !isCatBlocked(cat));
+const nonBlocked = CATEGORIES.filter(cat => !isCatBlocked(cat) && catVisible(cat));
 const allSelected = nonBlocked.every(cat => state.selectedCats.has(cat.id));
 if (allSelected) {
 state.selectedCats.clear();
@@ -737,6 +874,7 @@ updateModeUI();
 }
 $('btn-custom').addEventListener('click', () => {
 if (state.gameMode === 'bandos') { $('setup-error').textContent = 'El modo Bandos usa las categorías: no se combina con Personalizada.'; return; }
+if (state.gameMode === 'preguntas') { $('setup-error').textContent = 'El modo Preguntas usa las preguntas de las categorías: no se combina con Personalizada.'; return; }
 setCustomOn(!state.customOn);
 vibrate(20);
 });
@@ -759,6 +897,15 @@ return;
 }
 if (state.gameMode === 'escondite' && state.numImpostors < 2) {
 err.textContent = 'El modo Escondite requiere 2 o más impostores.';
+return;
+}
+if (esPreguntas()) {
+if (state.customOn) setCustomOn(false);
+if (!empezarPreguntas(err)) return;
+state.currentPlayer = state.preguntador; state.revealed = false; state.allSeen = false;
+vibrate(30);
+if (typeof Online !== 'undefined' && Online.active) { Online.dealRound(); return; }
+goToTurn();
 return;
 }
 state.impostorSet = pickImpostors(state.numPlayers, state.numImpostors);
@@ -1159,6 +1306,7 @@ if (src && isTrustedSrc(src) && isSafeImgSrc(src, word)) { const i = new Image()
 }).catch(() => { delete _imgPre[word]; });
 }
 function precargarRonda() {
+if (esPreguntas()) return;
 if (state.word) precargarImagen(state.word, state.category);
 if (state.wordB) precargarImagen(state.wordB, state.categoryB);
 (state.words || []).forEach((w, i) => precargarImagen(w, (state.wordCategories && state.wordCategories[i]) || state.category));
@@ -1168,15 +1316,16 @@ function renderTurn() {
 const label = playerNames[state.currentPlayer-1] || ('Jugador ' + state.currentPlayer);
 const hasName = playerNames[state.currentPlayer - 1];
 $('player-num').textContent = hasName ? label : `Jugador ${state.currentPlayer}`;
-$('player-of').textContent = hasName
-? `Jugador ${state.currentPlayer} · ${state.currentPlayer} de ${state.numPlayers}`
-: `${state.currentPlayer} de ${state.numPlayers}`;
+const pos = esPreguntas() ? state.turnOrder.indexOf(state.currentPlayer) + 1 : state.currentPlayer;
+$('player-of').textContent = (esPreguntas() && state.currentPlayer === state.preguntador ? '🎤 Preguntador · ' : '') + (hasName
+? `Jugador ${state.currentPlayer} · ${pos} de ${state.numPlayers}`
+: `${pos} de ${state.numPlayers}`);
 $('reveal-card').classList.remove('revealed');
 state.revealed = false; $('reveal-shown').innerHTML = '';
-if (state.currentPlayer === state.numPlayers) state.allSeen = true;
-$('btn-go-game').style.display = (state.currentPlayer === state.numPlayers || state.allSeen) ? 'block' : 'none';
+if (pos === state.numPlayers) state.allSeen = true;
+$('btn-go-game').style.display = (pos === state.numPlayers || state.allSeen) ? 'block' : 'none';
 const badge = $('mode-badge-turns');
-const modeNames = { normal: '🎭 Normal', multiple: '🔀 Múltiple', escondite: '🕵️ Escondite', bandos: '⚔️ Bandos' };
+const modeNames = { normal: '🎭 Normal', multiple: '🔀 Múltiple', escondite: '🕵️ Escondite', bandos: '⚔️ Bandos', preguntas: '🎤 Preguntas' };
 const modeLbl = modeNames[state.gameMode] || '🎭 Normal';
 const isAlcNow = state.customOn && state.currentPlayer === state.alcaldePlayer;
 badge.innerHTML = `<span class="mode-badge ${state.gameMode || 'normal'}">${modeLbl}</span>` +
@@ -1200,6 +1349,17 @@ if (!shown.querySelector('.escondite-input-wrap')) notasExtra(shown, state.curre
 function buildRevealContentBase() {
 const isImpostor = state.impostorSet.has(state.currentPlayer);
 const shown = $('reveal-shown'); shown.innerHTML = '';
+if (esPreguntas()) {
+itemsPregunta(state.currentPlayer).forEach(it => {
+if (pintarItemPregunta(it, shown)) return;
+const e = document.createElement('div');
+if (it.k === 'badge') { e.className = 'alcalde-badge'; e.style.display = 'inline-flex'; e.style.margin = '0 auto 8px'; }
+else if (it.k === 'sub') { e.className = 'impostor-sub'; e.style.marginTop = '8px'; e.style.fontSize = '.82rem'; }
+else e.className = 'hint-line';
+e.textContent = it.t; shown.appendChild(e);
+});
+return;
+}
 if (state.gameMode === 'bandos') {
 const w = isImpostor ? state.wordB : state.word, c = isImpostor ? state.categoryB : state.category;
 renderWord(w, shown);
@@ -1365,7 +1525,11 @@ const card = $('reveal-card');
 if (!state.revealed) { buildRevealContent(); card.classList.add('revealed'); state.revealed = true; vibrate(25); sfx(state.impostorSet.has(state.currentPlayer) ? 'impostor' : 'civil'); }
 else { card.classList.remove('revealed'); state.revealed = false; vibrate(15); sfx('pass'); }
 });
-$('btn-next').addEventListener('click', () => { state.currentPlayer = state.currentPlayer < state.numPlayers ? state.currentPlayer + 1 : 1; renderTurn(); vibrate(20); sfx('pass'); });
+$('btn-next').addEventListener('click', () => {
+if (esPreguntas() && state.turnOrder.length) { const i = state.turnOrder.indexOf(state.currentPlayer); state.currentPlayer = state.turnOrder[(i + 1) % state.turnOrder.length]; }
+else state.currentPlayer = state.currentPlayer < state.numPlayers ? state.currentPlayer + 1 : 1;
+renderTurn(); vibrate(20); sfx('pass');
+});
 $('btn-go-game').addEventListener('click', () => { vibrate(40); goToGame(); });
 $('btn-back-setup').addEventListener('click', () => { resetRound(); showScreen('screen-setup'); });
 function showStartingPlayerDialog(playerName) {
@@ -1384,8 +1548,19 @@ overlay.addEventListener('click', e => { if (e.target === overlay) { overlay.rem
 document.body.appendChild(overlay);
 vibrate(40);
 }
+// Caja de la pregunta en la pantalla de partida (local): la ve todo el mundo, sin la respuesta.
+function pintarCajaPregunta() {
+const box = $('preg-game-box'); if (!box) return;
+if (!esPreguntas() || !state.pregunta) { box.style.display = 'none'; box.innerHTML = ''; return; }
+box.style.display = 'block'; box.innerHTML = '';
+const d = (cls, t) => { const e = document.createElement('div'); e.className = cls; e.textContent = t; box.appendChild(e); };
+d('preg-label', '🎤 Pregunta de ' + (playerNames[state.preguntador - 1] || 'Jugador ' + state.preguntador));
+d('pregunta-text', state.pregunta.p);
+d('on-msg', state.pregModo === 'B' ? 'Cada uno responde. El preguntador toca «¿Es este?» en quien crea que dice la verdad (una sola oportunidad).' : 'Cada uno responde. El preguntador toca «Eliminar» en quien crea que va de farol; si elimina a un verdadero, pierde.');
+}
 function goToGame() {
 state.eliminated = new Set();
+pintarCajaPregunta();
 buildGamePlayersList('game-players-list');
 actualizarBotonPista();
 showScreen('screen-game');
@@ -1393,6 +1568,8 @@ showScreen('screen-game');
 let startingPlayer;
 if (state.customOn && state.alcaldePlayer) {
 startingPlayer = state.alcaldePlayer;
+} else if (esPreguntas()) {
+startingPlayer = state.turnOrder[1] || 1; // responde primero el de después del preguntador
 } else {
 startingPlayer = Math.floor(Math.random() * state.numPlayers) + 1;
 }
@@ -1483,6 +1660,7 @@ $('btn-ver-resultados-victoria').addEventListener('click', () => { showResultsMo
 $('btn-end-victoria').addEventListener('click', () => { resetRound(); showScreen('screen-setup'); vibrate(30); });
 function resetRound() { if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval=null; } state.timerRunning=false; state.timerRemaining=state.timerSeconds; state.word=null; state.category=null; state.impostorSet=new Set(); state.currentPlayer=0; state.revealed=false; state.words=[]; state.wordCategories=[]; state.playerWordIdx={}; state.esconditeKey=null; state.alcaldeWord=null; state.alcaldePlayer=null; state.alcaldeNumWords=1; state.alcaldeHints=[]; state.esconditeKeyWritten=false; state.firstImpostor=null; state.allSeen=false; state.eliminated=new Set(); resetWordHistory(); }
 function getPlayerWord(playerNum) {
+if (esPreguntas()) return playerNum === state.preguntador ? '—' : (state.pregunta ? state.pregunta.r : '—');
 if (state.gameMode === 'bandos') return (state.impostorSet.has(playerNum) ? state.wordB : state.word || '—').replace(/\s*\(.*\)$/, '').trim();
 if (state.customOn || state.gameMode === 'normal' || state.gameMode === 'escondite') {
 return state.word ? state.word.replace(/\s*\(.*\)$/, '').trim() : '—';
@@ -1507,12 +1685,27 @@ row.dataset.player = i;
 const nameEl = document.createElement('div');
 nameEl.className = 'game-player-name';
 nameEl.textContent = name;
+if (esPreguntas() && i === state.preguntador) {
+nameEl.textContent = '🎤 ' + name;
+row.appendChild(nameEl);
+const tag = document.createElement('div'); tag.className = 'btn-ver-rol eliminated'; tag.textContent = 'Pregunta';
+row.appendChild(tag); container.appendChild(row);
+continue;
+}
+if (esPreguntas() && containerId === 'victoria-players-list') { // al final se ven los roles, sin botones
+row.appendChild(nameEl);
+const tag = document.createElement('div'); tag.className = 'btn-ver-rol eliminated'; tag.textContent = (state.impostorSet.has(i) ? '🃏 Farolero' : '✅ Verdadero') + (isElim ? ' ✕' : '');
+row.appendChild(tag); container.appendChild(row);
+continue;
+}
 const btn = document.createElement('button');
 btn.className = 'btn-ver-rol' + (isElim ? ' eliminated' : '');
-btn.textContent = isElim ? 'Eliminado' : 'Ver rol';
+btn.textContent = isElim ? 'Eliminado' : (esPreguntas() ? (state.pregModo === 'B' ? '¿Es este?' : 'Eliminar') : 'Ver rol');
 btn.dataset.player = i;
 btn.addEventListener('click', e => {
 e.stopPropagation();
+if (isElim || (esPreguntas() && $('screen-victoria').classList.contains('active'))) return;
+if (esPreguntas() && !confirm(state.pregModo === 'B' ? '¿' + name + ' es quien dice la verdad?' : '¿Eliminar a ' + name + '?')) return;
 showRolModal(i);
 });
 row.appendChild(nameEl);
@@ -1547,6 +1740,11 @@ document.body.appendChild(overlay);
 vibrate(isImpostor ? [40,30,80] : [60,20,60]);
 }
 function checkVictory() {
+if (esPreguntas()) {
+const lista = []; for (let p = 1; p <= state.numPlayers; p++) if (p !== state.preguntador) lista.push({ rol: state.impostorSet.has(p) ? 'f' : 'v', elim: state.eliminated.has(p) });
+const g = ganadorPreguntas(lista, state.pregModo); if (g) showVictory(g);
+return;
+}
 const totalImpostors = state.impostorSet.size;
 const impostorsAlive = [...state.impostorSet].filter(p => !state.eliminated.has(p)).length;
 const traidorVivo = state.traitor && !state.eliminated.has(state.traitor) ? 1 : 0;
@@ -1564,8 +1762,9 @@ return;
 }
 }
 // Mensaje de victoria (Bandos usa «bando A/B»). `bandos` se indica a mano en online, donde el modo lo decide el anfitrión.
-function htmlVictoria(winner, bandos) {
-if (bandos === undefined ? esBandos() : bandos) return winner === 'civiles'
+function htmlVictoria(winner, bandos, pm) {
+if (bandos === 'preguntas' || (bandos === undefined && esPreguntas())) return htmlVictoriaPreguntas(winner, pm || state.pregModo);
+if (bandos === undefined ? esBandos() : (bandos === true || bandos === 'bandos')) return winner === 'civiles'
 ? '<div class="victory-emoji">🅰️</div><div class="victory-title civiles">Ha ganado el bando A</div><div class="victory-sub">El bando mayoritario ha eliminado al otro.</div>'
 : '<div class="victory-emoji">🅱️</div><div class="victory-title impostores">Ha ganado el bando B</div><div class="victory-sub">Los menos han resistido hasta igualar.</div>';
 return winner === 'civiles'
@@ -1579,6 +1778,7 @@ const msg = $("victory-msg");
 sfx(winner === 'civiles' ? 'win' : 'lose');
 if (typeof Stats !== 'undefined') Stats.ronda({ modo: state.gameMode, ganador: winner, online: false });
 msg.innerHTML = htmlVictoria(winner);
+if (esPreguntas() && state.pregunta) msg.insertAdjacentHTML('beforeend', '<div class="preg-box" style="margin-top:12px;"><div class="pregunta-text">' + escapeHtml(state.pregunta.p) + '</div><div class="respuesta-box"><div class="respuesta-label">Respuesta correcta</div><div class="respuesta-word">' + escapeHtml(state.pregunta.r) + '</div></div></div>');
 buildGamePlayersList('victoria-players-list');
 showScreen('screen-victoria');
 vibrate([100,50,100,50,200]);
@@ -1594,7 +1794,7 @@ const isElim = state.eliminated.has(i);
 const tr0 = textosRol(rolLocal(i));
 const roleClass = tr0.cls === 'impostor' ? 'role-impostor' : 'role-civil';
 const roleName = tr0.nombre;
-const word = isImp && state.gameMode !== 'bandos'
+const word = isImp && state.gameMode !== 'bandos' && !esPreguntas()
 ? (state.gameMode === 'escondite'
 ? (state.word ? state.word.replace(/\s*\(.*\)$/,'').trim() : '—') + ' / 🔑 ' + (state.esconditeKey ? state.esconditeKey.replace(/\s*\(.*\)$/,'').trim() : '—')
 : '—')
@@ -1610,7 +1810,7 @@ overlay.innerHTML = `<div class="results-card">
 <button class="results-close" id="results-close-btn">✕ Cerrar</button>
 <div class="results-title">Resultados</div>
 <table class="results-table">
-<thead><tr><th>Jugador</th><th>Rol</th><th>Palabra</th></tr></thead>
+<thead><tr><th>Jugador</th><th>Rol</th><th>${esPreguntas() ? 'Respuesta' : 'Palabra'}</th></tr></thead>
 <tbody>${rows}</tbody>
 </table>
 </div>`;
@@ -1695,7 +1895,8 @@ seen.add(key); words.push(t);
 });
 const images = {}; Object.keys(c.imagenes || {}).forEach(k => { images[imgNorm(k)] = c.imagenes[k].trim().replace(/^(file|archivo):/i, ''); });
 const pistas = limpiarPistas(c.pistas, label);
-categories.push({ id, name: nombre, words, blocked: c.bloqueada === true, noImages: c.sinImagenes === true, image: c.imagen ? c.imagen.trim().replace(/^(file|archivo):/i, '') : '', images, pistas, unsorted: false });
+const preguntas = limpiarPreguntas(c.preguntas, label);
+categories.push({ id, name: nombre, words, blocked: c.bloqueada === true, noImages: c.sinImagenes === true, image: c.imagen ? c.imagen.trim().replace(/^(file|archivo):/i, '') : '', images, pistas, preguntas, pqDef: c.preguntas !== undefined, unsorted: false });
 });
 let misiones = null;
 if (obj.misiones !== undefined) {
@@ -1724,6 +1925,44 @@ if (a.some(Boolean)) out[key] = a;
 } else throw new Error(label + ': pista no válida para "' + k.slice(0, 40) + '".');
 });
 return out;
+}
+// Preguntas de una categoría (modalidad «Preguntas»): [{ p: pregunta, r: respuesta, n: 'f'|'m'|'d', w?: palabra enlazada }].
+// Se recortan los textos y se descartan las incompletas o repetidas.
+function limpiarPreguntas(arr, label) {
+if (arr === undefined || arr === null) return [];
+if (!Array.isArray(arr)) throw new Error(label + ': "preguntas" debe ser una lista [{"p": "¿…?", "r": "respuesta", "n": "f"}].');
+const out = [], vistas = new Set();
+arr.slice(0, 2000).forEach(q => {
+if (!q || typeof q !== 'object' || Array.isArray(q)) return;
+const p = String(q.p || '').trim().slice(0, 200), r = String(q.r || '').trim().slice(0, 60);
+if (!p || !r) return;
+const k = imgNorm(p); if (vistas.has(k)) return; vistas.add(k);
+const o = { p, r, n: ['f', 'm', 'd'].includes(q.n) ? q.n : 'm' };
+if (typeof q.w === 'string' && q.w.trim()) o.w = q.w.trim().slice(0, 200);
+out.push(o);
+});
+return out;
+}
+// Preguntas de serie por id de categoría (para completar listas guardadas antes de que existieran o recibidas por QR).
+function preguntasDeSerie() {
+const out = {};
+try { const el = document.getElementById('palabras-json'); if (el) parseWordsData(JSON.parse(el.textContent), { dedupe: false }).categories.forEach(c => { if (c.preguntas.length) out[c.id] = c.preguntas; }); } catch (e) { /* sin lista de serie */ }
+return out;
+}
+function completarPreguntasDeSerie(cats) {
+const serie = preguntasDeSerie();
+cats.forEach(c => { if (!c.pqDef && (!c.preguntas || !c.preguntas.length) && serie[c.id]) c.preguntas = serie[c.id].map(q => Object.assign({}, q)); });
+}
+// Preguntas «propias» de una categoría (las que no están, idénticas, en la de serie): son las que viajan por QR.
+function preguntasPropias(cat) {
+const serie = new Set((preguntasDeSerie()[cat.id] || []).map(q => JSON.stringify([q.p, q.r, q.n])));
+return (cat.preguntas || []).filter(q => !serie.has(JSON.stringify([q.p, q.r, q.n])));
+}
+// Clave de la palabra de la lista a la que pertenece una pregunta: la enlazada («w») o, si no, la que coincide con la respuesta.
+function palabraDePregunta(cat, q) {
+const claves = new Set(cat.words.map(pistaClave));
+if (q.w && claves.has(q.w)) return q.w;
+const k = pistaClave(q.r); return claves.has(k) ? k : null;
 }
 // Pistas de la lista de serie por id de categoría (para compartir solo lo que el usuario ha cambiado o añadido).
 let _pistasSerie = null;
@@ -1762,6 +2001,11 @@ const ks = Object.keys(cat.pistas).filter(k => { const v = cat.pistas[k]; return
 lines.push('      "pistas": {');
 ks.forEach((k, n) => lines.push('        ' + JSON.stringify(k) + ': ' + JSON.stringify(cat.pistas[k]) + (n < ks.length - 1 ? ',' : '')));
 lines.push('      },');
+}
+if (cat.preguntas && (cat.preguntas.length || cat.pqDef)) { // vacía pero editada: se guarda [] para que no vuelvan las de serie
+lines.push('      "preguntas": [');
+cat.preguntas.forEach((q, n) => lines.push('        ' + JSON.stringify(q) + (n < cat.preguntas.length - 1 ? ',' : '')));
+lines.push('      ],');
 }
 lines.push('      "palabras": [');
 cat.words.forEach((w, j) => { lines.push('        ' + JSON.stringify(w) + (j < cat.words.length - 1 ? ',' : '')); });
@@ -1885,7 +2129,7 @@ $('alc-host').addEventListener('click', () => { state.alcaldeMode = 'host'; upda
 // Palabra propuesta por un jugador (online): se guarda en la categoría «Propuestas» de la lista del anfitrión.
 function anadirPalabraPropuesta(w) {
 let cat = CATEGORIES.find(c => c.id === 'PROPUESTAS');
-if (!cat) { cat = { id: 'PROPUESTAS', name: 'Propuestas', words: [], blocked: false, noImages: false, image: '', images: {}, pistas: {}, unsorted: false }; CATEGORIES.push(cat); }
+if (!cat) { cat = { id: 'PROPUESTAS', name: 'Propuestas', words: [], blocked: false, noImages: false, image: '', images: {}, pistas: {}, preguntas: [], unsorted: false }; CATEGORIES.push(cat); }
 const key = w.toLowerCase().replace(/\s+/g, ' ');
 if (cat.words.some(x => x.toLowerCase().replace(/\s+/g, ' ') === key)) return false;
 cat.words.push(w); state.selectedCats.add(cat.id);
@@ -1908,5 +2152,8 @@ if (/iphone|ipad|ipod/i.test(navigator.userAgent) && !instalada()) $('install-hi
 })();
 
 document.querySelectorAll('[data-ik]').forEach(b => b.addEventListener('click', () => { state.impKnows = b.dataset.ik === '1'; updateEscCfg(); vibrate(10); }));
+document.querySelectorAll('[data-pm]').forEach(b => b.addEventListener('click', () => { state.pregModo = b.dataset.pm; updatePreguntasCfg(); vibrate(10); }));
+document.querySelectorAll('[data-pt]').forEach(b => b.addEventListener('click', () => { state.pregTurno = b.dataset.pt; updatePreguntasCfg(); vibrate(10); }));
+document.querySelectorAll('[data-pn]').forEach(b => b.addEventListener('click', () => { state.pregNivel = b.dataset.pn; updatePreguntasCfg(); vibrate(10); }));
 document.querySelectorAll('[data-kc]').forEach(b => b.addEventListener('click', () => { state.keyCat = b.dataset.kc; updateEscCfg(); vibrate(10); }));
 $('alc-rot').addEventListener('click', () => { state.alcaldeMode = 'rotate'; updateModeUI(); vibrate(10); });

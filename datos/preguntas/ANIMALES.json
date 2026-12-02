@@ -1,0 +1,125 @@
+{
+  "id": "ANIMALES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué animal, pese a su aspecto rechoncho, puede correr en tierra a unos 30 km/h?",
+      "respuesta": "Hipopótamo",
+      "nivel": "facil",
+      "nota": "Alcanza unos 30 km/h en distancias cortas."
+    },
+    {
+      "pregunta": "¿Qué pequeño mamífero africano se yergue sobre las patas traseras para vigilar mientras el grupo busca comida?",
+      "respuesta": "Suricata",
+      "nivel": "facil",
+      "nota": "Los individuos centinela vigilan desde posiciones erguidas."
+    },
+    {
+      "pregunta": "¿Qué ave de patas largas alimenta a sus polluelos con una «leche» roja producida en su buche?",
+      "respuesta": "Flamenco",
+      "nivel": "facil",
+      "nota": "Ambos progenitores producen leche de buche, rica en grasa y proteínas."
+    },
+    {
+      "pregunta": "¿Qué mascota carece de receptor funcional para el sabor dulce y por eso no distingue lo dulce?",
+      "respuesta": "Gato doméstico",
+      "nivel": "facil",
+      "nota": "Los felinos tienen inactivo el gen Tas1r2 del receptor del dulce."
+    },
+    {
+      "pregunta": "¿Qué marsupial australiano, que vive en los eucaliptos, duerme entre 18 y 22 horas al día?",
+      "respuesta": "Koala",
+      "nivel": "facil",
+      "nota": "Su dieta de hojas de eucalipto es pobre en energía."
+    },
+    {
+      "pregunta": "Aunque parece blanco, ¿qué animal ártico tiene la piel debajo del pelo de color negro?",
+      "respuesta": "Oso polar",
+      "nivel": "facil",
+      "nota": "El pelo es translúcido y la piel negra absorbe el calor."
+    },
+    {
+      "pregunta": "¿Qué ave americana usa su enorme pico como radiador para perder calor y regular su temperatura?",
+      "respuesta": "Tucán",
+      "nivel": "dificil",
+      "nota": "Tattersall et al. (2009): el pico disipa calor corporal."
+    },
+    {
+      "pregunta": "¿Qué ave americana diminuta puede tener un corazón que late más de 1.000 veces por minuto en pleno vuelo?",
+      "respuesta": "Colibrí",
+      "nivel": "medio",
+      "nota": "Se han medido hasta unos 1.200 latidos por minuto."
+    },
+    {
+      "pregunta": "¿Qué animal doméstico puede dormitar de pie gracias a un mecanismo que bloquea las articulaciones de sus patas?",
+      "respuesta": "Caballo",
+      "nivel": "medio",
+      "nota": "Aparato de sostén o «stay apparatus»."
+    },
+    {
+      "pregunta": "¿Qué pez de cabeza equina tiene machos que incuban los huevos en una bolsa y después «dan a luz» a las crías?",
+      "respuesta": "Caballito de mar",
+      "nivel": "medio",
+      "nota": "El macho tiene una bolsa incubadora donde se desarrollan los embriones."
+    },
+    {
+      "pregunta": "¿Qué mariposa de alas anaranjadas tiene una generación migratoria que vive ocho o nueve meses, cuando las demás viven pocas semanas?",
+      "respuesta": "Mariposa monarca",
+      "nivel": "medio",
+      "nota": "La llamada generación matusalén migra hasta México."
+    },
+    {
+      "pregunta": "¿Qué insecto, cuya «danza» indica la dirección del alimento respecto al Sol, valió a Karl von Frisch el Nobel de 1973?",
+      "respuesta": "Abeja melífera",
+      "nivel": "medio",
+      "nota": "Nobel de Fisiología o Medicina 1973: von Frisch, Lorenz y Tinbergen."
+    },
+    {
+      "pregunta": "¿Qué mamífero sudamericano lleva algas verdes en el pelo, que le dan un tono verdoso?",
+      "respuesta": "Perezoso",
+      "nivel": "medio",
+      "nota": "Las algas del pelaje son un hábitat y dan a su pelo tono verdoso."
+    },
+    {
+      "pregunta": "¿Qué anfibio mexicano puede regenerar extremidades, partes del corazón e incluso zonas de la médula espinal?",
+      "respuesta": "Axolote",
+      "nivel": "medio",
+      "nota": "Capacidad regenerativa excepcional entre vertebrados."
+    },
+    {
+      "pregunta": "¿Qué animal, único pariente vivo de la jirafa, no fue conocido por la ciencia occidental hasta 1901?",
+      "respuesta": "Okapi",
+      "nivel": "dificil",
+      "nota": "Descrito por Harry Johnston en 1901."
+    },
+    {
+      "pregunta": "¿Qué animal tiene el cerebro más grande del reino animal, de unos 8 kilos?",
+      "respuesta": "Cachalote",
+      "nivel": "dificil",
+      "nota": "Cerebro de unos 7-9 kg, el mayor conocido."
+    },
+    {
+      "pregunta": "¿Qué ranita colombiana de color amarillo vivo, de piel entre las más tóxicas del mundo, usaban los emberá para untar sus dardos?",
+      "respuesta": "Rana venenosa dorada",
+      "nivel": "dificil",
+      "nota": "Phyllobates terribilis."
+    },
+    {
+      "pregunta": "¿Qué insecto usan los sateré-mawé de Brasil en un rito de iniciación, con las manos metidas en guantes llenos de ellos?",
+      "respuesta": "Hormiga bala",
+      "nivel": "dificil",
+      "nota": "Su picadura es dolorosísima; el rito es la «prueba de la hormiga bala»."
+    },
+    {
+      "pregunta": "¿Qué cefalópodo actual conserva una gran concha espiral externa con cámaras llenas de gas, a diferencia de pulpos y calamares?",
+      "respuesta": "Nautilus",
+      "nivel": "dificil",
+      "nota": "Único grupo actual de cefalópodos con concha externa."
+    },
+    {
+      "pregunta": "¿Qué ave famosa en un experimento de Irene Pepperberg entendía el concepto de «ninguno»?",
+      "respuesta": "Loro gris africano",
+      "nivel": "dificil",
+      "nota": "Alex, el loro del experimento de Pepperberg, aprendió el concepto de «ninguno»."
+    }
+  ]
+}

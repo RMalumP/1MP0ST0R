@@ -5,7 +5,7 @@ const Online = (function () {
 'use strict';
 const SES_KEY = 'impostor.online.sesion', NAME_KEY = 'impostor.online.nombre', POPUP_KEY = 'impostor.online.popup';
 const SES_MAX_MS = 12 * 3600 * 1000;
-const MODOS = { normal: '🎭 Normal', multiple: '🔀 Múltiple', escondite: '🕵️ Escondite', bandos: '⚔️ Bandos' };
+const MODOS = { normal: '🎭 Normal', multiple: '🔀 Múltiple', escondite: '🕵️ Escondite', bandos: '⚔️ Bandos', preguntas: '🎤 Preguntas' };
 const O = {
   active: false, host: false, uid: null, roomId: null, roomName: '', myName: '', players: [], pub: {}, myRole: null,
   hostRoles: {}, order: [], readySet: new Set(), readySent: -1, elim: new Set(), cur: null, savedNames: null, firstState: true, lastRoundShown: -1,
@@ -50,8 +50,14 @@ function nombreDe(uid) {
 }
 function ajustes() { return parse(O.pub.settings, {}); }
 function settingsObj() {
-  return { mode: state.gameMode, imp: state.numImpostors, hint: !!state.hintOn, timer: !!(state.timerOn || state.quickOn), secs: state.quickOn ? state.quickSecs : state.timerSeconds, qk: state.quickOn ? state.quickSecs : 0, custom: !!state.customOn, multi: state.multiWordCount, alc: state.alcaldeMode === 'host' ? 'host' : state.alcaldeMode === 'rotate' ? 'rot' : 'rand', vote: !!(state.voteOn || state.quickOn), hm: state.hintMode, hl: state.hintLevel, hw: state.hintWho, hs: state.hintStaged ? 1 : 0, tr: state.traitorOn ? 1 : 0, mi: state.missionOn ? state.missionWho : '', mp: state.missionSpicy ? 1 : 0, ik: state.impKnows ? 1 : 0, kc: state.keyCat };
+  const pr = state.gameMode === 'preguntas';
+  const o = { mode: state.gameMode, imp: state.numImpostors, hint: !!state.hintOn && !pr, timer: !!(state.timerOn || state.quickOn), secs: state.quickOn ? state.quickSecs : state.timerSeconds, qk: state.quickOn ? state.quickSecs : 0, custom: !!state.customOn, multi: state.multiWordCount, alc: state.alcaldeMode === 'host' ? 'host' : state.alcaldeMode === 'rotate' ? 'rot' : 'rand', vote: !!(state.voteOn || state.quickOn) && !pr, hm: state.hintMode, hl: state.hintLevel, hw: state.hintWho, hs: state.hintStaged && !pr ? 1 : 0, tr: state.traitorOn && !pr && state.gameMode !== 'bandos' ? 1 : 0, mi: state.missionOn && !pr ? state.missionWho : '', mp: state.missionSpicy ? 1 : 0, ik: state.impKnows ? 1 : 0, kc: state.keyCat };
+  // Preguntas: imp = nº de verdaderos; pm = A/B; pt = azar/turnos; pn = nivel; pq = asiento del preguntador (público: todos saben quién pregunta).
+  if (pr) Object.assign(o, { pm: state.pregModo, pt: state.pregTurno, pn: state.pregNivel, pq: state.pregSeatId || '' });
+  return o;
 }
+const esPregOnline = () => ajustes().mode === 'preguntas';
+const modoOnline = () => ajustes().mode || 'normal';
 
 // ---------- sesión guardada (para volver tras recargar) ----------
 function guardarSesion() { lsSet(SES_KEY, JSON.stringify({ roomId: O.roomId, roomName: O.roomName, nombre: O.myName, host: O.host, transporte: O.transporte, t: Date.now() })); }
@@ -273,6 +279,7 @@ function onMsg(m) {
     case 'listo': if (O.host) hostOnListo(m); break;
     case 'voto': if (O.host) hostOnVoto(m); break;
     case 'propuesta': if (O.host) hostOnPropuesta(m); break;
+    case 'pregunta': if (O.host) hostOnPregElige(m); break;
     default: break;
   }
 }
@@ -383,6 +390,11 @@ function renderHostPanel() {
 }
 function settingsLines() {
   const s = ajustes(); if (!s.mode) return ['Esperando los ajustes del anfitrión…'];
+  if (s.mode === 'preguntas') {
+    const l = ['Modo: 🎤 Preguntas · ' + (s.pm === 'B' ? 'B, adivinar a la primera' : 'A, eliminación'), 'Verdaderos: ' + s.imp, 'Preguntador: ' + (s.pt === 'turnos' ? 'por turnos' : 'al azar'), 'Nivel: ' + ({ f: 'fácil', m: 'medio', d: 'difícil', prog: 'progresivo por ronda' }[s.pn] || 'mixto'), 'Cronómetro: ' + (s.timer ? fmtTime(s.secs) : 'no')];
+    if (s.qk) l.push('Modo rápido: ' + s.qk + ' s por ronda');
+    return l;
+  }
   const l = ['Modo: ' + (MODOS[s.mode] || s.mode) + (s.custom ? ' · 👑 Alcalde (' + (s.alc === 'host' ? 'el anfitrión' : s.alc === 'rot' ? 'sin repetir' : 'aleatorio') + ')' : ''), 'Impostores: ' + s.imp, 'Pista: ' + (s.hint ? (s.hs ? 'sí, escalonada' : 'sí (' + (s.hm === 'real' ? 'pistas ' + ({ facil: 'fáciles', media: 'medias', dificil: 'difíciles', prog: 'progresivas por ronda' }[s.hl] || 'medias') + ', ' + (s.hw === 'todos' ? 'para todos' : 'solo impostor') : ({ cat: 'categoría', inicial: 'inicial y letras', desc: 'descripción' }[s.hm] || 'categoría')) + ')') : 'no')];
   l.push('Cronómetro: ' + (s.timer ? fmtTime(s.secs) : 'no'));
   if (s.mode === 'escondite') l.push('Impostores: ' + (s.ik === 0 ? 'no conocen la palabra de la gente' : 'conocen la palabra de la gente') + (s.custom ? '' : ' · su palabra es de ' + (s.kc === 'misma' ? 'la misma categoría' : 'otra categoría')));
@@ -416,6 +428,7 @@ function renderGame() {
   renderEspera();
   const b = $('on-mode-badge'); b.innerHTML = '';
   if (s.mode) b.appendChild(el('span', 'mode-badge ' + (s.mode === 'escondite' ? 'escondite' : s.mode), (MODOS[s.mode] || s.mode)));
+  renderPregBox();
   $('on-player-name').textContent = vistaActual().nombre;
   $('on-round-label').textContent = 'Ronda ' + (O.pub.round || 1) + ' · Sala ' + O.roomName;
   renderCard(); renderResult(); renderGamePlayers(); renderTimerControls(); renderVoto();
@@ -426,6 +439,33 @@ function renderGame() {
   const qk = $('on-btn-quick'); if (qk) qk.style.display = (O.host && (O.pub.phase === 'playing' || O.pub.phase === 'ended') && !esperando()) ? 'block' : 'none';
   renderHistorial();
   $('on-btn-clear-popup').style.display = (O.host && O.pub.popup) ? 'block' : 'none';
+}
+// ---------- Preguntas: el preguntador elimina / señala desde su móvil ----------
+function renderPregBox() {
+  const box = $('on-preg-box'); if (!box) return;
+  const s = ajustes(), activo = s.mode === 'preguntas' && (O.pub.phase === 'playing' || O.pub.phase === 'ended') && !esperando() && !!O.myRole;
+  if (!activo) { box.style.display = 'none'; box.innerHTML = ''; O.pregSig = ''; return; }
+  const yo = vistaActual().seat === s.pq, B = s.pm === 'B', vivos = seats().filter(x => x.id !== s.pq && !O.elim.has(x.id));
+  const sig = [yo, B, O.pub.result || '', vivos.map(x => x.id + x.nombre).join(','), s.pq].join('|');
+  if (sig === O.pregSig) return;
+  O.pregSig = sig; box.style.display = 'block'; box.innerHTML = '';
+  box.appendChild(el('div', 'preg-label', '🎤 Pregunta: ' + nombreDe(s.pq)));
+  if (O.pub.result) return;
+  if (!yo) { box.appendChild(el('div', 'on-msg', B ? 'El preguntador señalará a quien crea que dice la verdad.' : 'El preguntador irá eliminando a quien crea que va de farol.')); return; }
+  box.appendChild(el('div', 'on-msg', B ? 'Toca a quien creas que dice la verdad. Solo tienes una oportunidad.' : 'Toca a quien creas que va de farol para eliminarlo. Si eliminas a un verdadero, pierdes.'));
+  vivos.forEach(x => { const b = el('button', 'on-vote-btn', x.nombre); b.type = 'button'; b.addEventListener('click', () => pregElegir(s.pq, x.id, x.nombre)); box.appendChild(b); });
+}
+function pregElegir(como, a, nombre) {
+  if (!confirm(ajustes().pm === 'B' ? '¿' + nombre + ' es quien dice la verdad?' : '¿Eliminar a ' + nombre + '?')) return;
+  vibrate(20);
+  if (O.host) hostOnPregElige({ de: O.uid, como, a });
+  else Transport.enviar('host', { tipo: 'pregunta', como, a }).then(() => aviso('Enviado al anfitrión.', 2500)).catch(errorEnvio);
+}
+function hostOnPregElige(m) {
+  const s = ajustes(), como = String(m.como || ''), a = String(m.a || '');
+  if (!O.host || s.mode !== 'preguntas' || O.pub.phase !== 'playing' || O.pub.result || esperando()) return;
+  if (como !== s.pq || seatOwner(como) !== m.de || a === como || !O.hostRoles[a] || O.hostRoles[a].preg || O.elim.has(a)) return;
+  hostEliminar(a);
 }
 // ---------- espera inicial: cada móvil ve su rol y pulsa «Comenzar»; cuando todos lo hacen sale la pantalla de partida ----------
 function esperando() { return O.pub.phase === 'playing' && O.pub.waiting === true; }
@@ -577,6 +617,7 @@ function renderCardView(items, box) {
   items.forEach(it => {
     if (!it || typeof it !== 'object' || it.k === 'decoy') return;
     const t = typeof it.t === 'string' ? it.t.slice(0, 300) : '';
+    if (pintarItemPregunta(it, box)) return; // preg, resp, rolp (modalidad Preguntas)
     switch (it.k) {
       case 'imp': box.appendChild(el('div', 'impostor-text', t)); break;
       case 'sub': { const d = el('div', 'impostor-sub', t); if (it.f) { d.style.marginTop = '8px'; d.style.fontSize = '.8rem'; d.style.color = 'var(--text-faded)'; } box.appendChild(d); break; }
@@ -618,11 +659,12 @@ function renderResult() {
   const r = O.pub.result;
   if (!r) { box.className = ''; box.innerHTML = ''; return; }
   box.className = 'victory-msg';
-  box.innerHTML = htmlVictoria(r, bandosOnline());
+  box.innerHTML = htmlVictoria(r, modoOnline(), ajustes().pm);
   const sum = parse(O.pub.summary, null);
+  if (esPregOnline() && Array.isArray(sum)) { const x = sum.find(f => Array.isArray(f) && f[1] !== 'P'); if (x && x[2]) { const rb = el('div', 'respuesta-box'); rb.appendChild(el('div', 'respuesta-label', 'Respuesta correcta')); rb.appendChild(el('div', 'respuesta-word', String(x[2]))); rb.style.margin = '10px 0'; box.appendChild(rb); } }
   if (Array.isArray(sum) && sum.length) {
-    const t = el('table', 'results-table'); t.innerHTML = '<thead><tr><th>Jugador</th><th>Rol</th><th>Palabra</th></tr></thead>';
-    const tb = el('tbody'); sum.forEach(x => { if (!Array.isArray(x)) return; const tx = textosRol(x[1] === 'T' ? 'traidor' : x[1] === 'I' ? 'impostor' : 'civil', bandosOnline()), imp = tx.cls === 'impostor', tr = el('tr'); const a = el('td', '', String(x[0]) + (x[3] ? ' ✕' : '')), b = el('td', imp ? 'role-impostor' : 'role-civil', tx.nombre), c = el('td', '', String(x[2] || '—')); c.style.cssText = 'color:var(--text-faded);font-size:.8rem;'; tr.append(a, b, c); tb.appendChild(tr); });
+    const t = el('table', 'results-table'); t.innerHTML = '<thead><tr><th>Jugador</th><th>Rol</th><th>' + (esPregOnline() ? 'Respuesta' : 'Palabra') + '</th></tr></thead>';
+    const tb = el('tbody'); sum.forEach(x => { if (!Array.isArray(x)) return; const tx = textosRol(x[1] === 'T' ? 'traidor' : x[1] === 'I' ? 'impostor' : x[1] === 'P' ? 'preguntador' : 'civil', modoOnline(), ajustes().pm), imp = tx.cls === 'impostor', tr = el('tr'); const a = el('td', '', String(x[0]) + (x[3] ? ' ✕' : '')), b = el('td', imp ? 'role-impostor' : 'role-civil', tx.nombre), c = el('td', '', String(x[2] || '—')); c.style.cssText = 'color:var(--text-faded);font-size:.8rem;'; tr.append(a, b, c); tb.appendChild(tr); });
     t.appendChild(tb); box.appendChild(t);
   }
   const k = O.pub.round + ':' + r;
@@ -640,9 +682,10 @@ function renderGamePlayers() {
     const row = el('div', 'game-player-row' + (elim ? ' eliminated' : '') + (f.guest ? ' on-guest' : ''));
     const nm = el('div', 'game-player-name'); nm.appendChild(el('span', 'on-dot ' + (f.conectado ? 'on' : 'off'))); nm.appendChild(document.createTextNode(' ' + (f.guest ? '↳ ' : '') + f.nombre + (f.fuera ? ' (se fue)' : '')));
     row.appendChild(nm);
+    if (esPregOnline() && f.id === ajustes().pq) { nm.appendChild(document.createTextNode(' 🎤')); row.appendChild(el('div', 'btn-ver-rol eliminated', 'Pregunta')); box.appendChild(row); return; }
     if (O.host) {
-      const btn = el('button', 'btn-ver-rol' + (elim ? ' eliminated' : ''), elim ? 'Eliminado' : 'Ver rol');
-      btn.addEventListener('click', e => { e.stopPropagation(); if (!elim) hostVerRol(f.id); });
+      const btn = el('button', 'btn-ver-rol' + (elim ? ' eliminated' : ''), elim ? 'Eliminado' : (esPregOnline() ? (ajustes().pm === 'B' ? '¿Es este?' : 'Eliminar') : 'Ver rol'));
+      btn.addEventListener('click', e => { e.stopPropagation(); if (elim) return; if (esPregOnline() && (O.pub.result || !confirm(ajustes().pm === 'B' ? '¿' + f.nombre + ' es quien dice la verdad?' : '¿Eliminar a ' + f.nombre + '?'))) return; hostVerRol(f.id); });
       row.appendChild(btn);
     } else if (elim) row.appendChild(el('div', 'btn-ver-rol eliminated', 'Eliminado'));
     box.appendChild(row);
@@ -654,7 +697,7 @@ const bandosOnline = () => ajustes().mode === 'bandos';
 const rolHost = info => info.traidor ? 'traidor' : info.role;
 function mostrarPopup(p) {
   cerrarPopup(false);
-  const imp = p.role === 'impostor', tx = textosRol(p.role, bandosOnline());
+  const imp = p.role === 'impostor', tx = textosRol(p.role, modoOnline(), ajustes().pm);
   const ov = el('div', 'rol-overlay');
   ov.innerHTML = '<div class="rol-card"><div class="rol-player-label">Eliminado</div><div class="rol-player-name">' + escapeHtml(p.name) + '</div>' +
     '<div class="rol-icon">' + tx.icon + '</div>' +
@@ -711,7 +754,7 @@ function hostAutoRapido() {
     return;
   }
   if (O.quickNext) { O.quickNext = false; clearTimeout(O.quickTimer); }
-  if (O.pub.phase !== 'playing' || esperando()) return;
+  if (O.pub.phase !== 'playing' || esperando() || esPregOnline()) return; // Preguntas: decide el preguntador, no hay votación automática
   const v = voto(), t = O.pub.timer;
   if (!v) {
     const key = O.pub.round + ':' + (t && t.at);
@@ -895,6 +938,7 @@ function hostOnPalabras(m) {
 }
 // Tarjeta que verá cada jugador, ya resuelta (lista de elementos). Réplica de buildRevealContent para cada modo.
 function buildCardView(p) {
+  if (state.gameMode === 'preguntas') return itemsPregunta(p);
   const isImp = state.impostorSet.has(p), mode = state.gameMode, it = [];
   const imp = () => it.push({ k: 'imp', t: 'Eres el Impostor' });
   const sub = (t, f) => it.push({ k: 'sub', t, f: f ? 1 : 0 });
@@ -953,6 +997,7 @@ function buildCardView(p) {
   return it;
 }
 function resText(i) {
+  if (state.gameMode === 'preguntas') return (i === state.preguntador || !state.pregunta) ? '—' : clean(state.pregunta.r); // el preguntador no recibe la respuesta ni en su documento
   if (state.gameMode === 'bandos') return clean(state.impostorSet.has(i) ? state.wordB : state.word);
   if (state.impostorSet.has(i)) return state.gameMode === 'escondite' ? clean(state.word) + ' / 🔑 ' + clean(state.esconditeKey) : '—';
   if (state.words && state.words.length > 1) { const x = state.playerWordIdx[i]; return x === undefined ? '—' : clean(state.words[x]); }
@@ -992,8 +1037,8 @@ function dealRound() {
   const n = O.order.length, ronda = (O.pub.round || 0) + 1;
   O.hostRoles = {};
   const { roles, hist } = ensamblarRoles(ronda);
-  Object.keys(hist).forEach(id => { O.hostRoles[id] = { role: hist[id].doc.role, res: hist[id].res, name: nombreDe(id), traidor: !!hist[id].doc.tr }; });
-  const ini = (state.customOn && state.alcaldePlayer) ? state.alcaldePlayer : Math.floor(Math.random() * n) + 1;
+  Object.keys(hist).forEach(id => { O.hostRoles[id] = { role: hist[id].doc.role, res: hist[id].res, name: nombreDe(id), traidor: !!hist[id].doc.tr, preg: state.gameMode === 'preguntas' && id === state.pregSeatId }; });
+  const ini = (state.customOn && state.alcaldePlayer) ? state.alcaldePlayer : (state.gameMode === 'preguntas' && state.turnOrder[1]) ? state.turnOrder[1] : Math.floor(Math.random() * n) + 1;
   O.elim = new Set(); O.timerSecs = null; O.vibSecs = -1; O.readySet = new Set(); O.readySent = -1;
   const estado = {
     phase: 'playing', round: ronda, settings: JSON.stringify(settingsObj()), starting: nombreDe(O.order[ini - 1]).slice(0, 24),
@@ -1019,6 +1064,9 @@ function hostOnClave(m) {
 }
 function calcularGanador() {
   const ids = Object.keys(O.hostRoles);
+  // Preguntas: los faroleros son mayoría desde el principio, así que no vale la regla de «tantos impostores como civiles».
+  // El preguntador (civil con insignia) no cuenta, igual que el Traidor tiene su propia cuenta.
+  if (esPregOnline()) return ganadorPreguntas(ids.filter(u => !O.hostRoles[u].preg).map(u => ({ rol: O.hostRoles[u].role === 'impostor' ? 'f' : 'v', elim: O.elim.has(u) })), ajustes().pm);
   const impVivos = ids.filter(u => O.hostRoles[u].role === 'impostor' && !O.elim.has(u)).length;
   const civVivos = ids.filter(u => O.hostRoles[u].role === 'civil' && !O.hostRoles[u].traidor && !O.elim.has(u)).length;
   const trVivo = ids.filter(u => O.hostRoles[u].traidor && !O.elim.has(u)).length; // el Traidor cuenta para el bando de los impostores
@@ -1028,7 +1076,8 @@ function calcularGanador() {
 }
 function hostVerRol(uid) {
   const info = O.hostRoles[uid]; if (!info || O.elim.has(uid)) return;
-  const imp = info.role === 'impostor', name = nombreDe(uid), tx = textosRol(rolHost(info), bandosOnline());
+  if (info.preg) { aviso('El preguntador no se elimina.'); return; }
+  const imp = info.role === 'impostor', name = nombreDe(uid), tx = textosRol(rolHost(info), modoOnline(), ajustes().pm);
   const ov = el('div', 'rol-overlay');
   ov.innerHTML = '<div class="rol-card"><div class="rol-player-label">Jugador</div><div class="rol-player-name">' + escapeHtml(name) + '</div>' +
     '<div class="rol-icon">' + tx.icon + '</div>' +
@@ -1055,8 +1104,8 @@ function registrarRonda(res) {
   if (!O.host || !ronda || O.histRound === ronda || !Object.keys(O.hostRoles).length) return O.history;
   O.histRound = ronda;
   const imps = Object.keys(O.hostRoles).filter(id => O.hostRoles[id].role === 'impostor').map(id => nombreDe(id).slice(0, 16));
-  const pal = [...new Set(Object.keys(O.hostRoles).filter(id => O.hostRoles[id].role !== 'impostor').map(id => clean(O.hostRoles[id].res).slice(0, 24)))].slice(0, 3).join(' / ');
-  O.history.push([ronda, res, imps.join(', ').slice(0, 60), pal, bandosOnline() ? 1 : 0]);
+  const pal = [...new Set(Object.keys(O.hostRoles).filter(id => O.hostRoles[id].role !== 'impostor' && !O.hostRoles[id].preg).map(id => clean(O.hostRoles[id].res).slice(0, 24)))].slice(0, 3).join(' / ');
+  O.history.push([ronda, res, imps.join(', ').slice(0, 60), pal, bandosOnline() ? 1 : esPregOnline() ? 2 : 0]);
   while (O.history.length > 1 && JSON.stringify(O.history).length > 2300) O.history.shift();
   return O.history;
 }
@@ -1068,21 +1117,21 @@ function renderHistorial() {
     if (!Array.isArray(h) || !h.length) { box.style.display = 'none'; return; }
     box.style.display = 'block';
     const d = el('details'), s = el('summary', 'section-title', '📜 Historial de rondas (' + h.length + ')'); s.style.cursor = 'pointer'; d.appendChild(s);
-    h.slice().reverse().forEach(x => { if (!Array.isArray(x)) return; d.appendChild(el('div', 'on-setting', 'Ronda ' + x[0] + ' · ' + (x[1] === 'civiles' ? (x[4] ? '🅰️ Bando A' : '🏆 Civiles') : x[1] === 'impostores' ? (x[4] ? '🅱️ Bando B' : '🐄 Impostores') : 'Sin final') + ' · ' + (x[4] ? 'Bando B' : 'Impostor(es)') + ': ' + (x[2] || '—') + (x[3] ? ' · Palabra: ' + x[3] : ''))); });
+    h.slice().reverse().forEach(x => { if (!Array.isArray(x)) return; const P = x[4] === 2; d.appendChild(el('div', 'on-setting', 'Ronda ' + x[0] + ' · ' + (x[1] === 'civiles' ? (P ? '🎤 Preguntador' : x[4] ? '🅰️ Bando A' : '🏆 Civiles') : x[1] === 'impostores' ? (P ? '🃏 Faroleros' : x[4] ? '🅱️ Bando B' : '🐄 Impostores') : 'Sin final') + ' · ' + (P ? 'Faroleros' : x[4] ? 'Bando B' : 'Impostor(es)') + ': ' + (x[2] || '—') + (x[3] ? (P ? ' · Respuesta: ' : ' · Palabra: ') + x[3] : ''))); });
     box.appendChild(d);
   });
 }
 function resumenJson() {
-  return JSON.stringify(Object.keys(O.hostRoles).map(id => [nombreDe(id).slice(0, 24), (O.hostRoles[id].traidor ? 'T' : O.hostRoles[id].role === 'impostor' ? 'I' : 'C'), clean(O.hostRoles[id].res).slice(0, 40), O.elim.has(id) ? 1 : 0]));
+  return JSON.stringify(Object.keys(O.hostRoles).map(id => [nombreDe(id).slice(0, 24), (O.hostRoles[id].traidor ? 'T' : O.hostRoles[id].preg ? 'P' : O.hostRoles[id].role === 'impostor' ? 'I' : 'C'), clean(O.hostRoles[id].res).slice(0, 40), O.elim.has(id) ? 1 : 0]));
 }
 function hostResultados() {
   const ov = el('div', 'results-overlay'); let filas = '';
   Object.keys(O.hostRoles).forEach(uid => {
-    const r = O.hostRoles[uid], tx = textosRol(rolHost(r), bandosOnline()), imp = tx.cls === 'impostor';
+    const r = O.hostRoles[uid], tx = textosRol(r.preg ? 'preguntador' : rolHost(r), modoOnline(), ajustes().pm), imp = tx.cls === 'impostor';
     filas += '<tr><td>' + escapeHtml(nombreDe(uid)) + (O.elim.has(uid) ? ' <span class="elim-mark">✕</span>' : '') + '</td><td class="' + (imp ? 'role-impostor' : 'role-civil') + '">' + tx.nombre +
       '</td><td style="color:var(--text-faded);font-size:0.8rem;">' + escapeHtml(r.res) + '</td></tr>';
   });
-  ov.innerHTML = '<div class="results-card"><button class="results-close" id="on-results-close">✕ Cerrar</button><div class="results-title">Resultados</div><table class="results-table"><thead><tr><th>Jugador</th><th>Rol</th><th>Palabra</th></tr></thead><tbody>' + filas + '</tbody></table></div>';
+  ov.innerHTML = '<div class="results-card"><button class="results-close" id="on-results-close">✕ Cerrar</button><div class="results-title">Resultados</div><table class="results-table"><thead><tr><th>Jugador</th><th>Rol</th><th>' + (esPregOnline() ? 'Respuesta' : 'Palabra') + '</th></tr></thead><tbody>' + filas + '</tbody></table></div>';
   ov.querySelector('#on-results-close').addEventListener('click', e => { e.stopPropagation(); document.body.removeChild(ov); });
   ov.addEventListener('click', e => { if (e.target === ov) document.body.removeChild(ov); });
   document.body.appendChild(ov);
@@ -1111,8 +1160,9 @@ async function recuperarRolesHost() {
   const roles = await Transport.leerRoles();
   O.hostRoles = {};
   Object.keys(roles).forEach(uid => {
-    O.hostRoles[uid] = { role: roles[uid].role, res: roles[uid].res || '—', name: nombreDe(uid), traidor: !!roles[uid].tr };
-    (roles[uid].g ? [].concat(parse(roles[uid].g, [])) : []).forEach(g => { if (g && g.r) O.hostRoles['g:' + uid + ':' + g.k] = { role: g.r, res: g.res || '—', name: g.n || 'Jugador', traidor: !!g.tr }; });
+    const pq = esPregOnline() ? ajustes().pq : null; // Preguntas: el preguntador se reconoce por su asiento en los ajustes públicos
+    O.hostRoles[uid] = { role: roles[uid].role, res: roles[uid].res || '—', name: nombreDe(uid), traidor: !!roles[uid].tr, preg: !!pq && uid === pq };
+    (roles[uid].g ? [].concat(parse(roles[uid].g, [])) : []).forEach(g => { if (g && g.r) { const gid = 'g:' + uid + ':' + g.k; O.hostRoles[gid] = { role: g.r, res: g.res || '—', name: g.n || 'Jugador', traidor: !!g.tr, preg: !!pq && gid === pq }; } });
   });
   renderTodo();
 }
@@ -1219,6 +1269,6 @@ return {
   get active() { return O.active; }, get isHost() { return O.host; },
   prepareStart, onAlcaldeChosen, sendWords, dealRound,
   hostSeat() { return O.order.indexOf(O.uid) + 1; }, seatId(i) { return O.order[i - 1]; }, _mantenimiento: mantenimiento,
-  _O: O, _buildCardView: buildCardView, _renderCardView: renderCardView, _rolDoc: rolDoc, _avisoPista: avisoPista
+  _O: O, _buildCardView: buildCardView, _renderCardView: renderCardView, _rolDoc: rolDoc, _avisoPista: avisoPista, _settingsObj: settingsObj, _calcularGanador: calcularGanador, _hostOnPregElige: hostOnPregElige
 };
 })();

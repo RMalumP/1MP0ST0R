@@ -1,0 +1,125 @@
+{
+  "id": "MARCAS_ESPANOLAS_INTERNACIONALES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué cadena de moda fundada en A Coruña en 1975 es la marca estrella del grupo Inditex?",
+      "respuesta": "Zara",
+      "nivel": "facil",
+      "nota": "Primera tienda en 1975."
+    },
+    {
+      "pregunta": "¿Qué banco español fue fundado en 1857 en la ciudad cántabra que le da su nombre?",
+      "respuesta": "Santander",
+      "nivel": "facil",
+      "nota": "Banco de Santander, 1857."
+    },
+    {
+      "pregunta": "¿Qué marca deportiva estadounidense debe su nombre a la diosa griega de la victoria?",
+      "respuesta": "Nike",
+      "nivel": "facil",
+      "nota": "Fundada como Blue Ribbon Sports; renombrada Nike en 1971."
+    },
+    {
+      "pregunta": "¿Qué cadena francesa de artículos deportivos toma su nombre de una prueba atlética de diez disciplinas?",
+      "respuesta": "Decathlon",
+      "nivel": "facil",
+      "nota": "Fundada en 1976 en Lille."
+    },
+    {
+      "pregunta": "¿Qué cadena francesa de hipermercados toma su nombre de la palabra que significa «encrucijada»?",
+      "respuesta": "Carrefour",
+      "nivel": "facil",
+      "nota": "Fundada en 1959."
+    },
+    {
+      "pregunta": "¿Qué fabricante de coches eléctricos debe su nombre a un inventor serbio-estadounidense?",
+      "respuesta": "Tesla",
+      "nivel": "facil",
+      "nota": "Nikola Tesla."
+    },
+    {
+      "pregunta": "¿Qué fabricante alemán, cuyo nombre significa «coche del pueblo», lanzó el Escarabajo?",
+      "respuesta": "Volkswagen",
+      "nivel": "facil",
+      "nota": "Volks = pueblo, Wagen = coche."
+    },
+    {
+      "pregunta": "¿Qué empresa de tecnología estadounidense nació en 1939 en un garaje de Palo Alto?",
+      "respuesta": "HP",
+      "nivel": "medio",
+      "nota": "Hewlett y Packard."
+    },
+    {
+      "pregunta": "¿Qué operadora ferroviaria pública española nació en 1941 al unirse las grandes compañías de ferrocarril?",
+      "respuesta": "Renfe",
+      "nivel": "medio",
+      "nota": "Nacionalización de la red de ancho ibérico en 1941."
+    },
+    {
+      "pregunta": "¿Qué cadena de supermercados valenciana fue fundada en 1977 por Francisco Roig y Trinidad Alfonso?",
+      "respuesta": "Mercadona",
+      "nivel": "medio",
+      "nota": "Hoy dirigida por su hijo Juan Roig."
+    },
+    {
+      "pregunta": "¿Qué bebida refrescante, lanzada en 1886 como jarabe medicinal, contuvo cocaína en su receta hasta comienzos del siglo XX?",
+      "respuesta": "Coca-Cola",
+      "nivel": "medio",
+      "nota": "Eliminada hacia 1903."
+    },
+    {
+      "pregunta": "¿Qué empresa tecnológica debe su nombre a una errata de «googol», el número 1 seguido de cien ceros?",
+      "respuesta": "Google",
+      "nivel": "medio",
+      "nota": "Se registró el dominio en 1997."
+    },
+    {
+      "pregunta": "¿Qué fabricante italiano de superdeportivos tiene un toro como emblema y da a muchos modelos nombres de toros de lidia, como Miura?",
+      "respuesta": "Lamborghini",
+      "nivel": "medio",
+      "nota": "Ferruccio Lamborghini era Tauro."
+    },
+    {
+      "pregunta": "¿Qué empresa suiza usa como logotipo un nido con aves, que alude al apellido de su fundador, que significa «nidito»?",
+      "respuesta": "Nestlé",
+      "nivel": "medio",
+      "nota": "Henri Nestlé, farmacéutico alemán."
+    },
+    {
+      "pregunta": "¿Qué empresa tecnológica tuvo un tercer cofundador, Ronald Wayne, que vendió su parte en 1976 por 800 dólares?",
+      "respuesta": "Apple",
+      "nivel": "dificil",
+      "nota": "Después cobró 1.500 dólares más por renunciar a reclamaciones."
+    },
+    {
+      "pregunta": "¿Qué comercio electrónico iba a llamarse «Cadabra» antes de elegir el nombre de un gran río?",
+      "respuesta": "Amazon",
+      "nivel": "dificil",
+      "nota": "Jeff Bezos, 1994."
+    },
+    {
+      "pregunta": "¿Qué fabricante japonés de coches cambió el apellido de su familia por una grafía de ocho trazos, considerada más afortunada?",
+      "respuesta": "Toyota",
+      "nivel": "dificil",
+      "nota": "De Toyoda a Toyota, 1936."
+    },
+    {
+      "pregunta": "¿Qué conglomerado surcoreano toma un nombre que en coreano significa «tres estrellas»?",
+      "respuesta": "Samsung",
+      "nivel": "dificil",
+      "nota": "Fundada en 1938."
+    },
+    {
+      "pregunta": "¿Qué marca japonesa de cámaras tuvo como primer prototipo la «Kwanon», nombre de una deidad budista de la compasión?",
+      "respuesta": "Canon",
+      "nivel": "dificil",
+      "nota": "Prototipo de 1934."
+    },
+    {
+      "pregunta": "¿Qué electrodoméstico alemán de alta gama tiene como lema «Immer besser» (siempre mejor)?",
+      "respuesta": "Miele",
+      "nivel": "dificil",
+      "nota": "Fundada en 1899."
+    }
+  ]
+}
