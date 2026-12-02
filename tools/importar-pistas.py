@@ -40,6 +40,19 @@ def nombres(palabra):
     return [pista_clave(x) for x in ([m.group(1), m.group(2)] if m else [palabra]) if pista_clave(x)]
 
 
+GENERICAS = {'costa', 'estados', 'unidos', 'arabes', 'republica', 'islas', 'isla', 'norte', 'central', 'oriental', 'ecuatorial', 'verde', 'santo'}
+
+
+def raices(palabra):
+    """Raíces (5 primeras letras) de cada palabra larga del nombre y de sus alias: «Corea del Sur» → {'corea'}, para pillar «coreana»."""
+    out = set()
+    for n in nombres(palabra):
+        for t in n.split():
+            if len(t) > 4 and t not in GENERICAS:
+                out.add(t[:5])
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('archivos', nargs='+')
@@ -81,7 +94,8 @@ def main():
                 avisos.append('pista de más de %d caracteres: %s' % (MAX_LEN, it['word'])); errores += 1; continue
             # las pistas media y difícil no pueden decir el nombre (ni el alias entre paréntesis); la fácil sí puede (p. ej. la capital)
             for i, x in enumerate(h):
-                if i > 0 and any((' %s ' % n) in (' %s ' % pista_clave(x)) for n in nombres(it['word'])):
+                tx = ' %s ' % pista_clave(x)
+                if i > 0 and (any((' %s ' % n) in tx for n in nombres(it['word'])) or any((' %s' % r) in tx for r in raices(it['word']))):
                     avisos.append('%s la pista %d contiene la propia palabra (%s): %s' % ('ERROR:' if not a.permitir else 'aviso:', i + 1, it['word'], x))
                     if not a.permitir: errores += 1
             vistos.add(k); pistas[k] = [x.strip() for x in h]

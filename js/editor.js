@@ -156,7 +156,7 @@ function fila(cat, ci, i, rep) {
     snap(); const k0 = clave(w); cat.words[i] = nuevo;
     if (cat.images && cat.images[k0] && clave(nuevo) !== k0) { cat.images[clave(nuevo)] = cat.images[k0]; delete cat.images[k0]; }
     const p0 = pistaClave(w), p1 = pistaClave(nuevo);
-    if (p0 !== p1 && tiene(cat.pistas, p0)) { cat.pistas[p1] = cat.pistas[p0]; if (!cat.words.some((x, j) => j !== i && pistaClave(x) === p0)) delete cat.pistas[p0]; }
+    if (p0 !== p1 && tiene(cat.pistas, p0) && !tiene(cat.pistas, p1)) { cat.pistas[p1] = cat.pistas[p0]; if (!cat.words.some((x, j) => j !== i && pistaClave(x) === p0)) delete cat.pistas[p0]; }
     cambio(); render();
   };
   ip.addEventListener('change', guardarPal); idd.addEventListener('change', guardarPal);
@@ -275,6 +275,8 @@ enlazar();
 persistencia();
 // Fusiona categorías recibidas (por QR/enlace): si ya existe una con el mismo nombre se le añaden las palabras nuevas; si no, se crea.
 function fusionar(cats, mis) {
+  // El QR solo trae las pistas propias: en las categorías que aún no tienes se completan con las de serie (no pisa lo recibido ni resucita pistas que quitaste).
+  completarPistasDeSerie(cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name))));
   snap(); let nuevas = 0, palabras = 0, misiones = 0;
   cats.forEach(c => {
     let dest = CATEGORIES.find(x => norm(x.name) === norm(c.name));
@@ -285,7 +287,8 @@ function fusionar(cats, mis) {
     }
     const ya = new Set(dest.words.map(clave));
     c.words.forEach(w => { if (!ya.has(clave(w))) { ya.add(clave(w)); dest.words.push(w); palabras++; } });
-    c.words.forEach(w => { const pk = pistaClave(w); if (tiene(c.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = c.pistas[pk]; } }); // también para palabras que ya tenías sin pista
+    const enDest = new Set(dest.words.map(pistaClave));
+    c.words.forEach(w => { const pk = pistaClave(w); if (enDest.has(pk) && tiene(c.pistas, pk) && !tiene(dest.pistas, pk)) { dest.pistas = dest.pistas || {}; dest.pistas[pk] = c.pistas[pk]; } }); // también para palabras que ya tenías sin pista
     Object.keys(c.images || {}).forEach(k => { dest.images = dest.images || {}; if (!dest.images[k]) dest.images[k] = c.images[k]; });
   });
   if (mis) {

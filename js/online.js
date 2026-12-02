@@ -541,7 +541,7 @@ function hostComenzarTodos(auto) {
 function avisoPista() {
   if (O.revealed || !O.myRole) return '';
   const s = ajustes(); if (!s.hint) return '';
-  if (s.hs) return O.stageShown > 0 ? ' · 💡 hay más pista' : '';
+  if (s.hs) return etapaPista() > 0 ? ' · 💡 hay más pista' : '';
   return s.hm === 'real' && s.hl === 'prog' && O.elim.size > 0 ? ' · 💡 pista de la ronda ' + (O.elim.size + 1) : '';
 }
 function renderCard() {
@@ -690,7 +690,8 @@ function etapaPista() {
   return Math.min(2, Math.floor((Date.now() - O.stageT.t) / 1000 / iv));
 }
 function chequearEtapa() {
-  if (!O.myRole || String(O.myRole.card).indexOf('hintstages') < 0) return;
+  // Para TODOS los móviles si la sala usa pista escalonada (no solo los que tienen 'hintstages' en la carta): así no se nota quién es el impostor.
+  if (!O.myRole || !ajustes().hs) return;
   const e = etapaPista(); if (e === O.stageShown) return;
   const sube = e > O.stageShown && O.stageShown >= 0; O.stageShown = e;
   O.cardSig = ''; renderCard();

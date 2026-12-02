@@ -60,7 +60,7 @@ Usa al menos un móvil con **datos móviles** y otro con wifi. Online solo funci
 
 - **Pistas por niveles (online)**: los tres niveles viajan en la carta del jugador que debe verlos (solo su propio móvil puede leerla). Quien abra las herramientas de desarrollo de su navegador podría leer los niveles fáciles antes de su ronda. El aviso «pista de la ronda N» bajo la carta cerrada se muestra a todos por igual para no delatar quién tiene pista.
 - **Pistas por palabra**: la pista se asocia a la palabra por su nombre sin acentos ni paréntesis, dentro de su categoría (como las imágenes). Dos palabras que solo se diferencien en los paréntesis comparten pista; el editor las marca con ⚠ como repetidas. Se busca la categoría por su nombre: evita tener dos categorías con el mismo nombre.
-- **Compartir por QR**: solo se envían las pistas propias (las que no coinciden con las de serie), para que el QR quepa; el enlace admite lo mismo.
+- **Compartir por QR**: solo se envían las pistas propias (las que no coinciden con las de serie), para que el QR quepa; el enlace admite lo mismo. Al recibir se completan con las de serie. Un «En blanco» puesto sobre una pista de serie no se comparte (el receptor conserva la de serie).
 
 - **Fuerza bruta**: el ID de sala es SHA-256(nombre + contraseña). Con nombres y contraseñas débiles puede adivinarse. Usa contraseñas largas.
 - **PeerJS**: el móvil del anfitrión conoce todos los roles y es el servidor; si cierra la pestaña o se bloquea la pantalla, la sala se pierde (si recarga, se recupera en ~20 s). Depende del servidor público de PeerJS, de los STUN de Google/Cloudflare y del TURN de Metered.

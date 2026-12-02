@@ -14,7 +14,7 @@
       "word": "Albania",
       "hints": [
         "País balcánico cuya capital es Tirana.",
-        "Tiene costa en el mar Adriático y Jónico y lengua albanesa.",
+        "Tiene costa en los mares Adriático y Jónico y miles de búnkeres de la era de Enver Hoxha.",
         "Fue conocido como país de las águilas y formó parte del bloque comunista hasta los años 90."
       ]
     },
@@ -71,7 +71,7 @@
       "hints": [
         "País sudamericano cuya capital es Buenos Aires.",
         "Es famoso por el tango, el mate y el asado.",
-        "Su nombre viene del latín argentum, 'plata'; su bandera tiene un sol central."
+        "Su nombre viene del latín para 'plata'; su bandera tiene un sol central."
       ]
     },
     {
@@ -167,7 +167,7 @@
       "hints": [
         "País de Europa del Este cuya capital es Minsk.",
         "Fue república soviética y tiene frontera con Rusia, Ucrania y Polonia.",
-        "Su nombre significa 'Rusia blanca'; está gobernada por Aleksandr Lukashenko desde 1994."
+        "Está gobernada por Aleksandr Lukashenko desde 1994 y forma con Rusia un Estado de la Unión."
       ]
     },
     {
@@ -183,7 +183,7 @@
       "hints": [
         "País sudamericano cuya capital constitucional es Sucre.",
         "Tiene el Salar de Uyuni y sede de gobierno en La Paz.",
-        "Su nombre honra a Simón Bolívar; perdió salida al mar en la guerra del Pacífico."
+        "Perdió su salida al mar en la guerra del Pacífico; su nombre honra a un libertador venezolano."
       ]
     },
     {
@@ -342,7 +342,7 @@
       "word": "Corea del Norte",
       "hints": [
         "País asiático cuya capital es Pionyang.",
-        "Es un Estado comunista muy cerrado, al norte de la península coreana.",
+        "Es un Estado comunista muy cerrado; su frontera sur es una zona desmilitarizada.",
         "Su nombre oficial incluye 'democrática popular'; está gobernado por la dinastía Kim."
       ]
     },
@@ -350,8 +350,8 @@
       "word": "Corea del Sur",
       "hints": [
         "País asiático cuya capital es Seúl.",
-        "Es una potencia tecnológica y del K-pop, al sur de la península coreana.",
-        "Su nombre oficial es República de Corea; tiene zona desmilitarizada con el norte."
+        "Es una potencia tecnológica y del K-pop; Samsung y Hyundai nacieron allí.",
+        "Organizó los Juegos Olímpicos de 1988, en Seúl, y los de invierno de 2018, en Pyeongchang."
       ]
     },
     {
@@ -407,7 +407,7 @@
       "hints": [
         "País insular del Caribe cuya capital es Roseau.",
         "Isla volcánica y montañosa de las Antillas Menores, entre Guadalupe y Martinica.",
-        "Su nombre evoca el domingo; es conocida como 'isla de la naturaleza'."
+        "Es conocida como 'la isla de la naturaleza'; Colón la avistó en 1493."
       ]
     },
     {
@@ -438,8 +438,8 @@
       "word": "Emiratos Árabes Unidos",
       "hints": [
         "País del Golfo Pérsico cuya capital es Abu Dabi.",
-        "Es una federación de siete emiratos con Dubái como ciudad famosa.",
-        "Su nombre indica unión de emiratos; su moneda es el dirham."
+        "Es una federación con Dubái como ciudad famosa y el Burj Khalifa, el rascacielos más alto del mundo.",
+        "Se fundó en 1971 tras la salida británica; su moneda es el dirham."
       ]
     },
     {
@@ -535,7 +535,7 @@
       "hints": [
         "País europeo cuya capital es París.",
         "Es conocido por la Torre Eiffel, el vino y el queso; miembro de la UE.",
-        "Su nombre viene de los francos; es una república semipresidencialista."
+        "Es una república semipresidencialista y su Revolución de 1789 proclamó los derechos del hombre."
       ]
     },
     {
@@ -687,7 +687,7 @@
       "hints": [
         "País insular europeo cuya capital es Dublín.",
         "Es conocida como la isla esmeralda y tiene el Día de San Patricio.",
-        "Su nombre en irlandés es Éire; la isla está repartida entre dos Estados."
+        "Su nombre en gaélico es Éire; la isla está repartida entre dos Estados."
       ]
     },
     {
@@ -735,7 +735,7 @@
       "hints": [
         "País de Oriente Medio cuya capital es Amán.",
         "Tiene la ciudad nabatea de Petra y el mar Muerto.",
-        "Su nombre deriva del río Jordán; es una monarquía hachemí."
+        "Es una monarquía hachemí y su desierto de Wadi Rum fue escenario de Lawrence de Arabia."
       ]
     },
     {
@@ -743,7 +743,7 @@
       "hints": [
         "País de Asia Central cuya capital es Astaná.",
         "Es el país sin salida al mar más grande del mundo.",
-        "Su nombre significa 'tierra de los kazajos'; fue república soviética."
+        "Tiene el cosmódromo de Baikonur, alquilado a Rusia; fue la última república soviética en independizarse."
       ]
     },
     {
@@ -759,7 +759,7 @@
       "hints": [
         "País de Asia Central cuya capital es Biskek.",
         "Es montañoso, tiene el lago Issyk-Kul y fue república soviética.",
-        "Su nombre significa 'tierra de los kirguises'; su bandera tiene un sol con 40 rayos."
+        "Su bandera roja tiene un sol de 40 rayos, uno por cada tribu, y en su centro el techo de una yurta."
       ]
     },
     {
