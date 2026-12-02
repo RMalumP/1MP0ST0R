@@ -1117,15 +1117,18 @@ src.startsWith('https://commons.wikimedia.org') ||
 src.startsWith('https://upload.wikipedia.org') ||
 src.startsWith('https://api.openverse.org/v1/images/');
 }
-function showImg(container, src, alt, retry) {
+function showImg(container, src, alt, retry, alFallar) {
 if (!isTrustedSrc(src) || !isSafeImgSrc(src, alt)) { container.innerHTML = ''; return; }
 const img = document.createElement('img');
 img.className = 'word-img'; img.alt = '';
+container.dataset.src = src; // si entretanto se pide otra foto, este reintento ya no manda
 img.onerror = () => {
-if (!retry) { imgLog('error al cargar, reintento', src); setTimeout(() => showImg(container, src, alt, true), 1200); return; }
+if (container.dataset.src !== src) return;
+if (!retry) { imgLog('error al cargar, reintento', src); setTimeout(() => { if (container.dataset.src === src) showImg(container, src, alt, true, alFallar); }, 1200); return; }
 imgLog('error al cargar (definitivo)', src);
 imgCacheForget(src);
 container.innerHTML = '';
+if (alFallar) alFallar();
 };
 img.src = src;
 container.innerHTML = ''; container.appendChild(img);
@@ -1201,7 +1204,8 @@ const base = [...new Set([word, cap(word), tc(word)])];
 return [...new Set((ctx ? base.map(w => w + ' (' + ctx + ')') : []).concat(base))];
 }
 // Último recurso: buscar el archivo directamente en Wikimedia Commons (el nombre del archivo debe contener la palabra).
-function commonsFile(query, cleanWord) {
+function commonsFile(query, cleanWord) { return commonsFiles(query, cleanWord).then(l => l[0] || null); }
+function commonsFiles(query, cleanWord) {
 const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
 const t = setTimeout(() => { if (ctl) ctl.abort(); }, IMG_TIMEOUT_MS);
 const url = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|mime&iiurlwidth=300&gsrsearch=' + encodeURIComponent(query + ' filetype:bitmap');
@@ -1210,18 +1214,19 @@ return fetch(url, ctl ? { signal: ctl.signal } : undefined).then(r => r.ok ? r.j
 clearTimeout(t);
 const pages = d && d.query && d.query.pages; if (!pages) return null;
 const want = imgNorm(cleanWord).split(' ').filter(Boolean);
-const p = Object.values(pages).sort((a, b) => (a.index || 99) - (b.index || 99)).find(x => {
+const ps = Object.values(pages).sort((a, b) => (a.index || 99) - (b.index || 99)).filter(x => {
 const ii = x.imageinfo && x.imageinfo[0]; if (!ii || !ii.thumburl || !/^image\/(jpeg|png|webp|gif)$/.test(ii.mime || '')) return false;
 const nombre = imgNorm(String(x.title).replace(/^(file|archivo):/i, '').replace(/\.[a-z0-9]+$/i, ''));
 return want.length > 0 && want.every(w => nombre.split(' ').includes(w)) && !IMG_BLOCK_RE.test(nombre);
 });
-if (p) imgLog('commons', query, '→', p.title); else imgLog('commons sin coincidencia', query);
-return p ? p.imageinfo[0].thumburl : null;
-}).catch(e => { clearTimeout(t); _imgNetErr++; imgLog('fallo commons', e && e.message); return null; });
+if (ps.length) imgLog('commons', query, '→', ps.map(p => p.title)); else imgLog('commons sin coincidencia', query);
+return ps.map(p => p.imageinfo[0].thumburl);
+}).catch(e => { clearTimeout(t); _imgNetErr++; imgLog('fallo commons', e && e.message); return []; });
 }
 // Segunda opción (solo si Wikipedia y Commons no encuentran nada): Openverse, sin clave y con el contenido sensible excluido.
 // Se acepta un resultado cuyo título contenga todas las palabras buscadas, sin marcar como sensible y sin términos bloqueados.
-function openverseImage(query, cleanWord) {
+function openverseImage(query, cleanWord) { return openverseImages(query, cleanWord).then(l => l[0] || null); }
+function openverseImages(query, cleanWord) {
 const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
 const t = setTimeout(() => { if (ctl) ctl.abort(); }, IMG_TIMEOUT_MS);
 const url = 'https://api.openverse.org/v1/images/?format=json&mature=false&page_size=10&category=photograph,illustration&q=' + encodeURIComponent(query);
@@ -1229,23 +1234,24 @@ imgLog('consulta openverse', url);
 return fetch(url, ctl ? { signal: ctl.signal } : undefined).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
 clearTimeout(t);
 const want = imgNorm(cleanWord).split(' ').filter(Boolean);
-const r = ((d && d.results) || []).find(x => {
+const rs = ((d && d.results) || []).filter(x => {
 if (!x || x.mature || !x.thumbnail || !isTrustedSrc(x.thumbnail)) return false;
 const tags = (x.tags || []).map(g => g && g.name).join(' ');
 const tit = imgNorm(x.title);
 return want.length > 0 && want.every(w => tit.split(' ').includes(w)) && !IMG_BLOCK_RE.test((x.title || '') + ' ' + tags);
 });
-if (r) imgLog('openverse', query, '→', r.title); else imgLog('openverse sin coincidencia', query);
-return r ? r.thumbnail : null;
-}).catch(e => { clearTimeout(t); _imgNetErr++; imgLog('fallo openverse', e && e.message); return null; });
+if (rs.length) imgLog('openverse', query, '→', rs.map(r => r.title)); else imgLog('openverse sin coincidencia', query);
+return rs.map(r => r.thumbnail);
+}).catch(e => { clearTimeout(t); _imgNetErr++; imgLog('fallo openverse', e && e.message); return []; });
 }
-function searchTitle(lang, query, cleanWord) {
+function searchTitle(lang, query, cleanWord) { return searchTitles(lang, query, cleanWord).then(l => l[0] || null); }
+function searchTitles(lang, query, cleanWord) {
 return wikiFetch(lang, 'generator=search&gsrlimit=5&gsrsearch=' + encodeURIComponent(query)).then(d => {
-const pages = d && d.query && d.query.pages; if (!pages) return null;
+const pages = d && d.query && d.query.pages; if (!pages) return [];
 const want = imgNorm(cleanWord);
-const p = Object.values(pages).sort((a, b) => (a.index || 99) - (b.index || 99)).find(x => titleCoincide(x.title, want) && pageUsable(x));
-if (p) imgLog('búsqueda', lang, query, '→', p.title); else imgLog('sin coincidencia de título', lang, query);
-return p ? p.thumbnail.source : null;
+const ps = Object.values(pages).sort((a, b) => (a.index || 99) - (b.index || 99)).filter(x => titleCoincide(x.title, want) && pageUsable(x));
+if (ps.length) imgLog('búsqueda', lang, query, '→', ps.map(p => p.title)); else imgLog('sin coincidencia de título', lang, query);
+return ps.map(p => p.thumbnail.source);
 });
 }
 const firstOf = ps => new Promise(res => { let n = ps.length; ps.forEach(p => p.then(v => { if (v) res(v); else if (--n === 0) res(null); })); });
@@ -1305,8 +1311,51 @@ if (!imgPuedeBuscar(word, catName, online)) return;
 const cached = _imgCache[word.toLowerCase().trim().replace(/\s+/g, ' ')];
 if (!cached) container.innerHTML = '<div class="word-img-loading">🔍 Buscando imagen...</div>';
 resolveWordImage(word, catName).then(src => {
-if (src) showImg(container, src, word.split('(')[0].trim()); else { imgLog('sin imagen', word); container.innerHTML = ''; }
+if (src) carruselImagen(container, word, catName, src); else { imgLog('sin imagen', word); container.innerHTML = ''; }
 }).catch(() => { container.innerHTML = ''; });
+}
+// ---- Otras fotos de la palabra: si la imagen no es la buena, tocarla enseña la siguiente (y vuelve a la primera al final).
+// Cada carta se pinta de nuevo para cada jugador, así que siempre empieza por la primera.
+const _imgAlt = {}, IMG_ALT_MAX = 12;
+// Identifica el archivo (no la miniatura): en .../thumb/a/ab/Archivo.jpg/300px-Archivo.jpg es «archivo.jpg».
+const imgId = src => { const seg = String(src).split('?')[0].split('/'); const k = seg.indexOf('thumb'); return decodeURIComponent(k >= 0 && seg.length > k + 3 ? seg[k + 3] : seg.pop()).replace(/^\d+px-/, '').toLowerCase(); };
+function alternativasImagen(word, catName, primera) {
+const key = word.toLowerCase().trim().replace(/\s+/g, ' ');
+if (_imgAlt[key]) return _imgAlt[key];
+const m = word.match(/\(([^)]+)\)/), ctx = m ? m[1].trim() : '', clean = word.split('(')[0].trim(), q = ctx ? clean + ' ' + ctx : clean;
+const pais = /pa[ií]s|country/i.test(String(catName || '').replace(/_/g, ' '));
+const fuentes = [pais ? findGeneral(clean, ctx) : null, searchTitles('es', q, clean), searchTitles('en', q, clean), commonsFiles(clean, clean), ctx ? commonsFiles(q, clean) : null, openverseImages(q, clean)];
+const prom = Promise.all(fuentes.map(f => Promise.resolve(f).catch(() => null))).then(rs => {
+const out = [], vistos = new Set();
+[primera].concat(...rs.map(r => Array.isArray(r) ? r : [r])).forEach(src => {
+if (!src || !isTrustedSrc(src) || !isSafeImgSrc(src, clean)) return;
+const id = imgId(src); if (vistos.has(id)) return; vistos.add(id); out.push(src);
+});
+if (out.length < 2) delete _imgAlt[key]; // quizá falló la red: se reintenta al volver a tocar
+return out.slice(0, IMG_ALT_MAX);
+});
+_imgAlt[key] = prom; return prom;
+}
+function carruselImagen(container, word, catName, primera) {
+const alt = word.split('(')[0].trim();
+let lista = null, i = 0, ocupado = false;
+const nota = document.createElement('div'); nota.className = 'word-img-nota';
+// Una foto que no carga se quita de la lista y se pasa a la siguiente.
+const pinta = (src, txt) => { showImg(container, src, alt, !!lista, () => { if (!lista || lista.indexOf(src) < 0) return; lista.splice(lista.indexOf(src), 1); i = (i - 1 + lista.length) % lista.length; siguiente(); }); if (container.firstChild) { nota.textContent = txt; container.appendChild(nota); } };
+pinta(primera, '¿No es la foto? Tócala para ver otra');
+container.classList.add('img-carrusel');
+const siguiente = () => {
+if (!lista || lista.length < 2) { nota.textContent = 'No hay más fotos de esta palabra'; if (!container.contains(nota)) container.appendChild(nota); return; }
+i = (i + 1) % lista.length; vibrate(10);
+pinta(lista[i], 'Foto ' + (i + 1) + ' de ' + lista.length + ' · toca para ver otra');
+};
+container.addEventListener('click', e => {
+e.stopPropagation(); // tocar la foto no tapa la carta
+if (ocupado) return;
+if (lista && lista.length > 1) { siguiente(); return; }
+ocupado = true; nota.textContent = '🔍 Buscando más fotos…'; if (!container.contains(nota)) container.appendChild(nota);
+alternativasImagen(word, catName, primera).then(l => { lista = l; }).catch(() => { lista = null; }).finally(() => { ocupado = false; siguiente(); });
+});
 }
 // Precarga: busca la imagen y descarga los bytes antes de que el jugador toque la tarjeta, para que aparezca al instante.
 const _imgPre = {};
