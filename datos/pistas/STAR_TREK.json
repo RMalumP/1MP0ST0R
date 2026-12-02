@@ -1,0 +1,814 @@
+{
+  "id": "STAR_TREK",
+  "name": "STAR_TREK",
+  "words": [
+    {
+      "word": "James T. Kirk (capitán del USS Enterprise NCC-1701)",
+      "hints": [
+        "Comandante impulsivo de la nave más famosa de la saga, con su legendario \"Beam me up\".",
+        "Líder audaz y mujeriego de una nave estelar, siempre dispuesto a romper las normas.",
+        "Interpretado por William Shatner en la serie original de 1966, es famoso por sus romances con alienígenas."
+      ]
+    },
+    {
+      "word": "Spock (oficial científico vulcano)",
+      "hints": [
+        "Alienígena de orejas puntiagudas, con lógica extrema y una señal de saludo con los dedos.",
+        "Mitad humano y mitad de un planeta áspero, reprime sus emociones con una razón férrea.",
+        "Interpretado por Leonard Nimoy, su saludo con la mano abierta se volvió muy popular."
+      ]
+    },
+    {
+      "word": "Leonard McCoy (doctor Bones, Enterprise)",
+      "hints": [
+        "Médico gruñón de la nave, con una fuerte carga de crítica y mal humor.",
+        "Cirujano de carácter áspero que se queja de todo, pero cuida a su tripulación.",
+        "Su apodo es una alusión a sus huesos, y sus frases célebres son muy recordadas."
+      ]
+    },
+    {
+      "word": "Montgomery Scott (Scotty, ingeniero jefe)",
+      "hints": [
+        "Ingeniero escocés que mantiene en marcha los motores y repite que es imposible hacer algo.",
+        "Experto en máquinas de una nave famosa, con acento escocés y mucha destreza técnica.",
+        "Su carácter pragmático hace que los demás lo llamen cuando las naves fallan."
+      ]
+    },
+    {
+      "word": "Uhura (oficial de comunicaciones)",
+      "hints": [
+        "Oficial de la nave que maneja las frecuencias y los mensajes del puente.",
+        "Mujer que atiende las señales de la tripulación, con una voz clara que ha roto barreras.",
+        "Su beso con un capitán en 1968 es uno de los primeros de la televisión estadounidense."
+      ]
+    },
+    {
+      "word": "Hikaru Sulu (piloto)",
+      "hints": [
+        "Timonel de la nave que maneja el control de navegación y que con el tiempo capitanea otra.",
+        "Timonel de origen japonés que se convierte en capitán de una nave, con espada en la mano.",
+        "Interpretado por George Takei en la serie original, su espada se hizo famosa en las películas."
+      ]
+    },
+    {
+      "word": "Pavel Chekov (navegante)",
+      "hints": [
+        "Joven ruso de la tripulación que se encarga de la navegación con mucho entusiasmo.",
+        "Oficial de origen soviético, con acento marcado, que dice que todo lo ruso es mejor.",
+        "Incorporado a la serie original en la segunda temporada, luego apareció en el cine."
+      ]
+    },
+    {
+      "word": "Jean-Luc Picard (capitán de la Enterprise-D)",
+      "hints": [
+        "Capitán calvo y elegante, de la nueva generación, que habla con voz muy pausada.",
+        "Líder de la nave más famosa del siglo XXIV, con un tono solemne y la frase de la orden.",
+        "Interpretado por Patrick Stewart, es un aficionado a la arqueología y a Shakespeare."
+      ]
+    },
+    {
+      "word": "William Riker (primer oficial)",
+      "hints": [
+        "Segundo al mando de la nave de la nueva generación, con barba y carácter decidido.",
+        "Hombre de confianza del capitán, que tiene una trompeta y ha sido aventurero.",
+        "Interpretado por Jonathan Frakes, es conocido por su carácter bromista y su amor por la música."
+      ]
+    },
+    {
+      "word": "Data (androide oficial de operaciones)",
+      "hints": [
+        "Ser artificial de piel dorada y ojos amarillos, que aspira a sentir emociones.",
+        "Máquina con forma humana que busca comprender las emociones y se rige por la lógica.",
+        "Su sueño es ser humano y en la serie mantiene un gato llamado Spot."
+      ]
+    },
+    {
+      "word": "Geordi La Forge (jefe de ingeniería con visor)",
+      "hints": [
+        "Ingeniero ciego que ve a través de un visor electrónico, de la nueva generación.",
+        "Técnico de la nave que percibe el mundo con un dispositivo en la cabeza y gran habilidad.",
+        "Interpretado por LeVar Burton, su pasión por los motores lo convierte en un gran técnico."
+      ]
+    },
+    {
+      "word": "Deanna Troi (consejera betazoide)",
+      "hints": [
+        "Consejera empática de la nave, mitad humana y mitad de otro mundo, con poderes telepáticos.",
+        "Mujer con capacidad para percibir las emociones ajenas, que lleva un uniforme ajustado.",
+        "Interpretada por Marina Sirtis, su madre es una diplomática de su mundo natal."
+      ]
+    },
+    {
+      "word": "Worf (klingon, oficial de seguridad)",
+      "hints": [
+        "Guerrero de frente marcada y gran honor, que sirve en la seguridad de la nave.",
+        "Miembro de una raza de combatientes orgullosos, con un código de honor muy rígido.",
+        "Interpretado por Michael Dorn, aparece en varias series y se adapta a las costumbres humanas."
+      ]
+    },
+    {
+      "word": "Beverly Crusher (doctora)",
+      "hints": [
+        "Médica de la nave que atiende a los tripulantes y es madre de un joven genio.",
+        "Profesional de la salud de la nave de la nueva generación, con un hijo muy inteligente.",
+        "Interpretada por Gates McFadden, es la madre de un prodigio y una referencia médica de la nave."
+      ]
+    },
+    {
+      "word": "Wesley Crusher (genio, hijo de Beverly)",
+      "hints": [
+        "Adolescente prodigio de la nave, que se codea con los oficiales mayores.",
+        "Joven muy brillante que se mueve entre los adultos y pasa mucho tiempo en el puente.",
+        "Interpretado por Wil Wheaton, es un personaje que muchos consideran polémico por su juventud."
+      ]
+    },
+    {
+      "word": "Katherine Janeway (capitana del USS Voyager)",
+      "hints": [
+        "Capitana de una nave perdida a miles de años luz de casa, con mucho temperamento.",
+        "Líder de una tripulación atrapada en un cuadrante lejano, que busca volver a casa.",
+        "Interpretada por Kate Mulgrew, enfrenta el reto de volver a la Tierra tras un largo viaje."
+      ]
+    },
+    {
+      "word": "Chakotay (primer oficial maquis)",
+      "hints": [
+        "Oficial de origen indígena que se une a una nave perdida con un tatuaje en el rostro.",
+        "Antiguo combatiente rebelde de la frontera que adopta la rutina de la tripulación.",
+        "Interpretado por Robert Beltran, es un personaje con un pasado de rebelde y una fe espiritual."
+      ]
+    },
+    {
+      "word": "Tuvok (oficial de seguridad vulcano)",
+      "hints": [
+        "Oficial lógico y serio, con orejas puntiagudas, que vigila la seguridad de la nave.",
+        "Experto en defensa con cejas levantadas y un carácter muy disciplinado y frío.",
+        "Interpretado por Tim Russ, es un alienígena que sigue las reglas con gran rigidez."
+      ]
+    },
+    {
+      "word": "B'Elanna Torres (ingeniera, mitad klingon)",
+      "hints": [
+        "Ingeniera de carácter fuerte, con una herencia de guerreros y una frente marcada.",
+        "Técnica de motores con un temperamento volcánico, que lleva la sangre de un pueblo combatiente.",
+        "Interpretada por Roxann Dawson, su conflicto interno entre su origen y su vida en la flota es el tema principal."
+      ]
+    },
+    {
+      "word": "Tom Paris (piloto del Voyager)",
+      "hints": [
+        "Piloto de una nave perdida que cumple condena y se redime con su talento.",
+        "Aviador carismático con pasado de delincuente, que ayuda a la tripulación con su pericia.",
+        "Interpretado por Robert Duncan McNeill, su historial de prisión lo marca en la serie."
+      ]
+    },
+    {
+      "word": "Harry Kim (oficial de operaciones)",
+      "hints": [
+        "Joven oficial de la nave que se encarga de la comunicación y de las tareas técnicas.",
+        "Teniente de la flota, de sonrisa amable, que siempre se siente un poco en segundo plano.",
+        "Interpretado por Garrett Wang, es uno de los miembros más jóvenes de la tripulación."
+      ]
+    },
+    {
+      "word": "El Doctor (EMH, holograma médico)",
+      "hints": [
+        "Programa de médico en forma de imagen que atiende la enfermería de la nave.",
+        "Asistente sanitario virtual con voz masculina y carácter sarcástico, muy orgulloso de su arte.",
+        "Interpretado por Robert Picardo, empieza siendo un programa de emergencia y gana identidad propia."
+      ]
+    },
+    {
+      "word": "Seven of Nine (ex-Borg, especialista)",
+      "hints": [
+        "Mujer parcialmente cibernética que fue asimilada por un colectivo y recupera su humanidad.",
+        "Antigua integrante de un colectivo cibernético, con un ojo implantado y un traje ajustado.",
+        "Interpretada por Jeri Ryan, recupera poco a poco su individualidad tras sus años de asimilación."
+      ]
+    },
+    {
+      "word": "Neelix (cocinero y moral)",
+      "hints": [
+        "Alienígena optimista que prepara comidas en la nave y tiene un carácter entrañable.",
+        "Chef de la tripulación con una carcajada contagiosa, que a veces hace de consejero.",
+        "Interpretado por Ethan Phillips, procede de un pueblo de viajeros y tiene un gran corazón."
+      ]
+    },
+    {
+      "word": "Benjamin Sisko (capitán de Deep Space Nine)",
+      "hints": [
+        "Comandante de una estación espacial que forma parte de un mundo religioso antiguo.",
+        "Padre viudo de un niño, que dirige una base cerca de un agujero de gusano.",
+        "Interpretado por Avery Brooks, fue uno de los primeros protagonistas afroamericanos de la franquicia."
+      ]
+    },
+    {
+      "word": "Kira Nerys (oficial bajorana, primera oficial)",
+      "hints": [
+        "Guerrillera de una estación espacial, con un temperamento intenso y ropa de color.",
+        "Antigua combatiente de una resistencia que vive en una estación y lucha por su mundo.",
+        "Interpretada por Nana Visitor, su fe espiritual es un eje en las historias de la estación."
+      ]
+    },
+    {
+      "word": "Odo (jefe de seguridad, cambiaformas)",
+      "hints": [
+        "Oficial de la estación con forma líquida que puede adoptar cualquier aspecto.",
+        "Guardián de la estación capaz de transformarse en gel, que vigila a los forasteros.",
+        "Interpretado por René Auberjonois, nació de un grupo de su propia especie que lo abandonó."
+      ]
+    },
+    {
+      "word": "Jadzia Dax (oficial de ciencias, simbionte)",
+      "hints": [
+        "Científica de la estación que lleva dentro un ser de otro cuerpo, en forma de gusano.",
+        "Mujer con un ser gusanoide en el cuerpo, con recuerdos de vidas anteriores.",
+        "Interpretada por Terry Farrell, es una de las anfitrionas más conocidas de la serie."
+      ]
+    },
+    {
+      "word": "Julian Bashir (médico)",
+      "hints": [
+        "Joven doctor de la estación, entusiasta y con cierta tendencia a los sueños.",
+        "Facultativo idealista que se muestra algo presumido, con una afición por los duelos.",
+        "Interpretado por Alexander Siddig, es un personaje con una modificación genética secreta."
+      ]
+    },
+    {
+      "word": "Miles O'Brien (jefe de operaciones)",
+      "hints": [
+        "Técnico de la estación que trabaja en el transportador, con familia y gran paciencia.",
+        "Ingeniero del día a día de la base, casado y con una hija, que siempre se queja del trabajo.",
+        "Interpretado por Colm Meaney, empezó en la serie anterior y mantiene su acento irlandés."
+      ]
+    },
+    {
+      "word": "Quark (bartolomeo ferengi)",
+      "hints": [
+        "Comerciante avaricioso que dirige un bar con lucrativas apuestas en la estación.",
+        "Tendero astuto de origen alienígena, que vive de los beneficios y de su taberna.",
+        "Interpretado por Armin Shimerman, su hermano Rom le hace de contrapunto cómico."
+      ]
+    },
+    {
+      "word": "Gul Dukat (villano cardassiano)",
+      "hints": [
+        "Militar alienígena de gran ambición y apariencia distinguida, con un papel de enemigo.",
+        "Comandante de un imperio sombrío, con un carisma seductor y una mirada de rencor.",
+        "Interpretado por Marc Alaimo, su relación con la protagonista marca una gran parte de la serie."
+      ]
+    },
+    {
+      "word": "Elim Garak (sastre cardassiano, exespía)",
+      "hints": [
+        "Sastre alienígena de conversación misteriosa, que cuenta historias con doble sentido.",
+        "Antiguo agente de inteligencia con talento para la costura, muy hábil con las palabras.",
+        "Interpretado por Andrew Robinson, es un personaje ambiguo que oculta su pasado."
+      ]
+    },
+    {
+      "word": "Q (ser omnipotente del continuo Q)",
+      "hints": [
+        "Ser divino que se burla de los humanos y aparece de forma teatral.",
+        "Entidad con poderes infinitos que suele divertirse poniendo a prueba a la nave.",
+        "Interpretado por John de Lancie, es un personaje que se mueve entre la burla y la lección moral."
+      ]
+    },
+    {
+      "word": "Borg (colectivo cibernético asimilador)",
+      "hints": [
+        "Raza de máquinas humanoides que absorbe otras especies y las integra en su mente colectiva.",
+        "Especie robótica que exige obediencia total, con implantes y un lema de resistencia es inútil.",
+        "Su lema anuncia que incorporará cualquier cultura, sin dejar nada fuera."
+      ]
+    },
+    {
+      "word": "Klingons (raza guerrera)",
+      "hints": [
+        "Pueblo de frentes marcadas y aire marcial, con un código de honor que todos respetan.",
+        "Pueblo de combatientes orgullosos, con gran importancia del honor y las batallas.",
+        "Su idioma tiene gramática propia y se estudia en convenciones de fans desde los años ochenta."
+      ]
+    },
+    {
+      "word": "Vulcanos (raza lógica, saludo)",
+      "hints": [
+        "Pueblo de alienígenas de orejas puntiagudas que se guía por la razón y la lógica.",
+        "Especie que vive sin emociones aparentes y que hace un gesto con los dedos.",
+        "Su mundo natal es árido, y su pueblo practica la meditación y el autocontrol."
+      ]
+    },
+    {
+      "word": "Romulanos (raza traicionera)",
+      "hints": [
+        "Pueblo alienígena de hombres de cejas en pico, con un imperio cerrado y astuto.",
+        "Especie de sombría ambición que oculta sus planes y utiliza el engaño como estrategia.",
+        "Su mundo sufrió una catástrofe estelar, y su pueblo se muestra muy desconfiado."
+      ]
+    },
+    {
+      "word": "Ferengis (raza comerciante avariciosa)",
+      "hints": [
+        "Pueblo alienígena de orejas puntiagudas que vive de los negocios y el dinero.",
+        "Especie de mercaderes codiciosos, con leyes que consideran el dinero por encima de todo.",
+        "Se rigen por un libro de reglas sobre la adquisición de beneficios, muy citado en la serie."
+      ]
+    },
+    {
+      "word": "Cardassianos (raza militarista)",
+      "hints": [
+        "Pueblo de escamas y rostros duros que se dedica al ejército y a la disciplina.",
+        "Especie de reptiles bípedos con un gobierno de mando castrense, cuyo imperio se extendió por el sector.",
+        "Su imperio se derrumbó tras una ocupación, y quedaron huellas en la estación."
+      ]
+    },
+    {
+      "word": "Bajoranos (raza espiritual)",
+      "hints": [
+        "Pueblo humanoide de orejas arrugadas y gran devoción religiosa.",
+        "Gente con profunda fe en sus profetas, que vivió bajo ocupación en su planeta.",
+        "Su mundo fue ocupado durante décadas, y su religión gira en torno a un agujero de gusano."
+      ]
+    },
+    {
+      "word": "Fundadores (cambiaformas líderes del Dominio)",
+      "hints": [
+        "Seres gelatinosos que dirigen un vasto imperio y que pueden adoptar cualquier aspecto.",
+        "Entes de forma fluida, sin cuerpo fijo, que controlan a otros pueblos desde la sombra.",
+        "Son los jefes de una especie que usa la metamorfosis para infiltrarse en otros gobiernos."
+      ]
+    },
+    {
+      "word": "USS Enterprise NCC-1701 (nave original)",
+      "hints": [
+        "Nave estelar más famosa de la saga, con la que comenzó todo en los años sesenta.",
+        "Buque espacial de la primera serie, con un casco blanco y un diseño muy reconocible.",
+        "Fue la primera nave de la franquicia y su diseño ha inspirado a muchas naves de ficción."
+      ]
+    },
+    {
+      "word": "USS Enterprise NCC-1701-D (nave de The Next Generation)",
+      "hints": [
+        "Versión más grande de la nave clásica, con platillo y dos secciones, en la nueva generación.",
+        "Nave de la nueva era con un plato central y un casco de gran tamaño, muy popular.",
+        "Mostrada en la serie de los años ochenta, es la nave principal de la tripulación de Picard."
+      ]
+    },
+    {
+      "word": "USS Voyager NCC-74656 (nave perdida en Delta)",
+      "hints": [
+        "Nave que quedó varada en una región lejana de la galaxia, a decenas de miles de años luz.",
+        "Buque de exploración atrapado en un sector lejano, que debe encontrar el camino de regreso.",
+        "Lo que la separa de casa es una distancia de unos setenta años de viaje a velocidad máxima."
+      ]
+    },
+    {
+      "word": "USS Defiant (nave de combate de DS9)",
+      "hints": [
+        "Nave pequeña y muy armada, pensada para la guerra y con un casco de color oscuro.",
+        "Buque de guerra rápido, de tamaño reducido, que se usa para defender la estación.",
+        "Diseñada para enfrentarse a una gran flota enemiga, es uno de los barcos más veloces."
+      ]
+    },
+    {
+      "word": "Deep Space Nine (estación espacial bajorana)",
+      "hints": [
+        "Estación situada cerca de un agujero de gusano, con un gran anillo central.",
+        "Base orbital que vigila la entrada a un portal hacia otro cuadrante, en un planeta.",
+        "Antes fue una base cardassiana llamada Terok Nor."
+      ]
+    },
+    {
+      "word": "La Federación (gobierno interestelar)",
+      "hints": [
+        "Alianza de planetas unidos por la paz, con sede en la Tierra y una gran flota.",
+        "Unión de mundos que comparte valores de paz, ciencia y exploración del espacio.",
+        "Organización política que se rige por un consejo, donde los pueblos tienen voz."
+      ]
+    },
+    {
+      "word": "Flota Estelar (organización militar y científica)",
+      "hints": [
+        "Cuerpo de naves que explora el espacio y defiende a los planetas aliados.",
+        "Institución que combina el mando castrense con la investigación, con una gran armada.",
+        "Su sede está en San Francisco, y forma a sus oficiales en la academia."
+      ]
+    },
+    {
+      "word": "Sector 001 (sector de la Tierra)",
+      "hints": [
+        "Zona del espacio que engloba el planeta de origen de la Federación.",
+        "Región con el mundo natal de los humanos, primer punto del mapa estelar.",
+        "Su número lo identifica como el más cercano al hogar de la humanidad."
+      ]
+    },
+    {
+      "word": "Cuadrante Alfa (cuadrante local)",
+      "hints": [
+        "Región de la galaxia en la que se encuentran la Tierra y la mayoría de sus aliados.",
+        "Zona próxima a la Tierra en la que la Federación tiene sus bases principales.",
+        "Es el área más visitada de la saga, donde se sitúan las principales historias."
+      ]
+    },
+    {
+      "word": "Cuadrante Delta (donde vagó Voyager)",
+      "hints": [
+        "Región lejana de la galaxia, a la que llegó una nave perdida y tardó años en volver.",
+        "Sector remoto que la nave llevaba años recorriendo para regresar a la Tierra.",
+        "Lugar lejano y poco explorado, en el que muchas naves se pierden en el camino a casa."
+      ]
+    },
+    {
+      "word": "Cuadrante Gamma (conectado por el agujero de gusano)",
+      "hints": [
+        "Región de la galaxia alcanzable por un portal natural, junto a una estación espacial.",
+        "Sector al que se llega a través de un túnel cósmico cerca de una estación bajoriana.",
+        "Lleno de mundos lejanos, su acceso es por un fenómeno espacial que une dos regiones."
+      ]
+    },
+    {
+      "word": "Zona Neutral (frontera con romulanos)",
+      "hints": [
+        "Área de espacio libre que separa dos imperios y donde ninguno domina.",
+        "Territorio limítrofe sin dueño oficial, usado como barrera entre dos potencias.",
+        "Límite donde la Federación se encuentra con otra gran potencia, con tratados de paz."
+      ]
+    },
+    {
+      "word": "Agujero de gusano bajorano (portal al cuadrante Gamma)",
+      "hints": [
+        "Fenómeno espacial que conecta dos puntos de la galaxia a través de un atajo.",
+        "Túnel cósmico que une regiones alejadas, con una entrada custodiada por seres espirituales.",
+        "Es un atajo natural en el espacio, muy estudiado y custodiado por una raza con creencias."
+      ]
+    },
+    {
+      "word": "Teleportación (transporte de materia)",
+      "hints": [
+        "Método para desmaterializarse en un lugar y reaparecer en otro, sin viajar en nave.",
+        "Técnica que descompone el cuerpo para recomponerlo en otro punto, con un destello de luz.",
+        "Procedimiento que en la serie se usa para llegar al suelo sin naves ni lanzaderas."
+      ]
+    },
+    {
+      "word": "Warp drive (motor de curvatura)",
+      "hints": [
+        "Sistema de propulsión que permite viajar más rápido que la luz doblando el espacio.",
+        "Tecnología que deforma el espacio para acortar distancias, un salto que sostiene la nave.",
+        "Principio que se basa en la deformación del espacio-tiempo, y se alimenta de antimateria."
+      ]
+    },
+    {
+      "word": "Dilithium (cristal para antimateria)",
+      "hints": [
+        "Mineral raro que estabiliza la reacción de los motores de la nave.",
+        "Gema que regula la energía en el núcleo de la nave, escasa y muy valorada.",
+        "Material imprescindible para la propulsión, y su escasez es un problema recurrente en la serie."
+      ]
+    },
+    {
+      "word": "Tractor beam (rayo tractor)",
+      "hints": [
+        "Haz de energía que atrapa y arrastra naves o personas a distancia.",
+        "Energía invisible que sujeta a los objetos y los atrae hacia la nave.",
+        "Sirve para inmovilizar otras naves, aunque a veces resulta ineficaz contra los enemigos."
+      ]
+    },
+    {
+      "word": "Holocubierta (sala de realidad virtual)",
+      "hints": [
+        "Espacio de la nave donde se crean escenarios tridimensionales con energía.",
+        "Habitación que genera mundos simulados gracias a proyecciones de luz y campos de fuerza.",
+        "Recrea entornos de fantasía o historia, y a veces se vuelve peligrosa para la tripulación."
+      ]
+    },
+    {
+      "word": "Bat'leth (arma klingon)",
+      "hints": [
+        "Espada curva con forma de media luna, usada por guerreros de un pueblo orgulloso.",
+        "Arma tradicional de doble filo, con forma de luna, que se usa en ceremonias de honor.",
+        "Es un arma tradicional de un pueblo marcial, y en la serie su uso se vincula al honor."
+      ]
+    },
+    {
+      "word": "Símbolo vulcano (saludo manual)",
+      "hints": [
+        "Gesto con los dedos separados de un pueblo de orejas puntiagudas, símbolo de paz.",
+        "Seña de mano que se realiza con la palma abierta y los dedos separados en forma de V.",
+        "Gesto que acompaña a la frase de paz y prosperidad del pueblo lógico, en la serie."
+      ]
+    },
+    {
+      "word": "Café raktajino (bebida klingon)",
+      "hints": [
+        "Infusión espesa y oscura que se sirve en la estación, de origen guerrero.",
+        "Brebaje intenso y amargo, muy popular entre tripulantes de origen marcial.",
+        "Brebaje de sabor fuerte que se prepara en un bar famoso de la estación Deep Space Nine."
+      ]
+    },
+    {
+      "word": "Klingon (idioma)",
+      "hints": [
+        "Lengua inventada para la saga, con sonidos guturales y gramática propia.",
+        "Lengua creada por un lingüista para los guerreros de un pueblo de la galaxia.",
+        "Su creador fue Marc Okrand, y la lengua se usa en convenciones y traducciones."
+      ]
+    },
+    {
+      "word": "Star Trek: La serie original (TOS, 1966)",
+      "hints": [
+        "Primera serie de la franquicia, que se emitió en los años sesenta con una nave.",
+        "Ciclo de televisión pionero que inauguró la saga con el capitán de la nave.",
+        "Emitida en televisión desde mediados de los sesenta, fue el punto de partida de todas las demás producciones."
+      ]
+    },
+    {
+      "word": "Star Trek: La nueva generación (TNG, 1987)",
+      "hints": [
+        "Serie de los años ochenta con un nuevo capitán, en una nave más grande.",
+        "Continuación de la serie original, con una nave de gran tamaño y un tono más diplomático.",
+        "Emitida desde 1987, sigue a una tripulación en un nuevo buque y a su capitán."
+      ]
+    },
+    {
+      "word": "Star Trek: Deep Space Nine (DS9, 1993)",
+      "hints": [
+        "Serie ambientada en una estación fija cerca de un portal espacial.",
+        "Serie de los años noventa que se desarrolla en una base orbital bajo mando bajoriano.",
+        "Estrenada en 1993, aporta un tono más político y ofrece un reparto de villanos muy memorable."
+      ]
+    },
+    {
+      "word": "Star Trek: Voyager (VOY, 1995)",
+      "hints": [
+        "Serie de la nave perdida que intenta volver a casa durante muchos años.",
+        "Emisión que narra un viaje de regreso a la Tierra a través de un cuadrante lejano.",
+        "Estrenada en 1995, es la primera serie con una capitana en el mando principal."
+      ]
+    },
+    {
+      "word": "Star Trek: Enterprise (ENT, 2001)",
+      "hints": [
+        "Prequela de la saga, ambientada antes de la nave más famosa de todas.",
+        "Serie que narra los orígenes de la Federación, con una nave de los primeros viajes.",
+        "Estrenada en 2001, retrocede a la era de los primeros exploradores de la galaxia."
+      ]
+    },
+    {
+      "word": "Star Trek: Discovery (DSC, 2017)",
+      "hints": [
+        "Serie reciente de la saga que se sitúa poco antes de la era clásica.",
+        "Estreno de la década pasada que narra la guerra contra un imperio y el viaje de una nave.",
+        "Estrenada en 2017, introduce un motor de esporas y una protagonista que llega a capitanear una nave."
+      ]
+    },
+    {
+      "word": "Star Trek: Picard (2020)",
+      "hints": [
+        "Serie que retoma la vida de un capitán retirado, con una nueva misión.",
+        "Continuación de una historia de otra década, con un veterano que vuelve al espacio.",
+        "Estrenada en la última década, regresa a un personaje clásico para una historia con tono más maduro."
+      ]
+    },
+    {
+      "word": "Star Trek: Strange New Worlds (2022)",
+      "hints": [
+        "Serie que trata sobre una nave que explora mundos desconocidos, con una tripulación joven.",
+        "Serie ambientada antes de la era de la original, con un capitán al mando de la nave.",
+        "Estrenada hace poco, vuelve al espíritu de la serie de los años sesenta con tono episódico."
+      ]
+    },
+    {
+      "word": "Star Trek: Lower Decks (serie animada)",
+      "hints": [
+        "Serie de dibujos que muestra la vida de los tripulantes menos importantes de una nave.",
+        "Dibujos con humor que siguen a los subalternos de una nave en su día a día.",
+        "Estrenada en 2020, mezcla parodia y homenaje, con personajes de rango inferior."
+      ]
+    },
+    {
+      "word": "Star Trek: Prodigy (serie animada infantil)",
+      "hints": [
+        "Dibujos de la saga pensados para los más pequeños, con jóvenes que escapan de una prisión.",
+        "Ciclo para niños que sigue a un grupo de adolescentes a bordo de una nave robada.",
+        "Lanzada en 2021, llegó después de Lower Decks."
+      ]
+    },
+    {
+      "word": "Star Trek: La película (1979)",
+      "hints": [
+        "Primer largometraje de la saga, con la nave clásica en una aventura espacial.",
+        "Filme de finales de los setenta que reunió a la tripulación original tras años de televisión.",
+        "Estrenada tras la serie de televisión, es una cinta de viaje y ciencia ficción lenta."
+      ]
+    },
+    {
+      "word": "Star Trek II: La ira de Khan (1982)",
+      "hints": [
+        "Segunda película que enfrenta al capitán con un villano del pasado y con mucha emoción.",
+        "Continúa la historia de un episodio clásico, con un villano que busca venganza.",
+        "Introduce al villano que se convierte en la gran antagonista del cine, con un final dramático."
+      ]
+    },
+    {
+      "word": "Star Trek III: En busca de Spock (1984)",
+      "hints": [
+        "Tercera película en la que la tripulación intenta recuperar a un personaje que falleció.",
+        "Filme de la saga en el que se recupera a un oficial cuya muerte conmovió al público.",
+        "Continúa tras la muerte de un personaje muy querido, con un viaje a un planeta para rescatar su cuerpo."
+      ]
+    },
+    {
+      "word": "Star Trek IV: Misión salvar la Tierra (1986)",
+      "hints": [
+        "Cuarta película de la saga, en la que la tripulación viaja al pasado para rescatar a la Tierra.",
+        "Cinta de viajes temporales en la que la tripulación regresa a los años ochenta por una ballena.",
+        "Filme cómico que combina ciencia ficción con una historia ecológica sobre el planeta."
+      ]
+    },
+    {
+      "word": "Star Trek V: La última frontera (1989)",
+      "hints": [
+        "Quinta película de la saga, en la que un viaje lleva a un capitán a una aventura mística.",
+        "Cinta de la saga en la que la tripulación busca a Dios en el centro de la galaxia.",
+        "Filme de finales de los ochenta con un argumento religioso y una de las historias menos celebradas de la saga."
+      ]
+    },
+    {
+      "word": "Star Trek VI: País desconocido (1991)",
+      "hints": [
+        "Última película con el reparto original, que trata de la paz con un enemigo histórico.",
+        "Filme de despedida de la tripulación clásica, con una misión de reconciliación con rivales.",
+        "Cierra la etapa de la serie original en el cine, con una trama sobre un tratado de paz."
+      ]
+    },
+    {
+      "word": "Star Trek: Generaciones (1994)",
+      "hints": [
+        "Película que une a los capitanes de dos épocas, con una nave destruida en un planeta.",
+        "Filme de transición entre el reparto clásico y el de la nueva era, con un final trágico.",
+        "Reúne al capitán de la serie clásica con uno de la siguiente era en el cine."
+      ]
+    },
+    {
+      "word": "Star Trek: Primer contacto (1996)",
+      "hints": [
+        "Película en la que la tripulación enfrenta a los cibernéticos en el pasado de la Tierra.",
+        "Filme de viaje en el tiempo con villanos asimiladores y un encuentro con otra especie.",
+        "Se rodó con la tripulación de la serie siguiente y un tono más oscuro que las anteriores."
+      ]
+    },
+    {
+      "word": "Star Trek: Insurrección (1998)",
+      "hints": [
+        "Película sobre un pueblo que vive en paz y un plan para trasladarlo.",
+        "Filme de conflictos políticos con una comunidad tranquila y un plan para desplazarla.",
+        "Cinta de finales de los noventa con un argumento ecológico y de derechos sobre un planeta apacible."
+      ]
+    },
+    {
+      "word": "Star Trek: Némesis (2002)",
+      "hints": [
+        "Película que enfrenta a la nave con un clon malvado de su capitán.",
+        "Filme de la última etapa de la saga, con un duplicado oscuro y un viaje a un planeta.",
+        "Cierra la saga de la nueva generación en el cine, con un villano de origen romulano."
+      ]
+    },
+    {
+      "word": "Star Trek (2009, Abrams)",
+      "hints": [
+        "Reinicio de la saga con un reparto joven, dirigido por J. J. Abrams, en el cine.",
+        "Película que reinventa el origen de la tripulación con una línea temporal alternativa.",
+        "Rodada en 2009, reinicia la historia con un viaje en el tiempo y una nueva línea temporal."
+      ]
+    },
+    {
+      "word": "Star Trek: En la oscuridad (2013)",
+      "hints": [
+        "Película de 2013 con un villano misterioso y una nave que se enfrenta a un ataque.",
+        "Filme de la nueva línea temporal con un antagonista hábil y una persecución por la Tierra.",
+        "Protagonizado por un actor famoso, es una segunda película del reinicio dirigido por Abrams."
+      ]
+    },
+    {
+      "word": "Star Trek: Más allá (2016)",
+      "hints": [
+        "Tercera película del reinicio, con una nave en un enjambre de sistemas estelares.",
+        "Cinta de acción espacial ambientada en una estación en mitad de una galaxia hostil.",
+        "Estrenada en la década pasada como homenaje a un actor fallecido, la película combina combate y humor."
+      ]
+    },
+    {
+      "word": "Academia de la Flota Estelar (San Francisco)",
+      "hints": [
+        "Escuela donde se forman los oficiales de la flota, en una ciudad de la costa oeste.",
+        "Centro de estudios para futuros mandos, situado en una ciudad costera de la Tierra.",
+        "Institución donde estudian los futuros capitanes y la base de sus primeras misiones."
+      ]
+    },
+    {
+      "word": "Tribbles (criaturas peludas que se reproducen rápido)",
+      "hints": [
+        "Pequeñas bolas de pelo que se multiplican sin parar y ronronean.",
+        "Animal esférico y suave que se multiplica en exceso, causando caos en la nave.",
+        "Famosos por un episodio en el que su cantidad se vuelve un problema para una estación."
+      ]
+    },
+    {
+      "word": "Gorn (reptiliano enemigo)",
+      "hints": [
+        "Raza de aspecto de lagarto que se enfrenta a la nave en un planeta desértico.",
+        "Especie de escamas de gran tamaño que lucha contra los humanos en un combate de fuerza.",
+        "Famoso por un episodio en el que el capitán se enfrenta a uno en un duelo de fuerza bruta."
+      ]
+    },
+    {
+      "word": "Corbomita (señuelo defensivo de Kirk)",
+      "hints": [
+        "Sustancia que el capitán usa como engaño en una batalla con enemigos.",
+        "Engaño tecnológico para simular un ataque y desviar a un rival.",
+        "Recurso de un episodio clásico en el que una nave engaña a un enemigo con una falsa energía."
+      ]
+    },
+    {
+      "word": "M-5 (computadora rebelde)",
+      "hints": [
+        "Ordenador que se descontrola y que intenta controlar la nave.",
+        "Sistema electrónico que se vuelve autónomo y altera el funcionamiento de la nave.",
+        "Inteligencia artificial que se independiza de sus creadores, en un episodio de la serie."
+      ]
+    },
+    {
+      "word": "Espectro de miedo (Risa, planeta de placer)",
+      "hints": [
+        "Fenómeno que aterroriza a la tripulación en un mundo de diversión.",
+        "Presencia que genera pánico en un lugar dedicado al ocio, cerca de una región de recreo.",
+        "Fenómeno de la saga que atormenta a la nave en una visita a un mundo turístico."
+      ]
+    },
+    {
+      "word": "Mundos M (planeta clase M)",
+      "hints": [
+        "Planetas con condiciones similares a la Tierra, aptos para la vida humana.",
+        "Orbe tipo que puede albergar vida humana, con atmósfera respirable y temperaturas templadas.",
+        "Clasificación que describe orbes habitables, según el catálogo científico de la Federación."
+      ]
+    },
+    {
+      "word": "Khitomer (planeta del tratado)",
+      "hints": [
+        "Mundo asociado a un acuerdo de paz entre dos imperios de la galaxia.",
+        "Lugar donde se firmó una alianza histórica entre dos pueblos, con gran valor simbólico.",
+        "Escenario de un pacto que marcó la relación entre la Federación y otra potencia."
+      ]
+    },
+    {
+      "word": "Vulcano (planeta natal de Spock)",
+      "hints": [
+        "Mundo árido y caluroso, hogar de una raza lógica de orejas puntiagudas.",
+        "Astro desértico donde se practica la razón extrema, con temperaturas abrasadoras.",
+        "Sus habitantes controlan sus emociones y su cultura se basa en la disciplina mental."
+      ]
+    },
+    {
+      "word": "Rómulo (planeta natal romulano)",
+      "hints": [
+        "Mundo de los alienígenas de cejas elevadas, con un imperio poderoso.",
+        "Astro de un imperio cerrado y desconfiado, cuyo destino se vio alterado por una explosión.",
+        "Mundo que fue destruido en una supernova, según la historia reciente de la saga."
+      ]
+    },
+    {
+      "word": "Cardasia (planeta cardassiano)",
+      "hints": [
+        "Mundo de los alienígenas de escamas, con un gobierno militar y disciplinado.",
+        "Astro árido de un pueblo de mando castrense, con ciudades construidas bajo una dictadura.",
+        "Su pueblo gobernó una estación cercana durante décadas, en una ocupación tiránica."
+      ]
+    },
+    {
+      "word": "Bajor (planeta bajorano)",
+      "hints": [
+        "Mundo de una religión antigua y de un pueblo marcado por una ocupación dura.",
+        "Astro de un pueblo espiritual que vivió bajo dominio extranjero en su historia reciente.",
+        "Su nombre aparece en la estación de la franquicia y tiene un portal de gusano cercano."
+      ]
+    },
+    {
+      "word": "Ferenginar (planeta ferengi, lluvioso)",
+      "hints": [
+        "Mundo de un pueblo comerciante con un clima húmedo y muchas tiendas.",
+        "Astro de mercaderes y negocios, con cielos grises y constante llovizna.",
+        "Su sociedad se organiza alrededor del dinero y la compra de beneficios, bajo un cielo oscuro."
+      ]
+    },
+    {
+      "word": "Betazed (planeta de Deanna Troi)",
+      "hints": [
+        "Mundo natal de una consejera con poderes mentales, de una raza empática.",
+        "Astro de telepatía y emociones intensas, origen de una raza sensible.",
+        "Es un mundo de pueblo sensible y de telepáticos, con una capital de gran belleza."
+      ]
+    }
+  ]
+}

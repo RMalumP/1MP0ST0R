@@ -1,0 +1,758 @@
+{
+  "id": "DOCTOR_WHO",
+  "name": "DOCTOR_WHO",
+  "words": [
+    {
+      "word": "Primer Doctor (William Hartnell, anciano gruñón)",
+      "hints": [
+        "Primer intérprete del personaje, de aspecto mayor y carácter cascarrabias, en la serie británica.",
+        "Viajero del tiempo mayor y de mal humor al inicio, que se embarca con su nieta.",
+        "Fue el inicial actor de la serie en 1963 y el personaje se transforma tras su marcha."
+      ]
+    },
+    {
+      "word": "Segundo Doctor (Patrick Troughton, travieso y cósmico)",
+      "hints": [
+        "Versión juguetona de un viajero que usa flauta y paraguas en sus aventuras.",
+        "Versión alegre que mezcla humor y astucia, y que vive numerosas aventuras.",
+        "Su estilo de comedia física marca el paso al rostro que sigue en la serie."
+      ]
+    },
+    {
+      "word": "Tercer Doctor (Jon Pertwee, elegante y amante de la acción)",
+      "hints": [
+        "Versión de traje elegante y gran afición a los coches y las aventuras.",
+        "Viajero que vive en la Tierra y trabaja con un organismo militar secreto.",
+        "Su coche amarillo Bessie es uno de los iconos de esta etapa."
+      ]
+    },
+    {
+      "word": "Cuarto Doctor (Tom Baker, bufanda larga y carismático)",
+      "hints": [
+        "Versión icónica con una sonrisa amplia, sombrero de ala ancha y una gran bufanda.",
+        "Viajero de largos años en la pantalla, con un perro robot y un tono travieso.",
+        "Es el rostro más longevo del personaje en la serie clásica y el más recordado."
+      ]
+    },
+    {
+      "word": "Quinto Doctor (Peter Davison, joven y vulnerable)",
+      "hints": [
+        "Versión juvenil con traje de cricket y actitud más tímida que las anteriores.",
+        "Viajero de rostro juvenil y nerviosos gestos, que se preocupa por sus compañeros.",
+        "Su etapa acaba con una regeneración en un mundo de gases tóxicos y calor."
+      ]
+    },
+    {
+      "word": "Sexto Doctor (Colin Baker, chaqueta colorida y arrogante)",
+      "hints": [
+        "Versión de vestuario llamativo con colores fuertes y actitud altiva.",
+        "Viajero de carácter brusco y ropa de tonos vivos, a menudo con un tono de voz fuerte.",
+        "Tuvo una etapa tumultuosa con cambios de guion, y su estilo fue muy criticado."
+      ]
+    },
+    {
+      "word": "Séptimo Doctor (Sylvester McCoy, manipulador y sombrío)",
+      "hints": [
+        "Versión con sombrero de ala ancha y chaleco, de mirada enigmática y planes ocultos.",
+        "Viajero que juega con los demás como si fueran piezas de ajedrez, con misterio.",
+        "Su estilo oscuro y calculador se mostró en una serie con un tono más serio."
+      ]
+    },
+    {
+      "word": "Octavo Doctor (Paul McGann, romántico y teatral)",
+      "hints": [
+        "Versión con cabello largo y gran expresividad, que solo apareció en una película.",
+        "Viajero de gestos exagerados y corazón sentimental, con una cita con una mujer.",
+        "Apareció en un telefilme de 1996 que sirvió de puente entre dos épocas de la saga."
+      ]
+    },
+    {
+      "word": "Noveno Doctor (Christopher Eccleston, sarcástico y con traumas)",
+      "hints": [
+        "Versión de acento norteño y actitud irónica, que vuelve tras una gran guerra.",
+        "Viajero con heridas del pasado y tono burlón, que lucha por olvidar lo sucedido.",
+        "Su temporada inicial se enmarca en la reactivación de la serie en el siglo XXI."
+      ]
+    },
+    {
+      "word": "Décimo Doctor (David Tennant, enérgico y emocional)",
+      "hints": [
+        "Versión muy popular con traje de chaqueta, corbata y mucha intensidad.",
+        "Viajero de gestos rápidos y sonrisa contagiosa, que pierde a su compañera en un final.",
+        "Interpretado por un actor escocés, su rivalidad con un villano marca su etapa."
+      ]
+    },
+    {
+      "word": "Undécimo Doctor (Matt Smith, anciano en cuerpo joven)",
+      "hints": [
+        "Versión con chaqueta de tweed y pajarita, de aspecto jovial y mucha energía.",
+        "Viajero que parece un muchacho y que habla con una gran avidez por la comida.",
+        "Su etapa introduce la figura de una profesora misteriosa a la que él quiso mucho."
+      ]
+    },
+    {
+      "word": "Duodécimo Doctor (Peter Capaldi, cascarrabias y de cejas pobladas)",
+      "hints": [
+        "Versión con aire serio, abrigo oscuro y un carácter de mal humor pero bondadoso.",
+        "Viajero de voz grave que trata con dureza a sus acompañantes y tiene mucho carácter.",
+        "Su etapa explora la moral del personaje, con discusiones sobre el bien y el mal."
+      ]
+    },
+    {
+      "word": "Decimotercer Doctor (Jodie Whittaker, optimista y solidaria)",
+      "hints": [
+        "Versión femenina del personaje, muy positiva y amable con sus acompañantes.",
+        "Viajera de sonrisa contagiosa, con acento británico del norte y chaqueta de colores.",
+        "Interpretada por una actriz, es la primera mujer en el papel tras una larga tradición masculina."
+      ]
+    },
+    {
+      "word": "Decimocuarto Doctor (David Tennant, cara conocida)",
+      "hints": [
+        "Regreso de un intérprete anterior en una temporada especial, con gran éxito.",
+        "Vuelve a la serie tras un tiempo, en un especial de aniversario con emociones.",
+        "Reaparece en un episodio especial que cierra una etapa y conecta con un antiguo rostro."
+      ]
+    },
+    {
+      "word": "Decimoquinto Doctor (Ncuti Gatwa, carismático y lleno de energía)",
+      "hints": [
+        "Versión más reciente, con sonrisa cálida, mucho brillo y un estilo muy juvenil.",
+        "Viajero de origen africano que combina humor y ternura en cada aventura.",
+        "Interpretado por un actor ruandés, su etapa comienza con una vuelta de la serie en tono más alegre."
+      ]
+    },
+    {
+      "word": "Susan Foreman (nieta del Primer Doctor)",
+      "hints": [
+        "Joven compañera de viaje del personaje original, que lleva un nombre inglés.",
+        "Muchacha que viaja con su abuelo en una cabina azul y que se queda en la Tierra.",
+        "Protagonista de la historia inicial, su partida abre la puerta a otros acompañantes."
+      ]
+    },
+    {
+      "word": "Ian Chesterton (profesor de ciencias, compañero)",
+      "hints": [
+        "Docente de física que se une a una aventura por casualidad, junto a su amiga.",
+        "Hombre de escuela con gran curiosidad, que conoce a un viajero extraño en Londres.",
+        "Interpretado por William Russell, es uno de los primeros acompañantes de la serie."
+      ]
+    },
+    {
+      "word": "Barbara Wright (profesora de historia, compañera)",
+      "hints": [
+        "Docente que enseña el pasado y que acompaña a un viajero del tiempo.",
+        "Mujer de carácter fuerte que quiere ayudar a los demás en una aventura en tiempos pasados.",
+        "Interpretada por Jacqueline Hill, dejó huella por su carácter firme y su interés por la justicia."
+      ]
+    },
+    {
+      "word": "Rose Tyler (dependienta de Londres, primer amor del Nuevo Doctor)",
+      "hints": [
+        "Joven de una tienda que se vuelve compañera de un viajero del tiempo.",
+        "Chica de origen humilde que se enamora de un extraterrestre y viaja con él por el tiempo.",
+        "Interpretada por Billie Piper, su historia de amor con el personaje marca el renacer de la serie."
+      ]
+    },
+    {
+      "word": "Mickey Smith (novio de Rose, luchador contra Cybermen)",
+      "hints": [
+        "Joven leal y valiente que acompaña a su pareja en las aventuras.",
+        "Compañero de la novia del viajero, que se enfrenta a máquinas con un poco de miedo.",
+        "Interpretado por Noel Clarke, se convierte en un héroe pese a su origen modesto."
+      ]
+    },
+    {
+      "word": "Jackie Tyler (madre de Rose, cascarrabias entrañable)",
+      "hints": [
+        "Mujer de carácter fuerte que vigila a su hija y se preocupa por ella.",
+        "Progenitora protectora y de mal humor, que vive en un piso de la ciudad.",
+        "Interpretada por Camille Coduri, se enfrenta a situaciones extrañas y se vuelve muy querida."
+      ]
+    },
+    {
+      "word": "Capitán Jack Harkness (inmortal, agente de Torchwood)",
+      "hints": [
+        "Agente con abrigo azul que no puede morir y que se mueve entre el pasado y el futuro.",
+        "Militar del pasado que sobrevive a todo y que sigue combatiendo amenazas.",
+        "Interpretado por John Barrowman, es un personaje que aparece en varias producciones derivadas."
+      ]
+    },
+    {
+      "word": "Martha Jones (médica, compañera del Décimo)",
+      "hints": [
+        "Profesional de la salud que viaja con un hombre del tiempo y lo ayuda en sus aventuras.",
+        "Mujer con gran inteligencia que estudia ciencias de la salud y se enamora del protagonista.",
+        "Interpretada por Freema Agyeman, es una joven que pide sus propias reglas para acompañar al viajero."
+      ]
+    },
+    {
+      "word": "Donna Noble (recepción de agencia de novias, la mejor amiga)",
+      "hints": [
+        "Mujer ruidosa y divertida que trabaja en una oficina y se convierte en compañera de viaje.",
+        "Chica de carácter explosivo que se ve envuelta en una aventura espacial sin previo aviso.",
+        "Interpretada por Catherine Tate, es célebre por su humor y por sus bruscas reacciones."
+      ]
+    },
+    {
+      "word": "Wilfred Mott (abuelo de Donna, simpático y leal)",
+      "hints": [
+        "Hombre mayor de buen humor que se preocupa por su nieta y por sus amigos.",
+        "Anciano amable que colabora con un viajero y tiene sentido común.",
+        "Interpretado por Bernard Cribbins, tiene un papel relevante en los episodios finales."
+      ]
+    },
+    {
+      "word": "Amy Pond (modelo de besos, la niña que esperó)",
+      "hints": [
+        "Joven pelirroja que es acompañante de un viajero desde su infancia.",
+        "Muchacha que conoce a un hombre del tiempo de niña y lo aguarda mucho tiempo.",
+        "Interpretada por Karen Gillan, su historia con el personaje atraviesa varias épocas."
+      ]
+    },
+    {
+      "word": "Rory Williams (enfermero, el chico que murió mil veces)",
+      "hints": [
+        "Joven enfermero leal y valiente, que acompaña al viajero y a su novia.",
+        "Compañero de vida de una pelirroja, que muere y regresa en varias ocasiones.",
+        "Interpretado por Arthur Darvill, es un personaje que tiene un destino curioso en la serie."
+      ]
+    },
+    {
+      "word": "River Song (arqueóloga, esposa del Doctor)",
+      "hints": [
+        "Mujer que estudia las ruinas del pasado y conoce al viajero desde otra perspectiva.",
+        "Estudiosa de carácter enigmático, que conoce el futuro del personaje y lo vigila.",
+        "Interpretada por Alex Kingston, su relación con el protagonista se vive al revés en el tiempo."
+      ]
+    },
+    {
+      "word": "Clara Oswald (imposible chica, profesora)",
+      "hints": [
+        "Joven niñera que aparece en distintas épocas y acompaña al viajero con gran ingenio.",
+        "Mujer de muchas vidas que se mueve entre espacio y tiempo, con gran valentía.",
+        "Interpretada por Jenna Coleman, es un personaje que aparece en varias encarnaciones."
+      ]
+    },
+    {
+      "word": "Nardole (mayordomo cibernético, alivio cómico)",
+      "hints": [
+        "Hombre con voz de sirviente que cuida una cárcel y acompaña al viajero.",
+        "Asistente de carácter amable que aporta humor en medio de la tensión.",
+        "Interpretado por Matt Lucas, es un personaje que aparece en la etapa final de un actor."
+      ]
+    },
+    {
+      "word": "Bill Potts (estudiante universitaria, compañera del Duodécimo)",
+      "hints": [
+        "Joven con gran curiosidad que estudia en la universidad y conoce a un viajero.",
+        "Chica de origen humilde que termina enamorada de una aventura y de un personaje.",
+        "Interpretada por Pearl Mackie, es una joven que se entera de la verdad sobre el viajero."
+      ]
+    },
+    {
+      "word": "Yasmin Khan (policía de Sheffield, compañera de Jodie)",
+      "hints": [
+        "Agente de la ley de una ciudad inglesa que se une a una aventura inesperada.",
+        "Mujer uniformada que investiga extrañezas y se suma a un viajero del tiempo.",
+        "Interpretada por Mandip Gill, es una joven con gran valor que se enfrenta a amenazas extrañas."
+      ]
+    },
+    {
+      "word": "Ryan Sinclair (aprendiz de soldador, discapacidad motora)",
+      "hints": [
+        "Joven de la ciudad, con dispraxia, que vive con su abuela.",
+        "Chico con una vida sencilla y gran corazón, que conoce a un viajero que le cambia la vida.",
+        "Interpretado por Tosin Cole, su relación con su abuelo es un eje de la historia."
+      ]
+    },
+    {
+      "word": "Graham O'Brien (conductor de autobús, abuelo de Ryan)",
+      "hints": [
+        "Hombre mayor que maneja un vehículo público y acompaña a su nieto en un viaje extraño.",
+        "Hombre de ánimo paciente y con mucha calma, que se queda al lado de su familia.",
+        "Interpretado por Bradley Walsh, se convierte en un personaje clave de la última etapa."
+      ]
+    },
+    {
+      "word": "Dan Lewis (conserje de museo, compañero del Decimotercer)",
+      "hints": [
+        "Trabajador de un edificio cultural que se une a una aventura por casualidad.",
+        "Cuidador de salas antiguas que ayuda al viajero y es muy curioso.",
+        "Interpretado por John Bishop, aparece en la serie como un personaje cercano y divertido."
+      ]
+    },
+    {
+      "word": "Ruby Sunday (misteriosa compañera del Decimoquinto)",
+      "hints": [
+        "Joven de orígenes inciertos que se une al viajero y tiene una historia de vida sin explicar.",
+        "Muchacha con un pasado enigmático que acompaña a un hombre del tiempo por el espacio.",
+        "Interpretada por Millie Gibson, su origen se revela poco a poco a lo largo de la temporada."
+      ]
+    },
+    {
+      "word": "TARDIS (nave con forma de cabina policial)",
+      "hints": [
+        "Vehículo del viajero del tiempo que parece una cabina azul y es más grande por dentro.",
+        "Máquina de viajar por épocas con una luz en lo alto y un interior mucho más amplio.",
+        "Su motor ruge con un sonido característico y su puerta se abre con un gesto."
+      ]
+    },
+    {
+      "word": "Destornillador sónico (aparato multiusos alienígena)",
+      "hints": [
+        "Herramienta con forma de bolígrafo que abre cerraduras y analiza objetos con sonido.",
+        "Dispositivo que emite ondas para manipular cerraduras, máquinas y otros equipos.",
+        "Su utilidad es casi ilimitada, aunque el personaje la usa mucho para resolver problemas."
+      ]
+    },
+    {
+      "word": "Papel psíquico (muestra credenciales falsas)",
+      "hints": [
+        "Tarjeta con una imagen que sirve para parecer un agente oficial.",
+        "Documento aparente que se exhibe para dar credibilidad, aunque sea mentira.",
+        "Permite entrar en lugares restringidos con una actuación convincente."
+      ]
+    },
+    {
+      "word": "K-9 (perro robot de Tom Baker)",
+      "hints": [
+        "Compañero mecánico con forma de perro que habla con una voz metálica.",
+        "Máquina en forma de can que obedece a su dueño y ayuda en peligros.",
+        "Máquina de lata que aparece en la etapa de un personaje con bufanda."
+      ]
+    },
+    {
+      "word": "Puerta de la cabina (entrada a la TARDIS, más grande por dentro)",
+      "hints": [
+        "Entrada azul de madera que da paso a un interior inmenso.",
+        "Acceso de madera con un cartel superior, que lleva a un espacio mayor de lo que parece.",
+        "Por su apariencia pequeña y su interior enorme, parece desafiar las leyes físicas."
+      ]
+    },
+    {
+      "word": "Consola central (núcleo de control de la TARDIS)",
+      "hints": [
+        "Mesa de mandos con palancas y luces, en el centro de la nave.",
+        "Panel de palancas y pantallas que el viajero maneja para moverse por el tiempo.",
+        "Su diseño cambia en cada etapa del personaje, aunque mantiene sus palancas."
+      ]
+    },
+    {
+      "word": "Cambiador de forma (armario de camuflaje)",
+      "hints": [
+        "Armario que transforma la apariencia de quien entra para pasar desapercibido.",
+        "Mueble de disfraces con un aspecto anodino que oculta a sus ocupantes.",
+        "Se usa para ocultar la nave en un entorno urbano sin llamar la atención."
+      ]
+    },
+    {
+      "word": "Reloj de bolsillo (dispositivo para esconder conciencia)",
+      "hints": [
+        "Objeto antiguo que guarda una mente dentro de sí, en una historia de la serie.",
+        "Pieza de metal con esfera y cadena, que sirve para guardar un espíritu.",
+        "Aparece en un episodio de la serie, y es célebre por ocultar un secreto."
+      ]
+    },
+    {
+      "word": "Libro de las cosas imposibles (diario con inventos ficticios)",
+      "hints": [
+        "Volumen con anotaciones de cosas extrañas y de inventos que no existen.",
+        "Cuaderno con dibujos de criaturas y máquinas que nunca se han construido.",
+        "Es el registro de un viajero, lleno de proyectos y criaturas de otros mundos."
+      ]
+    },
+    {
+      "word": "Maquina que hace Ding (detector temporal)",
+      "hints": [
+        "Aparato que suena cuando detecta una anomalía en el tiempo.",
+        "Instrumento sencillo que emite un sonido cuando hay un salto de época cerca.",
+        "Sirve para señalar la presencia de un viajero del tiempo, con un pitido característico."
+      ]
+    },
+    {
+      "word": "Vela de los sueños (permite compartir sueños)",
+      "hints": [
+        "Objeto que une las mentes de varias personas mientras duermen.",
+        "Herramienta con llama que conecta la imaginación de quien duerme con otra persona.",
+        "Crea un enlace onírico entre dos personas en un mismo instante, con gran peligro."
+      ]
+    },
+    {
+      "word": "Extrapolador de ondas (para surfear explosiones)",
+      "hints": [
+        "Aparato que permite aprovechar la energía de una explosión para desplazarse.",
+        "Dispositivo que convierte un estallido en un medio para viajar con seguridad.",
+        "Se usa en momentos desesperados, y consiste en tomar impulso de las vibraciones expansivas."
+      ]
+    },
+    {
+      "word": "Manual de funcionamiento de la TARDIS (instrucciones ilegibles)",
+      "hints": [
+        "Libro de guía de la nave, tan confuso que nadie lo entiende del todo.",
+        "Texto técnico escrito en un idioma difícil que explica los mandos de la cabina.",
+        "Su lectura es casi imposible, y el viajero lo consulta solo en situaciones extremas."
+      ]
+    },
+    {
+      "word": "La Tierra (planeta favorito del Doctor)",
+      "hints": [
+        "Hogar de la humanidad y lugar preferido por el viajero, con cielos azules.",
+        "Mundo azul en el que viven humanos, preferido por un viajero que visita con frecuencia.",
+        "Su visita más célebre a este mundo se da en la era moderna del personaje."
+      ]
+    },
+    {
+      "word": "Gallifrey (planeta natal del Doctor, Señores del Tiempo)",
+      "hints": [
+        "Mundo de origen del viajero, con ciudades de torres y una antigua civilización.",
+        "Astro de una raza de viajeros por épocas, con capital y sistema de gobierno.",
+        "Lugar que el viajero perdió y que aparece como una herida en su historia."
+      ]
+    },
+    {
+      "word": "Skaro (planeta natal de los Daleks)",
+      "hints": [
+        "Mundo devastado de colinas y ciudades en ruinas, origen de máquinas asesinas.",
+        "Astro de guerra y radiación, cuna de criaturas blindadas y rencorosas.",
+        "Lugar de una guerra antigua con una ciudad de cúpulas y radiación alta."
+      ]
+    },
+    {
+      "word": "Telos (planeta natal de los Cybermen)",
+      "hints": [
+        "Mundo helado y lleno de criptas, donde se crearon seres mitad humanos y mitad máquina.",
+        "Lugar de tumbas heladas donde sus habitantes se transformaron en metal.",
+        "Aparece en una historia de criogenización y de seres con implantes metálicos."
+      ]
+    },
+    {
+      "word": "Mondas (Tierra gemela, origen de los Cybermen)",
+      "hints": [
+        "Planeta casi idéntico a la Tierra, donde nacieron unas criaturas con implantes.",
+        "Mundo hermano del nuestro, lleno de humanos que han renunciado a sus emociones.",
+        "Su destrucción marca el destino de otra raza en la serie."
+      ]
+    },
+    {
+      "word": "Karn (planeta de las hermanas de la carne)",
+      "hints": [
+        "Mundo habitado por una sociedad de mujeres que fabrica un elixir.",
+        "Astro de una orden religiosa dedicada a crear pociones de larga vida.",
+        "Su nombre se asocia a un episodio con una poción prohibida que alarga la vida."
+      ]
+    },
+    {
+      "word": "Androzani (planeta donde el Quinto Doctor regenera)",
+      "hints": [
+        "Mundo de lodo y minas de un mineral valioso, donde el personaje se transforma.",
+        "Lugar de pantanos y explotaciones, en el que la vida del protagonista cambia de forma.",
+        "Escenario del final de una etapa, con un mineral peligroso y guerra por su control."
+      ]
+    },
+    {
+      "word": "Ribos (planeta del primer episodio del Cuarto Doctor)",
+      "hints": [
+        "Mundo de una aventura antigua con criaturas y una gran cantidad de agua.",
+        "Lugar en el que comienza una historia de la etapa clásica, con un noble que no es quien dice ser.",
+        "Escenario de una trama antigua con una gran confusión sobre quién es quién."
+      ]
+    },
+    {
+      "word": "Ogmoon (luna donde habitan los Zarbi)",
+      "hints": [
+        "Satélite con criaturas insectoides que viven bajo la superficie.",
+        "Satélite de un astro lejano, en que viven seres parecidos a avispas.",
+        "Aparece en una historia clásica de la serie con insectos gigantes."
+      ]
+    },
+    {
+      "word": "Saturno (anillado donde viven los Saturninos)",
+      "hints": [
+        "Planeta de anillos brillantes donde habitan criaturas de piel escamosa.",
+        "Mundo de gases y aros, en el que una raza de seres vive en el espacio.",
+        "Lugar que aparece en un episodio de la serie con una atmósfera de gases y viento."
+      ]
+    },
+    {
+      "word": "Los Daleks (mutantes exterminadores, ¡Exterminad!)",
+      "hints": [
+        "Máquinas con forma de cúpula que solo quieren exterminar a los demás.",
+        "Criaturas blindadas con ojo en el centro, que avanzan con un grito de guerra.",
+        "Sus enemigos más constantes en la serie, y su grito se volvió icónico."
+      ]
+    },
+    {
+      "word": "Los Cybermen (humanos mejorados cibernéticamente)",
+      "hints": [
+        "Seres mitad humanos y mitad máquina, con cara metálica y voz monótona.",
+        "Criaturas de metal que se implantan piezas para evitar la emoción.",
+        "Aparecen desde los años sesenta, y su lema es que las emociones son una debilidad."
+      ]
+    },
+    {
+      "word": "Los Sontaranes (clones guerreros, parche respiratorio)",
+      "hints": [
+        "Seres militares de cabeza grande y piel rugosa, criados para la guerra.",
+        "Soldados de gran tamaño de actitud arrogante y con una hendidura en el cuello.",
+        "Su fisiología incluye una máscara de aire, y su lema suena muy marcial."
+      ]
+    },
+    {
+      "word": "Los Silurianos (reptilianos, habitantes originales de la Tierra)",
+      "hints": [
+        "Seres reptiles que vivían en el planeta antes que los humanos.",
+        "Criaturas de piel escamosa que dormían bajo la superficie y despertaron en el presente.",
+        "Una civilización antigua de escamas que se despierta de un sueño de millones de años."
+      ]
+    },
+    {
+      "word": "Los Yetis (robots de gran tamaño)",
+      "hints": [
+        "Criaturas de pelaje blanco y garras, controladas por una máquina.",
+        "Gigantes de nieve con un control mental que los impulsa a obedecer.",
+        "Aparecen en una historia del Segundo Doctor con un monasterio en el Tíbet."
+      ]
+    },
+    {
+      "word": "Los Zygons (cambiaformas, se esconden en la Tierra)",
+      "hints": [
+        "Criaturas que adoptan la forma de otros seres y se ocultan en la Tierra.",
+        "Monstruos capaces de mimetizarse, con cabezas grandes y tentáculos.",
+        "Aparecen en una historia con un castillo escocés y un monstruo del lago."
+      ]
+    },
+    {
+      "word": "Los Judoon (policías alienígenas, cabeza de rinoceronte)",
+      "hints": [
+        "Agentes con armaduras y cabeza de animal, que hacen cumplir la ley en el espacio.",
+        "Guardianes de gran tamaño con un rostro de paquidermo y voz áspera.",
+        "Su lema es seguir la ley de forma literal, y su casco es inconfundible."
+      ]
+    },
+    {
+      "word": "Los Oods (esclavos telepáticos, cara de pulpo)",
+      "hints": [
+        "Seres marinos de cabeza ovalada que son utilizados como sirvientes.",
+        "Criaturas tentaculares con sentidos mentales, que sirven a un gobernante.",
+        "Su cultura se basa en un mensaje mental que llega a la mente de quien se acerca."
+      ]
+    },
+    {
+      "word": "Los Teller (devoradores de abrazos, te matan si sientes culpa)",
+      "hints": [
+        "Criaturas que se alimentan de afecto y se alteran cuando alguien se siente culpable.",
+        "Seres que se nutren de emociones positivas y pueden atacar a quien experimenta remordimiento.",
+        "Aparecen en un episodio de la serie moderna, y su sustento es el contacto humano."
+      ]
+    },
+    {
+      "word": "Los Adipose (gorditos de grasa humana)",
+      "hints": [
+        "Criaturas blancas y sonrientes, parecidas a pequeños muñecos de grasa.",
+        "Seres diminutos que se venden como juguetes y están hechos de materia orgánica.",
+        "Su aspecto inocente encubre una amenaza en un episodio de la serie moderna."
+      ]
+    },
+    {
+      "word": "Los Macra (cangrejos gigantes y tóxicos)",
+      "hints": [
+        "Criaturas parecidas a crustáceos gigantes, que habitan una estación de gas.",
+        "Monstruos marinos con pinzas enormes que se mueven en una base de la estación.",
+        "Aparecen en una aventura de la serie clásica en una base de extracción de gas."
+      ]
+    },
+    {
+      "word": "Los Prisioneros Cero (esculturas vivientes que devoran el tiempo)",
+      "hints": [
+        "Criaturas inmóviles con forma de estatua que se alimentan de los momentos.",
+        "Seres de piedra que se nutren de los años de quien los mira y cambian de sitio.",
+        "Aparecen en una historia de la serie con mucho misterio sobre el paso de las horas."
+      ]
+    },
+    {
+      "word": "Los Monjes (manipuladores, tres cuerdas vocales)",
+      "hints": [
+        "Seres encapuchados que controlan a la gente desde las sombras.",
+        "Figuras de túnica que transmiten órdenes con una voz que se escucha en varias gargantas.",
+        "Su presencia en la trama se asocia a un control mental y a una antigua civilización."
+      ]
+    },
+    {
+      "word": "Los Carrionites (brujas basadas en palabras)",
+      "hints": [
+        "Criaturas que hechizan con palabras y tienen aspecto de hechiceras.",
+        "Seres de magia verbal que aparecen en una trama con un libro antiguo.",
+        "Aparecen en un episodio en el que el lenguaje escrito tiene un poder muy peligroso."
+      ]
+    },
+    {
+      "word": "Los Hath (peces humanoides, respiran metano)",
+      "hints": [
+        "Seres acuáticos de aspecto humanoide que viven en un planeta con mucho gas.",
+        "Criaturas anfibias que pueden sobrevivir fuera del agua gracias a un gas.",
+        "Aparecen en un episodio de la serie clásica, en un mundo de pantanos y gases tóxicos."
+      ]
+    },
+    {
+      "word": "Los Haemovores (humanos convertidos en vampiros)",
+      "hints": [
+        "Criaturas que antes fueron personas y que se alimentan de sangre.",
+        "Seres que contraen una infección y necesitan sangre para sobrevivir.",
+        "Aparecen en la serie moderna en un hospital y su origen es una epidemia."
+      ]
+    },
+    {
+      "word": "El Amo (Maestro, némesis del Doctor)",
+      "hints": [
+        "Señor del tiempo rival del protagonista, siempre con planes oscuros y sonrisa de villano.",
+        "Antiguo compañero de su mismo pueblo que se volvió enemigo y trata de dominar el universo.",
+        "Es el adversario más recurrente del viajero y su rostro cambia con cada encarnación."
+      ]
+    },
+    {
+      "word": "La Rani (Señora del Tiempo científica)",
+      "hints": [
+        "Mujer de inteligencia brillante y maldad calculada, con gran talento científico.",
+        "Rival del viajero con un laboratorio y una mente calculadora, con intenciones oscuras.",
+        "Interpretada por Kate O'Mara en una historia de la serie clásica."
+      ]
+    },
+    {
+      "word": "Profesor Yana (alias del Amo)",
+      "hints": [
+        "Identidad falsa de un antiguo rival, bajo la apariencia de un docente.",
+        "Personaje engañoso que oculta su verdadero nombre tras un título académico.",
+        "Disfraz de un villano que aparece en un episodio con aire de docente."
+      ]
+    },
+    {
+      "word": "El General (Señor del Tiempo)",
+      "hints": [
+        "Militar del tiempo con ambición de conquista, que lucha en guerras interminables.",
+        "Oficial de las fuerzas de su pueblo que ansía el poder sobre todo el universo.",
+        "Protagoniza una historia en la que el viajero se enfrenta a un plan de guerra total."
+      ]
+    },
+    {
+      "word": "El Alto Consejo (gobierno de Gallifrey)",
+      "hints": [
+        "Órgano de mando de un planeta lejano, formado por ancianos sabios.",
+        "Asamblea de líderes que decide el destino de los viajeros del tiempo.",
+        "Asamblea que se reúne en una cámara de piedra y toma decisiones de gran peso."
+      ]
+    },
+    {
+      "word": "Los Guerreros del Tiempo (soldados de la Guerra del Tiempo)",
+      "hints": [
+        "Militares de un pueblo viajero, con armaduras de ceremonia y gran disciplina.",
+        "Tropas de élite de los viajeros de la era, con armadura y lanza.",
+        "Figuras de un conflicto antiguo entre distintas razas de viajeros."
+      ]
+    },
+    {
+      "word": "La Guerra del Tiempo (conflicto entre Señores del Tiempo y Daleks)",
+      "hints": [
+        "Gran enfrentamiento entre dos pueblos de máquinas y viajeros que devastó el cosmos.",
+        "Enfrentamiento que destruyó a muchos mundos y que se recuerda como una tragedia.",
+        "Episodio de destrucción en el pasado del universo que deja cicatrices en el personaje."
+      ]
+    },
+    {
+      "word": "Regeneración (proceso para cambiar de cuerpo)",
+      "hints": [
+        "Transformación en la que el personaje renueva su aspecto y su personalidad.",
+        "Mecanismo que permite a un viajero renacer con otro rostro al morir.",
+        "Es una capacidad exclusiva de algunos seres del tiempo y da lugar a versiones distintas."
+      ]
+    },
+    {
+      "word": "Corazón del TARDIS (fuente de energía de la nave)",
+      "hints": [
+        "Núcleo luminoso que hace funcionar la nave y que late con brillo azulado.",
+        "Pieza central que proporciona la potencia necesaria para viajar a través del tiempo.",
+        "Su latido es un símbolo del vínculo del viajero con su máquina."
+      ]
+    },
+    {
+      "word": "Manivela de emergencia (palanca manual de la TARDIS)",
+      "hints": [
+        "Mando de respaldo que se gira para hacer funcionar la nave si lo demás falla.",
+        "Mando de reserva que se acciona con la fuerza en situaciones críticas.",
+        "Sirve de último recurso y su uso requiere fuerza física considerable."
+      ]
+    },
+    {
+      "word": "Agradecer (término de los Zygons)",
+      "hints": [
+        "Expresión de gratitud en el idioma de una raza de cambiaformas.",
+        "Palabra que usa una raza de seres camaleónicos para dar las gracias.",
+        "Expresión que aparece en un episodio, con un tono de cortesía en una lengua extraña."
+      ]
+    },
+    {
+      "word": "El Rasgón (brecha espacio-temporal en Cardiff)",
+      "hints": [
+        "Grieta que atraviesa el tiempo y el espacio sobre una ciudad galesa.",
+        "Hendidura en la realidad que aparece cerca de una capital de Gales.",
+        "Fenómeno que atrae a visitantes de otras épocas y se sitúa en un lugar concreto."
+      ]
+    },
+    {
+      "word": "Torchwood (instituto para estudiar alienígenas)",
+      "hints": [
+        "Organización secreta que investiga objetos extraterrestres en una ciudad británica.",
+        "Centro de investigación clandestino que analiza restos de otros mundos.",
+        "Aparece en una serie derivada que sigue a un equipo de agentes en Cardiff."
+      ]
+    },
+    {
+      "word": "Unidad (ejército terrestre contra amenazas extraterrestres)",
+      "hints": [
+        "Fuerza internacional que protege a la Tierra de ataques de otros mundos.",
+        "Organización militar que combate las invasiones desde el espacio y sus peligros.",
+        "Grupo secreto que investiga y combate a visitantes llegados de fuera de la Tierra."
+      ]
+    },
+    {
+      "word": "Skasis (paradigma griego universal)",
+      "hints": [
+        "Término de origen griego que designa un modelo ideal y universal.",
+        "Concepto filosófico que se usa como referencia en la serie, con un fundamento antiguo.",
+        "Palabra que aparece en la saga sin una explicación clara, y que alude a un ideal."
+      ]
+    },
+    {
+      "word": "Doctor Misterio (traducción)",
+      "hints": [
+        "Apodo del viajero del tiempo que se traduce del idioma original.",
+        "Título con el que se conoce al protagonista en otras lenguas, con su enigma.",
+        "Nombre en una versión que resulta menos literal que el original."
+      ]
+    },
+    {
+      "word": "Bad Wolf (misterio recurrente en la serie)",
+      "hints": [
+        "Frase que aparece una y otra vez a lo largo de la historia del personaje.",
+        "Expresión enigmática que se repite en distintos episodios, con un sentido oculto.",
+        "Su presencia en varias temporadas conecta acontecimientos aparentemente sin relación."
+      ]
+    },
+    {
+      "word": "Tercer Ojo (de los Señores del Tiempo)",
+      "hints": [
+        "Órgano sensorial adicional que poseen ciertos seres de la galaxia.",
+        "Capacidad de percibir cosas ocultas que tienen algunos viajeros de otra raza.",
+        "Lo que permite a estos seres ver más allá de lo visible y del presente."
+      ]
+    },
+    {
+      "word": "Galaxia de Mutter (nombre de la Vía Láctea)",
+      "hints": [
+        "Nombre alternativo de nuestra galaxia, tal como lo usa la serie.",
+        "Denominación del hogar cósmico que se emplea en un episodio con humor.",
+        "Apelativo poco habitual que se usa para referirse a nuestro hogar en el cosmos."
+      ]
+    }
+  ]
+}

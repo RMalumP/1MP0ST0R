@@ -1,0 +1,742 @@
+{
+  "id": "CONSTELACIONES_SIGNOS_ZODIACO",
+  "name": "CONSTELACIONES_SIGNOS_ZODIACO",
+  "words": [
+    {
+      "word": "Aries (signo zodiacal)",
+      "hints": [
+        "Primer signo del horóscopo, asociado al carnero y a los nacidos entre marzo y abril.",
+        "Lo rige Marte y se representa con un animal de cuernos curvados, llamado carnero en latín.",
+        "Su estrella más brillante, Hamal, marca el punto en el que comienza la primavera astronómica."
+      ]
+    },
+    {
+      "word": "Tauro (signo)",
+      "hints": [
+        "Signo de tierra que lleva un toro como símbolo y se asocia a finales de abril.",
+        "Lo rige Venus y contiene las Pléyades, un cúmulo visible a simple vista.",
+        "Su estrella Aldebarán, de color anaranjado, marca el ojo del animal y es muy brillante."
+      ]
+    },
+    {
+      "word": "Géminis (signo)",
+      "hints": [
+        "Signo de aire asociado a los gemelos, con dos estrellas muy brillantes llamadas Cástor y Pólux.",
+        "Lo rige Mercurio y su figura son dos hermanos mitológicos unidos en un mismo cielo.",
+        "Constelación de invierno que se reconoce por dos estrellas paralelas muy juntas."
+      ]
+    },
+    {
+      "word": "Cáncer (signo)",
+      "hints": [
+        "Signo de agua que se representa con un crustáceo, asociado a finales de junio.",
+        "Lo rige la Luna y contiene un cúmulo tenue llamado el Pesebre.",
+        "Cuarto puesto del horóscopo, con un cúmulo abierto y tenue que se ve a simple vista."
+      ]
+    },
+    {
+      "word": "Leo (signo)",
+      "hints": [
+        "Signo de fuego que se asocia a los nacidos en verano, con un león como símbolo.",
+        "Lo rige el Sol y su estrella más brillante, Régulo, marca el corazón del animal.",
+        "Quinto puesto del horóscopo, con una figura en forma de hoz y la estrella Denébola en la cola."
+      ]
+    },
+    {
+      "word": "Libra (signo y constelacion)",
+      "hints": [
+        "Signo de aire asociado a la balanza y a los nacidos en otoño.",
+        "Lo rige Venus y su nombre latino es la balanza, muy poco brillante en el firmamento.",
+        "Única figura zodiacal que representa un objeto y no un ser vivo, situada entre Virgo y Escorpio."
+      ]
+    },
+    {
+      "word": "Escorpio (Scorpius, signo)",
+      "hints": [
+        "Signo de agua asociado a los nacidos a finales de octubre, con un animal venenoso.",
+        "Lo rige Plutón y su estrella roja Antares marca el corazón de la figura.",
+        "Figura sinuosa de verano que culmina con una larga cola curvada hacia el sur."
+      ]
+    },
+    {
+      "word": "Sagitario (signo)",
+      "hints": [
+        "Signo de fuego asociado a los nacidos a finales de noviembre, con un arquero como símbolo.",
+        "Lo rige Júpiter y su figura es un centauro que tensa un arco hacia el centro de la galaxia.",
+        "Contiene el centro de nuestra galaxia, en una zona muy densa de estrellas del hemisferio sur."
+      ]
+    },
+    {
+      "word": "Capricornio (Capricornus, signo)",
+      "hints": [
+        "Signo de tierra asociado a los nacidos a finales de diciembre, con una cabra con cola de pez.",
+        "Lo rige Saturno y se representa con un ser mitad cabra y mitad pez.",
+        "Constelación de estrellas débiles, con su estrella Deneb Algedi, cercana a Sagitario."
+      ]
+    },
+    {
+      "word": "Acuario (signo)",
+      "hints": [
+        "Signo de aire asociado a los nacidos a finales de enero, con un portador de agua como símbolo.",
+        "Lo rige Urano y su figura representa a un hombre que vierte agua de una jarra.",
+        "Una de las figuras más extensas del horóscopo, con la estrella Sadalsuud entre sus componentes."
+      ]
+    },
+    {
+      "word": "Piscis (signo)",
+      "hints": [
+        "Signo de agua asociado a los nacidos a finales de febrero, con dos peces como símbolo.",
+        "Lo rige Neptuno y su figura son dos peces unidos por una cuerda.",
+        "Su nombre latino y su símbolo recuerdan a dos peces que, según el mito, se unieron para escapar."
+      ]
+    },
+    {
+      "word": "Ofiuco (Ophiuchus, constelación del zodiaco no oficial)",
+      "hints": [
+        "Figura de un hombre que sostiene una serpiente, situada entre Escorpio y Sagitario.",
+        "Figura que no entra en los doce tradicionales, aunque cruza el camino del Sol.",
+        "Representa a un sanador que sostiene una serpiente, y su brillo es moderado."
+      ]
+    },
+    {
+      "word": "Andrómeda (constelación)",
+      "hints": [
+        "Figura con forma de princesa encadenada, conocida por la galaxia que contiene.",
+        "Lleva el nombre de una princesa mitológica y contiene la galaxia espiral vecina más grande.",
+        "Visible a simple vista en otoño, su galaxia se puede observar con prismáticos desde zonas oscuras."
+      ]
+    },
+    {
+      "word": "Antlia (Máquina Neumática)",
+      "hints": [
+        "Constelación austral poco brillante, que representa un instrumento de física del siglo XVIII.",
+        "Diseñada por un astrónomo francés en el siglo XVIII, es tenue y casi invisible a simple vista.",
+        "Lleva el nombre de un aparato para extraer el aire, y se encuentra cerca de Hidra."
+      ]
+    },
+    {
+      "word": "Apus (Ave del Paraíso)",
+      "hints": [
+        "Constelación austral pequeña y poco brillante, con nombre de un ave de viaje.",
+        "Su nombre latino significa sin pies, en alusión a un pájaro que se creía que no se posaba.",
+        "Fue recogida por un navegante holandés en el siglo XVI y se encuentra cerca del polo sur celeste."
+      ]
+    },
+    {
+      "word": "Aquila (Águila)",
+      "hints": [
+        "Constelación brillante del verano con una estrella muy famosa llamada Altair.",
+        "Se ve en el cielo de verano y su estrella más brillante es Altair, muy próxima a la Vía Láctea.",
+        "Tiene forma de ave con las alas desplegadas, y uno de sus astros está a unos 17 años luz."
+      ]
+    },
+    {
+      "word": "Ara (Altar)",
+      "hints": [
+        "Constelación pequeña del hemisferio sur, junto a Escorpio y Telescopio.",
+        "Forma de un recipiente de sacrificio, con estrellas débiles visibles desde latitudes del sur.",
+        "Situada en la Vía Láctea, cerca del centro de la galaxia, su nombre latino remite a un recipiente de ofrendas."
+      ]
+    },
+    {
+      "word": "Auriga (Cochero)",
+      "hints": [
+        "Constelación del cielo de invierno que contiene la estrella Capella, muy brillante.",
+        "Su estrella más brillante es Capella, formada por varias estrellas que giran en pareja.",
+        "Representa a un conductor de carros que lleva en brazos a unas cabras, en el cielo boreal."
+      ]
+    },
+    {
+      "word": "Bootes (Boyero)",
+      "hints": [
+        "Constelación del hemisferio norte que contiene la estrella Arturo, muy brillante.",
+        "Su estrella Arturo es una gigante naranja, de las más visibles del cielo nocturno.",
+        "Su nombre griego alude al que guía a los bueyes, y tiene forma de cometa."
+      ]
+    },
+    {
+      "word": "Caelum (Cincel)",
+      "hints": [
+        "Constelación austral muy pequeña y débil, con el nombre de una herramienta de talla.",
+        "Se encuentra en el hemisferio sur y casi no tiene estrellas brillantes, cerca de Eridano.",
+        "Introducida por un astrónomo francés en el siglo XVIII, es una de las más tenues del cielo."
+      ]
+    },
+    {
+      "word": "Camelopardalis (Jirafa)",
+      "hints": [
+        "Constelación grande y tenue del norte, con un animal de cuello largo como figura.",
+        "Se extiende entre la Osa Mayor y Casiopea, aunque sus estrellas son débiles.",
+        "Fue creada en el siglo XVII por un astrónomo polaco y no tiene estrellas muy brillantes."
+      ]
+    },
+    {
+      "word": "Canes Venatici (Lebreles)",
+      "hints": [
+        "Constelación del norte que contiene la galaxia del Remolino, con dos perros de caza.",
+        "Su estrella principal, Cor Caroli, se encuentra junto a la Osa Mayor y lleva nombre de rey.",
+        "Lleva el nombre de dos animales de caza y es visible en primavera desde latitudes medias."
+      ]
+    },
+    {
+      "word": "Canis Major (Can Mayor)",
+      "hints": [
+        "Constelación del sur con la estrella más brillante del cielo nocturno, Sirio.",
+        "Contiene a Sirio, la estrella más brillante del cielo nocturno, junto a Orión.",
+        "Sigue a Orión por el cielo de invierno y su estrella principal está a unos 8,6 años luz."
+      ]
+    },
+    {
+      "word": "Canis Minor (Can Menor)",
+      "hints": [
+        "Pequeña constelación de invierno que contiene a Proción, una estrella muy brillante.",
+        "Está junto a Can Mayor y su estrella principal, Proción, forma un triángulo con Sirio.",
+        "Lleva el nombre de un perro pequeño y se encuentra cerca del ecuador celeste."
+      ]
+    },
+    {
+      "word": "Carina (Quilla)",
+      "hints": [
+        "Constelación del hemisferio sur que contiene Canopo, la segunda estrella más brillante.",
+        "Forma parte de una antigua constelación de barco, hoy dividida en varias figuras.",
+        "Su estrella Canopo es una gigante blanca visible desde el sur, cerca de Vela."
+      ]
+    },
+    {
+      "word": "Cassiopeia (Casiopea)",
+      "hints": [
+        "Constelación en forma de W, muy visible en el cielo del norte durante casi todo el año.",
+        "Recuerda a una letra W y se ubica junto a la Osa Mayor y a Andrómeda.",
+        "Reina mitológica que se colocó en el cielo como castigo por su vanidad, según el mito."
+      ]
+    },
+    {
+      "word": "Centaurus (Centauro)",
+      "hints": [
+        "Constelación del sur que contiene Alfa Centauri, el sistema estelar más cercano al Sol.",
+        "Es una de las constelaciones más extensas del sur, con un ser mitad hombre y mitad caballo.",
+        "Incluye a Próxima, la estrella más cercana al Sol, a unos cuatro años luz."
+      ]
+    },
+    {
+      "word": "Cepheus (Cefeo)",
+      "hints": [
+        "Constelación del norte con forma de casa, cerca de Casiopea y la Osa Menor.",
+        "Lleva el nombre de un rey mitológico y tiene una estrella variable de la que se toman medidas.",
+        "Su forma recuerda a una casa en el cielo y contiene estrellas tenues y numerosas."
+      ]
+    },
+    {
+      "word": "Cetus (Ballena)",
+      "hints": [
+        "Constelación grande del cielo del otoño, con un monstruo marino como figura.",
+        "Contiene Mira, una estrella variable famosa, y se extiende a lo largo del ecuador celeste.",
+        "Representa al monstruo marino que intentó devorar a Andrómeda, según la leyenda."
+      ]
+    },
+    {
+      "word": "Chamaeleon (Camaleón)",
+      "hints": [
+        "Constelación pequeña y tenue del hemisferio sur, con el nombre de un reptil que cambia de color.",
+        "Se encuentra cerca del polo sur celeste y sus estrellas son débiles y difíciles de ver.",
+        "Fue propuesta en el siglo XVI por navegantes holandeses y es visible solo desde el sur."
+      ]
+    },
+    {
+      "word": "Circinus (Compás)",
+      "hints": [
+        "Constelación austral pequeña y tenue, junto a Centauro.",
+        "Representa un instrumento de dibujo para trazar círculos, y está en el hemisferio sur.",
+        "Su nombre latino proviene de un instrumento que sirve para trazar circunferencias."
+      ]
+    },
+    {
+      "word": "Columba (Paloma)",
+      "hints": [
+        "Constelación pequeña del sur, situada bajo Orión, con forma de ave.",
+        "Se encuentra junto a Orión y lleva el nombre de un ave de paz.",
+        "Su forma se asemeja a un ave en vuelo y contiene estrellas tenues de color blanco."
+      ]
+    },
+    {
+      "word": "Coma Berenices (Cabellera de Berenice)",
+      "hints": [
+        "Constelación tenue del norte, junto a la Virgen y a los Perros de Caza, con un cúmulo abierto.",
+        "Contiene el cúmulo de galaxias de Coma, uno de los más ricos del universo conocido.",
+        "Lleva el nombre de una reina egipcia que sacrificó su melena por su esposo, según el mito."
+      ]
+    },
+    {
+      "word": "Corona Australis (Corona Austral)",
+      "hints": [
+        "Pequeña figura del hemisferio sur con forma de semicírculo de estrellas.",
+        "Semicírculo de estrellas tenues cerca de Sagitario, visible desde latitudes del sur.",
+        "Su nombre latino alude a un adorno de cabeza, con estrellas poco brillantes."
+      ]
+    },
+    {
+      "word": "Corona Borealis (Corona Boreal)",
+      "hints": [
+        "Figura en forma de semicírculo de estrellas, muy reconocible en el cielo del norte.",
+        "Incluye la estrella doble Alfecca, en un arco de luces cerca de Hércules.",
+        "Conocida desde la antigüedad, su forma de medio círculo le dio su nombre griego."
+      ]
+    },
+    {
+      "word": "Corvus (Cuervo)",
+      "hints": [
+        "Constelación pequeña del hemisferio sur con forma de ave negra, junto a Virgo.",
+        "Tiene cuatro estrellas que forman un cuadrilátero, bajo la Virgen, visible en primavera.",
+        "Es la figura de un ave que en el mito llevó un mensaje, y se ve al sur de Copa."
+      ]
+    },
+    {
+      "word": "Crater (Copa)",
+      "hints": [
+        "Constelación tenue del sur, que representa un recipiente, cerca de Hidra.",
+        "Lleva el nombre de un cáliz griego y contiene estrellas débiles en un perímetro irregular.",
+        "En la mitología, un cáliz de Apolo aparece junto a un cuervo y una hidra."
+      ]
+    },
+    {
+      "word": "Crux (Cruz del Sur)",
+      "hints": [
+        "Constelación pequeña del hemisferio sur, con forma de cruz, muy usada para orientarse.",
+        "Sus cuatro estrellas más brillantes forman una cruz, y señalan el polo sur celeste.",
+        "Es una de las constelaciones más pequeñas del cielo, y se usaba para orientarse en el hemisferio sur."
+      ]
+    },
+    {
+      "word": "Cygnus (Cisne)",
+      "hints": [
+        "Constelación del verano con forma de cruz de estrellas, también llamada Cruz del Norte.",
+        "Contiene a Deneb, una de las estrellas más brillantes del verano y la Gran Cruz.",
+        "En la mitología es el ave en que se convirtió un dios para cortejar a una mortal."
+      ]
+    },
+    {
+      "word": "Delphinus (Delfín)",
+      "hints": [
+        "Constelación pequeña del cielo del verano, con forma de un animal marino.",
+        "Figura tenue de estrellas que tiene forma de rombo en el cielo de verano.",
+        "Es una de las constelaciones más pequeñas del verano, y su forma recuerda a un rombo de estrellas."
+      ]
+    },
+    {
+      "word": "Dorado (Dorado)",
+      "hints": [
+        "Constelación austral que contiene la Gran Nube de Magallanes.",
+        "Su nombre alude a un pez tropical de color amarillo, y está muy cerca del polo sur.",
+        "Alberga parte de la nube de Magallanes, una galaxia satélite de la Vía Láctea."
+      ]
+    },
+    {
+      "word": "Draco (Dragón)",
+      "hints": [
+        "Constelación larga y sinuosa del norte que se extiende entre la Osa Mayor y la Osa Menor.",
+        "Se enrosca alrededor del polo norte celeste y contiene la estrella Thuban, antigua polar.",
+        "Sus estrellas se extienden en espiral, y una de ellas fue la estrella polar hace miles de años."
+      ]
+    },
+    {
+      "word": "Equuleus (Caballo Menor)",
+      "hints": [
+        "Constelación pequeña y tenue, junto a Pegaso, que tiene forma de cabeza de animal.",
+        "Es la segunda constelación más pequeña del cielo, con una figura de cabeza y cuello.",
+        "Se halla al norte de Pegaso y es muy tenue, con estrellas débiles y poco llamativas."
+      ]
+    },
+    {
+      "word": "Eridanus (Eridano)",
+      "hints": [
+        "Constelación larga que atraviesa el cielo del sur, con forma de río.",
+        "Es un río que serpentea desde Orión hasta el polo sur, con estrellas tenues.",
+        "Contiene Aquernar, una estrella azul muy brillante que marca el final del río celeste."
+      ]
+    },
+    {
+      "word": "Fornax (Horno)",
+      "hints": [
+        "Constelación tenue del hemisferio sur, con el nombre de un aparato de calor.",
+        "Se encuentra entre Cetus y Eridano y contiene un cúmulo de galaxias conocido.",
+        "Lleva el nombre de un instrumento de calor, y es poco visible desde el norte."
+      ]
+    },
+    {
+      "word": "Grus (Grulla)",
+      "hints": [
+        "Constelación austral con forma de ave zancuda, cerca de Piscis Austrinus.",
+        "Sus estrellas dibujan un ave que vuela cerca del polo sur, sin estrellas muy brillantes.",
+        "Introducida en el siglo XVI por navegantes holandeses, lleva el nombre de un ave migratoria."
+      ]
+    },
+    {
+      "word": "Hercules (Hércules)",
+      "hints": [
+        "Constelación grande del verano que representa a un héroe mitológico con doce trabajos.",
+        "Contiene el cúmulo globular M13, uno de los más bellos del cielo norte.",
+        "Figura de un héroe arrodillado, con una estrella llamada Ras Algethi, muy roja."
+      ]
+    },
+    {
+      "word": "Horologium (Reloj)",
+      "hints": [
+        "Constelación tenue del sur, que representa un instrumento para medir el tiempo.",
+        "Se halla cerca del polo sur celeste y tiene estrellas débiles, como las de otros instrumentos.",
+        "Fue creada en el siglo XVIII por un astrónomo francés, en honor a los péndulos."
+      ]
+    },
+    {
+      "word": "Hydra (Hidra hembra)",
+      "hints": [
+        "Constelación más extensa del cielo, que se extiende desde el norte hasta el sur.",
+        "Serpiente de muchas cabezas con un nombre que recuerda a un monstruo griego.",
+        "Contiene estrellas tenues y una de sus estrellas, Alphard, es naranja y muy brillante."
+      ]
+    },
+    {
+      "word": "Hydrus (Hidra macho)",
+      "hints": [
+        "Pequeña constelación del polo sur, con forma de serpiente de agua.",
+        "Sus estrellas son tenues y se encuentra cerca de la Nube Menor de Magallanes.",
+        "Fue descrita por navegantes holandeses en el siglo XVI y es una figura muy tenue."
+      ]
+    },
+    {
+      "word": "Indus (Indio)",
+      "hints": [
+        "Constelación austral tenue que representa a un hombre de otra región del mundo.",
+        "Se encuentra cerca del polo sur celeste, con estrellas débiles y poco destacadas.",
+        "Fue descrita por navegantes holandeses en el siglo XVI y tiene pocas estrellas visibles."
+      ]
+    },
+    {
+      "word": "Lacerta (Lagarto)",
+      "hints": [
+        "Constelación pequeña y tenue del norte, con forma de reptil, cerca de Cefeo.",
+        "Se halla entre Casiopea y Cygnus y no tiene estrellas brillantes.",
+        "Fue propuesta en el siglo XVII por un astrónomo polaco, en una zona sin estrellas notables."
+      ]
+    },
+    {
+      "word": "Leo Minor (León Menor)",
+      "hints": [
+        "Pequeña constelación del norte, situada junto a Leo, con tenues estrellas.",
+        "Se halla cerca de la Osa Mayor y tiene estrellas poco brillantes en forma de cuadrilátero.",
+        "Lleva el nombre de un felino pequeño y es visible desde el norte en primavera."
+      ]
+    },
+    {
+      "word": "Lepus (Liebre)",
+      "hints": [
+        "Constelación del sur, junto a Orión, con forma de conejo que huye.",
+        "Se ubica bajo Orión, y su forma recuerda a un roedor que escapa de un cazador.",
+        "Es una figura de conejo de orejas largas, dibujada bajo los pies de Orión."
+      ]
+    },
+    {
+      "word": "Lupus (Lobo)",
+      "hints": [
+        "Constelación austral con forma de animal salvaje, situada junto a Escorpio.",
+        "Es una figura tenue del sur, entre Escorpio y Centauro, con forma de carnívoro.",
+        "Representa a un carnívoro que, en la tradición, se asocia a la figura del centauro."
+      ]
+    },
+    {
+      "word": "Lynx (Lince)",
+      "hints": [
+        "Constelación tenue del norte, entre la Osa Mayor y Casiopea, con forma de felino.",
+        "Es una figura débil que no contiene estrellas de primera magnitud, con un nombre de gato.",
+        "Introducida por Hevelius en el siglo XVII, se llamó así por la vista aguda del felino."
+      ]
+    },
+    {
+      "word": "Lyra (Lira)",
+      "hints": [
+        "Constelación pequeña del verano que contiene la estrella Vega, muy brillante.",
+        "Contiene Vega, la quinta estrella más brillante del cielo, junto a un paralelogramo.",
+        "Representa un instrumento de cuerda que inventó Hermes, según el mito griego."
+      ]
+    },
+    {
+      "word": "Mensa (Mesa)",
+      "hints": [
+        "Constelación del hemisferio sur, muy tenue, que contiene parte de la Gran Nube.",
+        "Incluye parte de la Gran Nube de Magallanes y su nombre latino recuerda a un mueble.",
+        "Su nombre se refiere a un monte de Sudáfrica que tiene forma de tablero."
+      ]
+    },
+    {
+      "word": "Microscopium (Microscopio)",
+      "hints": [
+        "Constelación tenue del sur que representa un instrumento de laboratorio.",
+        "Figura pequeña con estrellas débiles, situada en el hemisferio sur.",
+        "Fue propuesta por Lacaille en el siglo XVIII en honor a la óptica y a la ciencia."
+      ]
+    },
+    {
+      "word": "Monoceros (Unicornio)",
+      "hints": [
+        "Constelación tenue del ecuador celeste, que representa un animal de un solo cuerno.",
+        "Se halla entre Orión y Can Mayor, y contiene estrellas tenues en la Vía Láctea.",
+        "Fue introducida en el siglo XVII y contiene el cúmulo abierto Rosette, en forma de flor."
+      ]
+    },
+    {
+      "word": "Musca (Mosca)",
+      "hints": [
+        "Constelación pequeña del sur con el nombre de un insecto volador.",
+        "Se encuentra cerca de la Cruz del Sur y tiene estrellas tenues, junto a Centauro.",
+        "Fue descrita por navegantes holandeses en el siglo XVI, y su figura es un insecto muy pequeño."
+      ]
+    },
+    {
+      "word": "Norma (Escuadra)",
+      "hints": [
+        "Constelación tenue del sur que representa una herramienta de medición en forma de ángulo.",
+        "Se encuentra junto a Escorpio y su estrella principal es de magnitud moderada.",
+        "Lleva el nombre de un instrumento de carpintería usado para trazar ángulos rectos."
+      ]
+    },
+    {
+      "word": "Octans (Octante)",
+      "hints": [
+        "Constelación del sur tenue que contiene el polo sur celeste.",
+        "Contiene la estrella Sigma, la más cercana al polo sur celeste.",
+        "Lleva el nombre de un instrumento de navegación con forma de octavo de círculo."
+      ]
+    },
+    {
+      "word": "Orion (Orión)",
+      "hints": [
+        "Constelación muy reconocible del invierno, con tres estrellas en línea que forman el Cinturón.",
+        "Contiene la nebulosa de la Espada y la estrella roja Betelgeuse en un hombro.",
+        "Sus tres estrellas alineadas forman el Cinturón del Cazador, visible en invierno desde el norte."
+      ]
+    },
+    {
+      "word": "Pavo (Pavo Real)",
+      "hints": [
+        "Constelación austral con forma de ave de cola abierta, junto a Hidra.",
+        "Se encuentra en el hemisferio sur, con estrellas bastante brillantes y forma de ave.",
+        "Su nombre latino significa ave de cola ornamental, y fue descrita por navegantes holandeses en el siglo XVI."
+      ]
+    },
+    {
+      "word": "Pegasus (Pegaso)",
+      "hints": [
+        "Constelación grande del otoño, con forma de caballo alado, muy reconocible.",
+        "Su cuadrado de estrellas forma el cuerpo del caballo, y es visible en las noches de otoño.",
+        "Su estrella Enif marca la nariz del caballo volador, en la mitología griega."
+      ]
+    },
+    {
+      "word": "Perseus (Perseo)",
+      "hints": [
+        "Constelación del invierno que contiene el cúmulo doble y la estrella Algol.",
+        "Lleva el nombre de un héroe que cortó la cabeza de una gorgona, en la tradición griega.",
+        "Contiene Algol, una estrella variable que se atenúa de forma periódica en el cielo."
+      ]
+    },
+    {
+      "word": "Phoenix (Fénix)",
+      "hints": [
+        "Constelación del hemisferio sur que representa un ave mitológica que renace de sus cenizas.",
+        "Figura tenue del sur, con el nombre de un ave que resurge del fuego, junto a Erídano.",
+        "Fue propuesta por navegantes holandeses en el siglo XVI, y su estrella principal es Ankaa."
+      ]
+    },
+    {
+      "word": "Pictor (Pintor)",
+      "hints": [
+        "Constelación tenue del hemisferio sur, que representa un instrumento de pintura.",
+        "Se halla cerca del polo sur de la Vía Láctea y contiene estrellas débiles.",
+        "Fue introducida por Lacaille en el siglo XVIII en honor a los artistas y a la pintura."
+      ]
+    },
+    {
+      "word": "Pisces (Piscis, signo y constelación)",
+      "hints": [
+        "Constelación zodiacal de dos peces unidos por una cuerda, junto a Acuario.",
+        "Forma parte del zodiaco, con estrellas tenues, y su figura es un par de peces.",
+        "Su estrella más brillante, Alrischa, forma un nudo que une a los dos peces."
+      ]
+    },
+    {
+      "word": "Piscis Austrinus (Pez Austral)",
+      "hints": [
+        "Constelación austral con una estrella muy brillante llamada Fomalhaut.",
+        "Contiene Fomalhaut, una estrella de color blanco azulado, visible desde latitudes del sur.",
+        "Su estrella Fomalhaut, rodeada de un disco de polvo, tiene un perfil muy notorio en la astronomía."
+      ]
+    },
+    {
+      "word": "Puppis (Popa)",
+      "hints": [
+        "Constelación del hemisferio sur que forma parte de una antigua constelación de barco.",
+        "Antigua figura de la parte trasera de un barco, hoy repartida en varias partes del cielo.",
+        "Se divide hoy entre varias constelaciones, pues en el pasado se unía con Vela y Quilla."
+      ]
+    },
+    {
+      "word": "Pyxis (Brújula)",
+      "hints": [
+        "Constelación pequeña del mar que representa un instrumento de navegación.",
+        "Antigua parte de un barco mítico, dividida hoy en varias figuras del cielo.",
+        "Fue descrita en el siglo XVIII por Lacaille y está cerca de Hidra y de Vela."
+      ]
+    },
+    {
+      "word": "Reticulum (Retículo)",
+      "hints": [
+        "Constelación tenue del sur, con forma de red o rejilla de estrellas débiles.",
+        "Representa un instrumento de medición con una red de líneas, visible desde el hemisferio sur.",
+        "Fue propuesta en el siglo XVIII por un astrónomo francés y es una de las más pequeñas."
+      ]
+    },
+    {
+      "word": "Sagitta (Flecha)",
+      "hints": [
+        "Constelación pequeña del verano con forma de flecha, situada junto a Águila.",
+        "Es una de las constelaciones más pequeñas del cielo, con estrellas débiles y alineadas.",
+        "Figura de cinco estrellas que parece un proyectil lanzado hacia la constelación del Águila."
+      ]
+    },
+    {
+      "word": "Sagittarius (Sagitario, signo y constelación)",
+      "hints": [
+        "Signo y constelación del verano que representa un arquero con arco.",
+        "Lo rige Júpiter y su figura es un centauro que tensa un arco hacia el centro de la galaxia.",
+        "Contiene el núcleo de la Vía Láctea, en una zona de estrellas muy densas del hemisferio sur."
+      ]
+    },
+    {
+      "word": "Scorpius (Escorpión, signo)",
+      "hints": [
+        "Signo y constelación de verano con un animal de cola curva y picadura.",
+        "Lo rige Plutón y su estrella roja Antares marca el corazón de la figura.",
+        "Sinuosa figura de verano con una larga cola que se curva hacia la constelación de Sagitario."
+      ]
+    },
+    {
+      "word": "Sculptor (Taller del Escultor)",
+      "hints": [
+        "Constelación tenue del sur que representa un instrumento de cincel de artista.",
+        "Se halla cerca del polo sur celeste y contiene estrellas débiles, junto a la Ballena.",
+        "Fue propuesta por Lacaille en el siglo XVIII en honor a los artistas que trabajaban el mármol."
+      ]
+    },
+    {
+      "word": "Scutum (Escudo)",
+      "hints": [
+        "Constelación pequeña del verano, junto al Águila, con forma de escudo.",
+        "Contiene un cúmulo de estrellas muy rico, en la Vía Láctea, y es visible en verano.",
+        "Introducida en el siglo XVII en honor a un rey polaco, tiene forma de broquel."
+      ]
+    },
+    {
+      "word": "Serpens (Serpiente)",
+      "hints": [
+        "Constelación dividida en dos partes, con forma de serpiente, cerca de Ofiuco.",
+        "Es la única constelación dividida en dos partes, separadas por la figura de un sanador.",
+        "Su cabeza y su cola se reparten a ambos lados de la figura de Ofiuco."
+      ]
+    },
+    {
+      "word": "Sextans (Sextante)",
+      "hints": [
+        "Constelación tenue del ecuador celeste, con el nombre de un instrumento de navegación.",
+        "Es una figura de estrellas débiles, situada entre Leo y Hidra.",
+        "Fue introducida por Hevelius en el siglo XVII y no contiene estrellas brillantes."
+      ]
+    },
+    {
+      "word": "Taurus (Tauro, signo y constelación)",
+      "hints": [
+        "Signo y constelación de primavera con un toro como símbolo.",
+        "Lo rige Venus y contiene las Pléyades, un cúmulo muy visible a simple vista.",
+        "Su estrella Aldebarán, de color anaranjado, marca el ojo del animal y es muy brillante."
+      ]
+    },
+    {
+      "word": "Telescopium (Telescopio)",
+      "hints": [
+        "Constelación tenue del sur que representa un instrumento óptico antiguo.",
+        "Es una figura de estrellas débiles, muy cerca del polo sur, en la parte baja del cielo.",
+        "Fue propuesta por Lacaille en el siglo XVIII en honor al nuevo instrumento de observación."
+      ]
+    },
+    {
+      "word": "Triangulum (Triángulo)",
+      "hints": [
+        "Constelación pequeña del norte, con forma de triángulo, cerca de Andrómeda.",
+        "Su figura tiene tres estrellas principales y se halla entre Andrómeda y Aries.",
+        "Es una de las figuras más antiguas del cielo, con estrellas tenues, en el hemisferio norte."
+      ]
+    },
+    {
+      "word": "Triangulum Australe (Triángulo Austral)",
+      "hints": [
+        "Constelación pequeña del sur con forma de triángulo, cerca de Altar y de Centauro.",
+        "Contiene la estrella Atria, muy brillante, en una figura de tres vértices.",
+        "Es una de las figuras pequeñas del hemisferio sur, situada bajo Escorpio y Centauro."
+      ]
+    },
+    {
+      "word": "Tucana (Tucán)",
+      "hints": [
+        "Constelación del sur que representa un ave con gran pico, cerca de Pavo.",
+        "Contiene la Pequeña Nube de Magallanes, una galaxia satélite de la nuestra.",
+        "Con forma de ave de gran pico, fue descrita por navegantes holandeses en el siglo XVI."
+      ]
+    },
+    {
+      "word": "Ursa Major (Osa Mayor)",
+      "hints": [
+        "Constelación muy conocida del norte, con siete estrellas que forman un cazo.",
+        "Contiene el asterismo del Carro, y sus estrellas apuntan a la Estrella Polar.",
+        "Sus dos estrellas más externas señalan la Estrella Polar, en el cielo del norte."
+      ]
+    },
+    {
+      "word": "Ursa Minor (Osa Menor)",
+      "hints": [
+        "Constelación del norte que contiene la Estrella Polar, en el extremo de su cola.",
+        "Contiene la Estrella Polar, que marca el norte celeste y sirve de guía en la navegación.",
+        "Su forma parece un cazo pequeño, y su estrella más brillante señala el polo norte celeste."
+      ]
+    },
+    {
+      "word": "Vela (Vela)",
+      "hints": [
+        "Constelación austral que representa una vela de barco, antigua parte de la nave Argo.",
+        "Antigua parte de un barco mítico, hoy dividida, con estrellas brillantes en el sur.",
+        "Contiene la estrella Suhail y forma parte de la antigua constelación Argo Navis."
+      ]
+    },
+    {
+      "word": "Virgo (Virgo, signo y constelación)",
+      "hints": [
+        "Signo y constelación del verano y el otoño, asociada a una figura femenina con espiga.",
+        "Lo rige Mercurio y contiene la estrella Spica, muy brillante, en la espiga de trigo.",
+        "Es la segunda más extensa del cielo, con un cúmulo de galaxias conocido."
+      ]
+    },
+    {
+      "word": "Volans (Pez Volador)",
+      "hints": [
+        "Constelación pequeña del sur, junto a la Nube de Magallanes y Dorado.",
+        "Figura tenue del hemisferio sur, con estrellas débiles y poco llamativas.",
+        "Fue descrita por navegantes holandeses en el siglo XVI, y su nombre alude a un pez que vuela."
+      ]
+    },
+    {
+      "word": "Vulpecula (Zorra)",
+      "hints": [
+        "Constelación pequeña del verano que representa un zorro, cerca de Cygnus y Sagitta.",
+        "Es una figura tenue del verano, y contiene una nebulosa conocida como Dumbbell.",
+        "Fue introducida por Hevelius en el siglo XVII, y se encuentra junto a Sagitta."
+      ]
+    }
+  ]
+}

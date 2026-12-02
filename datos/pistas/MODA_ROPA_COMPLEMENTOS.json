@@ -1,0 +1,1094 @@
+{
+  "id": "MODA_ROPA_COMPLEMENTOS",
+  "name": "MODA_ROPA_COMPLEMENTOS",
+  "words": [
+    {
+      "word": "Prendas de vestir",
+      "hints": [
+        "Epígrafe que agrupa las piezas de ropa que se llevan sobre el cuerpo.",
+        "Incluye camisas, faldas, abrigos y otras piezas de tela para cubrirse.",
+        "Su nombre reúne todo lo que se pone encima de la piel en el día a día."
+      ]
+    },
+    {
+      "word": "Camiseta (prenda de algodón de manga corta)",
+      "hints": [
+        "Prenda ligera de tela de punto con mangas cortas que cubre el torso.",
+        "Suele llevar cuello redondo o en V y se usa a diario o para hacer deporte.",
+        "Su punto de malla recibe su nombre por su parecido con una pequeña blusa."
+      ]
+    },
+    {
+      "word": "Camisa (prenda con botones y cuello)",
+      "hints": [
+        "Prenda de tela con botones delanteros y cuello, a menudo con puños.",
+        "Puede ser formal o casual y se lleva dentro o fuera del pantalón.",
+        "Su diseño de escote ha cambiado a lo largo de los siglos."
+      ]
+    },
+    {
+      "word": "Pantalón vaquero (jeans de tela vaquera)",
+      "hints": [
+        "Pantalón resistente de tela azul con remaches en los bolsillos.",
+        "Su tela de algodón grueso se tiñe con índigo y se desgasta con el uso.",
+        "Su invento en el siglo XIX se atribuye a un sastre y a un comerciante de telas."
+      ]
+    },
+    {
+      "word": "Falda (prenda femenina que cubre de cintura a piernas)",
+      "hints": [
+        "Prenda que cubre desde la cintura hasta las piernas sin separar las piernas.",
+        "Puede ser corta, larga, plisada o de tubo según su corte.",
+        "Su largo ha cambiado de moda según los años y la sociedad."
+      ]
+    },
+    {
+      "word": "Vestido (prenda de una sola pieza de cintura arriba y abajo)",
+      "hints": [
+        "Prenda de una sola pieza que cubre el torso y la falda.",
+        "Puede ser de noche, de día o de ceremonia según su tela y su corte.",
+        "Es una de las creaciones más antiguas del atuendo femenino."
+      ]
+    },
+    {
+      "word": "Jersey (prenda de punto de lana o algodón)",
+      "hints": [
+        "Prenda de punto de lana o algodón que se pone sobre la camisa.",
+        "Su tejido es cálido y se usa en el frío o como capa intermedia.",
+        "Su nombre procede de la isla británica que dio nombre a sus lanas."
+      ]
+    },
+    {
+      "word": "Chaqueta (prenda exterior con mangas y cremallera o botones)",
+      "hints": [
+        "Prenda exterior con mangas y cierre que llega a la cintura o a la cadera.",
+        "Puede llevar broche o cierre frontal y se usa de forma formal o informal.",
+        "Su nombre se usa en muchos países para cualquier abrigo corto."
+      ]
+    },
+    {
+      "word": "Abrigo (prenda gruesa para el frío)",
+      "hints": [
+        "Prenda gruesa que se pone sobre el resto de la ropa para protegerse del frío.",
+        "Puede ser largo o corto y suele tener forro o relleno.",
+        "Su función principal es retener el calor corporal en invierno."
+      ]
+    },
+    {
+      "word": "Gabardina (impermeable ligero tipo trench)",
+      "hints": [
+        "Impermeable ligero de tela tratada que se lleva en primavera u otoño.",
+        "Su estilo clásico tiene cinturón y solapas, parecido al de las películas de espionaje.",
+        "Su nombre se asocia a una empresa británica de telas que repelen el agua."
+      ]
+    },
+    {
+      "word": "Plumífero (chaqueta acolchada con plumas)",
+      "hints": [
+        "Chaqueta acolchada con relleno de plumas o fibras que aísla del frío.",
+        "Es ligera y muy abrigada, y se usa para montaña o para la vida diaria.",
+        "Su relleno le da un volumen característico al cuerpo de la prenda."
+      ]
+    },
+    {
+      "word": "Sudadera (prenda de algodón con capucha o sin ella)",
+      "hints": [
+        "Prenda de algodón con cuello redondo o con capucha, de uso casual y deportivo.",
+        "Suele tener un tejido felpado en el interior y puede llevar bolsillo delantero.",
+        "Su uso se extendió en los años ochenta como ropa urbana."
+      ]
+    },
+    {
+      "word": "Chándal (ropa deportiva de dos piezas)",
+      "hints": [
+        "Conjunto deportivo de dos piezas, normalmente pantalón y chaqueta a juego.",
+        "Se usa para entrenar, para viajar o como ropa de estar en casa.",
+        "Su tejido elástico permite moverse con libertad durante el ejercicio."
+      ]
+    },
+    {
+      "word": "Pantalón corto (short)",
+      "hints": [
+        "Pantalón que termina por encima de las rodillas, usado en verano o para deporte.",
+        "Su longitud puede ser variable y su tejido suele ser ligero y transpirable.",
+        "Se llama también con un nombre inglés y es muy común en el verano."
+      ]
+    },
+    {
+      "word": "Leggings (pantalón elástico ajustado)",
+      "hints": [
+        "Pantalón elástico y muy ajustado que se pega a la pierna.",
+        "Se usa para deporte o como ropa diaria, combinado con una prenda larga.",
+        "Su nombre procede de una palabra inglesa para polainas."
+      ]
+    },
+    {
+      "word": "Mono (prenda de una pieza que cubre torso y piernas)",
+      "hints": [
+        "Prenda de una sola pieza que cubre torso y piernas, usada para trabajar o para la moda.",
+        "Puede llevar mangas largas o cortas y bolsillos en la parte delantera.",
+        "Su nombre procede de un término popular para el animal que imita a las personas."
+      ]
+    },
+    {
+      "word": "Traje de chaqueta (conjunto de chaqueta y pantalón o falda)",
+      "hints": [
+        "Conjunto de chaqueta y pantalón o falda que se viste en ocasiones formales.",
+        "Sus piezas se fabrican en el mismo tejido y se combinan con camisa y corbata.",
+        "Su corte clásico se considera imprescindible en el armario de muchos profesionales."
+      ]
+    },
+    {
+      "word": "Corbata (tira de tela que se anuda al cuello)",
+      "hints": [
+        "Tira de tela que se anuda alrededor del cuello sobre la camisa.",
+        "Se usa en ocasiones formales y su nudo puede tener muchas variantes.",
+        "Su origen se asocia a los soldados croatas del siglo XVII."
+      ]
+    },
+    {
+      "word": "Pajarita (corbata de lazo)",
+      "hints": [
+        "Corbata corta en forma de lazo que se ata al cuello con un nudo.",
+        "Suele llevarse en eventos formales o con un estilo excéntrico.",
+        "Su forma recuerda a las alas de un pequeño animal en vuelo."
+      ]
+    },
+    {
+      "word": "Cinturón (tira de cuero o tela para ajustar pantalón)",
+      "hints": [
+        "Tira de cuero o tela que ciñe la cintura y sujeta el pantalón.",
+        "Tiene una hebilla en un extremo y varios agujeros para regularlo.",
+        "Su presencia es un complemento que también puede tener valor decorativo."
+      ]
+    },
+    {
+      "word": "Tirantes (elásticos que sujetan el pantalón)",
+      "hints": [
+        "Elásticos o correas que sujetan el pantalón desde los hombros.",
+        "Se enganchan con pinzas a la prenda inferior y pueden ser de tela o de piel.",
+        "Se usan para regular prendas que no tienen cintura de goma."
+      ]
+    },
+    {
+      "word": "Pañuelo (pieza cuadrada de tela para cuello o cabeza)",
+      "hints": [
+        "Pieza cuadrada de tela que se usa para el cuello, la cabeza o la mano.",
+        "Puede ser de seda, de algodón o de otros tejidos y tiene muchos usos.",
+        "Su forma sencilla permite llevarlo de muchas maneras."
+      ]
+    },
+    {
+      "word": "Bufanda (prenda larga para abrigar el cuello)",
+      "hints": [
+        "Pieza larga de tela o punto que se enrolla al cuello para abrigarse.",
+        "Puede ser de lana, de algodón o de otros materiales según la estación.",
+        "Su largo permite darle varias vueltas alrededor del torso."
+      ]
+    },
+    {
+      "word": "Gorro (prenda para cubrir la cabeza)",
+      "hints": [
+        "Prenda que cubre la cabeza y se ajusta a la forma del cráneo.",
+        "Suele ser de punto y se usa en invierno o como elemento deportivo.",
+        "Su forma redondeada protege del frío en las orejas."
+      ]
+    },
+    {
+      "word": "Sombrero (prenda con ala para cabeza)",
+      "hints": [
+        "Prenda con ala y copa que se lleva sobre la cabeza para protegerse del sol.",
+        "Puede ser de paja, fieltro o tela y tiene muchos estilos.",
+        "Su historia está ligada a los oficios y al prestigio social en muchas épocas."
+      ]
+    },
+    {
+      "word": "Gorra (prenda con visera)",
+      "hints": [
+        "Prenda con visera que se lleva sobre la cabeza, de uso deportivo o casual.",
+        "Tiene una parte delantera rígida que protege los ojos del sol.",
+        "Su denominación se usa tanto para modelos de béisbol como para otros tipos de ala corta."
+      ]
+    },
+    {
+      "word": "Guantes (prendas para manos)",
+      "hints": [
+        "Prendas para cubrir las manos, con dedos separados o con un solo espacio.",
+        "Pueden ser de piel, lana o tejidos técnicos según su función.",
+        "Su uso va desde el frío hasta ocasiones de gala."
+      ]
+    },
+    {
+      "word": "Calcetines (prendas para pies)",
+      "hints": [
+        "Prendas de tejido que cubren el pie y el tobillo, en ocasiones hasta la pantorrilla.",
+        "Suelen ser de algodón o de lana y se usan con zapatos cerrados.",
+        "Su largo se mide en función de la zona que cubren."
+      ]
+    },
+    {
+      "word": "Medias (prendas finas que cubren pierna)",
+      "hints": [
+        "Prendas finas y elásticas que cubren la pierna desde el pie hasta la cintura o el muslo.",
+        "Pueden ser transparentes o gruesas según el uso y la temporada.",
+        "Su tejido sutil se ajusta a la forma de la extremidad."
+      ]
+    },
+    {
+      "word": "Zapatos (calzado que cubre el pie)",
+      "hints": [
+        "Calzado cerrado que cubre el pie y se usa en la vida diaria o en ocasiones formales.",
+        "Puede tener cordones, hebillas o un sistema de cierre sencillo.",
+        "Su suela y su forma definen su uso y su estilo."
+      ]
+    },
+    {
+      "word": "Zapatillas deportivas (calzado para hacer deporte o informal)",
+      "hints": [
+        "Calzado ligero y flexible diseñado para hacer deporte o para llevar a diario.",
+        "Su suela amortigua el impacto y su parte superior suele ser de tejido transpirable.",
+        "Se han convertido en un modelo de uso urbano además de su función atlética."
+      ]
+    },
+    {
+      "word": "Botas (calzado que cubre el tobillo o más)",
+      "hints": [
+        "Calzado alto que cubre el tobillo o incluso la pantorrilla.",
+        "Pueden ser de piel, de goma o de otros materiales según su función.",
+        "Su cañón puede llegar hasta la rodilla en algunos modelos."
+      ]
+    },
+    {
+      "word": "Sandalias (calzado abierto de tiras)",
+      "hints": [
+        "Calzado abierto formado por una suela y tiras que sujetan el pie.",
+        "Se usan en verano y pueden ser de piel, de tela o de goma.",
+        "Su estructura deja el pie ventilado y se adapta a muchos climas."
+      ]
+    },
+    {
+      "word": "Chanclas (calzado de deda para playa o piscina)",
+      "hints": [
+        "Calzado de suela plana y tira en forma de Y que se usa en la playa o en la piscina.",
+        "Se sujeta con los dedos y tiene un diseño muy sencillo.",
+        "Su uso se asocia al verano y a los baños."
+      ]
+    },
+    {
+      "word": "Tacones (zapatos con tacón alto)",
+      "hints": [
+        "Zapatos con una elevación en la parte trasera que alarga la silueta.",
+        "Su altura varía según el modelo y puede ser de aguja o de bloque.",
+        "Su forma cambia el equilibrio del cuerpo al caminar."
+      ]
+    },
+    {
+      "word": "Zuecos (calzado de madera o suela gruesa)",
+      "hints": [
+        "Calzado de madera o de suela gruesa que deja el talón descubierto.",
+        "Son cómodos, ligeros y en ocasiones tienen tiras o forros de lana.",
+        "Su tradición está ligada a oficios del campo y de la ciudad en muchos países."
+      ]
+    },
+    {
+      "word": "Complementos",
+      "hints": [
+        "Accesorios que se añaden a la ropa para completar un look.",
+        "Incluyen bolsos, joyas, sombreros y gafas, entre otros artículos.",
+        "Su cometido es dar remate al estilo y destacar la personalidad de quien los usa."
+      ]
+    },
+    {
+      "word": "Bolso (accesorio de mano o hombro para llevar objetos)",
+      "hints": [
+        "Accesorio de mano o de hombro con asas para llevar objetos personales.",
+        "Puede ser de piel, de tela o de materiales sintéticos según su modelo.",
+        "Su tamaño y su forma definen su uso diario o de ocasión."
+      ]
+    },
+    {
+      "word": "Mochila (bolsa con dos tirantes que se lleva en la espalda)",
+      "hints": [
+        "Bolsa con dos asas que se lleva a la espalda para cargar objetos.",
+        "Tiene compartimentos y cierres para organizar lo que se transporta.",
+        "Su diseño está pensado para repartir el peso sobre los hombros."
+      ]
+    },
+    {
+      "word": "Riñonera (bolsa pequeña que se ajusta a la cintura)",
+      "hints": [
+        "Bolsa pequeña que se lleva ajustada a la cintura con una correa.",
+        "Suele tener un solo compartimento y se usa para objetos básicos.",
+        "Su posición en el cuerpo la deja libre de las manos."
+      ]
+    },
+    {
+      "word": "Cartera (pequeño estuche para dinero y tarjetas)",
+      "hints": [
+        "Pequeño estuche para llevar dinero, tarjetas y documentos.",
+        "Puede ser de piel, de tela o de otros materiales y tiene varios compartimentos.",
+        "Su uso habitual es personal y se guarda en el bolsillo o en el bolso."
+      ]
+    },
+    {
+      "word": "Monedero (bolsita para monedas)",
+      "hints": [
+        "Bolsita pequeña con cierre que sirve para guardar monedas.",
+        "Suele tener un cierre de corredera o de broche metálico.",
+        "Su tamaño reducido lo hace muy práctico para las compras diarias."
+      ]
+    },
+    {
+      "word": "Llavero (accesorio para sujetar llaves)",
+      "hints": [
+        "Accesorio pequeño para sujetar las llaves y a veces un adorno.",
+        "Puede tener una anilla metálica y un colgante decorativo.",
+        "Su cometido es mantener las claves a mano y evitar que se pierdan."
+      ]
+    },
+    {
+      "word": "Reloj de pulsera (instrumento para medir el tiempo que se lleva en la muñeca)",
+      "hints": [
+        "Instrumento pequeño que se lleva en la muñeca para conocer la hora.",
+        "Su correa puede ser de piel, de metal o de caucho según el modelo.",
+        "Su doble condición de adorno y de aparato lo hace muy popular en todo el mundo."
+      ]
+    },
+    {
+      "word": "Pulsera (adorno en la muñeca)",
+      "hints": [
+        "Adorno que rodea la muñeca y se lleva como complemento.",
+        "Puede ser de metal, de cuentas o de cuero, con cierre o sin él.",
+        "Se ha usado desde la antigüedad como símbolo y como ornamento."
+      ]
+    },
+    {
+      "word": "Collar (adorno en el cuello)",
+      "hints": [
+        "Adorno que rodea el cuello, con cadena, cuentas o colgante.",
+        "Puede ser corto o largo y tener un colgante en el centro.",
+        "Su historia está ligada a la identidad y a la joyería en muchas culturas."
+      ]
+    },
+    {
+      "word": "Pendientes (aros o colgantes en las orejas)",
+      "hints": [
+        "Adornos que se colocan en las orejas, con aros, perlas o colgantes.",
+        "Pueden llevar cierre de presión, de rosca o de gancho.",
+        "Su tamaño y su material cambian mucho según la moda."
+      ]
+    },
+    {
+      "word": "Anillo (aro que se lleva en el dedo)",
+      "hints": [
+        "Aro que se lleva en el dedo como adorno o como símbolo.",
+        "Puede ser de oro, de plata o de otros metales, con o sin piedra.",
+        "Su forma circular ha tenido significados de unión y compromiso."
+      ]
+    },
+    {
+      "word": "Broche (adorno que se sujeta con alfiler)",
+      "hints": [
+        "Adorno que se sujeta a la ropa con un alfiler o cierre.",
+        "Puede tener piedras, esmalte o motivos decorativos.",
+        "Su función original era cerrar telas y hoy se usa como ornamento."
+      ]
+    },
+    {
+      "word": "Gemelos (adorno para puños de camisa)",
+      "hints": [
+        "Par de adornos que unen los puños de la camisa.",
+        "Se sujetan con un cierre que atraviesa los ojales de la tela.",
+        "Son un complemento clásico de la indumentaria formal."
+      ]
+    },
+    {
+      "word": "Gafas de sol (protección ocular contra el sol)",
+      "hints": [
+        "Lentes oscuras que protegen los ojos de la luz intensa y los rayos ultravioleta.",
+        "Su montura puede ser de metal, de acetato o de otros materiales.",
+        "Se usan como complemento de estilo además de su función de resguardo."
+      ]
+    },
+    {
+      "word": "Gafas graduadas (para corregir la visión)",
+      "hints": [
+        "Lentes que corrigen defectos de visión como la miopía o la hipermetropía.",
+        "Se fabrican a medida según la dioptría de cada persona.",
+        "Su montura se elige según la forma de la cara y el gusto de cada uno."
+      ]
+    },
+    {
+      "word": "Mascarilla (cubre boca y nariz, por salud o moda)",
+      "hints": [
+        "Pieza que cubre la boca y la nariz para proteger la salud o por moda.",
+        "Puede ser quirúrgica, de tela o con filtros según su uso.",
+        "Su uso se extendió en momentos de crisis sanitaria."
+      ]
+    },
+    {
+      "word": "Pañuelo de bolsillo (cuadrado que se lleva en el bolsillo de la chaqueta)",
+      "hints": [
+        "Cuadrado de tela que se lleva en el bolsillo de la chaqueta como detalle.",
+        "Puede combinar con la corbata y tiene un doblez característico.",
+        "Su presencia es un detalle de elegancia en la indumentaria formal."
+      ]
+    },
+    {
+      "word": "Parche (adhesivo bordado que se cose a la ropa)",
+      "hints": [
+        "Adhesivo bordado que se cose o se pega a la ropa como adorno o remiendo.",
+        "Puede tener motivos variados y se usa para tapar agujeros o decorar.",
+        "Su estilo se popularizó en la moda urbana y juvenil."
+      ]
+    },
+    {
+      "word": "Chapas (insignias metálicas de colección)",
+      "hints": [
+        "Insignias metálicas con dibujos o textos que se colocan en la ropa o en una mochila.",
+        "Se usan como afición y para expresar gustos o ideas.",
+        "Su fabricación permite diseños muy variados."
+      ]
+    },
+    {
+      "word": "Parche de tela (remiendo decorativo)",
+      "hints": [
+        "Remiendo decorativo de tela que se cose o se pega sobre la prenda.",
+        "Se usa para reparar un desgarro o para dar un toque de estilo.",
+        "Su aspecto puede ser informal o muy elaborado según el diseño."
+      ]
+    },
+    {
+      "word": "Tejidos",
+      "hints": [
+        "Materiales textiles obtenidos por el entrelazado de hilos naturales o sintéticos.",
+        "Se clasifican según su origen, su tacto y su resistencia.",
+        "Su elección determina el aspecto, la comodidad y el cuidado de cada prenda."
+      ]
+    },
+    {
+      "word": "Algodón (fibra natural vegetal)",
+      "hints": [
+        "Fibra natural vegetal que se obtiene de la planta de la que se extrae la semilla.",
+        "Es transpirable, suave y se usa en camisetas, sábanas y toallas.",
+        "Su cultivo se extendió por India y Egipto desde la antigüedad."
+      ]
+    },
+    {
+      "word": "Lino (fibra natural de la planta de lino)",
+      "hints": [
+        "Fibra natural obtenida de los tallos de una planta con flores azules.",
+        "Es fresco, resistente y se arruga con facilidad.",
+        "Su uso es muy antiguo y aparece en momias de Egipto."
+      ]
+    },
+    {
+      "word": "Lana (fibra natural de ovino)",
+      "hints": [
+        "Fibra natural que se obtiene de la piel de ciertos animales.",
+        "Es cálida y aislante, y puede tener un tacto suave o grueso.",
+        "Su procesado es largo y pasa por el lavado y el cardado."
+      ]
+    },
+    {
+      "word": "Seda (fibra natural del gusano de seda)",
+      "hints": [
+        "Fibra natural de origen animal, muy brillante y suave al tacto.",
+        "Se obtiene de un capullo que produce un insecto.",
+        "Su historia está ligada a rutas comerciales de Asia desde la antigüedad."
+      ]
+    },
+    {
+      "word": "Poliéster (fibra sintética)",
+      "hints": [
+        "Fibra sintética derivada del petróleo, resistente y de secado rápido.",
+        "Se combina con otros hilos para dar más resistencia y menos arrugas.",
+        "Su fabricación empezó en el siglo XX y se usa en prendas de todo tipo."
+      ]
+    },
+    {
+      "word": "Nailon (fibra sintética resistente)",
+      "hints": [
+        "Fibra sintética resistente y elástica con gran durabilidad.",
+        "Se usa en medias, paracaídas y prendas deportivas.",
+        "Su invento en los años treinta revolucionó la industria textil."
+      ]
+    },
+    {
+      "word": "Elastano (fibra elástica como spandex o lycra)",
+      "hints": [
+        "Fibra elástica que da estiramiento a las prendas ajustadas.",
+        "Se combina en pequeñas proporciones con otros hilos para dar flexibilidad.",
+        "Su nombre comercial más conocido se usa en prendas deportivas y ajustadas."
+      ]
+    },
+    {
+      "word": "Viscosa (fibra semisintética de celulosa)",
+      "hints": [
+        "Fibra semisintética obtenida de la celulosa de madera o de otros vegetales.",
+        "Tiene un tacto suave parecido a la seda y cae bien en las prendas.",
+        "Su proceso de fabricación es químico y deja un residuo en el agua."
+      ]
+    },
+    {
+      "word": "Acrílico (fibra sintética similar a la lana)",
+      "hints": [
+        "Fibra sintética que imita el aspecto de la lana, ligera y cálida.",
+        "Se usa en jerséis, mantas y prendas de punto económicas.",
+        "Su fabricación permite colores muy vivos y una buena conservación."
+      ]
+    },
+    {
+      "word": "Cuero (piel curtida de animal)",
+      "hints": [
+        "Piel animal curtida que se trabaja para convertirla en material resistente.",
+        "Se usa en calzado, bolsos y chaquetas por su durabilidad.",
+        "Su tratamiento puede ser vegetal o químico según el acabado."
+      ]
+    },
+    {
+      "word": "Ante (piel con acabado aterciopelado)",
+      "hints": [
+        "Piel de animal lijada por el lado de la carne, de tacto aterciopelado.",
+        "Es suave, absorbe el sudor y se usa en calzado y chaquetas.",
+        "Su aspecto mate lo diferencia del cuero liso."
+      ]
+    },
+    {
+      "word": "Pana (tejido de algodón con cordoncillo)",
+      "hints": [
+        "Tejido de algodón con cordoncillos paralelos en relieve.",
+        "Es cálido y resistente, y se usa en pantalones y chaquetas de otoño.",
+        "Su nombre procede de los surcos que forman sus líneas en la tela."
+      ]
+    },
+    {
+      "word": "Denim (tela vaquera para jeans)",
+      "hints": [
+        "Tela de algodón de sarga con hilo teñido en índigo y trama blanca.",
+        "Es resistente y se usa sobre todo en prendas de mezclilla.",
+        "Su nombre procede de una tela de la ciudad francesa de Nîmes."
+      ]
+    },
+    {
+      "word": "Mahón (otro nombre para el denim)",
+      "hints": [
+        "Tela resistente de algodón de color azul, usada en pantalones de trabajo.",
+        "Es una denominación alternativa para el tejido que se usa en mezclilla.",
+        "Su origen se asocia a una ciudad de Menorca con gran tradición textil."
+      ]
+    },
+    {
+      "word": "Tweed (tejido de lana gruesa de origen escocés)",
+      "hints": [
+        "Tejido de lana gruesa, de tacto áspero y acabado con motas.",
+        "Se teje a mano en las islas británicas y se usa en trajes y abrigos.",
+        "Su nombre se debe a un error de lectura del nombre de un río de las Tierras Altas."
+      ]
+    },
+    {
+      "word": "Tartán (cuadro escocés)",
+      "hints": [
+        "Diseño de cuadros de colores que se cruzan en listas de distintos grosores.",
+        "Es el patrón asociado a los clanes de las Tierras Altas y se usa en faldas y bufandas.",
+        "Cada clan tenía su propio patrón, y hoy se usan muchos diseños."
+      ]
+    },
+    {
+      "word": "Estampado de leopardo (diseño de manchas felinas)",
+      "hints": [
+        "Diseño de manchas que imita la piel de un felino salvaje.",
+        "Es muy popular en la moda por su aspecto llamativo y atrevido.",
+        "Su presencia en las pasarelas ha sido constante durante décadas."
+      ]
+    },
+    {
+      "word": "Tie-dye (teñido anudado psicodélico)",
+      "hints": [
+        "Técnica de teñido anudado que crea dibujos en espiral y colores psicodélicos.",
+        "Se hace retorciendo la tela y aplicando tintes de varios colores.",
+        "Se popularizó en los años sesenta con el movimiento hippie."
+      ]
+    },
+    {
+      "word": "Cuadros vichy (cuadros pequeños de dos colores)",
+      "hints": [
+        "Diseño de cuadros pequeños en dos colores, muy usado en vestidos y manteles.",
+        "Su patrón es regular y de apariencia sencilla y alegre.",
+        "Su nombre procede de una ciudad balnearia de Francia."
+      ]
+    },
+    {
+      "word": "Rayas (patrón de líneas paralelas)",
+      "hints": [
+        "Diseño de líneas paralelas que recorre la tela en una o varias direcciones.",
+        "Pueden ser finas o gruesas y de uno o varios colores.",
+        "Su presencia en la moda marinera la hizo célebre."
+      ]
+    },
+    {
+      "word": "Lunares (círculos pequeños repetidos)",
+      "hints": [
+        "Diseño de círculos pequeños repetidos sobre una superficie de color.",
+        "Es un patrón alegre y clásico en vestidos y pañuelos.",
+        "Su popularidad se mantiene desde hace décadas en el mundo de la moda."
+      ]
+    },
+    {
+      "word": "Flores (estampado floral)",
+      "hints": [
+        "Estampado con motivos florales dibujados o impresos sobre la tela.",
+        "Puede ser de motivos grandes o diminutos, con colores vivos o suaves.",
+        "Su presencia en el vestuario femenino es tan antigua como la propia tela pintada."
+      ]
+    },
+    {
+      "word": "Punto de cruz (bordado geométrico)",
+      "hints": [
+        "Bordado geométrico en el que se cruzan puntadas de hilo sobre un tejido con cuadrícula.",
+        "Se realiza sobre una tela de trama regular y se usa en decoración.",
+        "Su técnica es muy antigua y ha sido muy usada en las labores de hogar."
+      ]
+    },
+    {
+      "word": "Encaje (tejido calado decorativo)",
+      "hints": [
+        "Tejido calado de hilo con diseños abiertos, decorativo y delicado.",
+        "Se usa en lencería, en vestidos de novia y en detalles de ropa.",
+        "Su fabricación a mano es muy laboriosa y por eso su precio es alto."
+      ]
+    },
+    {
+      "word": "Tul (malla fina transparente)",
+      "hints": [
+        "Malla fina y transparente, ligera y muy usada en vestidos de fiesta.",
+        "Da volumen a las faldas y se usa en tutús y velos.",
+        "Su nombre procede de una ciudad francesa donde se fabricaba."
+      ]
+    },
+    {
+      "word": "Organza (tejido rígido y transparente)",
+      "hints": [
+        "Tejido transparente y rígido de seda o de fibra sintética con brillo.",
+        "Se usa en vestidos de ceremonia y en adornos de gran formato.",
+        "Da una caída firme que mantiene la forma de la prenda."
+      ]
+    },
+    {
+      "word": "Terciopelo (tejido con pelo corto y suave)",
+      "hints": [
+        "Tejido con pelo corto y denso que da un tacto suave y un brillo profundo.",
+        "Se usa en prendas de fiesta, tapicerías y decoración.",
+        "Su elaboración es compleja y su precio suele ser elevado."
+      ]
+    },
+    {
+      "word": "Franela (tejido suave de lana o algodón)",
+      "hints": [
+        "Tejido suave de lana o algodón con superficie algo peluda por ambos lados.",
+        "Es cálido y cómodo, y se usa en camisas y pijamas.",
+        "Su nombre procede de un paño de carda que se trabajaba antiguamente."
+      ]
+    },
+    {
+      "word": "Marcas y diseñadores",
+      "hints": [
+        "Epígrafe que reúne a las empresas y creadores de moda más conocidos.",
+        "Incluye firmas de lujo, cadenas de ropa y creadores de alta costura.",
+        "Su presencia en el mercado define tendencias y precios en el sector."
+      ]
+    },
+    {
+      "word": "Zara (marca española de moda de Inditex)",
+      "hints": [
+        "Marca española de moda que pertenece al grupo Inditex.",
+        "Es conocida por renovar sus colecciones con gran rapidez en sus tiendas.",
+        "Su modelo de negocio se basa en la producción ágil y la distribución mundial."
+      ]
+    },
+    {
+      "word": "Massimo Dutti (marca española de moda clásica)",
+      "hints": [
+        "Marca española de moda clásica y elegante del grupo Inditex.",
+        "Su estilo es sobrio, con prendas de corte cuidado y tejidos de calidad.",
+        "Su nombre suena a diseñador italiano, aunque es una firma de Galicia."
+      ]
+    },
+    {
+      "word": "Bershka (marca española de moda joven)",
+      "hints": [
+        "Marca española de moda juvenil del grupo Inditex.",
+        "Su clientela es adolescente y su catálogo sigue las corrientes callejeras.",
+        "Su formato de tienda está orientado a un público de adolescentes."
+      ]
+    },
+    {
+      "word": "Pull&Bear (marca española de moda casual)",
+      "hints": [
+        "Marca española de moda casual del grupo Inditex.",
+        "Su estilo es urbano y su público es juvenil.",
+        "Su nombre procede de un juego de palabras con dos símbolos de la costa."
+      ]
+    },
+    {
+      "word": "Stradivarius (marca española de moda femenina)",
+      "hints": [
+        "Marca española de moda femenina del grupo Inditex.",
+        "Sus prendas son de corte moderno y precio asequible.",
+        "Su nombre procede del de un famoso fabricante de violines."
+      ]
+    },
+    {
+      "word": "Oysho (marca española de lencería y ropa de casa)",
+      "hints": [
+        "Marca española de lencería y ropa de casa del grupo Inditex.",
+        "Se especializa en prendas íntimas, de deporte y de descanso.",
+        "Su nombre combina sílabas sin un significado concreto."
+      ]
+    },
+    {
+      "word": "Mango (marca española de moda)",
+      "hints": [
+        "Marca española de moda con sede en Barcelona y presencia internacional.",
+        "Su estilo combina prendas de calle con toques de elegancia.",
+        "Su nombre hace referencia a una fruta tropical."
+      ]
+    },
+    {
+      "word": "Adolfo Domínguez (diseñador español de moda minimalista)",
+      "hints": [
+        "Diseñador español de moda minimalista y de líneas sobrias.",
+        "Su estilo se caracteriza por tejidos de calidad y cortes limpios.",
+        "Su tienda y sus colecciones son una referencia de la moda de autor en su país."
+      ]
+    },
+    {
+      "word": "Loewe (marca de lujo española de marroquinería y moda)",
+      "hints": [
+        "Marca de lujo española de marroquinería y moda fundada en el siglo XIX.",
+        "Es conocida por sus bolsos de piel y sus prendas de cuidada artesanía.",
+        "Su nombre procede de un fabricante alemán de sombreros."
+      ]
+    },
+    {
+      "word": "Carolina Herrera (diseñadora venezolana con sede en Nueva York y Madrid)",
+      "hints": [
+        "Diseñadora venezolana con sede en Nueva York y presencia en Madrid.",
+        "Su estilo es elegante y clásico, con vestidos de ceremonia y de noche.",
+        "Su marca se asocia a una moda de alta sociedad y de estilo atemporal."
+      ]
+    },
+    {
+      "word": "Custo Barcelona (diseñador español de estampados coloridos)",
+      "hints": [
+        "Diseñador español de estampados coloridos y prendas de corte juvenil.",
+        "Su enfoque es vivaz, con dibujos llamativos y de gran presencia.",
+        "Su nombre procede de un creador catalán con un estilo muy reconocible."
+      ]
+    },
+    {
+      "word": "Desigual (marca española de moda alegre y colorida)",
+      "hints": [
+        "Marca española de moda alegre y colorida, con estampados llamativos.",
+        "Sus prendas combinan patrones variados y una actitud desenfadada.",
+        "Su nombre es una palabra que describe lo que no es igual."
+      ]
+    },
+    {
+      "word": "Pronovias (marca española de vestidos de novia)",
+      "hints": [
+        "Marca española de vestidos de novia con una gran red de tiendas.",
+        "Su catálogo incluye trajes de ceremonia y de fiesta.",
+        "Su nombre combina la idea de desposada con un prefijo habitual en el sector."
+      ]
+    },
+    {
+      "word": "Luis Vuitton (marca francesa de lujo)",
+      "hints": [
+        "Marca francesa de lujo conocida por sus baúles y bolsos con monograma.",
+        "Es una de las firmas más valiosas del universo de la indumentaria.",
+        "Su origen se remonta a un baúl de viaje del siglo XIX."
+      ]
+    },
+    {
+      "word": "Chanel (casa francesa de moda y perfumes)",
+      "hints": [
+        "Casa francesa de moda y perfumes, creada por una diseñadora de la capital.",
+        "Es célebre por su traje de chaqueta y por su bolso con cadena.",
+        "Su estilo transformó la moda femenina en el siglo XX."
+      ]
+    },
+    {
+      "word": "Gucci (casa italiana de lujo)",
+      "hints": [
+        "Casa italiana de lujo fundada en Florencia, conocida por su marroquinería.",
+        "Es célebre por sus bolsos y por su logotipo con dos letras entrelazadas.",
+        "Su nombre procede de un fundador que empezó con un taller de equipaje."
+      ]
+    },
+    {
+      "word": "Prada (marca italiana de lujo)",
+      "hints": [
+        "Marca italiana de lujo fundada en Milán, de estilo minimalista y provocador.",
+        "Su estilo combina elegancia austera con ideas innovadoras.",
+        "Su nombre procede de una familia de comerciantes de cuero de la capital lombarda."
+      ]
+    },
+    {
+      "word": "Versace (casa italiana de moda)",
+      "hints": [
+        "Casa italiana de moda de estilo llamativo y estampados característicos.",
+        "Su estética es atrevida y glamurosa, con colores y motivos potentes.",
+        "Su fundador era un diseñador de Reggio Calabria."
+      ]
+    },
+    {
+      "word": "Armani (diseñador italiano)",
+      "hints": [
+        "Diseñador italiano conocido por sus trajes de corte suave y sobrio.",
+        "Su estilo es elegante, con tonos neutros y un patrón de sencillez.",
+        "Su marca se asocia a una moda clásica y sin estridencias."
+      ]
+    },
+    {
+      "word": "Dior (casa francesa de moda alta)",
+      "hints": [
+        "Casa francesa de moda alta fundada en 1946, famosa por su estilo de silueta.",
+        "Su nombre se asocia a un diseño de falda amplia y cintura marcada.",
+        "Su fundador revolucionó la moda de posguerra con un estilo muy femenino."
+      ]
+    },
+    {
+      "word": "Balenciaga (marca de lujo española y francesa actualmente)",
+      "hints": [
+        "Marca de lujo de origen español y francés, con un estilo rompedor.",
+        "Su diseño es vanguardista y propone siluetas poco convencionales.",
+        "Su fundador era un sastre nacido en el País Vasco que triunfó en París."
+      ]
+    },
+    {
+      "word": "Saint Laurent (marca francesa)",
+      "hints": [
+        "Casa francesa de moda con un estilo de líneas limpias y elegancia urbana.",
+        "Su firma se asocia a la chaqueta de esmoquin femenino y al estilo rockero.",
+        "Su nombre procede de un diseñador que dio nombre a la casa en París."
+      ]
+    },
+    {
+      "word": "Hermès (marca francesa de artículos de lujo)",
+      "hints": [
+        "Marca francesa de artículos de lujo, famosa por sus pañuelos y bolsos.",
+        "Sus bolsos son muy exclusivos y tienen listas de espera.",
+        "Su origen está en el arte del cuero para jinetes."
+      ]
+    },
+    {
+      "word": "Burberry (marca británica de gabardinas y tartán)",
+      "hints": [
+        "Marca británica de gabardinas y tartán, con un estampado de cuadros reconocible.",
+        "Su impermeable de trinchera es uno de sus productos más famosos.",
+        "Su fundador era un sastre de la campiña inglesa que creó una tela impermeable."
+      ]
+    },
+    {
+      "word": "Ralph Lauren (marca estadounidense de estilo preppy)",
+      "hints": [
+        "Marca estadounidense de estilo preppy, con un caballo como logotipo.",
+        "Su aspecto clásico y cuidado evoca la nobleza del noreste de Norteamérica.",
+        "Su fundador empezó con corbatas antes de expandir su catálogo."
+      ]
+    },
+    {
+      "word": "Calvin Klein (marca estadounidense minimalista)",
+      "hints": [
+        "Marca estadounidense minimalista, conocida por su ropa interior y sus vaqueros.",
+        "Su estilo es limpio, sin adornos, y muy reconocible.",
+        "Su nombre procede de un diseñador de Nueva York que se hizo famoso en los setenta."
+      ]
+    },
+    {
+      "word": "Levi's (marca de vaqueros estadounidense)",
+      "hints": [
+        "Marca estadounidense de vaqueros, creada en el siglo XIX en San Francisco.",
+        "Es pionera en la fabricación de pantalones con remaches.",
+        "Su fundador era un comerciante de origen alemán que llegó a la costa oeste."
+      ]
+    },
+    {
+      "word": "Nike (marca deportiva estadounidense)",
+      "hints": [
+        "Marca deportiva estadounidense con el logotipo de una curva.",
+        "Es líder en calzado para atletismo y en ropa de entrenamiento.",
+        "Su nombre procede de la diosa griega de la victoria."
+      ]
+    },
+    {
+      "word": "Adidas (marca deportiva alemana)",
+      "hints": [
+        "Marca deportiva alemana con tres franjas como logotipo.",
+        "Su fundador era un zapatero de la región de Baviera.",
+        "Es una de las grandes firmas de calzado y ropa de atletismo del mundo."
+      ]
+    },
+    {
+      "word": "Converse (zapatillas All Star estadounidenses)",
+      "hints": [
+        "Marca estadounidense de zapatillas de lona, con un modelo de caña alta icónico.",
+        "Su modelo más famoso se llama como una estrella del baloncesto.",
+        "Sus calzados de tela se han vuelto opciones de uso callejero."
+      ]
+    },
+    {
+      "word": "Vans (zapatillas de skateboard californianas)",
+      "hints": [
+        "Marca estadounidense de zapatillas de skateboard nacida en California.",
+        "Sus modelos de lona y suela de goma son muy populares entre los jóvenes.",
+        "Su estilo se asocia a la cultura del monopatín y a la costa oeste."
+      ]
+    },
+    {
+      "word": "Camper (marca española de zapatos)",
+      "hints": [
+        "Marca española de calzado que tiene sede en Mallorca.",
+        "Sus calzados son cómodos y tienen un estilo informal y de diseño.",
+        "Su nombre procede de un término inglés que alude al campismo."
+      ]
+    },
+    {
+      "word": "Alpargata (zapato tradicional de esparto o lona, popular en España)",
+      "hints": [
+        "Zapato tradicional de esparto o lona, con suela de cuerda enrollada.",
+        "Es muy apreciado en verano y tiene su origen en las aldeas del campo.",
+        "Su suela de cuerda es un rasgo característico de este calzado."
+      ]
+    },
+    {
+      "word": "Tendencias",
+      "hints": [
+        "Epígrafe que agrupa los estilos y corrientes que marcan la moda de cada temporada.",
+        "Incluye estilos de vida, siluetas y estampados que se imponen en el mercado.",
+        "Su significado cambia de una temporada a otra según la industria."
+      ]
+    },
+    {
+      "word": "Prêt-à-porter (moda lista para llevar, no alta costura)",
+      "hints": [
+        "Moda de confección industrial, lista para llevar y no hecha a medida.",
+        "Se produce en serie y está pensada para distintos tamaños y estilos.",
+        "Su nombre procede de una expresión francesa que alude a lo que se viste sin medida."
+      ]
+    },
+    {
+      "word": "Alta costura (confección a medida de lujo)",
+      "hints": [
+        "Confección de prendas a medida de lujo, hechas a mano en talleres exclusivos.",
+        "Cada pieza se ajusta al cuerpo de la clienta con varias pruebas.",
+        "Su nombre se asocia a casas de moda con reconocimiento oficial en París."
+      ]
+    },
+    {
+      "word": "Fast fashion (moda de producción rápida y bajo costo)",
+      "hints": [
+        "Moda de producción rápida y bajo coste, con colecciones que cambian a menudo.",
+        "Su modelo de negocio se basa en la renovación constante y la compra frecuente.",
+        "Su impacto ambiental y laboral ha generado debates en todo el mundo."
+      ]
+    },
+    {
+      "word": "Sostenibilidad (moda ecológica y de comercio justo)",
+      "hints": [
+        "Moda ecológica y de comercio justo que cuida el medio ambiente y a los trabajadores.",
+        "Busca reducir residuos, usar materiales reciclados y mejorar las condiciones laborales.",
+        "Su práctica se ha convertido en una exigencia de muchos consumidores."
+      ]
+    },
+    {
+      "word": "Minimalismo (estilo de líneas limpias y pocos adornos)",
+      "hints": [
+        "Estilo de líneas limpias y pocos adornos, basado en la sencillez.",
+        "Usa colores neutros y prendas de corte sobrio y elegante.",
+        "Su filosofía propone un armario reducido con piezas básicas de calidad."
+      ]
+    },
+    {
+      "word": "Estilo bohemio (prendas vaporosas, flecos y tejidos naturales)",
+      "hints": [
+        "Estilo de prendas vaporosas, flecos y tejidos naturales de inspiración libre.",
+        "Combina colores terrosos, estampados étnicos y accesorios artesanales.",
+        "Su origen se asocia a la vida nómada y a la cultura de los artistas."
+      ]
+    },
+    {
+      "word": "Estilo grunge (ropa desgastada, camisas de cuadros, inspirado en Nirvana)",
+      "hints": [
+        "Estilo de ropa desgastada y camisas de cuadros, inspirado en el rock alternativo de Seattle.",
+        "Mezcla piezas holgadas, botas y colores apagados en un aspecto informal.",
+        "Su auge se produjo en los años noventa con el auge de un grupo de Seattle."
+      ]
+    },
+    {
+      "word": "Estilo preppy (ropa de colegial estadounidense, polos, chaquetas de pana)",
+      "hints": [
+        "Estilo de ropa de colegial de élite, con polos, chaquetas de pana y mocasines.",
+        "Se inspira en las escuelas privadas y en la vida universitaria de la costa este.",
+        "Su estética es clásica, con colores sobrios y prendas bien cortadas."
+      ]
+    },
+    {
+      "word": "Streetwear (ropa urbana de calle, sudaderas, zapatillas de colección)",
+      "hints": [
+        "Estilo de ropa urbana con sudaderas, zapatillas y gorras de inspiración callejera.",
+        "Nace en las aceras y se ha vuelto una tendencia de lujo en pasarelas.",
+        "Muchas marcas de este estilo lanzan ediciones limitadas que se agotan rápido."
+      ]
+    },
+    {
+      "word": "Athleisure (ropa deportiva usada como moda diaria)",
+      "hints": [
+        "Ropa deportiva que se usa como moda diaria fuera del gimnasio.",
+        "Combina leggings, sudaderas y zapatillas con un aspecto cómodo y funcional.",
+        "Su auge se debe al cambio de hábitos y a la vida activa de las ciudades."
+      ]
+    },
+    {
+      "word": "Oversize (prendas de talla muy grande)",
+      "hints": [
+        "Prendas de talla muy grande que caen con holgura sobre el cuerpo.",
+        "Su volumen da un aspecto relajado y desenfadado.",
+        "Su tendencia se asocia a la comodidad y al estilo urbano."
+      ]
+    },
+    {
+      "word": "Crop top (prenda corta que deja ver el ombligo)",
+      "hints": [
+        "Prenda corta que deja ver el ombligo, en formato de camiseta o de top.",
+        "Se combina con pantalones de cintura alta o faldas para equilibrar el look.",
+        "Su nombre inglés alude a una camiseta recortada por la parte inferior."
+      ]
+    },
+    {
+      "word": "Escote halter (escote que sujeta del cuello)",
+      "hints": [
+        "Escote que sujeta la prenda desde el cuello y deja la espalda descubierta.",
+        "Su tirante se ata por detrás del hombro y es muy habitual en modelos de verano.",
+        "Su corte resalta la clavícula y la base de la garganta."
+      ]
+    },
+    {
+      "word": "Escote barco (escote ancho horizontal que deja los hombros al descubierto)",
+      "hints": [
+        "Escote ancho horizontal que deja los hombros al descubierto.",
+        "Es un corte elegante y clásico que alarga la línea del cuello.",
+        "Su nombre alude a la forma de la prenda que recuerda a una embarcación."
+      ]
+    },
+    {
+      "word": "Estilo militar (inspirado en uniformes, oliva, bolsillos, botones dorados)",
+      "hints": [
+        "Estilo inspirado en uniformes, con tonos oliva, bolsillos y botones dorados.",
+        "Su estética se basa en prendas de corte recto y en materiales resistentes.",
+        "Su presencia en la moda urbana ha sido constante desde mediados del siglo XX."
+      ]
+    }
+  ]
+}

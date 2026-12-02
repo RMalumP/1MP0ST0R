@@ -1,0 +1,406 @@
+{
+  "id": "VIDEOJUEGOS",
+  "name": "VIDEOJUEGOS",
+  "words": [
+    {
+      "word": "Super Mario Bros. (plataformas de Nintendo, 1985)",
+      "hints": [
+        "Fontanero bigotudo que salva a una princesa del reino champiñón.",
+        "Un fontanero con gorra roja salta sobre enemigos como los goombas para rescatar a la princesa.",
+        "Título de 1985 con tuberías verdes y setas que hacen crecer al personaje principal."
+      ]
+    },
+    {
+      "word": "Tetris (puzzle de bloques soviético, 1984)",
+      "hints": [
+        "Juego ruso en el que hay que encajar piezas que caen para formar líneas completas.",
+        "Caen figuras geométricas de cuatro cuadritos que hay que colocar sin dejar huecos.",
+        "Su melodía de fondo es una canción folclórica rusa que casi todo el mundo reconoce."
+      ]
+    },
+    {
+      "word": "Pac-Man (arcade de maze chase de Namco, 1980)",
+      "hints": [
+        "Un personaje amarillo con forma de círculo que come puntos y huye de fantasmas.",
+        "Protagonista con boca redonda que recorre un laberinto devorando bolitas y evitando a cuatro monstruos.",
+        "Título japonés de 1980 cuyo protagonista redondo se volvió un icono de la cultura popular."
+      ]
+    },
+    {
+      "word": "The Legend of Zelda (aventura de Nintendo, 1986)",
+      "hints": [
+        "Un joven héroe llamado Link rescata a una princesa en el reino de Hyrule.",
+        "Espada, escudo y mazmorras en un mundo de Hyrule con un héroe de orejas puntiagudas.",
+        "Saga creada por Shigeru Miyamoto, con un héroe verde que busca fragmentos de una reliquia dorada."
+      ]
+    },
+    {
+      "word": "Donkey Kong (arcade de plataformas de Nintendo, 1981)",
+      "hints": [
+        "Un carpintero llamado Jumpman intenta rescatar a una dama de las garras de un gorila.",
+        "Gorila gigante que lanza barriles por las escaleras mientras un héroe intenta subir.",
+        "Creado por Shigeru Miyamoto en 1981, con un gorila que roba a una dama en lo alto de una obra."
+      ]
+    },
+    {
+      "word": "Street Fighter II (juego de lucha de Capcom, 1991)",
+      "hints": [
+        "Torneo de combate en el que se ejecutan golpes especiales con combinaciones de botones.",
+        "Ryu, Ken y Chun-Li pelean por todo el mundo en un título de 1991 con combos de golpes.",
+        "Su aparición en 1991 popularizó los combates uno contra uno en las salas recreativas."
+      ]
+    },
+    {
+      "word": "Mortal Kombat (juego de lucha violento de Midway, 1992)",
+      "hints": [
+        "Saga de combate famosa por sus ejecuciones sangrientas al final de cada pelea.",
+        "Peleas con un ninja de ropa amarilla y otro azul, y movimientos finales de gran brutalidad.",
+        "Sus gráficos con actores reales causaron polémica y llevaron a crear clasificaciones por edad."
+      ]
+    },
+    {
+      "word": "Sonic the Hedgehog (plataformas de Sega, 1991)",
+      "hints": [
+        "Un erizo azul muy veloz que corre a toda velocidad recogiendo anillos dorados.",
+        "Mascota de Sega que recoge anillos y atraviesa niveles de gran velocidad con un tono azul.",
+        "Erizo de zapatillas rojas que compitió con la gran mascota de la consola rival en los noventa."
+      ]
+    },
+    {
+      "word": "Final Fantasy VII (RPG de Squaresoft, 1997)",
+      "hints": [
+        "Un RPG de 1997 con un protagonista de espada enorme llamado Cloud.",
+        "Un joven mercenario con una espada gigante lucha contra la corporación Shinra en un mundo de energía.",
+        "Este título de rol japonés de 1997 pasó a la era de las consolas de 32 bits con gran éxito."
+      ]
+    },
+    {
+      "word": "Pokémon Rojo y Azul (RPG de monstruos de Game Freak, 1996)",
+      "hints": [
+        "Entrenadores capturan criaturas de bolsillo y combaten con ellas en una región.",
+        "Se capturan criaturas con bolas especiales y se evoluciona el equipo en una aventura portátil.",
+        "Lanzado en 1996 para la portátil, presentó a un ratón eléctrico amarillo muy popular."
+      ]
+    },
+    {
+      "word": "Minecraft (sandbox de construcción de Mojang, 2011)",
+      "hints": [
+        "Mundo cúbico donde se pueden extraer recursos y construir casi cualquier cosa.",
+        "Jugadores de bloques cuadrados excavan, cultivan y se defienden de criaturas durante la noche.",
+        "Creado por un desarrollador sueco, su mapa generado en cubos es uno de los juegos más vendidos."
+      ]
+    },
+    {
+      "word": "Grand Theft Auto V (mundo abierto de Rockstar, 2013)",
+      "hints": [
+        "Un juego de crímenes con tres protagonistas en una ciudad ficticia llamada Los Santos.",
+        "Atracos, coches y tres historias cruzadas en una gran ciudad de California ficticia.",
+        "Su ciudad de Los Santos se inspira en Los Ángeles y tuvo una enorme repercusión comercial."
+      ]
+    },
+    {
+      "word": "Call of Duty: Modern Warfare (shooter bélico de Infinity Ward, 2007)",
+      "hints": [
+        "Juego de guerra moderna con misiones intensas y campañas en varios países.",
+        "Fusiles, granadas y una historia de operaciones secretas en conflictos de actualidad.",
+        "Su campaña de 2007 se hizo famosa por una misión muy polémica en un aeropuerto."
+      ]
+    },
+    {
+      "word": "FIFA (simulador de fútbol de EA Sports, 1993)",
+      "hints": [
+        "Videojuego de fútbol de la compañía EA con equipos y ligas reales.",
+        "Serie anual de deporte del balón con cientos de equipos y jugadores con licencia.",
+        "Saga de EA que nació en 1993 y se actualiza cada temporada con las plantillas reales."
+      ]
+    },
+    {
+      "word": "Fortnite (battle royale de Epic Games, 2017)",
+      "hints": [
+        "Juego gratuito en el que cien jugadores caen en una isla y luchan hasta quedar uno.",
+        "Modo de supervivencia con construcción de muros y rampas, y el último en pie gana.",
+        "Lanzado en 2017, su estilo de construir en plena partida lo hizo muy popular entre adolescentes."
+      ]
+    },
+    {
+      "word": "League of Legends (MOBA de Riot Games, 2009)",
+      "hints": [
+        "Batalla online por equipos de cinco jugadores en un mapa con torres y campeones.",
+        "Cinco contra cinco en un campo de batalla donde hay que destruir la base del equipo rival.",
+        "Título de Riot con personajes llamados campeones que cada jugador elige al empezar la partida."
+      ]
+    },
+    {
+      "word": "World of Warcraft (MMORPG de Blizzard, 2004)",
+      "hints": [
+        "Mundo virtual de fantasía en línea con millones de jugadores y raids épicos.",
+        "Juego de rol masivo en línea con orcos, elfos y una gran expansión cada año.",
+        "Lanzado en 2004 por el estudio de Irvine, nació de la saga de estrategia que lo precedió."
+      ]
+    },
+    {
+      "word": "Counter-Strike (shooter táctico de Valve, 1999)",
+      "hints": [
+        "Partida por equipos de terroristas y antiterroristas que se enfrentan con armas reales.",
+        "Dos equipos se enfrentan en rondas, uno defendiendo bombas y otro intentando colocarlas.",
+        "Nació como una modificación de otro título de 1999 y se convirtió en un clásico de los torneos."
+      ]
+    },
+    {
+      "word": "Half-Life (shooter de ciencia ficción de Valve, 1998)",
+      "hints": [
+        "Un científico con gafas y casco lucha contra alienígenas en una instalación de investigación.",
+        "Gordon Freeman, un físico, sobrevive a una catástrofe en un laboratorio subterráneo.",
+        "Su innovador guion sin cortes en el lanzamiento de 1998 es un hito del género."
+      ]
+    },
+    {
+      "word": "Portal (puzzle en primera persona de Valve, 2007)",
+      "hints": [
+        "Un juego de pasillos y pistolas que crea agujeros para teletransportarse.",
+        "Con una pistola capaz de abrir pasajes, resuelves acertijos en un centro de pruebas.",
+        "Su IA irónica, GLaDOS, dirige pruebas en un laboratorio y se volvió muy querida por los jugadores."
+      ]
+    },
+    {
+      "word": "BioShock (shooter con narrativa de Irrational Games, 2007)",
+      "hints": [
+        "Shooter en una ciudad submarina creada por un visionario en los años cincuenta.",
+        "Rapture, una ciudad bajo el mar, donde los habitantes se transforman por la adicción a un gen.",
+        "Su historia tiene un giro muy famoso sobre la autoridad del jugador, que lo cambió todo."
+      ]
+    },
+    {
+      "word": "The Elder Scrolls V: Skyrim (RPG de mundo abierto de Bethesda, 2011)",
+      "hints": [
+        "Un RPG en un reino nórdico lleno de dragones y ciudades medievales.",
+        "En este reino helado puedes forjar armas, aprender gritos de dragón y explorar montañas nevadas.",
+        "Quinta entrega de la saga de rol de su estudio, con un continente helado y varias escuelas de magia."
+      ]
+    },
+    {
+      "word": "The Witcher 3: Wild Hunt (RPG de acción de CD Projekt, 2015)",
+      "hints": [
+        "Un cazador de monstruos llamado Geralt busca a su hija adoptiva en un mundo de fantasía.",
+        "Un brujo con dos espadas recorre un reino en guerra, cazando monstruos por encargo.",
+        "Una de las grandes obras de rol de 2015, con expansiones que añadieron nuevas regiones."
+      ]
+    },
+    {
+      "word": "Red Dead Redemption 2 (western de Rockstar, 2018)",
+      "hints": [
+        "Historia de un forajido en el salvaje Oeste americano con vaqueros y pistoleros.",
+        "Arthur Morgan y su banda huyen de la ley en una América de finales del siglo XIX.",
+        "Precuela de un juego de 2010 con paisajes amplios y un ritmo sosegado, ambientado en 1899."
+      ]
+    },
+    {
+      "word": "Dark Souls (RPG de acción difícil de FromSoftware, 2011)",
+      "hints": [
+        "Juego de caballeros y criaturas muy exigente, con muertes constantes y hogueras de descanso.",
+        "Un caballero no muerto debe enlazar las llamas para reavivar el mundo, y morirás muchas veces.",
+        "Su exigencia extrema y sus combates lentos dieron nombre a un estilo copiado en la industria."
+      ]
+    },
+    {
+      "word": "Bloodborne (RPG gótico de FromSoftware, 2015)",
+      "hints": [
+        "Juego de monstruos en una ciudad victoriana maldita, con cazadores y una luna sangrienta.",
+        "Cazadores en una ciudad de pesadilla con criaturas de noche, y una luna enfermiza sobre los tejados.",
+        "Creado por el mismo estudio que hizo Dark Souls, tiene un ritmo rápido y agresivo."
+      ]
+    },
+    {
+      "word": "God of War (2018) (acción norse de Santa Monica Studio)",
+      "hints": [
+        "Un guerrero que deja atrás su pasado griego y viaja por tierras nórdicas con su hijo.",
+        "Kratos y su hijo Atreus recorren un mundo mitológico helado con un hacha.",
+        "Su estilo de cámara en plano secuencia y el hacha de Kratos marcaron la saga en 2018."
+      ]
+    },
+    {
+      "word": "The Last of Us (aventura postapocalíptica de Naughty Dog, 2013)",
+      "hints": [
+        "Joel y Ellie viajan por Estados Unidos en un mundo arrasado por una infección.",
+        "Un superviviente protege a una adolescente en un mundo arrasado por hongos que dominan a las personas.",
+        "Su guion emotivo sobre una pareja improvisada en un país devastado la convirtió en referencia de 2013."
+      ]
+    },
+    {
+      "word": "Uncharted 2: Among Thieves (acción y plataformas de Naughty Dog, 2009)",
+      "hints": [
+        "Nathan Drake vuelve en una aventura de tesoros con persecuciones y saltos por todo el mundo.",
+        "Un cazatesoros con piqueta y gancho atraviesa ciudades y montañas en busca de una antigua reliquia.",
+        "Este título de 2009 mezcla combates de disparos y escalada con gran espectacularidad."
+      ]
+    },
+    {
+      "word": "Assassin's Creed II (acción sigilo de Ubisoft, 2009)",
+      "hints": [
+        "Un asesino de la Italia renacentista que escala edificios y se mueve entre multitudes.",
+        "Ezio Auditore recorre ciudades italianas con su capa, luchando contra la familia Borgia.",
+        "Este título de 2009 fue una secuela con Florencia y Venecia como escenario principal."
+      ]
+    },
+    {
+      "word": "Halo: Combat Evolved (shooter de ciencia ficción de Bungie, 2001)",
+      "hints": [
+        "Shooter de Microsoft ambientado en un anillo artificial, combatiendo con el Jefe Maestro.",
+        "El Jefe Maestro, con su armadura verde, pelea contra alienígenas en un anillo artificial.",
+        "Su lanzamiento de 2001 con Xbox fue un éxito que cambió los juegos de disparos de consola."
+      ]
+    },
+    {
+      "word": "Gears of War (shooter en tercera persona de Epic Games, 2006)",
+      "hints": [
+        "Soldados con armaduras gigantes y motosierras luchan contra criaturas subterráneas llamadas Locust.",
+        "Marcus Fenix y su escuadrón combaten a los locust en un planeta con guerra prolongada.",
+        "Su motosierra de cadena para matar enemigos se volvió una seña de identidad de la serie."
+      ]
+    },
+    {
+      "word": "Metal Gear Solid (sigilo de Kojima Productions, 1998)",
+      "hints": [
+        "Un agente de sigilo se infiltra en una base nevada para detener a unos terroristas.",
+        "Un soldado se mueve oculto entre cajas y guardias, evitando a los enemigos en silencio.",
+        "Su guion cinematográfico y sus cajas de cartón lo convirtieron en un clásico de 1998."
+      ]
+    },
+    {
+      "word": "Resident Evil 2 (survival horror de Capcom, 1998)",
+      "hints": [
+        "Una comisaría de una ciudad infectada llena de zombis y cerraduras con claves.",
+        "Leon y Claire escapan de una ciudad infestada de muertos vivientes y puertas que deben abrir.",
+        "Su remake de 2019 es muy celebrado por su iluminación y el diseño de sus escenarios."
+      ]
+    },
+    {
+      "word": "Silent Hill 2 (horror psicológico de Konami, 2001)",
+      "hints": [
+        "Un viudo recibe una carta de su esposa fallecida y se adentra en una ciudad brumosa.",
+        "James busca a su mujer muerta en una localidad envuelta en niebla y sombras.",
+        "Su niebla y sus monstruos simbólicos la convierten en una obra clave del género de 2001."
+      ]
+    },
+    {
+      "word": "Castlevania: Symphony of the Night (metroidvania de Konami, 1997)",
+      "hints": [
+        "Un cazavampiros, Alucard, explora un castillo enorme lleno de monstruos y mapas.",
+        "Su castillo laberíntico se abre por zonas con nuevas habilidades, con el hijo de Drácula como protagonista.",
+        "Lanzado en 1997 para PlayStation, muestra un castillo gótico que se descubre poco a poco."
+      ]
+    },
+    {
+      "word": "Metroid (acción y exploración de Nintendo, 1986)",
+      "hints": [
+        "Una cazarrecompensas espacial con armadura voluminosa recorre un planeta alienígena.",
+        "Samus, una heroína con armadura, recorre planetas alienígenas para cazar criaturas peligrosas.",
+        "Lanzada en 1986, su final revela que la cazarrecompensas protagonista es una mujer."
+      ]
+    },
+    {
+      "word": "Doom (shooter en primera persona de id Software, 1993)",
+      "hints": [
+        "Un marine espacial lucha contra demonios en Marte con escopeta y motosierra.",
+        "Un soldado sin nombre se enfrenta a un ejército infernal en una base lunar.",
+        "Su motor gráfico y su violencia causaron polémica en 1993 y se convirtió en una referencia."
+      ]
+    },
+    {
+      "word": "Quake (shooter 3D de id Software, 1996)",
+      "hints": [
+        "Shooter de finales de los noventa con monstruos en mundos tenebrosos y armas pesadas.",
+        "Un cazador de demonios se abre paso por dimensiones oscuras con cohetes y un rayo.",
+        "Lanzado en 1996 por los creadores de Doom, fue pionero en el juego en red y en 3D real."
+      ]
+    },
+    {
+      "word": "StarCraft (estrategia en tiempo real de Blizzard, 1998)",
+      "hints": [
+        "Juego espacial de tres razas enfrentadas: terrans, zerg y protoss.",
+        "Tres razas combaten por el control de la galaxia, con recursos y tropas que construyes.",
+        "Lanzado en 1998, su equilibrio de unidades lo convirtió en un referente del deporte electrónico en Corea."
+      ]
+    },
+    {
+      "word": "Age of Empires II (estrategia histórica de Ensemble Studios, 1999)",
+      "hints": [
+        "Juego en el que se construye una civilización, se recolectan recursos y se conquista al rival.",
+        "Pueblos de la Edad Media, arqueros y castillos, con aldeanos que recolectan oro y madera.",
+        "Lanzado en 1999, sus campañas recrean varias culturas con gran detalle."
+      ]
+    },
+    {
+      "word": "Civilization VI (estrategia por turnos de Firaxis, 2016)",
+      "hints": [
+        "Juego de construir un imperio a lo largo de la historia, desde la antigüedad hasta la era moderna.",
+        "Conduces a una nación desde la Edad de Piedra y compites por la ciencia, la cultura o la conquista.",
+        "Su sexta entrega añade la religión y los distritos a la fórmula clásica del género de 2016."
+      ]
+    },
+    {
+      "word": "SimCity (simulador de construcción de Maxis, 1989)",
+      "hints": [
+        "Un alcalde gestiona una ciudad con carreteras, servicios y presupuesto.",
+        "Diseñas barrios, zonas industriales y cañerías, mientras los ciudadanos se quejan.",
+        "Juego de 1989 que inspiró a otros títulos de urbanismo, en el que hay que cuidar el dinero."
+      ]
+    },
+    {
+      "word": "The Sims (simulador de vida de Maxis, 2000)",
+      "hints": [
+        "Juego en el que controlas a personas virtuales que tienen necesidades y deseos cotidianos.",
+        "Familias virtuales deben cuidar su hambre, sus relaciones y su casa, mientras se mueven por el barrio.",
+        "Su creador, Will Wright, también diseñó una famosa saga de urbanismo."
+      ]
+    },
+    {
+      "word": "Tony Hawk's Pro Skater (deportes extremos de Neversoft, 1999)",
+      "hints": [
+        "Juego de patinaje con trucos aéreos en skate, con un famoso patinador estadounidense.",
+        "Ejecutas acrobacias sobre una tabla con ruedas, combinando trucos en rampas y barandillas.",
+        "Lanzado en 1999, dio un impulso enorme a los juegos de monopatín con trucos encadenados."
+      ]
+    },
+    {
+      "word": "Gran Turismo (simulador de carreras de Polyphony Digital, 1997)",
+      "hints": [
+        "Saga de coches reales de PlayStation con circuitos y un modo de competición muy completo.",
+        "Conduces coches reales por circuitos y puedes ajustar los motores, neumáticos y la suspensión.",
+        "Su realismo al volante y su gran variedad de vehículos la hicieron pionera en 1997."
+      ]
+    },
+    {
+      "word": "Need for Speed: Underground (carreras urbanas de EA, 2003)",
+      "hints": [
+        "Juego de coches en el que compites en calles de ciudad con tuning y persecuciones con la policía.",
+        "Modificas tu coche con piezas llamativas y recorres una metrópolis nocturna en competiciones ilegales.",
+        "Lanzado en 2003, fue un hito del tuning en la era de los videojuegos."
+      ]
+    },
+    {
+      "word": "Street of Rage (beat 'em up de Sega, 1991)",
+      "hints": [
+        "Beat 'em up de 1991 de Sega para Mega Drive.",
+        "Dos protagonistas, Axel y Blaze, se enfrentan al crimen organizado de una ciudad.",
+        "Su banda sonora electrónica es muy recordada y la mezcla de pelea y ritmo la hace única."
+      ]
+    },
+    {
+      "word": "GoldenEye 007 (shooter de Rare para N64, 1997)",
+      "hints": [
+        "Shooter en primera persona de 1997 para Nintendo 64, con misiones de espionaje.",
+        "Basado en la película de 1995 de la saga de espías del agente británico.",
+        "Su modo multijugador de pantalla dividida la convirtió en una referencia de los juegos de 1997."
+      ]
+    },
+    {
+      "word": "Super Smash Bros. Ultimate (lucha de personajes de Nintendo, 2018)",
+      "hints": [
+        "Juego en el que personajes famosos de muchas sagas se enfrentan en un combate de plataformas.",
+        "Combatientes de muchas sagas se pelean en escenarios conocidos, empujándose fuera de la pantalla.",
+        "Lanzado en 2018, reúne a un enorme elenco de héroes de videojuegos en un crossover de combate."
+      ]
+    }
+  ]
+}

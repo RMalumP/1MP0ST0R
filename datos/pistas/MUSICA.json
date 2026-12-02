@@ -1,0 +1,1718 @@
+{
+  "id": "MUSICA",
+  "name": "MUSICA",
+  "words": [
+    {
+      "word": "Los Beatles (grupo de rock británico de los años 60)",
+      "hints": [
+        "Grupo británico de rock de Liverpool, de los más influyentes de la historia.",
+        "Ganaron fama en los años sesenta y tienen el álbum Abbey Road de 1969.",
+        "Su primer sencillo en Estados Unidos fue I Want to Hold Your Hand en 1964."
+      ]
+    },
+    {
+      "word": "Queen (banda británica de rock liderada por Freddie Mercury)",
+      "hints": [
+        "Banda británica de rock con Freddie Mercury como vocalista.",
+        "Su canción Bohemian Rhapsody es uno de los grandes éxitos de los años setenta.",
+        "Sus conciertos de Live Aid en 1985 son una de sus actuaciones más recordadas."
+      ]
+    },
+    {
+      "word": "The Rolling Stones (grupo británico de rock y blues)",
+      "hints": [
+        "Banda británica de rock formada en Londres en 1962.",
+        "Su vocalista Mick Jagger y su guitarrista Keith Richards son los fundadores.",
+        "Su canción Paint It Black es una de sus grandes obras de los sesenta."
+      ]
+    },
+    {
+      "word": "Led Zeppelin (banda británica de rock duro y blues)",
+      "hints": [
+        "Banda británica de rock formada en Londres en 1968.",
+        "Su canción Stairway to Heaven es una de las más famosas de la historia del rock.",
+        "Se separó poco después de la muerte de su baterista en 1980."
+      ]
+    },
+    {
+      "word": "Pink Floyd (grupo británico de rock progresivo)",
+      "hints": [
+        "Banda británica de rock progresivo con álbumes conceptuales como The Wall.",
+        "Su álbum The Dark Side of the Moon de 1973 es uno de los más vendidos del rock.",
+        "Su canción Wish You Were Here da nombre a otro de sus discos."
+      ]
+    },
+    {
+      "word": "The Who (banda británica de rock y ópera rock)",
+      "hints": [
+        "Banda británica de rock formada en Londres en los años sesenta.",
+        "Su disco Tommy, de 1969, es uno de sus trabajos más citados.",
+        "Destrozaban sus instrumentos en el escenario como parte de su espectáculo."
+      ]
+    },
+    {
+      "word": "AC/DC (grupo australiano de hard rock)",
+      "hints": [
+        "Banda australiana de hard rock formada en Sídney en 1973.",
+        "Su álbum Back in Black de 1980 es uno de los más vendidos de la historia.",
+        "Su vocalista Bon Scott murió en 1980 y fue reemplazado por Brian Johnson."
+      ]
+    },
+    {
+      "word": "Nirvana (banda estadounidense de grunge)",
+      "hints": [
+        "Banda estadounidense de grunge formada en Aberdeen, Washington, en 1987.",
+        "Su segundo trabajo de gran éxito llevó su estilo al gran público de los noventa.",
+        "Su líder Kurt Cobain murió en 1994."
+      ]
+    },
+    {
+      "word": "Metallica (grupo estadounidense de thrash metal)",
+      "hints": [
+        "Banda estadounidense de thrash metal formada en Los Ángeles en 1981.",
+        "Su trabajo de 1991, de tono negro, es de los más vendidos de su estilo.",
+        "Su canción Enter Sandman es uno de sus grandes éxitos."
+      ]
+    },
+    {
+      "word": "Guns N' Roses (banda estadounidense de hard rock)",
+      "hints": [
+        "Banda estadounidense de hard rock formada en Los Ángeles en 1985.",
+        "Su álbum Appetite for Destruction de 1987 es uno de los discos de rock más vendidos.",
+        "Su vocalista Axl Rose y su guitarrista Slash son las figuras principales."
+      ]
+    },
+    {
+      "word": "Foo Fighters (grupo estadounidense de rock alternativo)",
+      "hints": [
+        "Banda estadounidense de rock alternativo liderada por Dave Grohl.",
+        "Dave Grohl fue batería de Nirvana antes de fundar esta banda en 1994.",
+        "Su canción Everlong es uno de sus temas más conocidos."
+      ]
+    },
+    {
+      "word": "Pearl Jam (banda estadounidense de grunge)",
+      "hints": [
+        "Banda estadounidense de grunge formada en Seattle en 1990.",
+        "Su primer trabajo de 1991 es uno de los referentes de su estilo.",
+        "Su vocalista se hizo conocido con esta formación de Seattle."
+      ]
+    },
+    {
+      "word": "Green Day (grupo estadounidense de punk rock)",
+      "hints": [
+        "Banda estadounidense de punk rock formada en Berkeley en 1987.",
+        "Su álbum American Idiot de 2004 es uno de sus discos más conocidos.",
+        "Su canción Basket Case es uno de sus grandes éxitos de los noventa."
+      ]
+    },
+    {
+      "word": "Red Hot Chili Peppers (banda estadounidense de funk rock)",
+      "hints": [
+        "Banda estadounidense de funk rock formada en Los Ángeles en 1983.",
+        "Su vocalista Anthony Kiedis y su bajista Flea son figuras clave del grupo.",
+        "Su canción Californication da nombre a uno de sus discos de 1999."
+      ]
+    },
+    {
+      "word": "U2 (grupo irlandés de rock)",
+      "hints": [
+        "Banda irlandesa de rock formada en Dublín en 1976.",
+        "Su vocalista y su guitarrista son fundadores de la formación.",
+        "Su álbum The Joshua Tree de 1987 es uno de sus discos más famosos."
+      ]
+    },
+    {
+      "word": "Coldplay (banda británica de rock alternativo)",
+      "hints": [
+        "Banda británica de rock alternativo formada en Londres en 1996.",
+        "Su vocalista es el líder de esta formación de los dos mil.",
+        "Su canción Yellow es uno de sus primeros grandes éxitos."
+      ]
+    },
+    {
+      "word": "Radiohead (grupo británico de rock experimental)",
+      "hints": [
+        "Banda británica de rock alternativo formada en Abingdon en 1985.",
+        "Su álbum OK Computer de 1997 es uno de los discos más alabados de su época.",
+        "Su vocalista Thom Yorke es conocido por su voz característica."
+      ]
+    },
+    {
+      "word": "Oasis (banda británica de britpop)",
+      "hints": [
+        "Banda británica de britpop formada en Mánchester en 1991.",
+        "Sus hermanos Liam y Noel Gallagher fueron los líderes del grupo.",
+        "Su álbum (What's the Story) Morning Glory? de 1995 es uno de sus discos más vendidos."
+      ]
+    },
+    {
+      "word": "Blur (grupo británico de britpop)",
+      "hints": [
+        "Banda británica de britpop formada en Londres en 1988.",
+        "Su rivalidad con Oasis marcó los noventa.",
+        "Su canción Song 2 es uno de sus temas más conocidos."
+      ]
+    },
+    {
+      "word": "The Smiths (banda británica de rock alternativo)",
+      "hints": [
+        "Banda británica de rock alternativo formada en Mánchester en 1982.",
+        "Su vocalista Morrissey y su guitarrista Johnny Marr fueron sus líderes.",
+        "Su álbum The Queen Is Dead de 1986 es uno de los discos más queridos de los ochenta."
+      ]
+    },
+    {
+      "word": "The Cure (grupo británico de post-punk y rock gótico)",
+      "hints": [
+        "Banda británica de rock gótico y post-punk formada en Crawley en 1978.",
+        "Su vocalista Robert Smith es conocido por su maquillaje y pelo desordenado.",
+        "Su canción Lovesong es uno de sus grandes éxitos de los ochenta."
+      ]
+    },
+    {
+      "word": "The Police (banda británica de new wave y rock)",
+      "hints": [
+        "Banda británica de rock y reggae formada en Londres en 1977.",
+        "Su vocalista Sting fue después un gran artista en solitario.",
+        "Su canción Every Breath You Take es uno de sus grandes éxitos de los ochenta."
+      ]
+    },
+    {
+      "word": "R.E.M. (grupo estadounidense de rock alternativo)",
+      "hints": [
+        "Banda estadounidense de rock alternativo formada en Athens, Georgia, en 1980.",
+        "Su álbum Automatic for the People de 1992 es uno de sus discos más conocidos.",
+        "Su canción Losing My Religion es uno de sus temas más famosos."
+      ]
+    },
+    {
+      "word": "Bruce Springsteen (cantautor estadounidense de rock)",
+      "hints": [
+        "Cantautor estadounidense de rock, conocido como The Boss.",
+        "Su álbum Born in the U.S.A. de 1984 es uno de los discos más vendidos de su carrera.",
+        "Su canción Born to Run es uno de sus grandes himnos de rock."
+      ]
+    },
+    {
+      "word": "Bob Dylan (cantautor estadounidense de folk rock)",
+      "hints": [
+        "Cantautor estadounidense de folk y rock, Premio Nobel de Literatura en 2016.",
+        "Su canción Blowin' in the Wind es un himno del movimiento de los derechos civiles.",
+        "Su álbum Highway 61 Revisited de 1965 incluye un tema que marcó el rock."
+      ]
+    },
+    {
+      "word": "Elvis Presley (cantante estadounidense de rock and roll)",
+      "hints": [
+        "Cantante estadounidense de rock and roll, conocido como El Rey.",
+        "Su éxito Heartbreak Hotel es uno de sus primeros grandes números uno.",
+        "Su casa en Tennessee se llama Graceland y allí murió en 1977."
+      ]
+    },
+    {
+      "word": "Michael Jackson (cantante estadounidense de pop, rey del pop)",
+      "hints": [
+        "Cantante estadounidense de pop, conocido como El Rey del Pop.",
+        "Su álbum Thriller de 1982 es uno de los más vendidos de la historia.",
+        "Su canción Billie Jean es uno de sus grandes éxitos de los ochenta."
+      ]
+    },
+    {
+      "word": "Madonna (cantante estadounidense de pop)",
+      "hints": [
+        "Cantante estadounidense de pop, conocida como La Reina del Pop.",
+        "Ha vendido millones de discos en varias décadas de carrera.",
+        "Su canción Like a Prayer es uno de sus éxitos más conocidos."
+      ]
+    },
+    {
+      "word": "Beyoncé (cantante estadounidense de R&B y pop)",
+      "hints": [
+        "Cantante y actriz estadounidense, ganadora de varios Grammy.",
+        "Empezó su carrera en el grupo Destiny's Child.",
+        "Su álbum Lemonade de 2016 fue un gran éxito de crítica y público."
+      ]
+    },
+    {
+      "word": "Taylor Swift (cantante estadounidense de pop y country)",
+      "hints": [
+        "Cantautora estadounidense de pop y country, con varios discos de éxito.",
+        "Su álbum 1989 de 2014 es uno de sus discos más vendidos.",
+        "Su canción Shake It Off es uno de sus grandes éxitos de pop."
+      ]
+    },
+    {
+      "word": "Lady Gaga (cantante estadounidense de pop)",
+      "hints": [
+        "Cantante estadounidense de pop, conocida por sus looks extravagantes.",
+        "Su álbum The Fame de 2008 es uno de sus primeros éxitos.",
+        "Su canción Bad Romance es uno de sus temas más conocidos."
+      ]
+    },
+    {
+      "word": "Britney Spears (cantante estadounidense de pop)",
+      "hints": [
+        "Cantante estadounidense de pop, de los iconos de finales de los noventa.",
+        "Su álbum Baby One More Time de 1998 la hizo famosa.",
+        "Su canción Toxic es uno de sus éxitos del siglo veintiuno."
+      ]
+    },
+    {
+      "word": "Whitney Houston (cantante estadounidense de pop y soul)",
+      "hints": [
+        "Cantante estadounidense de pop y soul, con una voz muy potente.",
+        "Su versión de I Will Always Love You fue un gran éxito de los noventa.",
+        "Su papel en la película The Bodyguard la hizo muy conocida."
+      ]
+    },
+    {
+      "word": "Mariah Carey (cantante estadounidense de pop y R&B)",
+      "hints": [
+        "Cantante estadounidense de pop y R&B, con gran rango vocal.",
+        "Su canción We Belong Together fue un gran éxito de 2005.",
+        "Es conocida por sus notas muy agudas y su gran voz."
+      ]
+    },
+    {
+      "word": "Prince (cantante estadounidense de pop, funk y rock)",
+      "hints": [
+        "Cantante estadounidense de funk, pop y rock, de Minneapolis.",
+        "Su álbum Purple Rain de 1984 es uno de los más vendidos de los ochenta.",
+        "Su canción Purple Rain le dio nombre a una película."
+      ]
+    },
+    {
+      "word": "David Bowie (cantante británico de rock y pop artístico)",
+      "hints": [
+        "Cantante británico de rock, conocido por sus cambios de imagen.",
+        "Su alter ego Ziggy Stardust es uno de sus personajes más famosos.",
+        "Su canción Heroes es un himno de los setenta."
+      ]
+    },
+    {
+      "word": "Freddie Mercury (cantante británico de Queen)",
+      "hints": [
+        "Vocalista de la banda Queen, de origen en Zanzíbar.",
+        "Nació en Zanzíbar y su voz es considerada una de las mejores del rock.",
+        "Murió en 1991 y dio su último gran concierto con su banda."
+      ]
+    },
+    {
+      "word": "Mick Jagger (vocalista de The Rolling Stones)",
+      "hints": [
+        "Vocalista de The Rolling Stones, de Dartford.",
+        "Es el cantante de la banda desde su formación en 1962.",
+        "Su baile en el escenario es muy reconocible."
+      ]
+    },
+    {
+      "word": "Jim Morrison (vocalista de The Doors)",
+      "hints": [
+        "Vocalista de The Doors, de Estados Unidos, muy conocido en los sesenta.",
+        "Murió en París en 1971 a los 27 años.",
+        "Su tumba está en el cementerio parisino de Père Lachaise."
+      ]
+    },
+    {
+      "word": "Kurt Cobain (vocalista de Nirvana)",
+      "hints": [
+        "Vocalista y guitarrista de Nirvana, de Aberdeen.",
+        "Lideró el grunge y murió en 1994.",
+        "Su hija Frances es la hija de una cantante de otro grupo famoso."
+      ]
+    },
+    {
+      "word": "Jimmy Hendrix (guitarrista estadounidense de rock psicodélico)",
+      "hints": [
+        "Guitarrista estadounidense de rock, uno de los más influyentes de la historia.",
+        "Tocó su instrumento en un festival famoso de 1969.",
+        "Murió en Londres en 1970."
+      ]
+    },
+    {
+      "word": "Eric Clapton (guitarrista británico de blues rock)",
+      "hints": [
+        "Guitarrista británico de blues y rock, conocido como Slowhand.",
+        "Su canción Layla es uno de sus grandes éxitos de los setenta.",
+        "Fue miembro de Cream y de Blind Faith antes de su carrera en solitario."
+      ]
+    },
+    {
+      "word": "Carlos Santana (guitarrista mexicano-estadounidense de rock latino)",
+      "hints": [
+        "Guitarrista mexicano de rock latino y de Santana, nacido en Autlán.",
+        "Su álbum Supernatural de 1999 ganó varios Grammy.",
+        "Su canción Smooth es uno de sus grandes éxitos de los noventa."
+      ]
+    },
+    {
+      "word": "Slash (guitarrista británico-estadounidense de Guns N' Roses)",
+      "hints": [
+        "Guitarrista británico-estadounidense de Guns N' Roses, con sombrero de copa.",
+        "Su solo en Sweet Child O' Mine es muy célebre.",
+        "Tocó en otra banda de rock después de su grupo principal."
+      ]
+    },
+    {
+      "word": "Tony Iommi (guitarrista británico de Black Sabbath)",
+      "hints": [
+        "Guitarrista británico, fundador del grupo de heavy metal Black Sabbath.",
+        "Su instrumento sufrió un accidente en una fábrica y tuvo que adaptarse.",
+        "Es el fundador de su formación oscura desde 1968."
+      ]
+    },
+    {
+      "word": "Eddie Van Halen (guitarrista neerlandés-estadounidense de Van Halen)",
+      "hints": [
+        "Guitarrista estadounidense, fundador de la banda Van Halen.",
+        "Tocó con una técnica innovadora de toque con ambas manos.",
+        "Su canción Jump es uno de los grandes éxitos de su banda."
+      ]
+    },
+    {
+      "word": "John Lennon (cantautor británico, miembro de Beatles)",
+      "hints": [
+        "Cantautor británico, miembro de Los Beatles y gran líder de la banda.",
+        "Compuso una canción de paz en 1971 tras su etapa en un grupo célebre.",
+        "Fue asesinado en Nueva York en 1980."
+      ]
+    },
+    {
+      "word": "Paul McCartney (cantautor británico, exbeatle)",
+      "hints": [
+        "Cantautor británico, miembro de Los Beatles y bajista del grupo.",
+        "Compuso Yesterday, una de las canciones más versionadas de la historia.",
+        "Formó la banda Wings tras la separación de Los Beatles."
+      ]
+    },
+    {
+      "word": "Bob Marley (cantante jamaicano de reggae)",
+      "hints": [
+        "Cantautor jamaicano de reggae, muy conocido en todo el mundo.",
+        "Su canción No Woman, No Cry es uno de sus grandes temas.",
+        "Fue un símbolo de su género y lideró a un conjunto de Kingston."
+      ]
+    },
+    {
+      "word": "Shakira (cantante colombiana de pop y rock en español y inglés)",
+      "hints": [
+        "Cantautora colombiana de pop y rock, de Barranquilla.",
+        "Su álbum Laundry Service de 2001 la dio a conocer en el mercado internacional.",
+        "Su canción Waka Waka fue el himno del Mundial de fútbol de 2010."
+      ]
+    },
+    {
+      "word": "Ricky Martin (cantante puertorriqueño de pop latino)",
+      "hints": [
+        "Cantante puertorriqueño de pop latino, con gran éxito en los noventa.",
+        "Su canción Livin' la Vida Loca es uno de sus mayores éxitos internacionales.",
+        "Antes de su carrera en solitario fue miembro de Menudo."
+      ]
+    },
+    {
+      "word": "Enrique Iglesias (cantante español de pop latino)",
+      "hints": [
+        "Cantante español de pop latino, hijo de Julio Iglesias.",
+        "Su canción Bailando es uno de sus éxitos más reconocidos en el mundo.",
+        "Nació en Madrid y se ha afincado en Miami."
+      ]
+    },
+    {
+      "word": "Julio Iglesias (cantante español de balada romántica)",
+      "hints": [
+        "Cantante español de baladas y pop latino, de Madrid.",
+        "Vendió millones de discos en varios idiomas.",
+        "Su hijo es también un intérprete de éxito."
+      ]
+    },
+    {
+      "word": "Alejandro Sanz (cantautor español de pop y flamenco)",
+      "hints": [
+        "Cantautor español de pop, de Madrid, con muchos premios Grammy.",
+        "Su canción Corazón partío es uno de sus grandes éxitos de los noventa.",
+        "Tiene varios premios Grammy latinos y es muy conocido en Latinoamérica."
+      ]
+    },
+    {
+      "word": "Rosalía (cantante española de flamenco pop)",
+      "hints": [
+        "Cantante española de flamenco y pop, de Sant Esteve Sesrovires.",
+        "Su álbum El mal querer de 2018 fue muy elogiado por la crítica.",
+        "Su canción Malamente es uno de sus éxitos más conocidos."
+      ]
+    },
+    {
+      "word": "C. Tangana (rapero y cantante español de fusión)",
+      "hints": [
+        "Cantante español de pop y rap, de Madrid.",
+        "Su álbum El madrileño de 2019 fue un gran éxito.",
+        "Su canción Tú me dejaste de querer es uno de sus temas más conocidos."
+      ]
+    },
+    {
+      "word": "Joaquín Sabina (cantautor español de rock y poesía)",
+      "hints": [
+        "Cantautor español de Úbeda, muy conocido por sus canciones de Jaén.",
+        "Su canción Y sin embargo es uno de sus temas más conocidos.",
+        "Es un referente de la canción de autor de su país."
+      ]
+    },
+    {
+      "word": "Joan Manuel Serrat (cantautor español de la Nova Cançó)",
+      "hints": [
+        "Cantautor catalán en catalán y castellano, de Barcelona.",
+        "Su canción Mediterráneo es uno de sus grandes temas de los setenta.",
+        "Ganó el Premio de la Crítica en varias ocasiones."
+      ]
+    },
+    {
+      "word": "Pablo Alborán (cantautor español de balada pop)",
+      "hints": [
+        "Cantante español de pop, de Málaga, con voz muy suave.",
+        "Su canción Solamente tú es uno de sus éxitos más conocidos.",
+        "Tiene varios premios Latin Grammy."
+      ]
+    },
+    {
+      "word": "David Bisbal (cantante español de pop, ex-OT)",
+      "hints": [
+        "Cantante español de pop, de Almería, ganador de Operación Triunfo.",
+        "Su álbum Bulevar de 2005 es uno de sus discos más vendidos.",
+        "Su canción Ave María es uno de sus primeros éxitos."
+      ]
+    },
+    {
+      "word": "Melendi (cantautor español de rumba y pop)",
+      "hints": [
+        "Cantautor español de pop, de Oviedo, de la región de Asturias.",
+        "Su canción Me enamoro de ti es uno de sus grandes éxitos.",
+        "Tiene varios discos de éxito en su país."
+      ]
+    },
+    {
+      "word": "Manuel Carrasco (cantautor español de pop flamenco)",
+      "hints": [
+        "Cantautor español de pop flamenco.",
+        "Su música mezcla melodías con letras de corte sentimental.",
+        "Ha tenido gran presencia en la radio de su país durante su carrera."
+      ]
+    },
+    {
+      "word": "Aitana (cantante española de pop)",
+      "hints": [
+        "Cantante española de pop, de Alcoy, ganadora de Operación Triunfo.",
+        "Su álbum Alien de 2020 fue un gran éxito.",
+        "Es una de las voces del pop actual de su país."
+      ]
+    },
+    {
+      "word": "Ana Mena (cantante española de pop y reguetón)",
+      "hints": [
+        "Cantante española de pop y reguetón con voz potente.",
+        "Mezcla melodías pop con ritmos urbanos en sus temas.",
+        "Ha tenido éxito en su país y en el mercado latino durante la última década."
+      ]
+    },
+    {
+      "word": "Lola Índigo (cantante española de pop urbano)",
+      "hints": [
+        "Cantante española de pop urbano.",
+        "Su música combina el pop con ritmos de baile y letras directas.",
+        "Se dio a conocer en parte gracias a su presencia en las redes sociales."
+      ]
+    },
+    {
+      "word": "Mónica Naranjo (cantante española de pop electrónico y rock)",
+      "hints": [
+        "Cantante española de pop, de Barcelona.",
+        "Su canción Sobreviviré es uno de sus grandes éxitos de los noventa.",
+        "Su carrera empezó en televisión con un concurso musical."
+      ]
+    },
+    {
+      "word": "Raphael (cantante español de balada romántica)",
+      "hints": [
+        "Cantante español de ópera y canción melódica, de Linares.",
+        "Su canción Yo soy aquel es uno de sus grandes éxitos.",
+        "Es conocido por sus grandes conciertos y su voz potente."
+      ]
+    },
+    {
+      "word": "Isabel Pantoja (cantante española de copla)",
+      "hints": [
+        "Cantante española de copla y pop, de Sevilla.",
+        "Su canción Marinero de luces es uno de sus éxitos más conocidos.",
+        "Su trayectoria incluye muchos éxitos de la tradición popular."
+      ]
+    },
+    {
+      "word": "Camilo Sesto (cantante español de balada y pop)",
+      "hints": [
+        "Cantante español de pop y musicales, de Alcoy.",
+        "Su canción Vivir así es uno de sus grandes éxitos de los setenta.",
+        "Escribió musicales famosos en su país."
+      ]
+    },
+    {
+      "word": "Nino Bravo (cantante español de balada romántica)",
+      "hints": [
+        "Cantante español de baladas de los años sesenta y setenta, de Valencia.",
+        "Su canción Libre es uno de sus grandes éxitos.",
+        "Murió en un accidente de tráfico en 1973."
+      ]
+    },
+    {
+      "word": "Los Chichos (grupo español de rumba flamenca)",
+      "hints": [
+        "Grupo español de rumba, de Jerez de la Frontera.",
+        "Su canción Hermano es uno de sus temas más conocidos.",
+        "Son un conjunto de la tradición andaluza."
+      ]
+    },
+    {
+      "word": "Los Chunguitos (grupo español de rumba)",
+      "hints": [
+        "Grupo español de rumba, de Madrid.",
+        "Su canción Yo no sé mañana es uno de sus éxitos.",
+        "Son un conjunto de larga trayectoria en su tradición."
+      ]
+    },
+    {
+      "word": "Estopa (dúo español de rumba rock)",
+      "hints": [
+        "Dúo español de rumba y rock, de Cornellà de Llobregat.",
+        "Su álbum de 1999 es uno de sus discos clave.",
+        "Son los hermanos David y José Manuel Muñoz."
+      ]
+    },
+    {
+      "word": "El Canto del Loco (grupo español de pop rock)",
+      "hints": [
+        "Grupo español de pop rock formado en Madrid en 1998.",
+        "Su canción Zapatillas es uno de sus temas más conocidos.",
+        "Su vocalista Dani Martín es también actor."
+      ]
+    },
+    {
+      "word": "Hombres G (grupo español de pop rock de los 80)",
+      "hints": [
+        "Grupo español de pop rock formado en Madrid en 1982.",
+        "Su canción Devuélveme a mi chica es uno de sus grandes éxitos de los ochenta.",
+        "Su vocalista es una de las voces más conocidas del pop de su país."
+      ]
+    },
+    {
+      "word": "Mecano (grupo español de pop tecno de los 80)",
+      "hints": [
+        "Grupo español de pop tecno de los 80.",
+        "Se formó en Madrid a comienzos de los años ochenta.",
+        "Su éxito Hijo de la luna dio la vuelta al mundo hispano en su época."
+      ]
+    },
+    {
+      "word": "La Oreja de Van Gogh (grupo español de pop melódico)",
+      "hints": [
+        "Grupo español de pop rock formado en San Sebastián en 1996.",
+        "Su canción Puedes contar conmigo es uno de sus temas más conocidos.",
+        "Su vocalista es Amaia Montero."
+      ]
+    },
+    {
+      "word": "Amaral (dúo español de rock alternativo)",
+      "hints": [
+        "Dúo español de pop rock formado en Zaragoza en 1998.",
+        "Su canción Sin ti no soy nada es uno de sus éxitos más conocidos.",
+        "Sus vocalistas son una mujer y un hombre del grupo."
+      ]
+    },
+    {
+      "word": "Fito y Fitipaldis (grupo español de rock)",
+      "hints": [
+        "Grupo español de rock formado en Cádiz en 1995.",
+        "Su canción Soldadito marinero es uno de sus temas más conocidos.",
+        "Su vocalista es también un referente del rock de su país."
+      ]
+    },
+    {
+      "word": "Platero y Tú (grupo español de rock urbano)",
+      "hints": [
+        "Grupo español de rock urbano.",
+        "Su nombre recuerda a una obra literaria clásica del idioma.",
+        "Sus letras hablan de la vida cotidiana de la ciudad y del día a día."
+      ]
+    },
+    {
+      "word": "Extremoduro (grupo español de rock transgresor)",
+      "hints": [
+        "Grupo español de rock formado en Plasencia en 1987.",
+        "Su canción So Payaso es uno de sus temas más conocidos.",
+        "Su vocalista es un referente del rock de su país."
+      ]
+    },
+    {
+      "word": "Mägo de Oz (grupo español de folk metal)",
+      "hints": [
+        "Grupo español de rock folk formado en Madrid en 1988.",
+        "Su canción La leyenda de la Mancha es uno de sus temas más conocidos.",
+        "Su vocalista José Andrés Vélez es conocido por su voz potente."
+      ]
+    },
+    {
+      "word": "Ska-P (grupo español de ska punk)",
+      "hints": [
+        "Grupo español de ska punk.",
+        "Es de Madrid y lleva décadas mezclando ska con mensajes sociales.",
+        "Su vocalista es conocido por el apodo de Pulpul."
+      ]
+    },
+    {
+      "word": "La Polla Records (grupo español de punk)",
+      "hints": [
+        "Grupo español de punk rock formado en Hernani en 1979.",
+        "Su canción Cárcel es uno de sus temas más conocidos.",
+        "Son uno de los conjuntos más importantes de la historia de su país."
+      ]
+    },
+    {
+      "word": "Def Con Dos (grupo español de rap metal)",
+      "hints": [
+        "Grupo español de rap metal.",
+        "Mezcla el rap con guitarras pesadas y letras de tono crítico.",
+        "Surgió a finales de los años noventa, cuando el estilo estaba en auge."
+      ]
+    },
+    {
+      "word": "Los Rodríguez (grupo de rock argentino-español)",
+      "hints": [
+        "Grupo de rock argentino-español.",
+        "Su música se sitúa en la escena de habla hispana de ambos países.",
+        "Sus integrantes tienen origen en los dos países y su música es de carácter pop-rock."
+      ]
+    },
+    {
+      "word": "Andrés Calamaro (cantautor argentino-español de rock)",
+      "hints": [
+        "Cantautor argentino de rock, de Buenos Aires.",
+        "Fue miembro de Los Abuelos de la Nada y tiene una carrera en solitario.",
+        "Su canción Flaca es uno de sus temas más conocidos."
+      ]
+    },
+    {
+      "word": "Charly García (cantautor argentino de rock)",
+      "hints": [
+        "Cantautor argentino de rock, líder de Sui Generis.",
+        "Fue fundador de Sui Generis y tiene una gran carrera en solitario.",
+        "Es uno de los referentes del rock del Río de la Plata."
+      ]
+    },
+    {
+      "word": "Fito Páez (cantautor argentino de rock)",
+      "hints": [
+        "Cantautor argentino de rock, de Rosario.",
+        "Su canción Mariposa technicolor es uno de sus temas más conocidos.",
+        "Es un referente del rock del Río de la Plata de los años noventa."
+      ]
+    },
+    {
+      "word": "Soda Stereo (grupo argentino de rock)",
+      "hints": [
+        "Grupo argentino de rock formado en Buenos Aires en 1982.",
+        "Su canción De música ligera es uno de sus temas más conocidos.",
+        "Su vocalista Gustavo Cerati fue una de las figuras más importantes del rock latino."
+      ]
+    },
+    {
+      "word": "Café Tacvba (grupo mexicano de rock alternativo)",
+      "hints": [
+        "Grupo mexicano de rock formado en Ciudad de México en 1989.",
+        "Su canción Eres es uno de sus temas más conocidos.",
+        "Son uno de los conjuntos más influyentes de su país."
+      ]
+    },
+    {
+      "word": "Molotov (grupo mexicano de rap rock)",
+      "hints": [
+        "Grupo mexicano de rap rock.",
+        "Se formó en la capital de su país a mediados de los noventa.",
+        "Su álbum de 1997 ¿Dónde jugarán las niñas? incluye el tema Gimme the power."
+      ]
+    },
+    {
+      "word": "Juanes (cantante colombiano de rock pop)",
+      "hints": [
+        "Cantautor colombiano de rock latino, de Medellín.",
+        "Su canción La camisa negra es uno de sus grandes éxitos.",
+        "Ha ganado varios premios Grammy latinos."
+      ]
+    },
+    {
+      "word": "Carlos Vives (cantante colombiano de vallenato y pop)",
+      "hints": [
+        "Cantante colombiano de vallenato y pop, de Santa Marta.",
+        "Su canción La bicicleta es un gran éxito del pop latino.",
+        "Es conocido por su trabajo con la tradición del Caribe."
+      ]
+    },
+    {
+      "word": "Thalía (cantante mexicana de pop latino)",
+      "hints": [
+        "Cantante y actriz mexicana de pop latino, de Ciudad de México.",
+        "Su canción Piel morena es uno de sus éxitos de los noventa.",
+        "Tuvo un papel en la telenovela Mari la del barrio."
+      ]
+    },
+    {
+      "word": "Luis Miguel (cantante mexicano de pop y bolero)",
+      "hints": [
+        "Cantante mexicano de baladas y boleros, conocido como El Sol de México.",
+        "Su álbum Romance de 1997 es uno de los más vendidos de su carrera.",
+        "Su canción Sin ti es uno de sus grandes éxitos."
+      ]
+    },
+    {
+      "word": "Selena Quintanilla (cantante mexicano-americana de tejano)",
+      "hints": [
+        "Cantante estadounidense de música tejana, de Texas.",
+        "Su canción Bidi bidi bom bom es uno de sus éxitos de los noventa.",
+        "Fue asesinada en 1995 por su presidenta de fan club."
+      ]
+    },
+    {
+      "word": "Bad Bunny (rapero puertorriqueño de reguetón y trap latino)",
+      "hints": [
+        "Cantante puertorriqueño de reguetón y trap latino.",
+        "Su álbum Un Verano Sin Ti de 2022 fue un gran éxito.",
+        "Su canción Tití me preguntó es uno de sus temas más conocidos."
+      ]
+    },
+    {
+      "word": "Daddy Yankee (rapero puertorriqueño de reguetón)",
+      "hints": [
+        "Cantante puertorriqueño de reguetón, uno de los pioneros del género.",
+        "Su canción más famosa es uno de los grandes himnos del género urbano.",
+        "Su álbum El Cangri es un referente del género."
+      ]
+    },
+    {
+      "word": "J Balvin (cantante colombiano de reguetón)",
+      "hints": [
+        "Cantante colombiano de reguetón y pop latino, de Medellín.",
+        "Su canción Mi gente es uno de sus éxitos más conocidos.",
+        "Su álbum Colores es uno de sus discos más aclamados."
+      ]
+    },
+    {
+      "word": "Ozuna (cantante puertorriqueño de reguetón)",
+      "hints": [
+        "Cantante puertorriqueño de reguetón y trap latino.",
+        "Su canción Taki Taki es uno de sus éxitos más conocidos.",
+        "Su álbum Odisea es uno de sus discos más vendidos."
+      ]
+    },
+    {
+      "word": "Karol G (cantante colombiana de reguetón)",
+      "hints": [
+        "Cantante colombiana de reguetón y pop urbano, de Medellín.",
+        "Su canción Tusa es uno de sus grandes éxitos.",
+        "Su álbum Mañana será bonito es uno de sus discos más vendidos."
+      ]
+    },
+    {
+      "word": "Maluma (cantante colombiano de reguetón)",
+      "hints": [
+        "Cantante colombiano de reguetón y pop urbano, de Medellín.",
+        "Su canción Felices los 4 es uno de sus grandes éxitos.",
+        "Su nombre artístico viene de su infancia."
+      ]
+    },
+    {
+      "word": "Rauw Alejandro (cantante puertorriqueño de reguetón y pop)",
+      "hints": [
+        "Cantante puertorriqueño de reguetón y pop urbano.",
+        "Su canción Todo de ti es uno de sus éxitos.",
+        "Su estilo mezcla el género urbano con el pop."
+      ]
+    },
+    {
+      "word": "Don Omar (rapero puertorriqueño de reguetón)",
+      "hints": [
+        "Cantante puertorriqueño de reguetón, conocido como El Rey del Reggaeton.",
+        "Su canción Danza kuduro es uno de sus éxitos más conocidos.",
+        "Su álbum The Last Don es uno de sus discos más vendidos."
+      ]
+    },
+    {
+      "word": "Ivy Queen (cantante puertorriqueña de reguetón)",
+      "hints": [
+        "Cantante puertorriqueña de reguetón.",
+        "Es una de las pioneras del género urbano con voz femenina.",
+        "Se la conoce como la reina del género y su tema Yo quiero bailar es famoso."
+      ]
+    },
+    {
+      "word": "Tego Calderón (rapero puertorriqueño de reguetón)",
+      "hints": [
+        "Rapero puertorriqueño de reguetón.",
+        "Fue uno de los pioneros del género urbano de su isla natal.",
+        "Su estilo callejero con crítica social lo distingue de otros artistas de su país."
+      ]
+    },
+    {
+      "word": "Vico C (rapero puertorriqueño pionero del rap en español)",
+      "hints": [
+        "Rapero puertorriqueño, considerado pionero del rap en español.",
+        "Su primer gran disco de 1993 es un referente del género.",
+        "Es uno de los primeros nombres urbanos de gran éxito en su lengua."
+      ]
+    },
+    {
+      "word": "BTS (grupo surcoreano de K-pop)",
+      "hints": [
+        "Grupo surcoreano de K-pop formado en Seúl en 2010.",
+        "Su canción Dynamite fue un gran éxito internacional de 2020.",
+        "Es uno de los conjuntos más populares del mundo en su tradición."
+      ]
+    },
+    {
+      "word": "Blackpink (grupo surcoreano de K-pop)",
+      "hints": [
+        "Grupo surcoreano de K-pop formado en Seúl en 2016.",
+        "Su canción Kill This Love es uno de sus temas más conocidos.",
+        "Es uno de los conjuntos femeninos más populares del mundo en su tradición."
+      ]
+    },
+    {
+      "word": "PSY (cantante surcoreano de pop, famoso por Gangnam Style)",
+      "hints": [
+        "Cantante surcoreano de K-pop, conocido por su canción Gangnam Style.",
+        "Su videoclip de 2012 superó los mil millones de visualizaciones en YouTube.",
+        "Su baile de caballo se hizo muy popular en todo el mundo."
+      ]
+    },
+    {
+      "word": "ABBA (grupo sueco de pop)",
+      "hints": [
+        "Grupo sueco de pop formado en Estocolmo en 1972.",
+        "Su canción Dancing Queen es uno de sus grandes éxitos de los setenta.",
+        "Ganaron Eurovisión en 1974 con Waterloo."
+      ]
+    },
+    {
+      "word": "Roxette (dúo sueco de pop rock)",
+      "hints": [
+        "Dúo sueco de pop rock formado en Estocolmo en 1986.",
+        "Su canción It Must Have Been Love es uno de sus grandes éxitos.",
+        "Su vocalista Marie Fredriksson fue una de las voces más conocidas de los ochenta."
+      ]
+    },
+    {
+      "word": "Ace of Base (grupo sueco de pop)",
+      "hints": [
+        "Grupo sueco de pop formado en Gotemburgo en 1987.",
+        "Su canción The Sign es uno de sus grandes éxitos de los noventa.",
+        "Su álbum The Sign de 1993 es uno de sus discos más vendidos."
+      ]
+    },
+    {
+      "word": "Eurovision (festival anual de la canción europea)",
+      "hints": [
+        "Concurso musical europeo que se celebra cada año desde 1956.",
+        "Cada año los países participantes envían a un representante a la final televisada.",
+        "Su primera edición fue en Lugano en 1956."
+      ]
+    },
+    {
+      "word": "Sony Music (discográfica multinacional)",
+      "hints": [
+        "Compañía discográfica de origen japonés con gran presencia mundial.",
+        "Es una de las grandes compañías del mundo junto a otras empresas del sector.",
+        "Forma parte del grupo empresarial de la firma japonesa Sony."
+      ]
+    },
+    {
+      "word": "Universal Music Group (discográfica multinacional)",
+      "hints": [
+        "Multinacional discográfica con sede principal en los Países Bajos.",
+        "Es una de las mayores compañías del mundo en su sector por cuota de mercado.",
+        "Tiene filiales en todo el mundo y sellos de gran tradición."
+      ]
+    },
+    {
+      "word": "Warner Music Group (discográfica multinacional)",
+      "hints": [
+        "Multinacional discográfica estadounidense con grandes sellos de música.",
+        "Es una de las grandes compañías del mundo junto a otras empresas del sector.",
+        "Es una compañía de sede en Estados Unidos."
+      ]
+    },
+    {
+      "word": "EMI (antigua discográfica británica, ahora parte de Universal)",
+      "hints": [
+        "Antigua discográfica británica, fundada en 1931 en Londres.",
+        "Fue una de las compañías que publicó a un célebre grupo en el Reino Unido.",
+        "Ha sido adquirida y dividida por otras multinacionales de la música."
+      ]
+    },
+    {
+      "word": "BMG (discográfica alemana de gestión de derechos)",
+      "hints": [
+        "Discográfica de origen alemán con presencia en todo el mundo.",
+        "Es una gran compañía que publicó música en Europa.",
+        "Su nombre viene de la empresa Bertelsmann."
+      ]
+    },
+    {
+      "word": "Discográfica Hispavox (discográfica española de los 70 y 80)",
+      "hints": [
+        "Antigua discográfica española, fundada en Madrid en 1957.",
+        "Publicó a muchos artistas de su país en los años sesenta y setenta.",
+        "Fue una de las grandes compañías de la música en su idioma."
+      ]
+    },
+    {
+      "word": "Zona Musical (sello discográfico español independiente)",
+      "hints": [
+        "Sello discográfico de la música española de carácter independiente.",
+        "Es una empresa que trabaja con intérpretes de la escena de su país.",
+        "Es una empresa dedicada a la industria de la grabación."
+      ]
+    },
+    {
+      "word": "Subterfuge Records (sello indie español)",
+      "hints": [
+        "Sello discográfico independiente de música underground.",
+        "Es una empresa de la escena alternativa de su país.",
+        "Su catálogo incluye bandas de punk y rock independiente."
+      ]
+    },
+    {
+      "word": "El Volcán Música (sello español de rock y pop)",
+      "hints": [
+        "Sello discográfico independiente de la música española.",
+        "Es una discográfica dedicada a artistas de la escena independiente.",
+        "Su catálogo incluye grupos de rock y pop independiente."
+      ]
+    },
+    {
+      "word": "Bohemian Rhapsody (canción de Queen)",
+      "hints": [
+        "Canción de Queen de 1975, de estructura muy original.",
+        "Es una pieza de seis minutos con una parte operística.",
+        "Se publicó en el álbum A Night at the Opera de 1975."
+      ]
+    },
+    {
+      "word": "Stairway to Heaven (canción de Led Zeppelin)",
+      "hints": [
+        "Canción de Led Zeppelin de 1971, una de las más famosas del rock.",
+        "Es una pieza con una famosa introducción de guitarra acústica.",
+        "Se publicó en el cuarto álbum de la banda de 1971."
+      ]
+    },
+    {
+      "word": "Imagine (canción de John Lennon)",
+      "hints": [
+        "Canción de John Lennon de 1971, un himno por la paz.",
+        "Es una pieza de paz de la etapa en solitario de su autor.",
+        "Se publicó en el álbum del mismo nombre de 1971."
+      ]
+    },
+    {
+      "word": "Smells Like Teen Spirit (canción de Nirvana)",
+      "hints": [
+        "Canción de Nirvana de 1991, un himno del grunge.",
+        "Es un tema que llevó a la fama un estilo de Seattle.",
+        "Aparece en el álbum Nevermind de 1991."
+      ]
+    },
+    {
+      "word": "Hotel California (canción de Eagles)",
+      "hints": [
+        "Canción de The Eagles de 1976, una de las más famosas del rock estadounidense.",
+        "Es una pieza con una famosa parte final de guitarra.",
+        "Da título al álbum de 1976 de la banda."
+      ]
+    },
+    {
+      "word": "Like a Rolling Stone (canción de Bob Dylan)",
+      "hints": [
+        "Canción de Bob Dylan de 1965, un clásico del rock.",
+        "Es una pieza que cambió la forma de componer.",
+        "Aparece en el álbum Highway 61 Revisited de 1965."
+      ]
+    },
+    {
+      "word": "Thriller (canción y álbum de Michael Jackson)",
+      "hints": [
+        "Álbum de Michael Jackson de 1982, uno de los más vendidos de la historia.",
+        "Es el sexto trabajo de estudio de su autor.",
+        "Su pieza principal se hizo famosa con un videoclip de un cortometraje."
+      ]
+    },
+    {
+      "word": "Billie Jean (canción de Michael Jackson)",
+      "hints": [
+        "Canción de Michael Jackson de 1983, uno de sus grandes éxitos.",
+        "Es un tema del álbum más vendido de su autor.",
+        "Su videoclip fue uno de los primeros en emitirse en MTV de forma masiva."
+      ]
+    },
+    {
+      "word": "Purple Rain (canción de Prince)",
+      "hints": [
+        "Canción de Prince de 1984, de la película del mismo título.",
+        "Es un tema que dio nombre a una película.",
+        "Aparece en el álbum del mismo nombre de 1984."
+      ]
+    },
+    {
+      "word": "Born to Run (canción de Bruce Springsteen)",
+      "hints": [
+        "Canción de Bruce Springsteen de 1975, un himno del rock estadounidense.",
+        "Es el tema que da título al tercer álbum de su autor.",
+        "Es una de las piezas más emblemáticas de los setenta."
+      ]
+    },
+    {
+      "word": "Livin' on a Prayer (canción de Bon Jovi)",
+      "hints": [
+        "Canción de Bon Jovi de 1986, un himno del rock de los ochenta.",
+        "Es un tema de Bon Jovi del álbum Slippery When Wet.",
+        "Su estribillo es uno de los más coreados del rock."
+      ]
+    },
+    {
+      "word": "Sweet Child o' Mine (canción de Guns N' Roses)",
+      "hints": [
+        "Canción de Guns N' Roses de 1987, con un riff de guitarra famoso.",
+        "Es un tema del álbum Appetite for Destruction, de 1987.",
+        "Su riff de guitarra es uno de los más reconocidos del rock."
+      ]
+    },
+    {
+      "word": "Enter Sandman (canción de Metallica)",
+      "hints": [
+        "Canción de Metallica de 1991, de su álbum negro.",
+        "Es un tema de la banda que abre su disco de 1991.",
+        "Su riff principal es uno de los más conocidos del género duro."
+      ]
+    },
+    {
+      "word": "Smoke on the Water (canción de Deep Purple)",
+      "hints": [
+        "Canción de Deep Purple de 1972, uno de los riffs más famosos del rock.",
+        "Es un tema que habla de un incendio en un lago.",
+        "Su riff lo tocó el guitarrista Ritchie Blackmore, de la banda."
+      ]
+    },
+    {
+      "word": "Back in Black (canción de AC/DC)",
+      "hints": [
+        "Canción de AC/DC de 1980, de su álbum del mismo nombre.",
+        "Es el tema que da título al álbum más vendido de AC/DC.",
+        "Es un homenaje a su vocalista Bon Scott, fallecido en 1980."
+      ]
+    },
+    {
+      "word": "Wish You Were Here (canción de Pink Floyd)",
+      "hints": [
+        "Canción de Pink Floyd de 1975, dedicada a Syd Barrett.",
+        "Es un tema que da título a un álbum de los setenta.",
+        "Su intro de guitarra es una de las más reconocibles del rock."
+      ]
+    },
+    {
+      "word": "Comfortably Numb (canción de Pink Floyd)",
+      "hints": [
+        "Canción de Pink Floyd de 1979, del álbum The Wall.",
+        "Es un tema con un solo de guitarra muy célebre.",
+        "Su solo de guitarra es uno de los más famosos del rock."
+      ]
+    },
+    {
+      "word": "Hey Jude (canción de The Beatles)",
+      "hints": [
+        "Canción de The Beatles de 1968, escrita por Paul McCartney.",
+        "Es un tema que se publicó como sencillo a finales de los sesenta.",
+        "Su estribillo final dura varios minutos."
+      ]
+    },
+    {
+      "word": "Let It Be (canción de The Beatles)",
+      "hints": [
+        "Canción de The Beatles de 1970, del álbum del mismo nombre.",
+        "Es un tema que da título al último álbum grabado por un cuarteto de Liverpool.",
+        "Da título al último álbum que grabó la banda."
+      ]
+    },
+    {
+      "word": "Yesterday (canción de The Beatles)",
+      "hints": [
+        "Canción de The Beatles de 1965, escrita por Paul McCartney.",
+        "Es una de las melodías más versionadas de la historia.",
+        "Se grabó con un cuarteto de cuerda y sólo con la voz de McCartney."
+      ]
+    },
+    {
+      "word": "My Way (canción de Frank Sinatra)",
+      "hints": [
+        "Canción de Paul Anka popularizada por Frank Sinatra en 1969.",
+        "Es una balada popularizada por un gran cantante de los años sesenta.",
+        "Tiene una versión de Paul Anka de la letra original en francés."
+      ]
+    },
+    {
+      "word": "Macarena (canción de Los del Río, éxito mundial)",
+      "hints": [
+        "Canción de Los del Río de 1993, uno de los grandes éxitos del verano.",
+        "Es un baile de Sevilla que se hizo famoso en todo el mundo.",
+        "Su versión remezclada se hizo muy famosa en 1996."
+      ]
+    },
+    {
+      "word": "La Bomba (canción de Azul Azul)",
+      "hints": [
+        "Tema de Azul Azul.",
+        "Es un tema de tono festivo, con ritmo de baile.",
+        "Su estructura de estribillo repetido lo hace fácil de cantar en fiestas."
+      ]
+    },
+    {
+      "word": "Gasolina (canción de Daddy Yankee)",
+      "hints": [
+        "Canción de Daddy Yankee de 2004, un himno del reguetón.",
+        "Es un tema de un álbum de reguetón de los años dos mil.",
+        "Su ritmo es uno de los más populares del reguetón de los años dos mil."
+      ]
+    },
+    {
+      "word": "Despacito (canción de Luis Fonsi con Daddy Yankee)",
+      "hints": [
+        "Canción de Luis Fonsi y Daddy Yankee de 2017, con un estribillo en español muy coreado.",
+        "Es un tema de reguetón que se hizo el más visto de YouTube.",
+        "Su versión con Justin Bieber fue un gran éxito en 2017."
+      ]
+    },
+    {
+      "word": "Mi Gente (canción de J Balvin y Willy William)",
+      "hints": [
+        "Canción de J Balvin y Willy William de 2017, un gran éxito de reguetón.",
+        "Es un tema con un ritmo muy popular en las fiestas de los años diez.",
+        "Es uno de los éxitos más reconocidos del reguetón de los años diez."
+      ]
+    },
+    {
+      "word": "Tusa (canción de Karol G y Nicki Minaj)",
+      "hints": [
+        "Canción de Karol G y Nicki Minaj de 2019, un gran éxito del reguetón.",
+        "Es un tema de reguetón grabado en 2019.",
+        "Es una pieza de reguetón con la colaboración de otra estrella."
+      ]
+    },
+    {
+      "word": "Bailando (canción de Enrique Iglesias)",
+      "hints": [
+        "Canción de Enrique Iglesias de 2014 con Descemer Bueno y Gente de Zona.",
+        "Es un tema de pop latino que tuvo éxito en el verano de 2014.",
+        "Es una de las piezas más escuchadas de su época."
+      ]
+    },
+    {
+      "word": "Paquito el chocolatero (canción popular)",
+      "hints": [
+        "Villancico popular de Navidad.",
+        "Es una pieza tradicional navideña que se canta en muchos hogares.",
+        "Su protagonista vende dulces por las calles en Navidad."
+      ]
+    },
+    {
+      "word": "Corazón partío (canción de Alejandro Sanz)",
+      "hints": [
+        "Canción de Alejandro Sanz de 1997, uno de sus mayores éxitos.",
+        "Es una balada de desamor de finales de los noventa.",
+        "Es una balada de desamor de los años noventa."
+      ]
+    },
+    {
+      "word": "La flaca (canción de Jarabe de Palo)",
+      "hints": [
+        "Tema del grupo Jarabe de Palo.",
+        "Es un tema de un grupo de rock español de los años noventa.",
+        "Pau Donés fue su vocalista y murió en 2020."
+      ]
+    },
+    {
+      "word": "Mediterráneo (canción de Joan Manuel Serrat)",
+      "hints": [
+        "Canción de Joan Manuel Serrat de 1971, un himno de la música catalana.",
+        "Es una pieza de letra marinera de tradición catalana.",
+        "Se publicó a comienzos de los años setenta."
+      ]
+    },
+    {
+      "word": "Calle del Olvido (canción de Joaquín Sabina)",
+      "hints": [
+        "Tema de un cantautor español de los más populares.",
+        "Es un tema de tono melancólico, con letra de corte poético.",
+        "El título habla de un lugar, en una letra de tono nostálgico."
+      ]
+    },
+    {
+      "word": "20 de abril (canción de Celtas Cortos)",
+      "hints": [
+        "Tema de Celtas Cortos.",
+        "Es un tema de un grupo español de folk rock de Valladolid.",
+        "Mezcla la gaita con guitarras y tiene un sonido de raíz tradicional."
+      ]
+    },
+    {
+      "word": "Camisa de once varas (canción de Saratoga o Los Misterios)",
+      "hints": [
+        "Tema de Saratoga o Los Misterios.",
+        "Es un tema de rock de origen español.",
+        "Su título es una expresión popular que alude a un exceso de complicaciones."
+      ]
+    },
+    {
+      "word": "Pero a tu lado (canción de Los Secretos)",
+      "hints": [
+        "Tema de Los Secretos.",
+        "Es una balada de un grupo de pop-rock español.",
+        "Es uno de los temas románticos más recordados de su etapa de éxito en España."
+      ]
+    },
+    {
+      "word": "Entre dos tierras (canción de Héroes del Silencio)",
+      "hints": [
+        "Tema de Héroes del Silencio.",
+        "Pertenece a un disco de rock español de los años noventa.",
+        "La banda es de Zaragoza, y su cantante es Enrique Bunbury."
+      ]
+    },
+    {
+      "word": "Avalancha (canción de Héroes del Silencio)",
+      "hints": [
+        "Tema de Héroes del Silencio.",
+        "Es un tema de rock de origen español, con letra de tono intenso.",
+        "Enrique Bunbury es su cantante, y el grupo se separó y volvió a reunirse."
+      ]
+    },
+    {
+      "word": "Mar adentro (canción de Héroes del Silencio)",
+      "hints": [
+        "Tema de Héroes del Silencio.",
+        "Es un tema de rock español de los noventa.",
+        "El grupo se formó en Zaragoza."
+      ]
+    },
+    {
+      "word": "Cada vez que te vas (canción de Los Piratas)",
+      "hints": [
+        "Tema de Los Piratas.",
+        "Es un tema de pop español de los años ochenta.",
+        "Su estribillo pegadizo es típico de aquella época."
+      ]
+    },
+    {
+      "word": "El debut (canción de Los Piratas)",
+      "hints": [
+        "Tema de Los Piratas.",
+        "Es un tema de pop español de la misma época.",
+        "Su título alude a un primer trabajo de grupo, en tono de crónica."
+      ]
+    },
+    {
+      "word": "La chica de ayer (canción de Nacha Pop)",
+      "hints": [
+        "Tema de un grupo español de pop.",
+        "Pertenece a un grupo de la movida madrileña de los años ochenta.",
+        "Su vocalista fue Antonio Vega."
+      ]
+    },
+    {
+      "word": "Insurrección (canción de El Último de la Fila)",
+      "hints": [
+        "Tema de El Último de la Fila.",
+        "Es un tema de rock español de tono reivindicativo.",
+        "Su cantante es Pablo Carbonell."
+      ]
+    },
+    {
+      "word": "Me quedo contigo (canción de Los Chunguitos)",
+      "hints": [
+        "Tema de Los Chunguitos.",
+        "Es un tema popular de un grupo de rumba español.",
+        "Su estilo viene de la rumba de Andalucía."
+      ]
+    },
+    {
+      "word": "La quiero a morir (canción de Francis Cabrel, popular en español)",
+      "hints": [
+        "Canción de Alejandro Sanz de 1997, sobre una pasión intensa.",
+        "Es un tema de Alejandro Sanz del álbum El alma al aire.",
+        "Es una balada de pop latino de los años noventa."
+      ]
+    },
+    {
+      "word": "Eres (canción de Café Tacvba)",
+      "hints": [
+        "Canción de Café Tacvba de 1994, uno de los temas más conocidos del rock mexicano.",
+        "Es un tema de los años noventa de un grupo mexicano.",
+        "Es una de las piezas más conocidas de la escena de su país."
+      ]
+    },
+    {
+      "word": "Amor prohibido (canción de Selena)",
+      "hints": [
+        "Canción de Selena de 1994, de su álbum Amor Prohibido.",
+        "Es un tema de un álbum de 1994 de la cantante.",
+        "Es una pieza de los noventa de un estilo regional muy bailable."
+      ]
+    },
+    {
+      "word": "No me queda más (canción de Selena)",
+      "hints": [
+        "Tema de Selena.",
+        "Es un tema de la cantante mexicoamericana de música tejana.",
+        "La cantante murió asesinada en 1995."
+      ]
+    },
+    {
+      "word": "Bidi bidi bom bom (canción de Selena)",
+      "hints": [
+        "Canción de Selena de 1994, un gran éxito de la música tejana.",
+        "Es un tema de un álbum de 1994 de la cantante.",
+        "Es una pieza de la escena regional de los noventa."
+      ]
+    },
+    {
+      "word": "Como la flor (canción de Selena)",
+      "hints": [
+        "Tema de Selena.",
+        "Es un tema de la cantante mexicoamericana de música tejana.",
+        "Se publicó a principios de los años noventa."
+      ]
+    },
+    {
+      "word": "Oye mi amor (canción de Maná)",
+      "hints": [
+        "Tema de Maná.",
+        "Es de un grupo mexicano de rock latino.",
+        "El grupo se formó en Guadalajara a finales de los ochenta."
+      ]
+    },
+    {
+      "word": "Rayando el sol (canción de Maná)",
+      "hints": [
+        "Tema de Maná.",
+        "Pertenece a un grupo mexicano de rock latino de larga trayectoria.",
+        "Es uno de los títulos más coreados del rock en español de los noventa."
+      ]
+    },
+    {
+      "word": "Labios compartidos (canción de Maná)",
+      "hints": [
+        "Canción de Maná de 1989, uno de sus primeros éxitos.",
+        "Es un tema de Maná de su etapa inicial.",
+        "Es una balada de pop rock mexicano de los años ochenta."
+      ]
+    },
+    {
+      "word": "Mientes (canción de Camila)",
+      "hints": [
+        "Tema de Camila.",
+        "Es de un grupo mexicano de pop con voces femeninas.",
+        "Su formación se dio a conocer en México a finales de los noventa."
+      ]
+    },
+    {
+      "word": "Víveme (canción de Laura Pausini)",
+      "hints": [
+        "Tema de Laura Pausini.",
+        "Es de una cantante italiana de pop melódico.",
+        "La artista grabó muchos temas en otras lenguas, sobre todo en los noventa."
+      ]
+    },
+    {
+      "word": "Se fue (canción de Laura Pausini)",
+      "hints": [
+        "Tema de Laura Pausini.",
+        "Es de una cantante italiana de pop melódico.",
+        "Su obra incluye discos en italiano y en otras lenguas."
+      ]
+    },
+    {
+      "word": "La soledad (canción de Laura Pausini)",
+      "hints": [
+        "Tema de Laura Pausini.",
+        "Es de una cantante italiana de pop melódico.",
+        "Nació en Solarolo, en la región de Emilia-Romaña."
+      ]
+    },
+    {
+      "word": "Entre tú y mil mares (canción de Laura Pausini)",
+      "hints": [
+        "Tema de Laura Pausini.",
+        "Es un tema de una cantante italiana de pop melódico.",
+        "Ha grabado discos en varias lenguas, incluido el italiano."
+      ]
+    },
+    {
+      "word": "Héroe (canción de Enrique Iglesias)",
+      "hints": [
+        "Canción de Enrique Iglesias de 2001, un éxito del pop latino.",
+        "Es un tema de un álbum de 2001 del cantante.",
+        "Es una balada del pop latino de los dos mil."
+      ]
+    },
+    {
+      "word": "El perdedor (canción de Enrique Iglesias)",
+      "hints": [
+        "Tema de Enrique Iglesias.",
+        "Es un tema de un cantante español de pop latino.",
+        "El artista es hijo de un cantante muy famoso."
+      ]
+    },
+    {
+      "word": "Bailamos (canción de Enrique Iglesias)",
+      "hints": [
+        "Canción de Enrique Iglesias de 1999, con gran éxito en el mercado latino.",
+        "Es un tema de un álbum de 1999 del cantante.",
+        "Es una pieza de finales de los noventa."
+      ]
+    },
+    {
+      "word": "Hero (canción de Mariah Carey)",
+      "hints": [
+        "Canción de Mariah Carey de 1993, de la banda sonora de una película.",
+        "Es un tema de una cantante de los noventa.",
+        "Es una balada de la cantante estadounidense."
+      ]
+    },
+    {
+      "word": "We Belong Together (canción de Mariah Carey)",
+      "hints": [
+        "Canción de Mariah Carey de 2005, un gran éxito de su carrera.",
+        "Es un tema de una cantante de un álbum de 2005.",
+        "Es una balada que ganó varios premios de la música estadounidense."
+      ]
+    },
+    {
+      "word": "I Will Always Love You (canción de Whitney Houston)",
+      "hints": [
+        "Canción de Dolly Parton de 1973, popularizada por Whitney Houston en 1992.",
+        "Es una balada que una cantante hizo famosa en 1992.",
+        "Es una pieza de un filme de los años noventa."
+      ]
+    },
+    {
+      "word": "Rolling in the Deep (canción de Adele)",
+      "hints": [
+        "Canción de Adele de 2010, un gran éxito internacional.",
+        "Es un tema de una cantante británica de la década de los diez.",
+        "Es una pieza de soul con gran poderío vocal."
+      ]
+    },
+    {
+      "word": "Hello (canción de Adele)",
+      "hints": [
+        "Canción de Adele de 2015, uno de sus grandes éxitos.",
+        "Es una balada de una cantante británica de la década de los diez.",
+        "Es una balada de la cantante británica."
+      ]
+    },
+    {
+      "word": "Bad Romance (canción de Lady Gaga)",
+      "hints": [
+        "Canción de Lady Gaga de 2009, uno de sus grandes éxitos.",
+        "Es un tema de Lady Gaga del álbum The Fame Monster.",
+        "Su videoclip es uno de los más vistos de la artista."
+      ]
+    },
+    {
+      "word": "Shallow (canción de Lady Gaga y Bradley Cooper)",
+      "hints": [
+        "Canción de Lady Gaga y Bradley Cooper de 2018, de la película Ha nacido una estrella.",
+        "Es una balada de la película de 2018.",
+        "Ganó el premio de la Academia a la mejor pieza original en 2019."
+      ]
+    },
+    {
+      "word": "Blank Space (canción de Taylor Swift)",
+      "hints": [
+        "Canción de Taylor Swift de 2014, de su álbum 1989.",
+        "Es un tema de una cantante de pop del año 2014.",
+        "Su videoclip tiene una parodia del cuento de hadas."
+      ]
+    },
+    {
+      "word": "Shake It Off (canción de Taylor Swift)",
+      "hints": [
+        "Canción de Taylor Swift de 2014, de su álbum 1989.",
+        "Es un tema de una cantante de pop del año 2014.",
+        "Su estribillo habla de no preocuparse por las críticas."
+      ]
+    },
+    {
+      "word": "Uptown Funk (canción de Mark Ronson con Bruno Mars)",
+      "hints": [
+        "Canción de Mark Ronson y Bruno Mars de 2014, un gran éxito de funk.",
+        "Es un tema de funk y pop que llegó a lo más alto de las listas.",
+        "Estuvo muchas semanas en lo más alto de las listas."
+      ]
+    },
+    {
+      "word": "El Club de Herrete (Phineas y Ferb)",
+      "hints": [
+        "Tema de la serie Phineas y Ferb.",
+        "Es una pieza musical de una serie animada de Disney.",
+        "La serie fue creada por Dan Povenmire y Jeff Marsh."
+      ]
+    },
+    {
+      "word": "Bailando por ahí (canción de Juan Magán)",
+      "hints": [
+        "Tema de Juan Magán.",
+        "Es un tema de un productor y cantante español de música de baile.",
+        "Es un tema de tono festivo pensado para las pistas de baile."
+      ]
+    },
+    {
+      "word": "Bailando (remix) (colaboración)",
+      "hints": [
+        "Versión remezclada de un tema de baile latino.",
+        "Es una colaboración en la que participan varios artistas, entre ellos un grupo cubano.",
+        "Su versión con Enrique Iglesias fue un gran éxito internacional."
+      ]
+    },
+    {
+      "word": "Sofía (canción de Álvaro Soler)",
+      "hints": [
+        "Tema de Álvaro Soler.",
+        "Es un tema de un cantante español de pop latino.",
+        "Combina ritmos latinos con un estribillo pegadizo."
+      ]
+    },
+    {
+      "word": "El mismo sol (canción de Álvaro Soler)",
+      "hints": [
+        "Tema de Álvaro Soler.",
+        "Es un tema de un cantante español de pop latino.",
+        "Es un tema de ritmo alegre, pensado para el verano."
+      ]
+    },
+    {
+      "word": "La bicicleta (canción de Carlos Vives y Shakira)",
+      "hints": [
+        "Tema de Carlos Vives y Shakira.",
+        "Es un tema de dos artistas colombianos de música latina.",
+        "Se publicó en 2016 como una colaboración en español."
+      ]
+    },
+    {
+      "word": "La gozadera (canción de Gente de Zona y Marc Anthony)",
+      "hints": [
+        "Canción de Gente de Zona y Gloria Estefan de 2014, un gran éxito.",
+        "Es un tema de un grupo cubano con la colaboración de una estrella del pop.",
+        "Es una pieza festiva de una isla del Caribe."
+      ]
+    },
+    {
+      "word": "Vivir mi vida (Marc Anthony)",
+      "hints": [
+        "Canción de Marc Anthony de 2013, un gran éxito del pop latino.",
+        "Es un tema de salsa y pop latino de 2013.",
+        "Es una canción de salsa y pop latino."
+      ]
+    },
+    {
+      "word": "Traicionera (canción de Sebastian Yatra)",
+      "hints": [
+        "Canción de Shakira de 2005.",
+        "Es un tema de Shakira del álbum Fijación oral.",
+        "Es una pieza de los años dos mil."
+      ]
+    },
+    {
+      "word": "Robarte un beso (canción de Carlos Vives y Sebastian Yatra)",
+      "hints": [
+        "Canción de Carlos Santana con Rob Thomas de 1999.",
+        "Es un tema de Santana con la voz de Rob Thomas.",
+        "Es una balada de pop latino de finales de los noventa."
+      ]
+    },
+    {
+      "word": "Tutu (canción de Camilo y Pedro Capó)",
+      "hints": [
+        "Canción de Camilo de 2018, un éxito de pop latino.",
+        "Es un tema de un cantante de 2018 con ritmo urbano.",
+        "Es una pieza con ritmo muy cercano al género urbano."
+      ]
+    },
+    {
+      "word": "Tacones rojos (canción de Sebastián Yatra)",
+      "hints": [
+        "Canción de Sebastián Yatra de 2017.",
+        "Es un tema de pop latino del cantante colombiano.",
+        "Es una pieza de finales de los años diez."
+      ]
+    },
+    {
+      "word": "La fama (canción de Rosalía con The Weeknd)",
+      "hints": [
+        "Canción de Rosalía con The Weeknd de 2019.",
+        "Es un tema de pop con referencias al flamenco.",
+        "Colabora un cantante norteamericano de pop."
+      ]
+    },
+    {
+      "word": "Con altura (canción de Rosalía con J Balvin)",
+      "hints": [
+        "Canción de Rosalía de 2019, con J Balvin.",
+        "Es un tema de reguetón con la colaboración de otro cantante del género.",
+        "Es una pieza con ritmo urbano."
+      ]
+    },
+    {
+      "word": "Malamente (canción de Rosalía)",
+      "hints": [
+        "Canción de Rosalía de 2018, de su álbum El mal querer.",
+        "Es un tema de un álbum de 2018 de flamenco y pop.",
+        "Es una pieza de referencias tradicionales."
+      ]
+    },
+    {
+      "word": "Milano (canción de C. Tangana y Omar Montes)",
+      "hints": [
+        "Tema de C. Tangana y Omar Montes.",
+        "Es un tema de dos artistas españoles de música urbana.",
+        "Pertenece al estilo urbano del trap español de los últimos años."
+      ]
+    },
+    {
+      "word": "El madrileño (canción de C. Tangana)",
+      "hints": [
+        "Canción de C. Tangana del álbum del mismo nombre, de 2019.",
+        "Es un tema de un álbum de 2019 de un cantante de pop y rap.",
+        "Es una pieza de la capital con ritmo urbano."
+      ]
+    },
+    {
+      "word": "Mambo No. 5 (remake de Lou Bega)",
+      "hints": [
+        "Canción de Lou Bega de 1999, un gran éxito del mambo.",
+        "Es una pieza muy bailable de los años noventa.",
+        "Es una canción de pop de finales de los noventa."
+      ]
+    },
+    {
+      "word": "Lambada (canción de Kaoma)",
+      "hints": [
+        "Canción de Kaoma de 1989, un éxito del ritmo lambada.",
+        "Es un tema de ritmo de baile de los años ochenta.",
+        "Es una pieza muy bailable de los años ochenta."
+      ]
+    }
+  ]
+}

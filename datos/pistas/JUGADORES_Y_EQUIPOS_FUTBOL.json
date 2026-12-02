@@ -1,0 +1,2006 @@
+{
+  "id": "JUGADORES_Y_EQUIPOS_FUTBOL",
+  "name": "JUGADORES_Y_EQUIPOS_FUTBOL",
+  "words": [
+    {
+      "word": "Lionel Messi (argentino, Inter Miami, ex Barcelona)",
+      "hints": [
+        "Delantero argentino nacido en Rosario, con zurda muy célebre y dorsal 10 en su selección.",
+        "Ocho Balones de Oro y campeón del mundo en Catar 2022.",
+        "Debutó en primera división con 17 años."
+      ]
+    },
+    {
+      "word": "Cristiano Ronaldo (portugués, Al Nassr, ex Real Madrid)",
+      "hints": [
+        "Delantero portugués, con el dorsal 7 en su selección y en varios clubes europeos.",
+        "Cinco Balones de Oro y máximo goleador histórico de la Champions League.",
+        "Nació en la isla de Madeira, en Funchal."
+      ]
+    },
+    {
+      "word": "Pelé (brasileño, Santos, tres mundiales)",
+      "hints": [
+        "Delantero brasileño, rey del fútbol de los años sesenta, con el dorsal 10.",
+        "Tres Copas del Mundo: 1958, 1962 y 1970.",
+        "Su nombre completo es Edson Arantes do Nascimento."
+      ]
+    },
+    {
+      "word": "Diego Maradona (argentino, Nápoles, Mundial 86)",
+      "hints": [
+        "Mediocampista argentino, autor del gol del siglo ante Inglaterra en un Mundial.",
+        "Ganó la Copa del Mundo de 1986 en México y dos Scudetti.",
+        "Marcó dos goles en el partido de cuartos de 1986 contra Inglaterra."
+      ]
+    },
+    {
+      "word": "Johan Cruyff (neerlandés, Ajax y Barcelona)",
+      "hints": [
+        "Delantero neerlandés, creador del fútbol total y con el dorsal 14.",
+        "Tres Balones de Oro y subcampeón del mundo con su selección en 1974.",
+        "Da nombre a un giro famoso con el balón, la vuelta de la escuadra."
+      ]
+    },
+    {
+      "word": "Alfredo Di Stéfano (argentino-español, Real Madrid)",
+      "hints": [
+        "Delantero de origen argentino que brilló en España con el Real Madrid.",
+        "Cinco Copas de Europa consecutivas.",
+        "Jugó también con la selección de Colombia."
+      ]
+    },
+    {
+      "word": "Zinedine Zidane (francés, Juventus y Real Madrid)",
+      "hints": [
+        "Mediocampista francés, campeón del mundo en 1998.",
+        "Ganó el Balón de Oro de 1998 y fue expulsado en la final del Mundial de 2006.",
+        "Su cabezazo en la final de 2006 quedó como una de las imágenes más famosas del fútbol."
+      ]
+    },
+    {
+      "word": "Ronaldo Nazário (brasileño, Barcelona, Real Madrid, Inter)",
+      "hints": [
+        "Delantero brasileño de gran velocidad, campeón del mundo en 2002.",
+        "Balones de Oro en 1997 y 2002.",
+        "Sufrió una convulsión antes de la final del Mundial de 1998."
+      ]
+    },
+    {
+      "word": "Ronaldinho (brasileño, Barcelona, Milán)",
+      "hints": [
+        "Mediocampista brasileño de sonrisa característica y regates de gran espectáculo.",
+        "Balón de Oro en 2005 y campeón del mundo en 2002.",
+        "Su nombre aparece en uno de los regates más imitados del fútbol de los años 2000."
+      ]
+    },
+    {
+      "word": "Karim Benzema (francés, Real Madrid, Al Ittihad)",
+      "hints": [
+        "Delantero francés de origen argelino, con gran sentido del remate.",
+        "Balón de Oro en 2022 y campeón de la Champions en 2014 y 2016.",
+        "Nació en Lyon."
+      ]
+    },
+    {
+      "word": "Luis Suárez (uruguayo, Barcelona, Atlético, Gremio)",
+      "hints": [
+        "Delantero uruguayo, de remates con mucha intensidad en el área.",
+        "Fue sancionado cuatro meses en 2014 por morder a un rival en un Mundial.",
+        "Nació en Salto."
+      ]
+    },
+    {
+      "word": "Neymar Jr. (brasileño, Barcelona, PSG, Al Hilal)",
+      "hints": [
+        "Extremo brasileño con el dorsal 10 en su selección y gran espectáculo con el balón.",
+        "Medalla de oro olímpica con su selección en Río de Janeiro 2016.",
+        "Nació en Mogi das Cruzes, en el estado de São Paulo."
+      ]
+    },
+    {
+      "word": "Kylian Mbappé (francés, PSG, Real Madrid)",
+      "hints": [
+        "Delantero francés de gran velocidad y goles en la liga de París.",
+        "Campeón del mundo en 2018 con solo 19 años.",
+        "Nació en Bondy, a las afueras de París."
+      ]
+    },
+    {
+      "word": "Erling Haaland (noruego, Manchester City)",
+      "hints": [
+        "Delantero noruego de gran altura, de 1,94 metros.",
+        "Récord de goles en la Premier League en su primera temporada, con 36 goles.",
+        "Su padre, Alf-Inge Håland, también fue futbolista."
+      ]
+    },
+    {
+      "word": "Robert Lewandowski (polaco, Barcelona)",
+      "hints": [
+        "Delantero polaco, goleador habitual de la Bundesliga durante años.",
+        "Balón de Oro de 2021 y Bota de Oro de la liga alemana en la misma temporada.",
+        "Nació en Varsovia."
+      ]
+    },
+    {
+      "word": "Harry Kane (inglés, Bayern Múnich)",
+      "hints": [
+        "Delantero inglés y capitán de su selección, máximo goleador histórico de su país.",
+        "Jugó en el Tottenham Hotspur antes de llegar a Alemania.",
+        "Empezó su carrera cedido en el Leyton Orient."
+      ]
+    },
+    {
+      "word": "Kevin De Bruyne (belga, Manchester City)",
+      "hints": [
+        "Centrocampista belga de pase preciso y tiro potente.",
+        "Ha ganado varias Premier League con el mismo equipo.",
+        "Nació en Drongen, cerca de Gante."
+      ]
+    },
+    {
+      "word": "Luka Modrić (croata, Real Madrid)",
+      "hints": [
+        "Centrocampista croata de gran pausa y toque, con el dorsal 10 de su selección.",
+        "Balón de Oro de 2018, el año en que su selección fue subcampeona del mundo.",
+        "Ha ganado varias Champions League con el mismo equipo."
+      ]
+    },
+    {
+      "word": "Sergio Ramos (español, Sevilla, Real Madrid, PSG)",
+      "hints": [
+        "Defensa español, capitán de su selección durante años.",
+        "Marcó el gol del empate en el minuto 93 de la final de la Champions de 2014.",
+        "Llegó a 180 partidos con su selección, récord de su país."
+      ]
+    },
+    {
+      "word": "Andrés Iniesta (español, Barcelona, Vissel Kobe)",
+      "hints": [
+        "Centrocampista español de pase fino, con el gol de la final del Mundial de 2010.",
+        "Ganó cuatro Champions League con el mismo club.",
+        "Su gol llegó en la prórroga de la final de 2010."
+      ]
+    },
+    {
+      "word": "Xavi Hernández (español, Barcelona)",
+      "hints": [
+        "Mediocampista español que dirigía el ritmo del equipo con toque corto.",
+        "Campeón de dos Eurocopas y de un Mundial con su selección.",
+        "Entrenó al Al Sadd de Catar."
+      ]
+    },
+    {
+      "word": "Carles Puyol (español, Barcelona)",
+      "hints": [
+        "Defensa español que fue capitán de su equipo durante años.",
+        "Campeón de Europa en 2008 y 2012 y del mundo en 2010 con la selección.",
+        "Pasó toda su carrera en un mismo club catalán."
+      ]
+    },
+    {
+      "word": "Gerard Piqué (español, Barcelona)",
+      "hints": [
+        "Defensa español, pareja de una cantante muy conocida.",
+        "Ganó tres Champions League en 2009, 2011 y 2015.",
+        "Creó la Kings League en 2023."
+      ]
+    },
+    {
+      "word": "Jordi Alba (español, Barcelona, Inter Miami)",
+      "hints": [
+        "Lateral izquierdo español, muy ofensivo y con buen centro.",
+        "Campeón de Europa con su selección en 2012.",
+        "Nació en L'Hospitalet de Llobregat."
+      ]
+    },
+    {
+      "word": "Sergio Busquets (español, Barcelona, Inter Miami)",
+      "hints": [
+        "Mediocampista español que juega como pivote, delante de la defensa.",
+        "Campeón del mundo de 2010 y de Europa en 2012 con su selección.",
+        "Nació en Sabadell."
+      ]
+    },
+    {
+      "word": "Pedri (español, Barcelona)",
+      "hints": [
+        "Mediocampista español nacido en Canarias, de gran técnica y visión.",
+        "Campeón de Europa con su selección en 2024.",
+        "Nació en Tegueste, en la isla de Tenerife."
+      ]
+    },
+    {
+      "word": "Gavi (español, Barcelona)",
+      "hints": [
+        "Centrocampista español muy joven, de gran energía y entrega.",
+        "Su nombre completo es Pablo Martín Páez Gavira.",
+        "Nació en Cádiz."
+      ]
+    },
+    {
+      "word": "Frenkie de Jong (neerlandés, Barcelona)",
+      "hints": [
+        "Centrocampista neerlandés de estilo elegante y conducción del balón.",
+        "Ganó la Eredivisie con el Ajax antes de llegar a España.",
+        "Jugó en las categorías inferiores del Ajax."
+      ]
+    },
+    {
+      "word": "Marc-André ter Stegen (alemán, Barcelona)",
+      "hints": [
+        "Portero alemán de gran juego con los pies.",
+        "Jugó en el Borussia Mönchengladbach antes de llegar a España.",
+        "Nació en Mönchengladbach."
+      ]
+    },
+    {
+      "word": "Iker Casillas (español, Real Madrid, Oporto)",
+      "hints": [
+        "Portero español de gran palmarés, capitán de su selección.",
+        "Campeón del mundo en 2010 y de Europa en 2008 y 2012.",
+        "Nació en Móstoles."
+      ]
+    },
+    {
+      "word": "Raúl González (español, Real Madrid, Schalke)",
+      "hints": [
+        "Delantero español apodado el Capitán.",
+        "Fue el máximo goleador de la Champions League durante varios años.",
+        "Se formó en la cantera de un club de la capital."
+      ]
+    },
+    {
+      "word": "Fernando Morientes (español, Real Madrid, Mónaco, Valencia)",
+      "hints": [
+        "Delantero español de remate de cabeza y de larga trayectoria europea.",
+        "Campeón de Europa en dos ocasiones en la época de los galácticos.",
+        "Pasó por equipos de varias ligas europeas."
+      ]
+    },
+    {
+      "word": "Javier Zanetti (argentino, Inter de Milán)",
+      "hints": [
+        "Defensa argentino de gran longevidad y profesionalidad.",
+        "Jugó 858 partidos en un club de la liga de Italia.",
+        "Se retiró con 40 años."
+      ]
+    },
+    {
+      "word": "Paolo Maldini (italiano, AC Milán)",
+      "hints": [
+        "Defensa italiano, hijo de un seleccionador de su país.",
+        "Ganó cinco Champions League con un equipo de rojo y negro.",
+        "Pasó 25 temporadas en un mismo club."
+      ]
+    },
+    {
+      "word": "Franco Baresi (italiano, AC Milán)",
+      "hints": [
+        "Defensa italiano, capitán de su club durante los años ochenta y noventa.",
+        "Dorsal 6 durante toda su carrera en un mismo club.",
+        "Se perdió la final del Mundial de 1994 por lesión."
+      ]
+    },
+    {
+      "word": "Alessandro Nesta (italiano, Lazio, Milan)",
+      "hints": [
+        "Defensa italiano de gran elegancia en la marca.",
+        "Campeón del mundo en 2006 en Alemania.",
+        "Nació en Roma."
+      ]
+    },
+    {
+      "word": "Gianluigi Buffon (italiano, Juventus, PSG)",
+      "hints": [
+        "Portero italiano, con gran cantidad de partidos con su selección.",
+        "Campeón del mundo en 2006 en Alemania.",
+        "Tiene el récord de partidos en la Serie A."
+      ]
+    },
+    {
+      "word": "Francesco Totti (italiano, Roma)",
+      "hints": [
+        "Mediocampista italiano, capitán de su club durante décadas.",
+        "Llevó el dorsal 10 de su equipo durante toda su carrera.",
+        "Ganó el Mundial de 2006 en Alemania."
+      ]
+    },
+    {
+      "word": "Daniele De Rossi (italiano, Roma)",
+      "hints": [
+        "Centrocampista italiano, de carrera casi entera en un club de la capital.",
+        "Campeón del mundo en 2006 en Alemania.",
+        "Su carrera transcurrió en un club de la capital."
+      ]
+    },
+    {
+      "word": "Andrea Pirlo (italiano, Milán, Juventus)",
+      "hints": [
+        "Mediocampista italiano de pase elegante, con barba característica.",
+        "Ganó la Copa del Mundo de 2006 en Alemania.",
+        "Marcó un penalti con la cuchara en la Eurocopa de 2012."
+      ]
+    },
+    {
+      "word": "Gennaro Gattuso (italiano, Milán)",
+      "hints": [
+        "Mediocampista italiano de carácter muy combativo.",
+        "Campeón del mundo en 2006 en Alemania.",
+        "Su apodo es Rino."
+      ]
+    },
+    {
+      "word": "Claudio Caniggia (argentino)",
+      "hints": [
+        "Delantero argentino de gran velocidad en los años noventa.",
+        "Marcó un gol a Brasil en el Mundial de 1990.",
+        "Fue compañero de Maradona en el Mundial de 1990."
+      ]
+    },
+    {
+      "word": "Gabriel Batistuta (argentino, Fiorentina)",
+      "hints": [
+        "Delantero argentino, apodado Batigol.",
+        "Máximo goleador histórico de su selección, con 56 goles.",
+        "Nació en Reconquista, en la provincia de Santa Fe."
+      ]
+    },
+    {
+      "word": "Hernán Crespo (argentino, Parma, Lazio, Inter, Chelsea)",
+      "hints": [
+        "Delantero argentino de los años dos mil, con carrera en varios países de Europa.",
+        "Debutó en un club de Buenos Aires llamado River Plate.",
+        "Fue compañero de Verón en la selección."
+      ]
+    },
+    {
+      "word": "Juan Sebastián Verón (argentino, Estudiantes, Lazio, Inter, Manchester United)",
+      "hints": [
+        "Centrocampista argentino, hijo de un exfutbolista profesional.",
+        "Su apodo es La Brujita.",
+        "Su padre también fue futbolista profesional."
+      ]
+    },
+    {
+      "word": "Pablo Aimar (argentino, Valencia)",
+      "hints": [
+        "Mediocampista argentino de gran técnica y toque suave.",
+        "Jugó en la liga española.",
+        "Se le conoció en la liga española por su regate."
+      ]
+    },
+    {
+      "word": "Javier Mascherano (argentino, Barcelona, Liverpool)",
+      "hints": [
+        "Centrocampista defensivo argentino, muy combativo.",
+        "Jugó en la liga española y en la inglesa.",
+        "Fue capitán de su selección en varias ocasiones."
+      ]
+    },
+    {
+      "word": "Ángel Di María (argentino, Real Madrid, PSG, Benfica)",
+      "hints": [
+        "Extremo argentino muy veloz, decisivo en las finales.",
+        "Marcó el gol de la final del Mundial de 2014 en la prórroga.",
+        "Jugó en Portugal con un club de Lisboa."
+      ]
+    },
+    {
+      "word": "Sergio Agüero (argentino, Atlético, Manchester City, Barcelona)",
+      "hints": [
+        "Delantero argentino de gran pegada y definición.",
+        "Marcó el gol del título de la Premier League en 2012 en el último minuto.",
+        "Jugó en la liga española y en la inglesa."
+      ]
+    },
+    {
+      "word": "Carlos Tévez (argentino, Boca Juniors, Manchester United, Manchester City, Juventus)",
+      "hints": [
+        "Delantero argentino de gran entrega y presión.",
+        "Empezó su carrera en un club de Buenos Aires.",
+        "Empezó su carrera en un club de Buenos Aires."
+      ]
+    },
+    {
+      "word": "Gonzalo Higuaín (argentino, Real Madrid, Nápoles, Juventus)",
+      "hints": [
+        "Delantero argentino de gran remate con la pierna derecha.",
+        "Marcó 36 goles en una temporada de la Serie A.",
+        "Jugó en la liga española y en la italiana."
+      ]
+    },
+    {
+      "word": "Mario Kempes (argentino, campeón mundial 78)",
+      "hints": [
+        "Delantero argentino, goleador en la final de un Mundial.",
+        "Ganó la Copa del Mundo de 1978 y fue máximo goleador del torneo.",
+        "Su apodo es El Matador."
+      ]
+    },
+    {
+      "word": "Daniel Passarella (argentino)",
+      "hints": [
+        "Defensa argentino de gran juego aéreo y liderazgo.",
+        "Capitán de la selección campeona del mundo en 1978.",
+        "Después fue entrenador de la selección."
+      ]
+    },
+    {
+      "word": "Omar Sívori (argentino-italiano)",
+      "hints": [
+        "Delantero argentino de gran técnica y regate.",
+        "Jugó en la liga de un país europeo y ganó el Balón de Oro en 1961.",
+        "Jugó en la liga de un país europeo y ganó el Balón de Oro en 1961."
+      ]
+    },
+    {
+      "word": "Luis Figo (portugués, Barcelona, Real Madrid, Inter)",
+      "hints": [
+        "Extremo portugués de gran desborde y centro preciso.",
+        "Balón de Oro en 2000 y campeón de la Champions en 2002.",
+        "Balón de Oro en 2000 y campeón de la Champions en 2002 con un equipo de galácticos."
+      ]
+    },
+    {
+      "word": "Eusébio (portugués, Benfica)",
+      "hints": [
+        "Delantero portugués, conocido como la Pantera Negra.",
+        "Máximo goleador del Mundial de 1966 con nueve goles.",
+        "Nació en Mozambique."
+      ]
+    },
+    {
+      "word": "Rui Costa (portugués, Benfica, Fiorentina, Milan)",
+      "hints": [
+        "Mediocampista portugués de gran técnica en el pase.",
+        "Jugó en Florencia y en un club de Lisboa.",
+        "Jugó en Florencia y en un club de Lisboa."
+      ]
+    },
+    {
+      "word": "Deco (portugués-brasileño, Porto, Barcelona, Chelsea)",
+      "hints": [
+        "Mediocampista portugués de origen brasileño, muy creativo.",
+        "Ganó la Champions con el Oporto en 2004.",
+        "Ganó la Champions en 2004."
+      ]
+    },
+    {
+      "word": "Ricardo Carvalho (portugués, Porto, Chelsea, Real Madrid)",
+      "hints": [
+        "Defensa portugués de gran lectura del juego.",
+        "Ganó la Champions con el Oporto en 2004 con José Mourinho.",
+        "Ganó la Champions en 2004 con José Mourinho."
+      ]
+    },
+    {
+      "word": "Pepe (portugués-brasileño, Real Madrid, Porto)",
+      "hints": [
+        "Defensa portugués de origen brasileño, de carácter muy agresivo.",
+        "Jugó en el Oporto antes de llegar a España.",
+        "Tiene una gran experiencia en la Champions."
+      ]
+    },
+    {
+      "word": "Bernardo Silva (portugués, Manchester City)",
+      "hints": [
+        "Mediocampista portugués, muy técnico y de regate.",
+        "Ganó la Premier League en 2019.",
+        "Jugó en el Mónaco antes de llegar a Inglaterra."
+      ]
+    },
+    {
+      "word": "Bruno Fernandes (portugués, Manchester United)",
+      "hints": [
+        "Mediocampista portugués de disparo potente y pase.",
+        "Jugó en el Sporting de Lisboa antes de llegar a Inglaterra.",
+        "Ha sido capitán de su club en la Premier League."
+      ]
+    },
+    {
+      "word": "João Cancelo (portugués, Manchester City, Barcelona)",
+      "hints": [
+        "Lateral portugués de gran velocidad y ataque.",
+        "Ganó la Premier League en 2021.",
+        "Jugó en la liga española."
+      ]
+    },
+    {
+      "word": "Rúben Dias (portugués, Manchester City)",
+      "hints": [
+        "Defensa portugués de gran solidez en el juego aéreo.",
+        "Ganó la Premier League en 2021.",
+        "Jugó en el Benfica antes de llegar a Inglaterra."
+      ]
+    },
+    {
+      "word": "David Beckham (inglés, Manchester United, Real Madrid, LA Galaxy)",
+      "hints": [
+        "Centrocampista inglés de centros precisos y tiros lejanos.",
+        "Jugó en Inglaterra, España y Estados Unidos.",
+        "Jugó en Inglaterra, España y Estados Unidos."
+      ]
+    },
+    {
+      "word": "Steven Gerrard (inglés, Liverpool)",
+      "hints": [
+        "Centrocampista inglés de gran potencia y disparo.",
+        "Ganó la Champions en 2005 con un club de la ciudad de los Beatles.",
+        "Fue capitán de su club durante años."
+      ]
+    },
+    {
+      "word": "Frank Lampard (inglés, Chelsea, Manchester City)",
+      "hints": [
+        "Centrocampista inglés de llegada al área y goles desde la segunda línea.",
+        "Ganó la Premier League en 2005 y 2006.",
+        "Es hijo de un exfutbolista."
+      ]
+    },
+    {
+      "word": "Wayne Rooney (inglés, Manchester United, Everton)",
+      "hints": [
+        "Delantero inglés de gran garra y goles desde muy joven.",
+        "Máximo goleador histórico de su selección.",
+        "Debutó en la Premier con 16 años."
+      ]
+    },
+    {
+      "word": "Alan Shearer (inglés, Blackburn, Newcastle)",
+      "hints": [
+        "Delantero inglés de remate de cabeza y disparo potente.",
+        "Máximo goleador histórico de la Premier League.",
+        "Pasó sus mejores temporadas en un club del norte de Inglaterra."
+      ]
+    },
+    {
+      "word": "Bobby Charlton (inglés, Manchester United)",
+      "hints": [
+        "Centrocampista inglés de disparo potente.",
+        "Campeón del mundo en 1966 con su selección.",
+        "Es hermano de otro campeón del mundo de 1966."
+      ]
+    },
+    {
+      "word": "Gary Lineker (inglés, Tottenham, Barcelona)",
+      "hints": [
+        "Delantero inglés, goleador eficaz en el área.",
+        "Máximo goleador del Mundial de 1986 con seis goles.",
+        "Tras retirarse fue presentador televisivo conocido."
+      ]
+    },
+    {
+      "word": "Michael Owen (inglés, Liverpool, Real Madrid, Manchester United)",
+      "hints": [
+        "Delantero inglés muy precoz, con gran instinto goleador.",
+        "Balón de Oro en 2001.",
+        "Debutó con la selección siendo muy joven."
+      ]
+    },
+    {
+      "word": "Paul Scholes (inglés, Manchester United)",
+      "hints": [
+        "Centrocampista inglés de pase preciso y gran visión.",
+        "Ganó la Premier League en 2000 y 2001.",
+        "Tenía fama de tirar disparos desde la frontal del área."
+      ]
+    },
+    {
+      "word": "Rio Ferdinand (inglés, Manchester United)",
+      "hints": [
+        "Defensa inglés de gran velocidad y lectura del juego.",
+        "Campeón de la Premier League en 2003.",
+        "Jugó en el Leeds antes de llegar a Old Trafford."
+      ]
+    },
+    {
+      "word": "John Terry (inglés, Chelsea)",
+      "hints": [
+        "Defensa inglés, capitán de su club durante muchos años.",
+        "Campeón de la Premier League en 2005 y 2006.",
+        "Fue capitán en la final de Champions de 2012."
+      ]
+    },
+    {
+      "word": "Ashley Cole (inglés, Arsenal, Chelsea)",
+      "hints": [
+        "Lateral izquierdo inglés, de gran recorrido por la banda.",
+        "Ganó la Premier League en 2004 y 2005.",
+        "Nació en Stepney, en el este de Londres."
+      ]
+    },
+    {
+      "word": "Peter Shilton (inglés, portero)",
+      "hints": [
+        "Portero inglés de gran longevidad.",
+        "Es el jugador con más partidos internacionales de Inglaterra.",
+        "Jugó su última temporada en el fútbol con más de 40 años."
+      ]
+    },
+    {
+      "word": "Gordon Banks (inglés)",
+      "hints": [
+        "Portero inglés de paradas espectaculares.",
+        "Su parada a Pelé en el Mundial de 1970 es una de las más famosas.",
+        "Fue campeón del mundo en 1966 con Inglaterra."
+      ]
+    },
+    {
+      "word": "Paolo Rossi (italiano)",
+      "hints": [
+        "Delantero italiano, goleador del Mundial de 1982.",
+        "Máximo goleador de aquel Mundial con seis goles.",
+        "Fue suspendido dos años en 1980 por un escándalo de apuestas."
+      ]
+    },
+    {
+      "word": "Roberto Baggio (italiano)",
+      "hints": [
+        "Delantero italiano de estilo elegante, con coleta característica.",
+        "Balón de Oro en 1993.",
+        "Falló el penalti decisivo en la final del Mundial de 1994."
+      ]
+    },
+    {
+      "word": "Gianni Rivera (italiano)",
+      "hints": [
+        "Mediocampista italiano de gran técnica y visión de juego.",
+        "Balón de Oro en 1969.",
+        "Jugó casi toda su carrera en el AC Milán."
+      ]
+    },
+    {
+      "word": "Giacinto Facchetti (italiano)",
+      "hints": [
+        "Defensa lateral italiano de gran recorrido.",
+        "Capitán de su club durante años y de la selección.",
+        "Es una de las leyendas del Inter de Milán."
+      ]
+    },
+    {
+      "word": "Gaetano Scirea (italiano)",
+      "hints": [
+        "Defensa italiano de gran elegancia y lectura del juego.",
+        "Campeón del mundo en 1982.",
+        "Jugó casi toda su carrera en la Juventus."
+      ]
+    },
+    {
+      "word": "Claudio Gentile (italiano)",
+      "hints": [
+        "Defensa italiano de marca muy dura.",
+        "Campeón del mundo en 1982.",
+        "Marcó de cerca a Maradona en un Mundial."
+      ]
+    },
+    {
+      "word": "Fabio Cannavaro (italiano, Nápoles, Inter, Real Madrid, Juventus)",
+      "hints": [
+        "Defensa italiano, capitán campeón del mundo en 2006.",
+        "Balón de Oro en 2006.",
+        "Su carrera pasó por varios clubes de la Serie A y de la liga española."
+      ]
+    },
+    {
+      "word": "Alessandro Del Piero (italiano, Juventus)",
+      "hints": [
+        "Delantero italiano de técnica y elegancia.",
+        "Subcampeón de la Champions League en 1996.",
+        "Fue ídolo de un club de Turín durante más de veinte años."
+      ]
+    },
+    {
+      "word": "Filippo Inzaghi (italiano, Juventus, Milan)",
+      "hints": [
+        "Delantero italiano, especialista en el área y en goles de bote pronto.",
+        "Campeón de la Champions en 2007.",
+        "Su hermano también fue futbolista."
+      ]
+    },
+    {
+      "word": "Christian Vieri (italiano, Inter, Atlético, Milan, Juventus)",
+      "hints": [
+        "Delantero italiano de gran físico y remate.",
+        "Nació en Bolonia.",
+        "Su apodo es Bobo."
+      ]
+    },
+    {
+      "word": "Gigi Riva (italiano)",
+      "hints": [
+        "Delantero italiano, máximo goleador histórico de su selección hasta su época.",
+        "Campeón de Europa en 1968.",
+        "Jugó casi toda su carrera en un equipo de Cerdeña."
+      ]
+    },
+    {
+      "word": "Zbigniew Boniek (polaco)",
+      "hints": [
+        "Mediocampista polaco de gran pegada y energía.",
+        "Tercer puesto en el Mundial de 1982 con su selección.",
+        "Jugó en la Juventus."
+      ]
+    },
+    {
+      "word": "Grzegorz Lato (polaco)",
+      "hints": [
+        "Delantero polaco de gran velocidad.",
+        "Máximo goleador del Mundial de 1974 con siete goles.",
+        "Su selección fue tercera en el Mundial de 1974."
+      ]
+    },
+    {
+      "word": "Michael Ballack (alemán, Bayer Leverkusen, Bayern, Chelsea)",
+      "hints": [
+        "Centrocampista alemán de gran liderazgo y disparo.",
+        "Ganó la Premier League en 2005.",
+        "Capitán de su selección en el Mundial de 2006."
+      ]
+    },
+    {
+      "word": "Lothar Matthäus (alemán, Bayern, Inter)",
+      "hints": [
+        "Centrocampista alemán de gran resistencia y pase.",
+        "Balón de Oro en 1990 y campeón del mundo en 1990.",
+        "Es uno de los jugadores con más partidos de su selección."
+      ]
+    },
+    {
+      "word": "Franz Beckenbauer (alemán, Bayern)",
+      "hints": [
+        "Libero alemán de gran elegancia, capitán campeón del mundo.",
+        "Campeón del mundo como jugador en 1974 y como entrenador en 1990.",
+        "Es considerado el inventor del libero moderno."
+      ]
+    },
+    {
+      "word": "Gerd Müller (alemán, Bayern)",
+      "hints": [
+        "Delantero alemán, bajito y muy potente en el área.",
+        "Máximo goleador del Mundial de 1970 con diez goles.",
+        "Su apodo es Der Bomber."
+      ]
+    },
+    {
+      "word": "Karl-Heinz Rummenigge (alemán)",
+      "hints": [
+        "Delantero alemán de gran técnica y velocidad.",
+        "Balón de Oro en 1980 y 1981.",
+        "Fue directivo del Bayern de Múnich."
+      ]
+    },
+    {
+      "word": "Oliver Kahn (alemán, Bayern)",
+      "hints": [
+        "Portero alemán de gran carácter y reflejos.",
+        "Balón de Oro del Mundial de 2002.",
+        "Jugó casi toda su carrera en un club bávaro."
+      ]
+    },
+    {
+      "word": "Manuel Neuer (alemán, Bayern)",
+      "hints": [
+        "Portero alemán que revolucionó el juego con los pies.",
+        "Campeón del mundo en 2014 con su selección.",
+        "Fue elegido el mejor portero del Mundial de 2014."
+      ]
+    },
+    {
+      "word": "Thomas Müller (alemán, Bayern)",
+      "hints": [
+        "Delantero alemán de inteligencia táctica y asistencias.",
+        "Campeón del mundo en 2014 con su selección.",
+        "Ganó la Bundesliga muchas temporadas seguidas."
+      ]
+    },
+    {
+      "word": "Miroslav Klose (alemán, Bremen, Bayern, Lazio)",
+      "hints": [
+        "Delantero alemán, máximo goleador histórico de los Mundiales.",
+        "Ganó el Mundial de 2014 con su selección.",
+        "Marcó goles en ligas de dos países europeos."
+      ]
+    },
+    {
+      "word": "Philipp Lahm (alemán, Bayern)",
+      "hints": [
+        "Lateral alemán de gran inteligencia y disciplina.",
+        "Capitán de la selección campeona del mundo en 2014.",
+        "Jugó casi toda su carrera en un club bávaro."
+      ]
+    },
+    {
+      "word": "Bastian Schweinsteiger (alemán, Bayern, Manchester United)",
+      "hints": [
+        "Centrocampista alemán de gran entrega y liderazgo.",
+        "Campeón del mundo en 2014 con su selección.",
+        "Jugó en la Premier League tras su etapa bávara."
+      ]
+    },
+    {
+      "word": "Toni Kroos (alemán, Bayern, Real Madrid)",
+      "hints": [
+        "Centrocampista alemán de gran precisión en el pase.",
+        "Ganó seis Champions League.",
+        "Es uno de los jugadores con más títulos de la Champions."
+      ]
+    },
+    {
+      "word": "Mats Hummels (alemán, Dortmund, Bayern)",
+      "hints": [
+        "Defensa alemán de gran juego aéreo y salida de balón.",
+        "Campeón del mundo en 2014 con su selección.",
+        "Ganó el Mundial de 2014 como defensa."
+      ]
+    },
+    {
+      "word": "Mesut Özil (alemán, Real Madrid, Arsenal)",
+      "hints": [
+        "Mediocampista alemán de visión de juego y pase elegante.",
+        "Campeón del mundo en 2014 con su selección.",
+        "Ganó el Mundial de 2014 con su selección."
+      ]
+    },
+    {
+      "word": "Marco Reus (alemán, Dortmund)",
+      "hints": [
+        "Mediocampista alemán de técnica, velocidad y regate.",
+        "Empezó su carrera en el Borussia Mönchengladbach.",
+        "Jugó casi toda su carrera en un club de la región del Ruhr."
+      ]
+    },
+    {
+      "word": "Michel Platini (francés, Saint-Étienne, Juventus)",
+      "hints": [
+        "Mediocampista francés de técnica y gran visión.",
+        "Balón de Oro en tres ocasiones, de 1983 a 1985.",
+        "Presidió la UEFA durante años."
+      ]
+    },
+    {
+      "word": "Raymond Kopa (francés)",
+      "hints": [
+        "Mediocampista francés de técnica y regate.",
+        "Balón de Oro en 1958.",
+        "Jugó en el Real Madrid en la época de Di Stéfano."
+      ]
+    },
+    {
+      "word": "Just Fontaine (francés)",
+      "hints": [
+        "Delantero francés que marcó 13 goles en un solo Mundial.",
+        "Récord de goles en una sola fase final de un Mundial.",
+        "Jugó en el Mundial de 1958."
+      ]
+    },
+    {
+      "word": "Eric Cantona (francés, Manchester United)",
+      "hints": [
+        "Delantero francés de gran personalidad y calidad.",
+        "Ganó la Premier League en 1996 y 1997.",
+        "Su patada a un aficionado en 1995 es muy conocida."
+      ]
+    },
+    {
+      "word": "Thierry Henry (francés, Arsenal, Barcelona)",
+      "hints": [
+        "Delantero francés de gran velocidad y gol.",
+        "Campeón del mundo en 1998.",
+        "Nació en Les Ulis, cerca de París."
+      ]
+    },
+    {
+      "word": "Patrick Vieira (francés, Arsenal, Juventus, Inter)",
+      "hints": [
+        "Centrocampista francés de gran físico y liderazgo.",
+        "Ganó la Premier League en 2002 y 2004.",
+        "Jugó en la liga italiana y en la Premier League."
+      ]
+    },
+    {
+      "word": "Didier Deschamps (francés, Marsella, Juventus, Chelsea)",
+      "hints": [
+        "Centrocampista francés, capitán campeón del mundo en 1998.",
+        "Ganó el Mundial como jugador en 1998 y como entrenador en 2018.",
+        "Fue capitán en el Mundial de 1998."
+      ]
+    },
+    {
+      "word": "Laurent Blanc (francés)",
+      "hints": [
+        "Defensa francés, campeón del mundo en 1998.",
+        "Campeón de Europa en 2000.",
+        "Dirigió al Paris Saint-Germain."
+      ]
+    },
+    {
+      "word": "Lilian Thuram (francés)",
+      "hints": [
+        "Defensa francés de gran velocidad y recorrido.",
+        "Campeón del mundo en 1998 y de Europa en 2000.",
+        "Nació en Guadalupe."
+      ]
+    },
+    {
+      "word": "Claude Makélélé (francés, Real Madrid, Chelsea)",
+      "hints": [
+        "Mediocampista defensivo francés de gran entrega.",
+        "Campeón de la Champions en 2002.",
+        "Su estilo discreto le dio fama de centrocampista de equilibrio."
+      ]
+    },
+    {
+      "word": "Frank Rijkaard (neerlandés, Ajax, Milan)",
+      "hints": [
+        "Centrocampista neerlandés de gran físico y liderazgo.",
+        "Ganó la Copa de Europa en 1989.",
+        "Dirigió al Barcelona en la final de la Champions de 2006."
+      ]
+    },
+    {
+      "word": "Ruud Gullit (neerlandés, Milan, Chelsea)",
+      "hints": [
+        "Mediocampista neerlandés con rastas que lo hicieron famoso.",
+        "Balón de Oro en 1987.",
+        "Campeón de Europa en 1989 con un equipo de rojo y negro."
+      ]
+    },
+    {
+      "word": "Marco van Basten (neerlandés, Ajax, Milan)",
+      "hints": [
+        "Delantero neerlandés de técnica y remate elegante.",
+        "Balón de Oro en 1988, 1989 y 1992.",
+        "Su gol de volea en la final de la Eurocopa 1988 es célebre."
+      ]
+    },
+    {
+      "word": "Dennis Bergkamp (neerlandés, Ajax, Inter, Arsenal)",
+      "hints": [
+        "Delantero neerlandés de técnica y control elegantes.",
+        "Ganó la Premier League en 1998 y 2002.",
+        "Su gol contra Argentina en el Mundial de 1998 es uno de los más recordados."
+      ]
+    },
+    {
+      "word": "Clarence Seedorf (neerlandés, Ajax, Milan, Inter, Real Madrid)",
+      "hints": [
+        "Centrocampista neerlandés de gran versatilidad y liderazgo.",
+        "Ganó cuatro Champions League con tres clubes distintos.",
+        "Es uno de los jugadores con más Champions de la historia."
+      ]
+    },
+    {
+      "word": "Wesley Sneijder (neerlandés, Ajax, Real Madrid, Inter)",
+      "hints": [
+        "Mediocampista neerlandés de pase y disparo.",
+        "Ganó la Champions en 2010.",
+        "Fue subcampeón del mundo con su selección en 2010."
+      ]
+    },
+    {
+      "word": "Arjen Robben (neerlandés, Chelsea, Real Madrid, Bayern)",
+      "hints": [
+        "Extremo neerlandés de gran velocidad y regate.",
+        "Ganó la Bundesliga en varias ocasiones.",
+        "Su disparo cortando hacia dentro es muy característico."
+      ]
+    },
+    {
+      "word": "Robin van Persie (neerlandés, Arsenal, Manchester United)",
+      "hints": [
+        "Delantero neerlandés de técnica y remate elegante.",
+        "Ganó la Premier League en 2013.",
+        "Jugó en el Feyenoord antes de ir a Inglaterra."
+      ]
+    },
+    {
+      "word": "Virgil van Dijk (neerlandés, Liverpool, Southampton)",
+      "hints": [
+        "Defensa neerlandés de gran altura y lectura del juego.",
+        "Ganó la Champions en 2019.",
+        "Mide 1,93 metros."
+      ]
+    },
+    {
+      "word": "Ruud van Nistelrooy (neerlandés, PSV, Manchester United, Real Madrid)",
+      "hints": [
+        "Delantero neerlandés de gran olfato goleador.",
+        "Ganó la Premier League en 2003.",
+        "Jugó en la liga española en la era de los galácticos."
+      ]
+    },
+    {
+      "word": "Edgar Davids (neerlandés, Ajax, Milan, Juventus, Barcelona)",
+      "hints": [
+        "Centrocampista neerlandés de gran energía y gafas características.",
+        "Ganó la Champions con el Ajax en 1995.",
+        "Jugó en un club de Turín y en otro de Cataluña."
+      ]
+    },
+    {
+      "word": "Johan Neeskens (neerlandés)",
+      "hints": [
+        "Centrocampista neerlandés de gran entrega.",
+        "Subcampeón del mundo en 1974 con su selección.",
+        "Fue parte de la selección del fútbol total."
+      ]
+    },
+    {
+      "word": "George Best (norirlandés, Manchester United)",
+      "hints": [
+        "Extremo norirlandés de gran talento y regate.",
+        "Balón de Oro en 1968.",
+        "Jugó casi toda su carrera en un club de Old Trafford."
+      ]
+    },
+    {
+      "word": "Bobby Moore (inglés)",
+      "hints": [
+        "Defensa inglés, capitán campeón del mundo en 1966.",
+        "Campeón del mundo con Inglaterra en 1966.",
+        "Jugó casi toda su carrera en el West Ham."
+      ]
+    },
+    {
+      "word": "Ferenc Puskás (húngaro, Real Madrid)",
+      "hints": [
+        "Delantero húngaro de gran disparo y técnica.",
+        "Ganó la Copa de Europa en 1960.",
+        "Subcampeón del mundo con Hungría en 1954."
+      ]
+    },
+    {
+      "word": "Sándor Kocsis (húngaro)",
+      "hints": [
+        "Delantero húngaro de gran juego aéreo.",
+        "Subcampeón del mundo con Hungría en 1954.",
+        "Formó parte de la delantera del Mágico Magyar."
+      ]
+    },
+    {
+      "word": "Zoltán Czibor (húngaro)",
+      "hints": [
+        "Extremo húngaro de gran velocidad.",
+        "Subcampeón del mundo con Hungría en 1954.",
+        "Subcampeón del mundo en 1954."
+      ]
+    },
+    {
+      "word": "Lev Yashin (soviético, portero)",
+      "hints": [
+        "Portero soviético, conocido como la Araña Negra.",
+        "Balón de Oro en 1963.",
+        "Jugó en el Dinamo de Moscú toda su carrera."
+      ]
+    },
+    {
+      "word": "Oleg Blokhin (soviético)",
+      "hints": [
+        "Delantero soviético de gran velocidad y gol.",
+        "Balón de Oro en 1975.",
+        "Jugó en el Dinamo de Kiev."
+      ]
+    },
+    {
+      "word": "Igor Belanov (soviético)",
+      "hints": [
+        "Delantero soviético de gran técnica y disparo.",
+        "Balón de Oro en 1986.",
+        "Jugó en el Dinamo de Kiev."
+      ]
+    },
+    {
+      "word": "Hristo Stoichkov (búlgaro, Barcelona)",
+      "hints": [
+        "Delantero búlgaro de gran carácter y disparo.",
+        "Balón de Oro en 1994.",
+        "Ganó la Champions en 1992."
+      ]
+    },
+    {
+      "word": "George Weah (liberiano, AC Milan)",
+      "hints": [
+        "Delantero liberiano de gran velocidad y gol.",
+        "Balón de Oro en 1995.",
+        "Llegó a ser presidente de su país."
+      ]
+    },
+    {
+      "word": "Samuel Eto'o (camerunés, Barcelona, Inter, Chelsea)",
+      "hints": [
+        "Delantero camerunés de gran instinto goleador.",
+        "Ganó la Champions en 2006 y en 2010.",
+        "Ganó la Copa de África en 2000 y 2002."
+      ]
+    },
+    {
+      "word": "Didier Drogba (marfileño, Marsella, Chelsea)",
+      "hints": [
+        "Delantero marfileño de gran físico y remate.",
+        "Ganó la Champions en 2012.",
+        "Marcó el gol del empate en la final de la Champions de 2012."
+      ]
+    },
+    {
+      "word": "Yaya Touré (marfileño, Barcelona, Manchester City)",
+      "hints": [
+        "Centrocampista marfileño de gran físico y llegada al área.",
+        "Ganó la Premier League en 2014.",
+        "Su hermano mayor también fue futbolista profesional."
+      ]
+    },
+    {
+      "word": "Sadio Mané (senegalés, Liverpool, Bayern, Al Nassr)",
+      "hints": [
+        "Extremo senegalés de gran velocidad y regate.",
+        "Ganó la Champions en 2019.",
+        "Ganó la Copa de África en 2021."
+      ]
+    },
+    {
+      "word": "Mohamed Salah (egipcio, Liverpool)",
+      "hints": [
+        "Extremo egipcio de gran velocidad y disparo.",
+        "Ganó la Premier League en 2020.",
+        "Fue tercero en el Balón de Oro de 2018."
+      ]
+    },
+    {
+      "word": "Edinson Cavani (uruguayo, Nápoles, PSG, Manchester United)",
+      "hints": [
+        "Delantero uruguayo de gran potencia y remate.",
+        "Jugó en la liga francesa.",
+        "Nació en Salto."
+      ]
+    },
+    {
+      "word": "Diego Forlán (uruguayo, Villarreal, Atlético, Inter)",
+      "hints": [
+        "Delantero uruguayo de gran disparo y remate.",
+        "Balón de Oro del Mundial de Sudáfrica 2010.",
+        "Ganó la Europa League en 2010."
+      ]
+    },
+    {
+      "word": "Radamel Falcao (colombiano, Porto, Atlético, Mónaco, Manchester United)",
+      "hints": [
+        "Delantero colombiano de gran remate y gol.",
+        "Jugó en la liga francesa y en la inglesa.",
+        "Su apodo es El Tigre."
+      ]
+    },
+    {
+      "word": "James Rodríguez (colombiano, Porto, Mónaco, Real Madrid, Bayern)",
+      "hints": [
+        "Mediocampista colombiano de gran pase y disparo.",
+        "Ganó la Bota de Oro del Mundial de 2014 con seis goles.",
+        "Nació en Cúcuta."
+      ]
+    },
+    {
+      "word": "Iván Zamorano (chileno, Real Madrid, Inter, Sevilla)",
+      "hints": [
+        "Delantero chileno de gran cabeza y remate.",
+        "Jugó en la liga española y en la italiana.",
+        "Su apodo es El Bombardero."
+      ]
+    },
+    {
+      "word": "Marcelo Salas (chileno, Lazio, Juventus)",
+      "hints": [
+        "Delantero chileno de gran olfato goleador.",
+        "Marcó muchos goles en la liga italiana.",
+        "Jugó en un club de Turín en sus últimos años."
+      ]
+    },
+    {
+      "word": "Claudio Bravo (chileno, Barcelona, Real Betis, Manchester City)",
+      "hints": [
+        "Portero chileno de buen juego con los pies.",
+        "Ganó la Copa América con su selección en 2015 y 2016.",
+        "Jugó en la liga española y en la inglesa."
+      ]
+    },
+    {
+      "word": "Alexis Sánchez (chileno, Barcelona, Arsenal, Manchester United, Inter)",
+      "hints": [
+        "Extremo chileno de gran garra y regate.",
+        "Ganó la Copa América con su selección en 2015 y 2016.",
+        "Jugó en la Premier League durante varios años."
+      ]
+    },
+    {
+      "word": "Eduardo Vargas (chileno, Nápoles, Valencia, Tigres)",
+      "hints": [
+        "Delantero chileno de gran velocidad y gol.",
+        "Ganó el título continental en 2015 y 2016.",
+        "Su selección ganó ese torneo dos veces consecutivas."
+      ]
+    },
+    {
+      "word": "Dwight Yorke (trinitense, Aston Villa, Manchester United)",
+      "hints": [
+        "Delantero trinitense de gran instinto goleador.",
+        "Ganó la Champions en 1999.",
+        "Nació en la isla de Tobago."
+      ]
+    },
+    {
+      "word": "Andriy Shevchenko (ucraniano, Dynamo Kiev, Milan, Chelsea)",
+      "hints": [
+        "Delantero ucraniano de gran velocidad y remate.",
+        "Balón de Oro en 2004.",
+        "Ganó la Champions en 2003."
+      ]
+    },
+    {
+      "word": "Oleh Blokhin (ucraniano)",
+      "hints": [
+        "Delantero ucraniano de gran técnica y gol.",
+        "Ganó la liga de la URSS con el Dinamo de Kiev.",
+        "Entrenó a la selección de su país."
+      ]
+    },
+    {
+      "word": "Anatoly Tymoshchuk (ucraniano)",
+      "hints": [
+        "Centrocampista ucraniano de gran recuperación y pase.",
+        "Jugó en el Bayern de Múnich.",
+        "Fue internacional durante los años dos mil."
+      ]
+    },
+    {
+      "word": "Equipos: Real Madrid (España, 14 Champions)",
+      "hints": [
+        "Club blanco de la capital española.",
+        "Su estadio se llama Santiago Bernabéu.",
+        "Su escudo incluye una corona real."
+      ]
+    },
+    {
+      "word": "Barcelona (España, 5 Champions)",
+      "hints": [
+        "Club catalán de camiseta azulgrana.",
+        "Su estadio se llama Camp Nou.",
+        "Su lema es Més que un club."
+      ]
+    },
+    {
+      "word": "Atlético de Madrid (España, 3 Europa Leagues)",
+      "hints": [
+        "Club madrileño de camiseta a rayas rojiblancas.",
+        "Su estadio se llama Metropolitano.",
+        "Su apodo es Los Colchoneros."
+      ]
+    },
+    {
+      "word": "Manchester United (Inglaterra, 3 Champions)",
+      "hints": [
+        "Club inglés de camiseta roja.",
+        "Su estadio se llama Old Trafford.",
+        "Su apodo es Los Diablos Rojos."
+      ]
+    },
+    {
+      "word": "Liverpool (Inglaterra, 6 Champions)",
+      "hints": [
+        "Club inglés de camiseta roja de ciudad portuaria.",
+        "Su estadio se llama Anfield.",
+        "Su himno es You'll Never Walk Alone."
+      ]
+    },
+    {
+      "word": "Manchester City (Inglaterra, 1 Champions)",
+      "hints": [
+        "Club inglés de camiseta celeste.",
+        "Su estadio se llama Etihad.",
+        "Su apodo es The Citizens."
+      ]
+    },
+    {
+      "word": "Arsenal (Inglaterra)",
+      "hints": [
+        "Club londinense de camiseta roja y blanca.",
+        "Su estadio se llama Emirates.",
+        "Su apodo es The Gunners."
+      ]
+    },
+    {
+      "word": "Chelsea (Inglaterra, 2 Champions)",
+      "hints": [
+        "Club londinense de camiseta azul.",
+        "Su estadio se llama Stamford Bridge.",
+        "Su apodo es The Blues."
+      ]
+    },
+    {
+      "word": "Tottenham Hotspur (Inglaterra)",
+      "hints": [
+        "Club londinense de camiseta blanca.",
+        "Su apodo es Los Spurs.",
+        "Fue fundado en 1882."
+      ]
+    },
+    {
+      "word": "Bayern Múnich (Alemania, 6 Champions)",
+      "hints": [
+        "Club alemán de Baviera de camiseta roja.",
+        "Su estadio se llama Allianz Arena.",
+        "Es el club más laureado del país."
+      ]
+    },
+    {
+      "word": "Borussia Dortmund (Alemania, 1 Champions)",
+      "hints": [
+        "Club alemán de camiseta amarilla y negra.",
+        "Su estadio se llama Signal Iduna Park.",
+        "Su grada sur es conocida como el Muro Amarillo."
+      ]
+    },
+    {
+      "word": "Juventus (Italia, 2 Champions)",
+      "hints": [
+        "Club italiano de Turín de camiseta a rayas blancas y negras.",
+        "Su estadio se llama Allianz Stadium.",
+        "Su apodo es La Vecchia Signora."
+      ]
+    },
+    {
+      "word": "AC Milán (Italia, 7 Champions)",
+      "hints": [
+        "Club italiano de Milán de camiseta roja y negra.",
+        "Su estadio se llama San Siro.",
+        "Su apodo es I Rossoneri."
+      ]
+    },
+    {
+      "word": "Inter de Milán (Italia, 3 Champions)",
+      "hints": [
+        "Club italiano de Milán de camiseta azul y negra.",
+        "Comparte estadio con su rival de ciudad.",
+        "Su apodo es Nerazzurri."
+      ]
+    },
+    {
+      "word": "Roma (Italia)",
+      "hints": [
+        "Club italiano de la capital de camiseta roja y amarilla.",
+        "Su estadio se llama Olímpico.",
+        "Su símbolo es un lobo."
+      ]
+    },
+    {
+      "word": "Nápoles (Italia)",
+      "hints": [
+        "Club italiano del sur de camiseta azul celeste.",
+        "Su estadio se llama Diego Armando Maradona.",
+        "Su apodo es Partenopei."
+      ]
+    },
+    {
+      "word": "PSG (Francia, sin Champions)",
+      "hints": [
+        "Club francés de la capital de camiseta azul y roja.",
+        "Su estadio se llama Parque de los Príncipes.",
+        "Se fundó en 1970 tras una fusión de dos clubes."
+      ]
+    },
+    {
+      "word": "Olympique de Marsella (Francia, 1 Champions)",
+      "hints": [
+        "Club francés del sur de camiseta blanca y azul.",
+        "Su estadio se llama Vélodrome.",
+        "Ganó la Copa de Europa en 1993."
+      ]
+    },
+    {
+      "word": "Ajax (Países Bajos, 4 Champions)",
+      "hints": [
+        "Club neerlandés de Ámsterdam de camiseta roja y blanca.",
+        "Su estadio se llama Johan Cruyff Arena.",
+        "Ganó la Copa de Europa en 1995."
+      ]
+    },
+    {
+      "word": "PSV Eindhoven (Países Bajos, 1 Champions)",
+      "hints": [
+        "Club neerlandés de Eindhoven de camiseta roja y blanca.",
+        "Su estadio se llama Philips Stadion.",
+        "Ganó la Copa de Europa en 1988."
+      ]
+    },
+    {
+      "word": "Feyenoord (Países Bajos)",
+      "hints": [
+        "Club neerlandés de Róterdam de camiseta roja y blanca.",
+        "Su estadio se llama De Kuip.",
+        "Ganó la Copa de Europa en 1970."
+      ]
+    },
+    {
+      "word": "Benfica (Portugal, 2 Champions)",
+      "hints": [
+        "Club portugués de Lisboa de camiseta roja.",
+        "Su estadio se llama Estadio da Luz.",
+        "Su símbolo es un águila."
+      ]
+    },
+    {
+      "word": "Porto (Portugal, 2 Champions)",
+      "hints": [
+        "Club portugués de Oporto de camiseta azul y blanca.",
+        "Su estadio se llama Estádio do Dragão.",
+        "Su apodo es Dragões."
+      ]
+    },
+    {
+      "word": "Sporting Lisboa (Portugal)",
+      "hints": [
+        "Club portugués de Lisboa de camiseta verde y blanca.",
+        "Su estadio se llama José Alvalade.",
+        "Su apodo es Leones."
+      ]
+    },
+    {
+      "word": "Sevilla (España, 7 Europa Leagues)",
+      "hints": [
+        "Club andaluz de camiseta roja y blanca.",
+        "Su estadio se llama Ramón Sánchez-Pizjuán.",
+        "Ha ganado siete veces el torneo continental."
+      ]
+    },
+    {
+      "word": "Valencia (España, 2 Champions en finales perdidas pero 6 Ligas)",
+      "hints": [
+        "Club valenciano de camiseta blanca y negra.",
+        "Su estadio se llama Mestalla.",
+        "Su apodo es Los Murciélagos."
+      ]
+    },
+    {
+      "word": "Villarreal (España, 1 Europa League)",
+      "hints": [
+        "Club castellonense de camiseta amarilla.",
+        "Su estadio se llama Estadio de la Cerámica.",
+        "Su apodo es El Submarino Amarillo."
+      ]
+    },
+    {
+      "word": "Athletic Bilbao (España)",
+      "hints": [
+        "Club vasco de camiseta roja y blanca a rayas.",
+        "Su estadio se llama San Mamés.",
+        "Solo ficha a jugadores de origen vasco."
+      ]
+    },
+    {
+      "word": "Real Sociedad (España)",
+      "hints": [
+        "Club guipuzcoano de camiseta blanquiazul.",
+        "Su estadio se llama Reale Arena.",
+        "Ganó dos Ligas en los años ochenta."
+      ]
+    },
+    {
+      "word": "Real Betis (España)",
+      "hints": [
+        "Club sevillano de camiseta verdiblanca.",
+        "Su estadio se llama Benito Villamarín.",
+        "Su apodo es Los Verdiblancos."
+      ]
+    },
+    {
+      "word": "Celta de Vigo (España)",
+      "hints": [
+        "Club gallego de camiseta celeste.",
+        "Su estadio se llama Balaídos.",
+        "Su apodo es Los Celestes."
+      ]
+    },
+    {
+      "word": "Deportivo de La Coruña (España, 1 Liga)",
+      "hints": [
+        "Club gallego de camiseta azul y blanca.",
+        "Su estadio se llama Riazor.",
+        "Ganó la Liga en la temporada 1999-2000."
+      ]
+    },
+    {
+      "word": "Real Zaragoza (España)",
+      "hints": [
+        "Club aragonés de camiseta blanquiazul.",
+        "Su estadio se llama La Romareda.",
+        "Ganó la Recopa de Europa en 1995."
+      ]
+    },
+    {
+      "word": "Levante (España)",
+      "hints": [
+        "Club valenciano de camiseta granate y azul.",
+        "Su estadio se llama Ciutat de València.",
+        "Su apodo es Granotes."
+      ]
+    },
+    {
+      "word": "Getafe (España)",
+      "hints": [
+        "Club madrileño de camiseta azul.",
+        "Su estadio se llama Coliseum Alfonso Pérez.",
+        "Juega en un municipio del sur de Madrid."
+      ]
+    },
+    {
+      "word": "Osasuna (España)",
+      "hints": [
+        "Club navarro de camiseta roja y azul.",
+        "Su estadio se llama El Sadar.",
+        "Su apodo es Rojillos."
+      ]
+    },
+    {
+      "word": "Granada (España)",
+      "hints": [
+        "Club andaluz de camiseta roja y blanca a rayas.",
+        "Su estadio se llama Nuevo Los Cármenes.",
+        "Se ubica en la ciudad de la Alhambra."
+      ]
+    },
+    {
+      "word": "Rayo Vallecano (España)",
+      "hints": [
+        "Club madrileño de camiseta blanca y roja a rayas.",
+        "Su apodo es Los Franjirrojos.",
+        "Su apodo es Los Franjirrojos."
+      ]
+    },
+    {
+      "word": "Málaga (España)",
+      "hints": [
+        "Club andaluz de camiseta blanquiazul.",
+        "Su estadio se llama La Rosaleda.",
+        "Su apodo es Los Boquerones."
+      ]
+    },
+    {
+      "word": "Sporting de Gijón (España)",
+      "hints": [
+        "Club asturiano de camiseta rojiblanca.",
+        "Su estadio se llama El Molinón.",
+        "Su apodo es Los Rojiblancos."
+      ]
+    },
+    {
+      "word": "Racing de Santander (España)",
+      "hints": [
+        "Club cántabro de camiseta verde y blanca.",
+        "Su estadio se llama El Sardinero.",
+        "Su estadio está junto a la playa del Sardinero."
+      ]
+    },
+    {
+      "word": "Boca Juniors (Argentina, 6 Libertadores)",
+      "hints": [
+        "Club de La Boca de camiseta azul y amarilla.",
+        "Su estadio se llama La Bombonera.",
+        "Su apodo es Xeneize."
+      ]
+    },
+    {
+      "word": "River Plate (Argentina, 4 Libertadores)",
+      "hints": [
+        "Club de Núñez de camiseta blanca con banda roja.",
+        "Su estadio se llama Monumental.",
+        "Su apodo es Los Millonarios."
+      ]
+    },
+    {
+      "word": "Independiente (Argentina, 7 Libertadores)",
+      "hints": [
+        "Club de Avellaneda de camiseta roja.",
+        "Su estadio está en la ciudad de Avellaneda.",
+        "Su apodo es El Rey de Copas."
+      ]
+    },
+    {
+      "word": "Racing Club (Argentina)",
+      "hints": [
+        "Club de Avellaneda de camiseta celeste y blanca.",
+        "Su estadio se llama Presidente Perón.",
+        "Su apodo es La Academia."
+      ]
+    },
+    {
+      "word": "San Lorenzo (Argentina)",
+      "hints": [
+        "Club de Boedo de camiseta azulgrana.",
+        "Su estadio se llama Nuevo Gasómetro.",
+        "Su apodo es El Ciclón."
+      ]
+    },
+    {
+      "word": "Estudiantes de La Plata (Argentina, 4 Libertadores)",
+      "hints": [
+        "Club de La Plata de camiseta roja y blanca.",
+        "Su estadio se llama Jorge Luis Hirschi.",
+        "Su apodo es El Pincha."
+      ]
+    },
+    {
+      "word": "Vélez Sarsfield (Argentina)",
+      "hints": [
+        "Club de Liniers de camiseta blanca y azul.",
+        "Su estadio se llama José Amalfitani.",
+        "Su apodo es El Fortín."
+      ]
+    },
+    {
+      "word": "Newell's Old Boys (Argentina)",
+      "hints": [
+        "Club de Rosario de camiseta roja y negra.",
+        "Su estadio se llama Marcelo Bielsa.",
+        "Su apodo es La Lepra."
+      ]
+    },
+    {
+      "word": "Rosario Central (Argentina)",
+      "hints": [
+        "Club de Rosario de camiseta azul y amarilla.",
+        "Su estadio se llama Gigante de Arroyito.",
+        "Su apodo es El Canalla."
+      ]
+    },
+    {
+      "word": "Lanús (Argentina)",
+      "hints": [
+        "Club del sur de Buenos Aires de camiseta granate.",
+        "Su estadio está en el sur de Buenos Aires.",
+        "Su apodo es El Granate."
+      ]
+    },
+    {
+      "word": "Flamengo (Brasil, 3 Libertadores)",
+      "hints": [
+        "Club de Río de Janeiro de camiseta roja y negra.",
+        "Juega en el Maracanã.",
+        "Su apodo es El Mengão."
+      ]
+    },
+    {
+      "word": "Santos (Brasil, 3 Libertadores)",
+      "hints": [
+        "Club de la costa paulista de camiseta blanca.",
+        "Su estadio se llama Vila Belmiro.",
+        "Su apodo es Peixe."
+      ]
+    },
+    {
+      "word": "São Paulo (Brasil, 3 Libertadores)",
+      "hints": [
+        "Club paulista de camiseta tricolor.",
+        "Su estadio es el Morumbi.",
+        "Su apodo es Tricolor."
+      ]
+    },
+    {
+      "word": "Palmeiras (Brasil, 3 Libertadores)",
+      "hints": [
+        "Club de São Paulo de camiseta verde.",
+        "Su estadio se llama Allianz Parque.",
+        "Su apodo es Verdão."
+      ]
+    },
+    {
+      "word": "Corinthians (Brasil, 1 Libertadores, 2 Mundiales)",
+      "hints": [
+        "Club paulista de camiseta blanca y negra.",
+        "Su estadio se llama Neo Química Arena.",
+        "Ganó la copa de campeones del planeta en 2000 y 2012."
+      ]
+    },
+    {
+      "word": "Internacional (Brasil, 2 Libertadores)",
+      "hints": [
+        "Club de Porto Alegre de camiseta roja.",
+        "Su estadio se llama Beira-Rio.",
+        "Su apodo es Colorado."
+      ]
+    },
+    {
+      "word": "Grêmio (Brasil, 3 Libertadores)",
+      "hints": [
+        "Club de Porto Alegre de camiseta tricolor.",
+        "Su estadio está en Porto Alegre.",
+        "Es uno de los clubes más populares del extremo sur del país."
+      ]
+    },
+    {
+      "word": "Cruzeiro (Brasil, 2 Libertadores)",
+      "hints": [
+        "Club de Belo Horizonte de camiseta azul.",
+        "Juega en el Mineirão.",
+        "Su apodo es La Raposa."
+      ]
+    },
+    {
+      "word": "Atlético Mineiro (Brasil, 1 Libertadores)",
+      "hints": [
+        "Club de Belo Horizonte de camiseta blanca y negra.",
+        "Su estadio se llama Arena MRV.",
+        "Su apodo es Galo."
+      ]
+    },
+    {
+      "word": "Fluminense (Brasil, 1 Libertadores)",
+      "hints": [
+        "Club de Río de Janeiro de colores granate, verde y blanco.",
+        "Juega en el Maracanã.",
+        "Su sede está en el barrio de Laranjeiras."
+      ]
+    },
+    {
+      "word": "Botafogo (Brasil)",
+      "hints": [
+        "Club de Río de Janeiro de camiseta blanca y negra.",
+        "Su estadio se llama Nilton Santos.",
+        "Su apodo es Glorioso."
+      ]
+    },
+    {
+      "word": "Vasco da Gama (Brasil)",
+      "hints": [
+        "Club de Río de Janeiro de camiseta blanca y negra.",
+        "Su estadio se llama São Januário.",
+        "Su apodo es Cruzmaltino."
+      ]
+    },
+    {
+      "word": "Selecciones: Argentina (3 Mundiales, 15 Copas Américas)",
+      "hints": [
+        "Selección sudamericana de camiseta albiceleste.",
+        "Ganó la Copa del Mundo en 1978, 1986 y 2022.",
+        "Ganó el título continental en 2021 y 2024."
+      ]
+    },
+    {
+      "word": "Brasil (5 Mundiales)",
+      "hints": [
+        "Selección sudamericana de camiseta amarilla.",
+        "Ganó la Copa del Mundo en 1958, 1962, 1970, 1994 y 2002.",
+        "Su estadio histórico es el Maracanã."
+      ]
+    },
+    {
+      "word": "Uruguay (2 Mundiales, 15 Copas Américas)",
+      "hints": [
+        "Selección sudamericana de camiseta celeste.",
+        "Ganó la Copa del Mundo en 1930 y 1950.",
+        "Ganó la primera Copa del Mundo de la historia en 1930."
+      ]
+    },
+    {
+      "word": "Alemania (4 Mundiales)",
+      "hints": [
+        "Selección europea de camiseta blanca.",
+        "Ganó la Copa del Mundo en 1954, 1974, 1990 y 2014.",
+        "Su apodo es Die Mannschaft."
+      ]
+    },
+    {
+      "word": "Italia (4 Mundiales)",
+      "hints": [
+        "Selección europea de camiseta azul.",
+        "Ganó la Copa del Mundo en 1934, 1938, 1982 y 2006.",
+        "Su apodo es Azzurri."
+      ]
+    },
+    {
+      "word": "Francia (2 Mundiales)",
+      "hints": [
+        "Selección europea de camiseta azul con gallo en el escudo.",
+        "Ganó la Copa del Mundo en 1998 y 2018.",
+        "Su símbolo es el gallo."
+      ]
+    },
+    {
+      "word": "España (1 Mundial, 3 Eurocopas)",
+      "hints": [
+        "Selección europea de camiseta roja.",
+        "Ganó la Copa del Mundo en 2010 en Sudáfrica.",
+        "Ganó el campeonato de Europa de 2008, 2012 y 2024."
+      ]
+    },
+    {
+      "word": "Inglaterra (1 Mundial)",
+      "hints": [
+        "Selección europea de camiseta blanca.",
+        "Ganó la Copa del Mundo en 1966 en casa.",
+        "Su apodo es Three Lions."
+      ]
+    },
+    {
+      "word": "Países Bajos (subcampeón mundial 3 veces)",
+      "hints": [
+        "Selección europea de camiseta naranja.",
+        "Llegó a la final de la Copa del Mundo en 1974, 1978 y 2010.",
+        "Su apodo es Oranje."
+      ]
+    },
+    {
+      "word": "Portugal (1 Eurocopa, 1 Nations League)",
+      "hints": [
+        "Selección europea de camiseta roja y verde.",
+        "Ganó el campeonato de Europa en 2016.",
+        "Ganó la liga de naciones de la UEFA en 2019."
+      ]
+    },
+    {
+      "word": "Croacia (subcampeón mundial 2018)",
+      "hints": [
+        "Selección europea de camiseta a cuadros rojos y blancos.",
+        "Llegó a la final de la Copa del Mundo de 2018.",
+        "Su apodo es Vatreni."
+      ]
+    },
+    {
+      "word": "Bélgica (tercer puesto 2018)",
+      "hints": [
+        "Selección europea de camiseta roja.",
+        "Quedó en el podio de la Copa del Mundo de 2018.",
+        "Quedó en el podio de la Copa del Mundo de 2018."
+      ]
+    },
+    {
+      "word": "Colombia",
+      "hints": [
+        "Selección sudamericana de camiseta amarilla.",
+        "Llegó a cuartos de final del Mundial de 2014.",
+        "Su apodo es Cafeteros."
+      ]
+    },
+    {
+      "word": "Chile (2 Copas Américas)",
+      "hints": [
+        "Selección sudamericana de camiseta roja.",
+        "Ganó el título continental en 2015 y 2016.",
+        "Ganó el título continental en 2015 y 2016."
+      ]
+    },
+    {
+      "word": "Perú",
+      "hints": [
+        "Selección sudamericana de camiseta blanca con franja roja.",
+        "Ganó la Copa América en 1939 y 1975.",
+        "Su apodo es La Blanquirroja."
+      ]
+    },
+    {
+      "word": "Paraguay",
+      "hints": [
+        "Selección sudamericana de camiseta roja y blanca.",
+        "Ganó la Copa América en 1953 y 1979.",
+        "Su apodo es La Albirroja."
+      ]
+    },
+    {
+      "word": "Ecuador",
+      "hints": [
+        "Selección sudamericana de camiseta amarilla, con sede en la sierra a más de 2.800 metros.",
+        "Clasificada a los mundiales de 2002, 2006, 2014 y 2022.",
+        "Su apodo es La Tri."
+      ]
+    },
+    {
+      "word": "Venezuela",
+      "hints": [
+        "Selección sudamericana de camiseta vinotinto.",
+        "Fue sede de la Copa América de 2007.",
+        "Su apodo es La Vinotinto."
+      ]
+    },
+    {
+      "word": "Estados Unidos",
+      "hints": [
+        "Selección norteamericana de camiseta blanca.",
+        "Fue sede del Mundial de 1994.",
+        "Su liga profesional se llama MLS."
+      ]
+    },
+    {
+      "word": "México (confederaciones)",
+      "hints": [
+        "Selección norteamericana de camiseta verde.",
+        "Ha sido sede de dos Mundiales: 1970 y 1986.",
+        "Su apodo es El Tri."
+      ]
+    },
+    {
+      "word": "Japón",
+      "hints": [
+        "Selección asiática de camiseta azul.",
+        "Se ha clasificado a todos los mundiales desde 1998.",
+        "Su apodo es Samurai Blue."
+      ]
+    },
+    {
+      "word": "Corea del Sur",
+      "hints": [
+        "Selección asiática de camiseta roja.",
+        "Llegó a semifinales del Mundial de 2002, organizado con Japón.",
+        "Su apodo es Los Guerreros Taegeuk."
+      ]
+    },
+    {
+      "word": "Senegal",
+      "hints": [
+        "Selección africana de camiseta verde y amarilla.",
+        "Ganó a Francia en el Mundial de 2002 en la fase de grupos.",
+        "Su apodo es Los Leones de la Teranga."
+      ]
+    },
+    {
+      "word": "Costa de Marfil",
+      "hints": [
+        "Selección africana de camiseta naranja.",
+        "Ganó la Copa de África en 2015 y 2023.",
+        "Su apodo es Los Elefantes."
+      ]
+    },
+    {
+      "word": "Ghana",
+      "hints": [
+        "Selección africana de camiseta roja, amarilla y verde.",
+        "Llegó a cuartos de final de un Mundial en 2010.",
+        "Su apodo es Black Stars."
+      ]
+    },
+    {
+      "word": "Camerún",
+      "hints": [
+        "Selección africana de camiseta verde, roja y amarilla.",
+        "Ganó la Copa de África en 2000, 2002 y 2017.",
+        "Su apodo es Los Leones Indomables."
+      ]
+    },
+    {
+      "word": "Nigeria",
+      "hints": [
+        "Selección africana de camiseta verde y blanca.",
+        "Ganó la Copa de África en 1980, 1994 y 2013.",
+        "Su apodo es Las Súper Águilas."
+      ]
+    },
+    {
+      "word": "Argelia",
+      "hints": [
+        "Selección africana del norte de camiseta blanca y verde.",
+        "Ganó la Copa de África en 1990 y 2019.",
+        "Su apodo es Los Zorros del Desierto."
+      ]
+    },
+    {
+      "word": "Marruecos (semifinalista mundial 2022)",
+      "hints": [
+        "Selección africana del norte de camiseta roja.",
+        "Fue el primer equipo africano que llegó al cuarto final en 2022.",
+        "Su apodo es Los Leones del Atlas."
+      ]
+    },
+    {
+      "word": "Egipto",
+      "hints": [
+        "Selección africana del norte de camiseta roja.",
+        "Ha ganado siete Copas de África.",
+        "Su apodo es Los Faraones."
+      ]
+    },
+    {
+      "word": "Túnez",
+      "hints": [
+        "Selección africana del norte de camiseta roja.",
+        "Ganó en 1978 el primer partido de un africano en un Mundial.",
+        "Su apodo es Las Águilas de Cartago."
+      ]
+    }
+  ]
+}

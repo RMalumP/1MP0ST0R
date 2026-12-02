@@ -1,0 +1,846 @@
+{
+  "id": "STAR_WARS",
+  "name": "STAR_WARS",
+  "words": [
+    {
+      "word": "Luke Skywalker (Jedi, hijo de Anakin)",
+      "hints": [
+        "Granjero de Tatooine que se convierte en caballero y se enfrenta al villano de negro.",
+        "Joven de una granja desértica que aprende el arte de la Fuerza con un maestro de ojos azules.",
+        "Interpretado por Mark Hamill, pierde su mano en un duelo que cambia su historia."
+      ]
+    },
+    {
+      "word": "Darth Vader (Anakin Skywalker, Lord Sith)",
+      "hints": [
+        "Villano de negra armadura y respiración mecánica, líder de un imperio autoritario.",
+        "Caballero caído que sirve al emperador, con un casco que oculta un rostro quemado.",
+        "Interpretado por David Prowse con la voz de James Earl Jones, es el padre de un héroe."
+      ]
+    },
+    {
+      "word": "Leia Organa (princesa, general de la Alianza)",
+      "hints": [
+        "Líder rebelde con un peinado de trenzas en forma de moño, hermana del héroe.",
+        "Mujer de carácter firme que dirige la lucha contra el imperio con gran valor.",
+        "Interpretada por Carrie Fisher, es la hija del villano y la hermana del protagonista."
+      ]
+    },
+    {
+      "word": "Han Solo (contrabandista, capitán del Halcón Milenario)",
+      "hints": [
+        "Pícaro de la galaxia, con una nave veloz y una sonrisa de pocas palabras.",
+        "Piloto aventurero que pagó una deuda con un jefe criminal y se hizo rico con su nave.",
+        "Interpretado por Harrison Ford, fue congelado en carbonita y su amor es una princesa."
+      ]
+    },
+    {
+      "word": "Chewbacca (wookiee, copiloto de Han)",
+      "hints": [
+        "Gigante peludo de voz rugiente que maneja la nave y sirve como fiel aliado.",
+        "Compañero de pelaje abundante y brazos fuertes, con un lenguaje que solo entienden sus amigos.",
+        "Interpretado por Peter Mayhew, su rugido se elabora mezclando sonidos de animales."
+      ]
+    },
+    {
+      "word": "Obi-Wan Kenobi (maestro Jedi)",
+      "hints": [
+        "Caballero de túnica marrón que guía al protagonista y que ha vivido en el desierto.",
+        "Mentor de un joven héroe, cuyo sable azul y frases enigmáticas marcan su historia.",
+        "Interpretado por Alec Guinness y después por Ewan McGregor, su muerte es un momento clave."
+      ]
+    },
+    {
+      "word": "Yoda (maestro Jedi de especie pequeña)",
+      "hints": [
+        "Pequeño y sabio ser verde, con una manera de hablar invertida y mucha paciencia.",
+        "Viejo instructor de orejas largas, que enseña disciplina y hace frases al revés.",
+        "Interpretado por Frank Oz, vive en un pantano y entrena a un héroe con paciencia."
+      ]
+    },
+    {
+      "word": "Palpatine (Darth Sidious, emperador)",
+      "hints": [
+        "Político astuto que se convierte en un tirano y oculta su identidad bajo una capucha.",
+        "Canciller que manipula la República desde dentro, con un rostro arrugado y voz maligna.",
+        "Interpretado por Ian McDiarmid, aparece en varias entregas de la saga."
+      ]
+    },
+    {
+      "word": "Darth Maul (Sith de cuernos, sable doble)",
+      "hints": [
+        "Aprendiz oscuro de rostro pintado y cabeza con cuernos, que lucha con una espada de dos hojas.",
+        "Alumno de un sith que pelea con un arma de dos filos, con la piel tatuada en rojo.",
+        "Interpretado por Ray Park, muere tras caer por un abismo en un enfrentamiento de la trilogía."
+      ]
+    },
+    {
+      "word": "Conde Dooku (Darth Tyranus, Sith)",
+      "hints": [
+        "Noble aristócrata que traiciona a la república y dirige un ejército separatista.",
+        "Antiguo caballero Jedi con barba canosa, que se pasa al bando del lado oscuro.",
+        "Interpretado por Christopher Lee, es el antiguo maestro de Qui-Gon Jinn y muy célebre por su elegancia."
+      ]
+    },
+    {
+      "word": "General Grievous (ciborg comandante separatista)",
+      "hints": [
+        "Cyborg de cuatro brazos con sables de luz y máscara, líder de droides de combate.",
+        "Guerrero metálico que dirige ejércitos y colecciona sables, con voz áspera y tos.",
+        "Aparece en la última parte de la trilogía de precuelas y termina derrotado por un Jedi."
+      ]
+    },
+    {
+      "word": "Kylo Ren (Ben Solo, nieto de Vader)",
+      "hints": [
+        "Caballero de la nueva trilogía, con una máscara y un sable rojo de hoja inestable.",
+        "Joven de carácter inestable que sirve a un líder oscuro y lleva una máscara de metal.",
+        "Interpretado por Adam Driver, su vínculo con su familia es el eje de la nueva trilogía."
+      ]
+    },
+    {
+      "word": "Rey (protagonista de la secuela, Jedi)",
+      "hints": [
+        "Chatarrera del desierto de Jakku que se convierte en una poderosa usuaria de la Fuerza.",
+        "Joven que descubre que tiene un gran talento para la Fuerza y que vive en un planeta de arena.",
+        "Interpretada por Daisy Ridley, su origen familiar es un misterio que se resuelve en la última cinta."
+      ]
+    },
+    {
+      "word": "Finn (ex-stormtrooper, amigo de Rey)",
+      "hints": [
+        "Soldado que deserta del ejército imperial y se une a la resistencia con una muchacha.",
+        "Recluta que abandona su uniforme blanco para luchar contra la primera orden.",
+        "Interpretado por John Boyega, su casco numerado lo identifica como un soldado de un ejército."
+      ]
+    },
+    {
+      "word": "Poe Dameron (piloto de la Resistencia)",
+      "hints": [
+        "Piloto valiente y bromista que vuela un caza de la resistencia con un droide de confianza.",
+        "Aviador carismático con chaqueta roja, que lidera escuadrones con mucha audacia.",
+        "Interpretado por Oscar Isaac, tiene un droide fiel llamado BB-8 en su nave."
+      ]
+    },
+    {
+      "word": "Jyn Erso (protagonista de Rogue One)",
+      "hints": [
+        "Joven rebelde hija de un ingeniero imperial, que viaja a una misión de alto riesgo.",
+        "Guerrillera que lucha contra el imperio por la memoria de su padre, un científico de armas.",
+        "Interpretada por Felicity Jones, lidera la misión que obtiene los planos de la estación."
+      ]
+    },
+    {
+      "word": "Cassian Andor (espía de la Alianza)",
+      "hints": [
+        "Agente rebelde de mirada seria que se mueve en las sombras y sabe cuándo callar.",
+        "Operativo de inteligencia en una causa común contra el imperio, con un carácter firme.",
+        "Interpretado por Diego Luna, protagoniza una serie de precuela que cuenta su juventud."
+      ]
+    },
+    {
+      "word": "K-2SO (droide imperial reprogramado)",
+      "hints": [
+        "Droide robusto de voz monótona y humor seco, que antes servía al lado oscuro.",
+        "Máquina de guardia con sarcasmo, que ha sido reconfigurada para ayudar a los insurgentes.",
+        "Interpretado con la voz de Alan Tudyk, su humor seco contrasta con la misión del grupo."
+      ]
+    },
+    {
+      "word": "BB-8 (droide esférico)",
+      "hints": [
+        "Robot redondo y blanco con cabeza naranja, que se mueve con mucha energía.",
+        "Pequeña unidad rodante que transmite emociones con sonidos y se conecta a un piloto.",
+        "Su diseño se inspira en un esquema simple, con una cúpula que gira sobre un cuerpo."
+      ]
+    },
+    {
+      "word": "R2-D2 (droide astromecánico)",
+      "hints": [
+        "Robot de forma cilíndrica que emite pitidos y ayuda a sus amigos en la nave.",
+        "Pequeño compañero electrónico con cúpula y patas, que comunica sus avisos con pitidos.",
+        "Su voz es un lenguaje de pitidos, creado con sonidos de la mano de un diseñador de efectos."
+      ]
+    },
+    {
+      "word": "C-3PO (droide protocolo)",
+      "hints": [
+        "Robot dorado y elegante que habla varios idiomas y se preocupa mucho por todo.",
+        "Androide de aspecto metálico y dorado que habla con gran formalidad y muchos nervios.",
+        "Interpretado por Anthony Daniels, cuenta con millones de idiomas en su memoria."
+      ]
+    },
+    {
+      "word": "D-0 (droide de Kylo Ren)",
+      "hints": [
+        "Pequeño droide negro de un caballero oscuro, con forma de esfera y cabeza triangular.",
+        "Compañero mecánico de un líder encapuchado, con forma sencilla y apariencia inquietante.",
+        "Se ve en los episodios de la nueva trilogía, y su utilidad es secundaria."
+      ]
+    },
+    {
+      "word": "Lando Calrissian (administrador de Ciudad Nube)",
+      "hints": [
+        "Contrabandista elegante que gobierna una ciudad flotante y es amigo de un capitán.",
+        "Jugador de cartas con capa de gala, que cede su nave a los héroes en un momento clave.",
+        "Interpretado por Billy Dee Williams, ha sido un comandante y un aliado indispensable."
+      ]
+    },
+    {
+      "word": "Jabba el Hutt (gangster gigante)",
+      "hints": [
+        "Criminal enorme y viscoso que tiene a un cazador de recompensas a su servicio.",
+        "Señor del crimen que habita un palacio desértico, con una lengua grande y un trono.",
+        "Su palacio del desierto y su esclava de metal se hicieron icónicos en la primera película."
+      ]
+    },
+    {
+      "word": "Boba Fett (cazarrecompensas)",
+      "hints": [
+        "Cazador con armadura verde y casco, que sigue a un criminal por toda la galaxia.",
+        "Mercenario con un jetpack y un traje de color verde, famoso por su silencio.",
+        "Su cuerpo se pierde en el estómago de un monstruo del desierto, y reaparece en series."
+      ]
+    },
+    {
+      "word": "Jango Fett (modelo para clones)",
+      "hints": [
+        "Cazarrecompensas que sirve de referencia para un ejército de soldados idénticos.",
+        "Padre de un famoso cazador, cuyo perfil genético sirvió para crear a una tropa.",
+        "Su ADN fue utilizado en una operación secreta de la República, y su hijo lo sigue."
+      ]
+    },
+    {
+      "word": "Mace Windu (maestro Jedi de sable púrpura)",
+      "hints": [
+        "Caballero de la orden de pelo rapado y sable violeta, que preside el consejo.",
+        "Líder de la orden con un arma morada, que lucha con elegancia y poder.",
+        "Interpretado por Samuel L. Jackson, es uno de los mejores espadachines de la saga."
+      ]
+    },
+    {
+      "word": "Qui-Gon Jinn (maestro de Obi-Wan)",
+      "hints": [
+        "Caballero Jedi de cabello largo y espíritu libre, que descubre a un niño con poderes.",
+        "Mentor que encuentra a un joven con gran talento para la Fuerza en un planeta árido.",
+        "Interpretado por Liam Neeson, su muerte a manos de un Sith marca el inicio de la trama."
+      ]
+    },
+    {
+      "word": "Padmé Amidala (senadora de Naboo, madre de Luke y Leia)",
+      "hints": [
+        "Política de un planeta de praderas que se enamora de un caballero y muere pronto.",
+        "Representante de una cámara con gran dignidad, que da a luz a los hijos de un héroe.",
+        "Interpretada por Natalie Portman, su vestuario es famoso y su historia es una tragedia."
+      ]
+    },
+    {
+      "word": "Jar Jar Binks (gungan torpe)",
+      "hints": [
+        "Personaje de orejas largas, habla con mucha torpeza y es casi siempre motivo de risa.",
+        "Habitante de un pantano submarino, muy despistado, que molesta a sus compañeros.",
+        "Interpretado por Ahmed Best, es un personaje muy criticado por los fans de la saga."
+      ]
+    },
+    {
+      "word": "Wicket W. Warrick (ewok)",
+      "hints": [
+        "Pequeño habitante de la luna boscosa, de pelaje marrón y aspecto de peluche.",
+        "Ser pequeño y valiente que ayuda a un grupo de héroes en una batalla en el bosque.",
+        "Es un miembro de un pueblo primitivo que derrota a un ejército con lanzas y piedras."
+      ]
+    },
+    {
+      "word": "Admiral Ackbar (mon calamari, \"Es una trampa\")",
+      "hints": [
+        "Líder naval de cabeza grande y ojos saltones, famoso por una frase de advertencia.",
+        "Oficial de la flota rebelde que, con un grito, avisa de una emboscada inminente.",
+        "Interpretado por Erik Bauersfeld, su cita es una de las más famosas de la saga."
+      ]
+    },
+    {
+      "word": "Mon Mothma (líder de la Alianza)",
+      "hints": [
+        "Senadora con peinado alto y mucha determinación, que dirige a los rebeldes.",
+        "Política que coordina la resistencia contra el imperio, con un tono solemne.",
+        "Interpretada por Caroline Blakiston, aparece en la trilogía original y en Rogue One."
+      ]
+    },
+    {
+      "word": "Grand Moff Tarkin (gobernador imperial)",
+      "hints": [
+        "Oficial severo con cara huesuda y uniforme oscuro, que controla una estación enorme.",
+        "Militar de la cúpula del mando, orgulloso y cruel, que ordena destruir un planeta.",
+        "Interpretado por Peter Cushing, ordena una destrucción que lo convierte en el villano."
+      ]
+    },
+    {
+      "word": "Thrawn (gran almirante imperial)",
+      "hints": [
+        "Estratega azul de piel y ojos rojos, muy inteligente, que se opone a la rebelión.",
+        "Táctico de nacionalidad extraña, con una mente precisa y una mirada penetrante.",
+        "Protagonista de novelas y series posteriores, es uno de los villanos más respetados por los fans."
+      ]
+    },
+    {
+      "word": "Saw Gerrera (guerrillero extremista)",
+      "hints": [
+        "Líder rebelde radical que actúa al margen de la Alianza y se enfrenta a ella.",
+        "Combatiente de métodos violentos que se opone a los moderados de su propio bando.",
+        "Interpretado por Forest Whitaker, es el mentor de Jyn Erso en Rogue One."
+      ]
+    },
+    {
+      "word": "Maz Kanata (contrabandista anciana, taberna)",
+      "hints": [
+        "Mujer mayor con gran sabiduría que regenta un local de bebidas y guarda un objeto.",
+        "Dueña de un bar con criaturas de todo tipo, muy respetada en el submundo.",
+        "Interpretada por Lupita Nyong'o, guarda el sable de un héroe y le da consejos."
+      ]
+    },
+    {
+      "word": "Rose Tico (mecánica de la Resistencia)",
+      "hints": [
+        "Técnica con mucho coraje que trabaja en una nave y tiene un carácter alegre.",
+        "Operaria de la flota de los rebeldes, con gran sensibilidad y espíritu solidario.",
+        "Interpretada por Kelly Marie Tran, su papel crece en la película en la que se la ve en Canto Bight."
+      ]
+    },
+    {
+      "word": "Hux (general de la Primera Orden)",
+      "hints": [
+        "Militar pálido y arrogante, con ambiciones de poder en el mando de un ejército.",
+        "Oficial de cabello rojizo y gran orgullo, a la sombra de un líder siniestro.",
+        "Interpretado por Domhnall Gleeson, comanda la flota que tiene una gran cantidad de naves."
+      ]
+    },
+    {
+      "word": "Phasma (capitana de la Primera Orden, cromada)",
+      "hints": [
+        "Soldado de armadura plateada y mirada intensa, que está al mando de un grupo de élite.",
+        "Guerrera con un traje reflectante, que comanda tropas y no muestra su rostro.",
+        "Interpretada por Gwendoline Christie, aparece en la secuela con un papel poco explorado."
+      ]
+    },
+    {
+      "word": "Snoke (líder supremo de la Primera Orden)",
+      "hints": [
+        "Ser deforme y misterioso que dirige a los militares desde una nave gigante.",
+        "Gobernante oculto con un rostro pálido y voz pausada, que se comunica a distancia.",
+        "Interpretado por Andy Serkis con captura de movimiento, su final resulta sorprendente."
+      ]
+    },
+    {
+      "word": "La Estrella de la Muerte (estación espacial destructora)",
+      "hints": [
+        "Gigantesca arma del imperio capaz de destruir planetas enteros con un rayo.",
+        "Base orbital con forma de esfera y un cañón láser en su superficie que aniquila mundos.",
+        "Su primera versión cayó ante un piloto rebelde en una misión arriesgada."
+      ]
+    },
+    {
+      "word": "El Halcón Milenario (nave de Han Solo)",
+      "hints": [
+        "Carguero veloz y desgastado, con un aspecto desaliñado y mucha historia.",
+        "Nave con una cabina de piloto desordenada, muy rápida, que se ha usado para el contrabando.",
+        "Es uno de los diseños más reconocibles de la saga, con una cabina de forma irregular."
+      ]
+    },
+    {
+      "word": "X-Wing (caza estelar de la Alianza)",
+      "hints": [
+        "Nave de combate con alas en forma de X que se abren para pelear en el espacio.",
+        "Aeronave de dos alas que se pueden desplegar en el vacío, muy eficiente en batalla.",
+        "Su diseño con alas que se abren se volvió icónico, y se ve en muchas películas."
+      ]
+    },
+    {
+      "word": "TIE Fighter (caza imperial)",
+      "hints": [
+        "Nave de forma esférica con dos paneles de luz, usada por las tropas del imperio.",
+        "Caza de dos paneles hexagonales, sin escudos, de vuelo rápido y ágil.",
+        "Su diseño sencillo y su cabina de pequeña dimensión la hacen muy reconocible."
+      ]
+    },
+    {
+      "word": "AT-AT (andador imperial)",
+      "hints": [
+        "Vehículo blindado de cuatro patas y cabeza con cañones, que avanza sobre el suelo.",
+        "Máquina de guerra con forma de animal de cuatro patas y cuerpo de acero.",
+        "Se ve en la batalla de Hoth, y su cabeza se mueve con lentitud sobre la nieve."
+      ]
+    },
+    {
+      "word": "AT-ST (andador scout imperial)",
+      "hints": [
+        "Caminante pequeño y ágil que vigila el terreno y se mueve entre los árboles.",
+        "Vehículo de dos patas con torreta, usado para patrullar en un bosque o una ciudad.",
+        "Es más ligero que sus hermanos de cuatro patas y se ve en la luna boscosa."
+      ]
+    },
+    {
+      "word": "Destroyer Estelar (nave capital imperial)",
+      "hints": [
+        "Gran nave de guerra del imperio con forma de cuña y varias torres de armas.",
+        "Buque pesado de combate que sirve de base para los cazas y los soldados.",
+        "Aparece en la primera escena de una batalla espacial, con un tamaño que sobrecoge."
+      ]
+    },
+    {
+      "word": "Superdestroyer Executor (nave insignia de Vader)",
+      "hints": [
+        "Enorme navío con forma de cuña y una gran torre de mando, de un líder oscuro.",
+        "Buque gigantesco al mando de un caballero sombrío, con cañones muy potentes.",
+        "Es el buque principal de un líder oscuro, y su tamaño sobrepasa al de muchas naves."
+      ]
+    },
+    {
+      "word": "Nave Nebulosa B (fragata de la Alianza)",
+      "hints": [
+        "Fragata rebelde de forma alargada, con alas y cañones móviles.",
+        "Buque de guerra ligero con un casco en forma de cuña, muy usado por la resistencia.",
+        "Es una embarcación de gran velocidad que se distingue por sus alas grandes."
+      ]
+    },
+    {
+      "word": "Estrella de la Muerte II (segunda estación destructora)",
+      "hints": [
+        "Versión mejorada del arma imperial, más grande y con más poder.",
+        "Base de combate con un cañón láser, de mayor tamaño que su predecesora.",
+        "Es una versión posterior del arma imperial que se terminó en plena guerra."
+      ]
+    },
+    {
+      "word": "Base Echo (base rebelde en Hoth)",
+      "hints": [
+        "Refugio de la resistencia en un mundo helado, lleno de nieve.",
+        "Fortaleza escondida bajo el hielo de un planeta, usada por los insurgentes para escapar.",
+        "Es atacada por máquinas que caminan sobre cuatro patas en una gran batalla en la nieve."
+      ]
+    },
+    {
+      "word": "Base Yavin (base rebelde en Yavin 4)",
+      "hints": [
+        "Refugio de la resistencia escondido en una luna selvática, con un gran templo.",
+        "Lugar oculto en una selva tropical, con ruinas antiguas, donde se entrenan los pilotos.",
+        "Es el lugar donde se lanza un ataque contra la estación más poderosa del imperio."
+      ]
+    },
+    {
+      "word": "Ciudad Nube (Bespin, ciudad flotante)",
+      "hints": [
+        "Metrópolis que flota sobre un planeta gaseoso, gobernada por un contrabandista elegante.",
+        "Urbe suspendida en el cielo de un mundo de gas, con casinos y una gran plataforma.",
+        "Escenario de un duelo muy célebre en el que un padre revela un secreto."
+      ]
+    },
+    {
+      "word": "Ciudad de Mos Eisley (puerto espacial en Tatooine)",
+      "hints": [
+        "Pueblo de tiendas polvorientas en un desierto, con pistas para naves y bares.",
+        "Localidad sucia de un planeta árido, donde se encuentran los maleantes con sus contactos.",
+        "Lugar donde Obi-Wan y Luke conocen a unos ladrones y se meten en una taberna."
+      ]
+    },
+    {
+      "word": "Cantina de Mos Eisley (taberna infame)",
+      "hints": [
+        "Bar de mala reputación en un puerto, con músicos extraños y mucha gente peligrosa.",
+        "Local de criaturas de todo tipo, donde se pide algo de beber y se cierran tratos.",
+        "Escenario de una escena célebre con una banda de músicos y un cazarrecompensas."
+      ]
+    },
+    {
+      "word": "Palacio de Jabba (Tatooine)",
+      "hints": [
+        "Mansión en un desierto que sirve de guarida a un criminal gigantesco.",
+        "Morada lujosa en un planeta árido, con un trono y guardias de aspecto torpe.",
+        "Escenario donde Leia es prisionera y el héroe se enfrenta a un monstruo de la mazmorra."
+      ]
+    },
+    {
+      "word": "Santuario Jedi de Coruscant (templo)",
+      "hints": [
+        "Edificio de torres en la capital de la galaxia, donde los caballeros se forman.",
+        "Refugio religioso de caballeros de la Fuerza, situado en una metrópolis cubierta de rascacielos.",
+        "Su consejo se reúne allí para tomar decisiones sobre el destino de la República."
+      ]
+    },
+    {
+      "word": "Templo de Exegol (escondite de Palpatine)",
+      "hints": [
+        "Lugar oculto en un planeta lejano, donde se esconde el villano supremo.",
+        "Edificio antiguo en un mundo remoto, con un trono y un ejército que espera órdenes.",
+        "Es el escenario final de la última película de la saga, y su nombre es un misterio."
+      ]
+    },
+    {
+      "word": "Sable de luz (arma Jedi, color según cristal)",
+      "hints": [
+        "Espada de energía que se enciende con un zumbido y cuyo tono depende del tipo de cristal.",
+        "Arma con hoja de luminosidad intensa, que los caballeros construyen a mano.",
+        "Su hoja de luz depende de un núcleo de piedra, y cada caballero la personaliza con un tono."
+      ]
+    },
+    {
+      "word": "La Fuerza (energía mística)",
+      "hints": [
+        "Poder que rodea a todos los seres vivos y que los Jedi aprenden a dominar.",
+        "Campo invisible que une a los seres, con un lado luminoso y uno oscuro.",
+        "Concepto espiritual en el que el equilibrio entre luz y oscuridad define a sus usuarios."
+      ]
+    },
+    {
+      "word": "Lado Oscuro (corrupción de la Fuerza)",
+      "hints": [
+        "Parte tenebrosa del poder místico, que atrae a quien se deja llevar por la ira.",
+        "Vía de los sentimientos negativos, como el miedo y el odio, que corrompe al usuario.",
+        "Camino que deja a los usuarios sin moral y los encierra en la ambición."
+      ]
+    },
+    {
+      "word": "Orden 66 (exterminio Jedi)",
+      "hints": [
+        "Comando secreto que ordena eliminar a los caballeros de la Fuerza.",
+        "Directiva de muerte que la República dicta contra los maestros de la Fuerza.",
+        "Plan que se activa tras el inicio de una guerra, y que destruye a casi todos los caballeros."
+      ]
+    },
+    {
+      "word": "Clon (ejército de clones de la República)",
+      "hints": [
+        "Soldado idéntico a otros, criado en un laboratorio para una guerra.",
+        "Combatiente genéticamente igual a sus compañeros, con casco blanco y gran disciplina.",
+        "Fruto de una operación de genética en un planeta lluvioso y oceánico, Kamino."
+      ]
+    },
+    {
+      "word": "Trooper (stormtrooper, soldado imperial)",
+      "hints": [
+        "Soldado con armadura blanca y casco sin rostro, al servicio de un imperio.",
+        "Tropa de élite con armadura blanca y puntería mediocre, de guardia en las bases.",
+        "Los que aparecen en las películas tienen fama de fallar sus disparos a propósito."
+      ]
+    },
+    {
+      "word": "Mandaloriano (raza guerrera, armadura)",
+      "hints": [
+        "Guerrero del planeta Mandalore, con un casco metálico que cubre todo el rostro.",
+        "Combatiente de una cultura orgullosa, que sigue códigos de honor y lleva un casco.",
+        "Su pueblo sigue un credo de honor; y quien se quita el casco pierde su identidad."
+      ]
+    },
+    {
+      "word": "Bounty hunter (cazarrecompensas)",
+      "hints": [
+        "Persona que persigue a fugitivos por una recompensa económica.",
+        "Profesional que busca a criminales a cambio de dinero, muy famoso en la galaxia.",
+        "Figura recurrente en la saga, que vende sus servicios a cualquier cliente."
+      ]
+    },
+    {
+      "word": "Podracing (carrera de vainas, vista en Episodio I)",
+      "hints": [
+        "Deporte en el que pilotos con cápsulas a reacción recorren un circuito a gran velocidad.",
+        "Competición de naves con motores gigantes sobre un desierto, con alta peligrosidad.",
+        "Competición que aparece en la primera película y que tuvo como protagonista a un niño esclavo."
+      ]
+    },
+    {
+      "word": "Tatooine (planeta desértico, hogar de Luke)",
+      "hints": [
+        "Mundo de dos soles con clima árido, donde vive un granjero y se ve el ocaso doble.",
+        "Lugar polvoriento con dos soles en el horizonte y mercados de contrabando.",
+        "Su cielo de doble astro es una de las imágenes más famosas de la saga."
+      ]
+    },
+    {
+      "word": "Hoth (planeta helado, ataque de AT-AT)",
+      "hints": [
+        "Mundo cubierto de nieve y hielo, donde los rebeldes instalan su refugio.",
+        "Lugar de temperaturas extremas, con criaturas feroces y tormentas de nieve.",
+        "Escenario de una batalla en la que caminan máquinas gigantes sobre el hielo."
+      ]
+    },
+    {
+      "word": "Dagobah (planeta pantanoso, exilio de Yoda)",
+      "hints": [
+        "Mundo húmedo y lleno de vegetación, donde vive un ser pequeño en una cabaña.",
+        "Lugar de ciénagas y árboles retorcidos, en el que se oculta un maestro anciano.",
+        "Escenario en el que un joven aprende a levitar y se enfrenta a su propia imagen."
+      ]
+    },
+    {
+      "word": "Endor (luna boscosa, ewoks)",
+      "hints": [
+        "Satélite de un planeta gaseoso con bosques enormes y habitantes diminutos.",
+        "Luna de árboles gigantescos y pequeños pobladores de pelaje, cerca de una estación.",
+        "Escenario de una batalla en la que una aldea primitiva ayuda a los insurgentes."
+      ]
+    },
+    {
+      "word": "Kamino (planeta oceánico, clonación)",
+      "hints": [
+        "Mundo cubierto de océanos, con torres sobre el agua, donde se producen soldados.",
+        "Lugar de lluvias constantes y plataformas flotantes, donde se fabrican tropas genéticas.",
+        "Escenario donde se gesta un ejército de soldados idénticos, con una historia de origen secreta."
+      ]
+    },
+    {
+      "word": "Mustafar (planeta volcánico, duelo de Anakin)",
+      "hints": [
+        "Mundo de ríos de lava y cielos rojizos, donde ocurre una gran pelea de sables.",
+        "Lugar ardiente y peligroso, en el que un caballero cae al magma tras un combate.",
+        "Escenario de un enfrentamiento que marca el ascenso de un villano y la caída de su amigo."
+      ]
+    },
+    {
+      "word": "Coruscant (planeta ciudad capital de la galaxia)",
+      "hints": [
+        "Mundo entero convertido en una metrópolis, sede del gobierno de la galaxia.",
+        "Un mundo tan cubierto de rascacielos que apenas se ve el suelo.",
+        "Es la sede del senado y el centro político de la República en las películas."
+      ]
+    },
+    {
+      "word": "Naboo (planeta de praderas y lagos, Padmé)",
+      "hints": [
+        "Mundo verde con lagos y ciudades subacuáticas, donde habita un pueblo pacífico.",
+        "Lugar de paisajes verdes y palacios, con una reina joven que lucha por su gente.",
+        "Escenario de la invasión que da inicio a la saga de precuelas y de la amenaza de los ejércitos."
+      ]
+    },
+    {
+      "word": "Alderaan (destruido por la Estrella de la Muerte)",
+      "hints": [
+        "Mundo pacífico y hermoso, cuya destrucción marca la historia de la saga.",
+        "Planeta de paz que sufre una tragedia de magnitud planetaria por un arma del imperio.",
+        "Su fin llega tras una demostración de poder del imperio y causa millones de víctimas."
+      ]
+    },
+    {
+      "word": "Geonosis (planeta de fábricas de droides)",
+      "hints": [
+        "Mundo árido con insectos gigantes y una gran industria de máquinas.",
+        "Astro rocoso lleno de criaturas aladas, con un sistema industrial de construcción.",
+        "Escenario de una batalla entre fuerzas separatistas y la República en su inicio."
+      ]
+    },
+    {
+      "word": "Scarif (planeta playa, Rogue One)",
+      "hints": [
+        "Mundo tropical con palmeras y una base imperial, donde se roba un plano.",
+        "Lugar de arenas blancas y torres de comunicación, donde se realiza un asalto.",
+        "Escenario del asalto en el que se obtienen los planos de un arma de destrucción."
+      ]
+    },
+    {
+      "word": "Jakku (planeta desértico, introducido en Episodio VII)",
+      "hints": [
+        "Mundo de arena y restos de chatarra abandonada, con un paisaje de chatarra.",
+        "Lugar polvoriento donde se recicla todo lo que queda de una guerra antigua.",
+        "Su primera aparición en la nueva trilogía sirve de escenario al inicio de la historia."
+      ]
+    },
+    {
+      "word": "Crait (planeta salino, mina de la Resistencia)",
+      "hints": [
+        "Mundo blanco de sal, donde los rebeldes se refugian en una antigua mina.",
+        "Lugar de superficie blanca, con una batalla final y un último reto para los rebeldes.",
+        "Escenario de un pulso desesperado frente a una gran flota en una llanura blanca."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio IV (1977)",
+      "hints": [
+        "Primera película estrenada de la saga, la que presentó a un granjero del desierto.",
+        "Título que inició la historia con una princesa, un caballero y un contrabandista.",
+        "Estrenada a finales de los setenta, fue el punto de partida de una franquicia que sigue vigente."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio V (1980)",
+      "hints": [
+        "Película de la trilogía original donde se revela un secreto familiar muy famoso.",
+        "Continuación con un imperio contraatacando y un planeta helado como escenario.",
+        "Estrenada en la década de los ochenta, incluye una famosa frase sobre la paternidad."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio VI (1983)",
+      "hints": [
+        "Cierre de la trilogía original, con una batalla final cerca de una luna boscosa.",
+        "Final de la trilogía clásica con la caída de un imperio y el regreso de un jedi.",
+        "Estrenada en los años ochenta, cierra el ciclo original con la redención de un personaje."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio I (1999)",
+      "hints": [
+        "Primera entrega de la saga cronológica, con una carrera de vainas en un planeta desértico.",
+        "Película de las precuelas con un niño esclavo que tiene un gran talento para la Fuerza.",
+        "Introduce a la reina de un planeta acuático y a un joven con un gran destino."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio II (2002)",
+      "hints": [
+        "Segunda entrega de las precuelas, con un romance y la aparición de un ejército de clones.",
+        "Película en la que un caballero se enamora de una senadora y aparece un ejército nuevo.",
+        "Se estrenó a comienzos del siglo XXI y muestra el inicio de una guerra en un planeta de fábricas."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio III (2005)",
+      "hints": [
+        "Cierre de las precuelas, donde un caballero cae al lado oscuro y nace un villano.",
+        "Película en la que un aprendiz se transforma en el villano del imperio tras una gran batalla.",
+        "Estrenada en el inicio del siglo XXI, muestra el momento en que una república se convierte en imperio."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio VII (2015)",
+      "hints": [
+        "Primer capítulo de la nueva trilogía, con una heroína del desierto y un sable de luz.",
+        "Película que reinicia la saga con nuevos personajes y un villano enmascarado.",
+        "Estrenada en la década pasada, presenta a una chatarrera que descubre su destino."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio VIII (2017)",
+      "hints": [
+        "Segundo capítulo de la trilogía nueva, con un giro en la historia de los jedi.",
+        "Película con líderes que se enfrentan y una gran persecución espacial.",
+        "Estrenada en la década pasada, incluye una escena en un casino de una ciudad de lujo."
+      ]
+    },
+    {
+      "word": "Star Wars: Episodio IX (2019)",
+      "hints": [
+        "Capítulo final de la saga principal, con el regreso de un antiguo villano.",
+        "Película que cierra la historia de una familia de caballeros con una última batalla.",
+        "Estrenada en la década pasada, cierra la historia de la saga con un viaje a un lugar oculto."
+      ]
+    },
+    {
+      "word": "Rogue One (2016)",
+      "hints": [
+        "Película que cuenta cómo se obtuvieron los planos de un arma imperial.",
+        "Filme de misiones rebeldes que precede a la primera trilogía y termina en un combate final.",
+        "Estrenada en la década pasada, es una historia independiente que sucede antes del primer capítulo."
+      ]
+    },
+    {
+      "word": "Solo (2018)",
+      "hints": [
+        "Película que cuenta los orígenes de un contrabandista famoso, con un compañero de cartas.",
+        "Filme que muestra la juventud de un pícaro y su encuentro con un amigo de la galaxia.",
+        "Estrenada en la década pasada, incluye una partida de naipes que decide un destino."
+      ]
+    },
+    {
+      "word": "Star Wars: The Clone Wars (serie animada, 2008)",
+      "hints": [
+        "Dibujos sobre la guerra de los ejércitos idénticos, con batallas entre droides y caballeros.",
+        "Ciclo dibujado con numerosas misiones, entre héroes de la república y droides de combate.",
+        "Estrenado a finales de la primera década del siglo, sirvió de nexo entre precuelas y títulos posteriores."
+      ]
+    },
+    {
+      "word": "Star Wars: Rebels (serie animada)",
+      "hints": [
+        "Serie de dibujos sobre un grupo de jóvenes que luchan contra un imperio en expansión.",
+        "Dibujos que siguen a un grupo de insurgentes con una nave llamada Ghost.",
+        "Trata de un equipo que combate contra el imperio y que se traslada en un viejo transporte."
+      ]
+    },
+    {
+      "word": "Star Wars: The Bad Batch (serie animada)",
+      "hints": [
+        "Dibujos sobre un grupo de clones con habilidades distintas y muy valientes.",
+        "Equipo de soldados modificados que se aleja del ejército y busca su camino.",
+        "Ambientada tras la guerra, sigue a unos soldados que descubren su propia identidad."
+      ]
+    },
+    {
+      "word": "Star Wars: The Mandalorian (serie live-action)",
+      "hints": [
+        "Serie de imagen real sobre un cazarrecompensas que protege a un niño.",
+        "Historia de un caza solitario de armadura metálica que cuida de un pequeño ser.",
+        "Estrenada en la plataforma de streaming, presenta un estilo de western espacial."
+      ]
+    },
+    {
+      "word": "Star Wars: The Book of Boba Fett (serie)",
+      "hints": [
+        "Serie de imagen real que sigue a un cazarrecompensas famoso en su imperio criminal.",
+        "Historia sobre un antiguo cazador de recompensas que gobierna un territorio desértico.",
+        "Estrenada en la plataforma de streaming, se centra en la ciudad de los criminales de Tatooine."
+      ]
+    },
+    {
+      "word": "Star Wars: Andor (serie)",
+      "hints": [
+        "Serie de imagen real sobre un espía rebelde que vive una historia previa al imperio.",
+        "Relato de un agente que se enfrenta a la opresión antes de unirse a la rebelión.",
+        "Historia con tono adulto que sigue la vida de un personaje de Rogue One."
+      ]
+    },
+    {
+      "word": "Star Wars: Obi-Wan Kenobi (serie)",
+      "hints": [
+        "Serie de imagen real sobre un maestro Jedi que vive exiliado en el desierto.",
+        "Relato de un antiguo caballero que vigila a un niño y se oculta de un villano.",
+        "Estrenada en la plataforma de streaming, retoma la vida del personaje tras la trilogía."
+      ]
+    },
+    {
+      "word": "Star Wars: Ahsoka (serie)",
+      "hints": [
+        "Serie de imagen real sobre una antigua aprendiza de Jedi que lucha contra el imperio.",
+        "Historia de una guerrera con dos sables que se enfrenta a una antigua orden.",
+        "Se ambienta tras la caída del imperio y muestra a una heroína con un pasado turbulento."
+      ]
+    },
+    {
+      "word": "Star Wars: Visions (antología animada)",
+      "hints": [
+        "Colección de cortos animados de diferentes estudios, con un estilo muy variado.",
+        "Conjunto de episodios en formato de corto, cada uno con una mirada artística distinta.",
+        "Reúne historias producidas en Japón, con influencias de cultura asiática en la saga."
+      ]
+    },
+    {
+      "word": "Droideka (droide de combate)",
+      "hints": [
+        "Máquina rodante con forma de esfera que se despliega en tres patas para disparar.",
+        "Robot de guerra que adopta forma de rueda para avanzar y se abre en un trípode.",
+        "Aparece en la primera precuela, y su escudo protege su cuerpo mientras se despliega."
+      ]
+    },
+    {
+      "word": "IG-11 (droide asesino)",
+      "hints": [
+        "Robot cazarrecompensas de cabeza esférica y gran fuerza, que persigue a un niño.",
+        "Máquina de caza con programación de eliminación, que se reprograma para cuidar a un pequeño.",
+        "Aparece en la serie, y su programación para la cacería se reactiva con una orden."
+      ]
+    },
+    {
+      "word": "Darth Revan (personaje de juegos, no canon principal pero famoso)",
+      "hints": [
+        "Sith de máscara y casco en videojuegos, con un pasado de caballero Jedi.",
+        "Antiguo maestro oscuro que sirve al lado sombrío y olvida su pasado en una guerra.",
+        "Protagoniza una trama de la antigua República y es una figura de culto para los aficionados."
+      ]
+    },
+    {
+      "word": "Mara Jade (personaje de libros, esposa de Luke)",
+      "hints": [
+        "Agente con cabello rojizo que sirvió a un emperador antes de unirse a los héroes.",
+        "Mujer con una trayectoria de asesina que termina aliándose con un héroe de la galaxia.",
+        "Aparece en las novelas posteriores a la saga y se convierte en compañera de un héroe famoso."
+      ]
+    }
+  ]
+}

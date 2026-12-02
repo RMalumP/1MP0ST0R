@@ -1,0 +1,694 @@
+{
+  "id": "COSAS_DE_LA_ESCUELA_Y_LA_INFANCIA",
+  "name": "COSAS_DE_LA_ESCUELA_Y_LA_INFANCIA",
+  "words": [
+    {
+      "word": "Mochila escolar (bolsa con tirantes para llevar libros y cuadernos)",
+      "hints": [
+        "Bolsa con correas en la espalda para llevar los materiales del colegio.",
+        "Se carga a la espalda con dos asas y suele tener varios compartimentos.",
+        "Su peso debe repartirse bien para no cargar la columna de los niños."
+      ]
+    },
+    {
+      "word": "Estuche (funda para guardar bolígrafos, lápices y gomas)",
+      "hints": [
+        "Funda pequeña para guardar los útiles de escritura en el pupitre.",
+        "Suele tener cremallera y conserva pequeños útiles de escritura.",
+        "Su nombre procede del latín y alude a un contenedor para instrumentos."
+      ]
+    },
+    {
+      "word": "Cuaderno (libro en blanco o rayado para escribir)",
+      "hints": [
+        "Conjunto de hojas unidas por un lomo para tomar apuntes y hacer tareas.",
+        "Puede venir liso, con líneas o con cuadrícula según la materia.",
+        "Su tapa protege las hojas y suele llevar el nombre del alumno."
+      ]
+    },
+    {
+      "word": "Lápiz (utensilio de madera con mina de grafito para dibujar o escribir)",
+      "hints": [
+        "Instrumento de madera con una mina que deja trazos en el papel.",
+        "Su núcleo se fabrica con una mezcla de carbón y arcilla que da distintas durezas.",
+        "Antiguamente se fabricaba con un material negro encerrado en una vara de cedro."
+      ]
+    },
+    {
+      "word": "Sacapuntas (herramienta para afilar la punta del lápiz)",
+      "hints": [
+        "Herramienta pequeña que afila la punta del lápiz con una cuchilla.",
+        "Tiene un orificio por donde se mete la barra y gira para dejarla fina.",
+        "Sus restos de madera y de carbón suelen acumularse en el fondo del estuche."
+      ]
+    },
+    {
+      "word": "Goma de borrar (trozo de caucho que elimina trazos de lápiz)",
+      "hints": [
+        "Trozo de caucho que se frota sobre el papel para quitar trazos.",
+        "Está hecha de un material blando que arrastra el grafito del papel.",
+        "Algunas tienen forma de cilindro o de bloque y se venden en colores."
+      ]
+    },
+    {
+      "word": "Bolígrafo (instrumento de escritura con tinta y bola en la punta)",
+      "hints": [
+        "Instrumento de escritura que deja tinta al girar una pequeña bola metálica.",
+        "Su cuerpo contiene un cartucho de líquido y un mecanismo para retraer la cabeza.",
+        "Su invento moderno se popularizó en el siglo XX por su rapidez de uso."
+      ]
+    },
+    {
+      "word": "Rotulador (marcador de colores con punta de fieltro)",
+      "hints": [
+        "Marcador de colores con una punta de fieltro que deja trazos anchos.",
+        "Su cabeza está hecha de fibra y se usa para pintar o subrayar.",
+        "Hay versiones con tinta permanente y otras que se borran con facilidad."
+      ]
+    },
+    {
+      "word": "Regla (instrumento rectangular para medir y trazar líneas rectas)",
+      "hints": [
+        "Instrumento plano y recto que sirve para trazar líneas y medir longitudes.",
+        "Suele tener una escala en centímetros y milímetros grabada en su superficie.",
+        "Su nombre procede de un término que alude a una vara de longitud."
+      ]
+    },
+    {
+      "word": "Compás (herramienta de dibujo para trazar círculos y medir distancias)",
+      "hints": [
+        "Instrumento de dibujo con dos brazos articulados que sirve para trazar círculos.",
+        "Tiene una punta fija que se apoya en el centro y otra con mina que gira.",
+        "Se usaba desde la antigüedad en la geometría para marcar arcos de precisión."
+      ]
+    },
+    {
+      "word": "Transportador de ángulos (semi-círculo graduado para medir grados)",
+      "hints": [
+        "Plantilla semicircular graduada que sirve para medir la amplitud de un ángulo.",
+        "Su escala va de cero a ciento ochenta, con marcas en la curva.",
+        "Se usa en geometría para fijar aberturas de una medida exacta."
+      ]
+    },
+    {
+      "word": "Cartabón (plantilla de dibujo triangular para líneas perpendiculares)",
+      "hints": [
+        "Plantilla triangular de dibujo técnico, con un ángulo recto y otros dos agudos.",
+        "Se usa para trazar paralelas junto a una regla y completar figuras.",
+        "Su nombre procede de una antigua herramienta de carpintería con un ángulo recto."
+      ]
+    },
+    {
+      "word": "Escuadra (plantilla triangular de 45 grados)",
+      "hints": [
+        "Plantilla de dibujo con forma triangular que tiene un ángulo de cuarenta y cinco grados.",
+        "Sirve para trazar líneas en diagonal y ángulos rectos junto con el cartabón.",
+        "Se usa en dibujo técnico y en carpintería para comprobar cortes rectos."
+      ]
+    },
+    {
+      "word": "Pegamento de barra (adhesivo sólido para pegar papel)",
+      "hints": [
+        "Adhesivo sólido que se aplica con un tubo giratorio para pegar papel.",
+        "Se aplica deslizando la base sobre la superficie del folio.",
+        "Se seca rápido y no ensucia tanto como el líquido."
+      ]
+    },
+    {
+      "word": "Tijeras (herramienta de dos hojas para cortar papel y cartulina)",
+      "hints": [
+        "Herramienta de dos hojas unidas por un eje que sirve para cortar papel.",
+        "Sus dos brazos se cruzan en un punto y se abren con los dedos.",
+        "Las de punta redondeada son más seguras para los más pequeños."
+      ]
+    },
+    {
+      "word": "Pizarra (superficie oscura para escribir con tiza, típica de las aulas)",
+      "hints": [
+        "Superficie oscura y lisa donde se escribe con tiza y se borra con un trapo.",
+        "Estaba antiguamente en la pared del aula y se usaba para lecciones en grupo.",
+        "Antiguamente se fabricaba con una piedra natural de grano fino."
+      ]
+    },
+    {
+      "word": "Tiza (barra de yeso o caliza para escribir en pizarra)",
+      "hints": [
+        "Barra blanca de yeso o caliza que deja marcas en la pizarra al rozarla.",
+        "Se hace de un mineral blando que se desmenuza al rozarlo.",
+        "Su polvo blanco suele quedar en la ropa de quien la usa."
+      ]
+    },
+    {
+      "word": "Borrador de pizarra (utensilio de fieltro o esponja para limpiar tiza)",
+      "hints": [
+        "Utensilio de fieltro o esponja que limpia las marcas de tiza de la pizarra.",
+        "Se frota sobre la superficie para eliminar los trazos de yeso.",
+        "Su polvo blanco se acumula en la parte trasera del aula."
+      ]
+    },
+    {
+      "word": "Mesa de pupitre (escritorio individual con banco incorporado)",
+      "hints": [
+        "Escritorio individual de alumno con una base para guardar libros y un banco unido.",
+        "Suele tener una tapa que se levanta para guardar libros y cuadernos.",
+        "Muchas aulas antiguas tenían mesas de madera con tintero en la esquina."
+      ]
+    },
+    {
+      "word": "Silla escolar (asiento individual con patas ajustables)",
+      "hints": [
+        "Asiento individual de alumno, con patas que a veces se pueden ajustar en altura.",
+        "Tiene respaldo y un pequeño reposapiés en la parte inferior.",
+        "Su altura se regula para adecuarla a la estatura de cada alumno."
+      ]
+    },
+    {
+      "word": "Recreo (tiempo de descanso entre clases para jugar y comer)",
+      "hints": [
+        "Pausa breve entre clases en la que los alumnos juegan, charlan y comen.",
+        "Suele realizarse en el patio y tiene una duración corta en la jornada.",
+        "Su nombre se relaciona con la idea de alegrar el ánimo tras un rato de estudio."
+      ]
+    },
+    {
+      "word": "Campana (timbre que marca el inicio y fin de las clases)",
+      "hints": [
+        "Objeto metálico que se hace sonar para marcar el comienzo y el final de las clases.",
+        "Suena con un golpe o con un zumbido eléctrico en los colegios modernos.",
+        "Antiguamente la hacía sonar un conserje con la mano."
+      ]
+    },
+    {
+      "word": "Asignatura de Matemáticas (estudio de números, operaciones y geometría)",
+      "hints": [
+        "Materia escolar en la que se estudian los números, las operaciones y la geometría.",
+        "Incluye sumas, restas, fracciones, problemas y la forma de las figuras.",
+        "Su nombre procede de un término griego que alude a lo que se aprende."
+      ]
+    },
+    {
+      "word": "Asignatura de Lengua y Literatura (estudio del idioma, gramática y lectura)",
+      "hints": [
+        "Materia escolar que estudia el idioma, la gramática y la lectura de textos.",
+        "Incluye ortografía, redacción y el análisis de poemas y novelas.",
+        "Su nombre procede del uso de la palabra en el aula y del análisis de obras."
+      ]
+    },
+    {
+      "word": "Asignatura de Ciencias Naturales (estudio de biología, geología y física básica)",
+      "hints": [
+        "Materia escolar que estudia los seres vivos, las rocas y los fenómenos físicos.",
+        "Incluye plantas, animales, el organismo humano y el planeta.",
+        "Su nombre procede de la observación del entorno y de las leyes del mundo."
+      ]
+    },
+    {
+      "word": "Asignatura de Historia (estudio del pasado y acontecimientos importantes)",
+      "hints": [
+        "Materia escolar que estudia el pasado y los acontecimientos importantes de la humanidad.",
+        "Incluye civilizaciones antiguas, guerras, reyes y cambios sociales.",
+        "Su nombre procede de un término griego que significa investigar."
+      ]
+    },
+    {
+      "word": "Asignatura de Geografía (estudio de mapas, países y relieve)",
+      "hints": [
+        "Materia escolar que estudia los mapas, los países y el relieve de la Tierra.",
+        "Incluye montañas, ríos, climas y la distribución de la población.",
+        "Su nombre procede de una palabra griega que alude a describir la tierra."
+      ]
+    },
+    {
+      "word": "Asignatura de Inglés (aprendizaje del idioma extranjero más común)",
+      "hints": [
+        "Materia escolar para aprender el idioma extranjero más extendido del mundo.",
+        "Incluye vocabulario, gramática y práctica oral con textos y audios.",
+        "Su estudio es obligatorio en muchos sistemas educativos desde la primaria."
+      ]
+    },
+    {
+      "word": "Educación Física (clase de deporte y ejercicio en el gimnasio o patio)",
+      "hints": [
+        "Clase de deporte y ejercicio que se imparte en el gimnasio o en el patio.",
+        "Incluye juegos de equipo, carreras, saltos y actividades de coordinación.",
+        "Ayuda a desarrollar el cuerpo y la salud desde la infancia."
+      ]
+    },
+    {
+      "word": "Examen (prueba escrita para evaluar conocimientos)",
+      "hints": [
+        "Prueba escrita u oral que sirve para evaluar lo que se ha aprendido.",
+        "Suele tener preguntas, tiempo limitado y se corrige al final del trimestre.",
+        "Su nombre procede de un término latino que significa pesar o juzgar."
+      ]
+    },
+    {
+      "word": "Nota (calificación numérica o letra del rendimiento académico)",
+      "hints": [
+        "Calificación numérica o con letras que refleja el rendimiento de un alumno.",
+        "Se escribe en el boletín o en el registro del colegio al final del periodo.",
+        "Su escala puede ser de cero a diez o con signos de la A a la F."
+      ]
+    },
+    {
+      "word": "Deberes (tareas para realizar en casa después de clase)",
+      "hints": [
+        "Tareas que el alumno debe hacer en casa después de las clases.",
+        "Suelen ser ejercicios, lecturas o preparación de exámenes.",
+        "Su origen está en el hábito de reforzar lo aprendido fuera del aula."
+      ]
+    },
+    {
+      "word": "Trabajo en grupo (actividad colaborativa entre varios alumnos)",
+      "hints": [
+        "Actividad colaborativa en la que varios alumnos reparten tareas para un mismo fin.",
+        "Requiere reparto de funciones, puesta en común y presentación final.",
+        "Suele evaluarse por el resultado del equipo y por la participación de cada integrante."
+      ]
+    },
+    {
+      "word": "Excursión escolar (salida educativa fuera del centro, como al museo o naturaleza)",
+      "hints": [
+        "Salida educativa del colegio a un museo, un parque natural o un lugar histórico.",
+        "Se hace con el grupo acompañado por profesores y con un guion de actividades.",
+        "Muchas veces se prepara en el aula antes de partir."
+      ]
+    },
+    {
+      "word": "Biblioteca escolar (sala con libros y mesas para lectura y estudio)",
+      "hints": [
+        "Sala del colegio con libros y mesas para leer y estudiar en silencio.",
+        "Tiene estanterías ordenadas por temas y un espacio para leer en silencio.",
+        "Suele tener un responsable que presta volúmenes a los alumnos."
+      ]
+    },
+    {
+      "word": "Comedor escolar (espacio donde los alumnos almuerzan)",
+      "hints": [
+        "Espacio del colegio donde los alumnos se sientan a almorzar.",
+        "Tiene mesas largas, bandejas y un servicio de cocina para los menús diarios.",
+        "Puede funcionar con turnos para repartir la entrada de todos los grupos."
+      ]
+    },
+    {
+      "word": "Fila india (orden en línea recta para entrar o salir de clase)",
+      "hints": [
+        "Orden en línea recta, uno detrás de otro, para entrar o salir de clase.",
+        "Se hace para avanzar con disciplina por los pasillos del colegio.",
+        "Su nombre alude a una forma de caminar en hilera que se asociaba a un pueblo originario."
+      ]
+    },
+    {
+      "word": "Uniforme escolar (ropa obligatoria como polo, sudadera o chaqueta)",
+      "hints": [
+        "Ropa obligatoria del colegio, como polo, sudadera o chaqueta con el escudo.",
+        "Suele llevar el logotipo del centro y colores específicos.",
+        "Se usa para igualar a los alumnos y para identificar la procedencia del centro."
+      ]
+    },
+    {
+      "word": "Juego del escondite (juego infantil donde uno busca y los demás se ocultan)",
+      "hints": [
+        "Juego infantil en el que uno cuenta y busca mientras los demás se ocultan.",
+        "Requiere un sitio seguro para meterse y un instante para avisar que ya está listo.",
+        "Es uno de los pasatiempos más antiguos y extendidos entre niños de todo el mundo."
+      ]
+    },
+    {
+      "word": "Juego de la rayuela (tablero dibujado en el suelo donde se lanza una piedra y se salta)",
+      "hints": [
+        "Juego infantil con un tablero de casillas dibujado en el suelo para saltar sobre ellas.",
+        "Se arroja una china a una casilla y se avanza a la pata coja por el recorrido.",
+        "Se juega en muchos países con variantes en el número de casillas."
+      ]
+    },
+    {
+      "word": "Piedra",
+      "hints": [
+        "Gesto del juego de manos en el que se cierra el puño para vencer a las tijeras.",
+        "Su puño cerrado es superado por la hoja abierta en la versión clásica.",
+        "Es la elección que más se repite en las primeras partidas de un grupo de niños."
+      ]
+    },
+    {
+      "word": "papel o tijera (juego de manos para decidir algo por azar)",
+      "hints": [
+        "Juego de manos en el que dos jugadores eligen un gesto a la vez para decidir algo al azar.",
+        "Cada gesto vence a otro según una regla fija que conocen todos los participantes.",
+        "Su resultado forma un ciclo en el que ninguna elección es siempre ganadora."
+      ]
+    },
+    {
+      "word": "Goma (juego donde hay que pillar a otros; variante de policías y ladrones)",
+      "hints": [
+        "Juego de persecución en el que hay que pillar a otros con una cinta elástica.",
+        "Se juega con dos equipos y el objetivo es capturar a los contrarios.",
+        "Recuerda a una persecución en que unos atrapan a los demás, con un elástico."
+      ]
+    },
+    {
+      "word": "Pilla-pilla (correr y tocar a otro para que se la quede)",
+      "hints": [
+        "Juego de correr y tocar a otro jugador para que pase a ser el que se la queda.",
+        "Se juega en un espacio amplio y los jugadores cambian el rol al ser tocados.",
+        "Es uno de los juegos más sencillos y extendidos en los patios."
+      ]
+    },
+    {
+      "word": "Comba (cuerda larga que se hace girar mientras otros saltan)",
+      "hints": [
+        "Cuerda larga que se hace girar mientras los niños saltan sobre ella.",
+        "Se gira entre dos personas y los jugadores entran de uno en uno.",
+        "Se acompaña a menudo con rimas y canciones para marcar el ritmo."
+      ]
+    },
+    {
+      "word": "Trompo (peonza de madera o plástico que gira al lanzar con cuerda)",
+      "hints": [
+        "Peonza de madera o plástico que gira al lanzarla con una cuerda enrollada.",
+        "Se impulsa enrollando un hilo alrededor de su eje y tirando con fuerza.",
+        "Hay competiciones que miden cuánto tiempo gira sin caerse."
+      ]
+    },
+    {
+      "word": "Canicas (bolas pequeñas de vidrio que se golpean entre sí en un hoyo)",
+      "hints": [
+        "Bolas pequeñas de vidrio que se golpean para sacar las de los contrincantes del hoyo.",
+        "Se juega en el suelo haciendo un círculo y con una bola que se lanza.",
+        "Sus colores y brillos hacen que muchas personas las guarden como colección."
+      ]
+    },
+    {
+      "word": "Cromos (tarjetas con imágenes de fútbol o animales para coleccionar e intercambiar)",
+      "hints": [
+        "Tarjetas de papel con imágenes de personajes, jugadores o animales para coleccionar.",
+        "Se cambian entre compañeros y se guardan en álbumes temáticos.",
+        "Su éxito en los recreos se debe al deseo de completar series ilustradas."
+      ]
+    },
+    {
+      "word": "Muñecas (juguete con forma de figura humana, como Barbie o Nancy)",
+      "hints": [
+        "Juguete con forma de figura humana, usado para jugar a cuidar y a imaginar historias.",
+        "Tiene cabeza, brazos y piernas, y se viste con ropa intercambiable.",
+        "Antiguamente se fabricaban con porcelana o madera pintada a mano."
+      ]
+    },
+    {
+      "word": "Cochecito de juguete (vehículo en miniatura para empujar o de colección)",
+      "hints": [
+        "Vehículo en miniatura para empujar o para coleccionar.",
+        "Tiene ruedas que giran y suele ser de metal o plástico.",
+        "Hay ediciones especiales que se fabrican en series limitadas."
+      ]
+    },
+    {
+      "word": "Puzzle (juego de encajar piezas para formar una imagen)",
+      "hints": [
+        "Juego de encajar piezas recortadas para formar una imagen completa.",
+        "Tiene fragmentos con perfil irregular que solo ajustan en un lugar.",
+        "Su número de fragmentos varía desde unos pocos hasta miles."
+      ]
+    },
+    {
+      "word": "Construcciones (bloques de plástico o madera para armar edificios, tipo Lego)",
+      "hints": [
+        "Bloques de plástico o madera para armar edificios y estructuras.",
+        "Sus piezas se unen con puntos de encaje para formar muros y torres.",
+        "Permiten imaginar ciudades y máquinas con una gran libertad de diseño."
+      ]
+    },
+    {
+      "word": "Playmobil (figuras articuladas y escenarios de construcción)",
+      "hints": [
+        "Figuras articuladas de pequeño tamaño con escenarios para armar.",
+        "Sus muñecos tienen cabeza y manos sin dedos, y su decorado se monta en partes.",
+        "Su marca alemana tiene un público infantil muy amplio desde los años setenta."
+      ]
+    },
+    {
+      "word": "Pelota (bola de goma o cuero para jugar a fútbol, baloncesto o juegos de patio)",
+      "hints": [
+        "Bola de goma o cuero que se usa para jugar a deportes y juegos de patio.",
+        "Puede ser de caucho, de piel o de plástico y rebota con fuerza.",
+        "Su forma redonda la hace ideal para lanzar, botar y atrapar."
+      ]
+    },
+    {
+      "word": "Patio del colegio (espacio al aire libre con juegos y zonas de césped)",
+      "hints": [
+        "Espacio al aire libre donde los alumnos juegan en el recreo, con zonas de cemento y césped.",
+        "Suele tener canchas marcadas, áreas de diversión y bancos para sentarse.",
+        "Es el lugar donde se forman amistades y se organizan partidos en los descansos."
+      ]
+    },
+    {
+      "word": "Tobogán (estructura inclinada para deslizarse en parques infantiles)",
+      "hints": [
+        "Estructura inclinada por la que los niños se deslizan sentados o tumbados.",
+        "Tiene una escalera para subir y una superficie lisa para bajar.",
+        "Los modelos antiguos eran de metal y se calentaban mucho al sol."
+      ]
+    },
+    {
+      "word": "Columpio (asiento colgado de cadenas para balancearse)",
+      "hints": [
+        "Asiento colgado de cadenas o cuerdas que se balancea hacia delante y hacia atrás.",
+        "Se impulsa con las piernas o con ayuda de otra persona.",
+        "Sus eslabones se atan a una barra o a una estructura resistente."
+      ]
+    },
+    {
+      "word": "Balancín (juego de dos asientos que sube y baja alternativamente)",
+      "hints": [
+        "Juego de dos asientos que se mueve arriba y abajo alternativamente.",
+        "Se sube en pareja y cada uno empuja con los pies para mover el otro lado.",
+        "Su movimiento se basa en el equilibrio de dos extremos."
+      ]
+    },
+    {
+      "word": "Castillo hinchable (estructura de aire comprimido para saltar y rebotar)",
+      "hints": [
+        "Estructura de aire que se infla para saltar y rebotar en fiestas infantiles.",
+        "Tiene paredes de tela y se sujeta con un ventilador que mantiene el aire dentro.",
+        "Se monta en parques, celebraciones y ferias para entretener a los niños."
+      ]
+    },
+    {
+      "word": "Fiesta de cumpleaños (celebración con tarta, velas y regalos)",
+      "hints": [
+        "Celebración anual del nacimiento con invitados, regalos y pastel.",
+        "Suele incluir canciones, juegos y una merienda con los amigos.",
+        "Su origen se relaciona con ritos para festejar la vida en muchas culturas."
+      ]
+    },
+    {
+      "word": "Tarta de cumpleaños (pastel decorado con velas para soplar y pedir un deseo)",
+      "hints": [
+        "Pastel decorado con velas que se soplan para pedir un deseo.",
+        "Suele llevar crema, bizcocho y una capa de adorno de colores.",
+        "Las candelas se encienden y se entona una canción antes de cortarla."
+      ]
+    },
+    {
+      "word": "La lechera (canción infantil tradicional para darse la mano y girar)",
+      "hints": [
+        "Canción infantil tradicional para cogerse de las manos y girar en corro.",
+        "Su texto narra la historia de una joven que sueña con su jarra de crema.",
+        "Es un tema muy habitual en las aulas de los más pequeños."
+      ]
+    },
+    {
+      "word": "El patio de mi casa (canción y juego de corro infantil)",
+      "hints": [
+        "Canción y juego de corro infantil con coreografía de palmas.",
+        "Los niños forman un círculo y se mueven siguiendo la letra.",
+        "Su texto habla de un corral y de un grupo de personas que pasean."
+      ]
+    },
+    {
+      "word": "La gallina turuleca (canción infantil sobre una gallina que pone huevos)",
+      "hints": [
+        "Canción infantil sobre una gallina que pone huevos y tiene un nombre curioso.",
+        "Su letra narra la historia de un animal de corral con un estribillo muy repetitivo.",
+        "Es un tema muy cantado en las guarderías y en la educación de los pequeños."
+      ]
+    },
+    {
+      "word": "Los reyes magos (Melchor, Gaspar y Baltasar que traen regalos el 6 de enero)",
+      "hints": [
+        "Tres personajes que traen regalos a los niños la noche del 5 de enero.",
+        "Según la tradición, eran tres sabios de Oriente que siguieron una estrella.",
+        "Sus nombres tradicionales son los de tres sabios en la tradición cristiana."
+      ]
+    },
+    {
+      "word": "Carta a los Reyes (escrito donde los niños piden los juguetes deseados)",
+      "hints": [
+        "Escrito que los niños dirigen a los Reyes Magos con sus peticiones de juguetes.",
+        "Se redacta antes de la festividad y se deja en un lugar visible de la casa.",
+        "Suele redactarse en una hoja y con dibujos de los regalos que se quieren."
+      ]
+    },
+    {
+      "word": "Carbón dulce (regalo simbólico para niños que se han portado mal en la noche de Reyes)",
+      "hints": [
+        "Regalo simbólico de azúcar en forma de carbón que se da en la noche de Reyes.",
+        "Se entrega a quienes han tenido conductas poco amables, según la tradición popular.",
+        "Es una golosina tradicional que se asocia a la broma de la madrugada de enero."
+      ]
+    },
+    {
+      "word": "Papiroflexia (arte de doblar papel para crear figuras, como grullas o barcos)",
+      "hints": [
+        "Arte de doblar papel sin cortar ni pegar para crear figuras.",
+        "Con un cuadrado de hoja fina se pueden hacer aves, navíos y animales.",
+        "Su nombre procede del japonés y es una técnica de origen oriental."
+      ]
+    },
+    {
+      "word": "Dibujo libre (actividad creativa con ceras o lápices de colores)",
+      "hints": [
+        "Actividad creativa en la que el niño dibuja lo que quiere con ceras o lápices de colores.",
+        "No tiene tema fijo, y el resultado depende de la imaginación de cada alumno.",
+        "Se practica en el aula para estimular la imaginación de los más pequeños."
+      ]
+    },
+    {
+      "word": "Plastilina (masa maleable de colores para modelar figuras)",
+      "hints": [
+        "Masa blanda de colores que se moldea con las manos para hacer figuras.",
+        "Es una pasta que no se seca y se puede reutilizar muchas veces.",
+        "Su textura blanda la hace muy útil en las clases de los más pequeños."
+      ]
+    },
+    {
+      "word": "Títeres (muñecos de tela o goma que se manejan con la mano para teatrillos)",
+      "hints": [
+        "Muñecos de tela o goma que se manejan con la mano en un pequeño teatro.",
+        "Se introduce la mano dentro de la figura para mover la cabeza y los brazos.",
+        "Son un espectáculo tradicional que se representa en plazas y colegios."
+      ]
+    },
+    {
+      "word": "Cuento infantil (relato breve con moraleja y personajes fantásticos, como Caperucita Roja o Los Tres Cerditos)",
+      "hints": [
+        "Relato breve con personajes fantásticos y una enseñanza al final.",
+        "Suele tener un principio, un conflicto y un final feliz o ejemplar.",
+        "Los hermanos Grimm recopilaron muchos de los más conocidos en Alemania."
+      ]
+    },
+    {
+      "word": "Fábula de la liebre y la tortuga (historia sobre la perseverancia frente a la velocidad)",
+      "hints": [
+        "Historia breve sobre la constancia frente a la velocidad.",
+        "Un animal veloz se confía y pierde una carrera contra otro más lento y constante.",
+        "Su enseñanza se resume en que la constancia vence a la rapidez."
+      ]
+    },
+    {
+      "word": "Sopas de letras (pasatiempo que consiste en encontrar palabras escondidas en una cuadrícula)",
+      "hints": [
+        "Pasatiempo que consiste en encontrar términos escondidos en una cuadrícula de letras.",
+        "Los términos se buscan en horizontal, vertical y diagonal.",
+        "Se usa en las aulas para repasar vocabulario y ortografía."
+      ]
+    },
+    {
+      "word": "Crucigrama (juego de palabras con casillas blancas y negras)",
+      "hints": [
+        "Juego de palabras con casillas blancas y negras para completar definiciones cruzadas.",
+        "Los términos se cruzan en letras comunes y se dan pistas en forma de explicaciones.",
+        "Sus cuadros se numeran y las explicaciones aparecen a los lados."
+      ]
+    },
+    {
+      "word": "Pizarra digital (superficie interactiva que proyecta contenido del ordenador)",
+      "hints": [
+        "Superficie interactiva que proyecta contenidos del equipo y permite escribir con los dedos.",
+        "Se conecta a un equipo informático y tiene un aparato que muestra imágenes y vídeos.",
+        "Permite a los alumnos participar en la clase con gestos y toques sobre la pantalla."
+      ]
+    },
+    {
+      "word": "Libro de texto (manual impreso con los contenidos de cada asignatura)",
+      "hints": [
+        "Manual impreso con los contenidos de cada asignatura para estudiar en el curso.",
+        "Incluye temas, ejercicios, mapas e ilustraciones según el nivel.",
+        "Se entrega al alumno al principio del curso y se usa durante todo el año."
+      ]
+    },
+    {
+      "word": "Diccionario escolar (libro con definiciones de palabras adecuadas para niños)",
+      "hints": [
+        "Libro con definiciones de palabras pensado para niños de primaria.",
+        "Incluye ejemplos sencillos, ilustraciones y explicaciones claras de los términos.",
+        "Se consulta para resolver dudas de ortografía y vocabulario."
+      ]
+    },
+    {
+      "word": "Atlas geográfico (libro de mapas para localizar países, ríos y montañas)",
+      "hints": [
+        "Libro de mapas que sirve para localizar países, ríos y montañas.",
+        "Contiene láminas de continentes y regiones, con índices alfabéticos para buscar lugares.",
+        "Su formato permite comparar la distribución de la población y el clima."
+      ]
+    },
+    {
+      "word": "Globo terráqueo (esfera que representa la Tierra con sus continentes y océanos)",
+      "hints": [
+        "Esfera que representa la Tierra con sus continentes y océanos.",
+        "Gira sobre un eje inclinado y se usa para mostrar la posición de los países.",
+        "Es una réplica del planeta a escala reducida que facilita la comprensión del espacio."
+      ]
+    },
+    {
+      "word": "Esqueleto didáctico (modelo anatómico para estudiar los huesos del cuerpo)",
+      "hints": [
+        "Modelo anatómico que muestra los huesos del cuerpo humano para estudiarlos.",
+        "Está hecho de plástico o resina y tiene todas las piezas en su lugar.",
+        "Se usa en las clases de biología para explicar la estructura ósea."
+      ]
+    },
+    {
+      "word": "Mapa de España (lámina con las comunidades autónomas y sus capitales)",
+      "hints": [
+        "Lámina con las comunidades autónomas del país y sus capitales.",
+        "Muestra las provincias, las montañas y los ríos principales.",
+        "Se usa en clase para localizar las ciudades y las regiones del territorio."
+      ]
+    },
+    {
+      "word": "Línea del tiempo (representación gráfica de eventos históricos en orden cronológico)",
+      "hints": [
+        "Representación gráfica de hechos históricos colocados en orden cronológico.",
+        "Se dibuja como una recta con fechas marcadas y acontecimientos anotados.",
+        "Sirve para comprender la secuencia y la duración de los procesos del pasado."
+      ]
+    },
+    {
+      "word": "Rincón de lectura (espacio acogedor con cojines y libros para leer tranquilamente)",
+      "hints": [
+        "Espacio acogedor del aula con cojines y libros para leer con tranquilidad.",
+        "Suele tener una alfombra, estanterías bajas y una luz cálida.",
+        "Permite a los niños leer en un ambiente relajado durante la jornada."
+      ]
+    },
+    {
+      "word": "Baile fin de curso (actuación preparada para mostrar a las familias al acabar el año)",
+      "hints": [
+        "Actuación preparada por los alumnos para mostrar a las familias al terminar el año.",
+        "Incluye coreografías, música y vestuario, y se celebra en el salón de actos.",
+        "Es una costumbre de muchos colegios para despedir el ciclo lectivo."
+      ]
+    },
+    {
+      "word": "Lista de materiales (relación de útiles necesarios para empezar el curso escolar)",
+      "hints": [
+        "Relación de útiles que el alumno debe traer al empezar el curso escolar.",
+        "Incluye libretas, elementos de escritura y recursos específicos de cada disciplina.",
+        "Se entrega a las familias a comienzos de septiembre."
+      ]
+    }
+  ]
+}

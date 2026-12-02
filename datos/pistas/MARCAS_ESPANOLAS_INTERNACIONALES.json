@@ -1,0 +1,814 @@
+{
+  "id": "MARCAS_ESPANOLAS_INTERNACIONALES",
+  "name": "MARCAS_ESPANOLAS_INTERNACIONALES",
+  "words": [
+    {
+      "word": "Zara (marca española de moda, grupo Inditex)",
+      "hints": [
+        "Empresa de moda del grupo Inditex con tiendas en todo el mundo.",
+        "Su sede está en Galicia y renueva sus colecciones con gran rapidez.",
+        "Su fundador empezó con un taller de costura en su ciudad natal de A Coruña."
+      ]
+    },
+    {
+      "word": "Mango (marca española de moda)",
+      "hints": [
+        "Empresa de moda con sede en Barcelona y presencia en muchos países.",
+        "Su nombre alude a una fruta tropical y su estilo combina prendas de calle con elegancia.",
+        "Fue fundada por un empresario textil de Barcelona en los años ochenta."
+      ]
+    },
+    {
+      "word": "El Corte Inglés (gran almacén español)",
+      "hints": [
+        "Gran almacén con una red de tiendas en las principales ciudades del país.",
+        "Fue fundado en Madrid en 1934 como un comercio de tela.",
+        "Ofrece moda, alimentación, hogar y servicios en un mismo edificio."
+      ]
+    },
+    {
+      "word": "Repsol (compañía energética española)",
+      "hints": [
+        "Compañía energética dedicada al petróleo, el gas y la química.",
+        "Opera estaciones de servicio con una marca reconocida en carretera.",
+        "Es una de las mayores firmas de hidrocarburos del país con presencia internacional."
+      ]
+    },
+    {
+      "word": "Movistar (operador de telecomunicaciones español)",
+      "hints": [
+        "Operador de telefonía y datos, parte de un grupo de telecomunicaciones.",
+        "Su marca es conocida por sus paquetes de televisión, internet y móvil.",
+        "Pertenece a la matriz de un antiguo monopolio de la telefonía nacional."
+      ]
+    },
+    {
+      "word": "Santander (banco español)",
+      "hints": [
+        "Entidad financiera de origen cántabro con gran presencia internacional.",
+        "Su logotipo rojo es uno de los más reconocibles del sector financiero.",
+        "Su nombre procede de una ciudad del norte donde se fundó en el siglo XIX."
+      ]
+    },
+    {
+      "word": "BBVA (banco español)",
+      "hints": [
+        "Entidad financiera con sede en Bilbao y gran presencia en América.",
+        "Sus siglas proceden de las entidades que se fusionaron para crearla.",
+        "Ha sido una de las grandes entidades de crédito en el mundo hispano."
+      ]
+    },
+    {
+      "word": "Iberia (aerolínea española)",
+      "hints": [
+        "Aerolínea de bandera con sede en Madrid y rutas a Latinoamérica.",
+        "Su nombre procede de la península que comparten dos países vecinos.",
+        "Fue creada como compañía pública y tiene una larga trayectoria en la aviación comercial."
+      ]
+    },
+    {
+      "word": "Renfe (operadora ferroviaria pública española)",
+      "hints": [
+        "Operadora ferroviaria de titularidad estatal que mueve trenes de viajeros y mercancías.",
+        "Sus trenes conectan ciudades con servicios de cercanías y larga distancia.",
+        "Sus siglas corresponden a la Red Nacional de los trenes del país."
+      ]
+    },
+    {
+      "word": "Mercadona (cadena de supermercados española)",
+      "hints": [
+        "Cadena de supermercados con fuerte presencia en la Comunitat Valenciana.",
+        "Es conocida por sus tiendas de precio ajustado y su logística propia.",
+        "Su sede está en una localidad valenciana cerca de la capital."
+      ]
+    },
+    {
+      "word": "Seat (fabricante español de automóviles del grupo Volkswagen)",
+      "hints": [
+        "Fabricante de automóviles con sede en Martorell y parte de un grupo alemán.",
+        "Sus siglas corresponden a una antigua sociedad de vehículos de turismo.",
+        "Fue fundada en Barcelona en 1950 con apoyo del gobierno y tecnología italiana."
+      ]
+    },
+    {
+      "word": "Lacoste (marca francesa de ropa y complementos)",
+      "hints": [
+        "Firma francesa de ropa conocida por su logotipo de un pequeño animal.",
+        "Sus polos con cocodrilo bordado son una de sus señas de identidad.",
+        "Su fundador fue un tenista que dio nombre a la firma tras su carrera deportiva."
+      ]
+    },
+    {
+      "word": "Coca-Cola (bebida refrescante estadounidense)",
+      "hints": [
+        "Bebida gaseosa de color oscuro creada en Atlanta en el siglo XIX.",
+        "Su fórmula es secreta y su logotipo de letra cursiva es uno de los más reconocidos.",
+        "Fue inventada por un farmacéutico que buscaba un remedio para dolores de cabeza."
+      ]
+    },
+    {
+      "word": "McDonald's (cadena de restaurantes de comida rápida estadounidense)",
+      "hints": [
+        "Cadena de restaurantes de comida rápida con arcos amarillos.",
+        "Su logotipo dorado en forma de letra M es conocido en casi todos los países.",
+        "Su primera hamburguesería se abrió en California a mediados del siglo XX."
+      ]
+    },
+    {
+      "word": "Nike (marca deportiva estadounidense)",
+      "hints": [
+        "Marca deportiva con el logotipo de una curva, muy extendida en el mundo.",
+        "Es líder en calzado para atletismo y en ropa de entrenamiento.",
+        "Su nombre procede de la diosa griega de la victoria, y su icono es un ala."
+      ]
+    },
+    {
+      "word": "Adidas (marca deportiva alemana)",
+      "hints": [
+        "Empresa alemana de calzado y ropa deportiva con tres franjas en su logo.",
+        "Su fundador fue un zapatero de una pequeña localidad de Baviera.",
+        "Su rivalidad histórica con una compañía de su misma ciudad dio lugar a una famosa historia familiar."
+      ]
+    },
+    {
+      "word": "Apple (empresa tecnológica estadounidense)",
+      "hints": [
+        "Empresa tecnológica de California famosa por su logotipo de una manzana mordida.",
+        "Sus productos incluyen ordenadores portátiles, teléfonos y relojes con un sistema propio.",
+        "Su fundador la creó en un garaje junto a un compañero de universidad."
+      ]
+    },
+    {
+      "word": "Microsoft (empresa de software estadounidense)",
+      "hints": [
+        "Empresa de programas informáticos famosa por su sistema operativo para ordenadores.",
+        "Su fundador fue un programador que se convirtió en uno de los hombres más ricos.",
+        "Su nombre viene de la unión de dos palabras inglesas del sector informático."
+      ]
+    },
+    {
+      "word": "Google (empresa de servicios tecnológicos estadounidense)",
+      "hints": [
+        "Compañía de búsqueda en internet que ofrece correo, mapas y vídeos.",
+        "Su nombre procede de un término matemático que alude a un número con muchos ceros.",
+        "Su buscador se ha convertido en un verbo común en varias lenguas."
+      ]
+    },
+    {
+      "word": "Amazon (plataforma de comercio electrónico estadounidense)",
+      "hints": [
+        "Gigante del comercio electrónico que vende libros, electrónica y servicios en la nube.",
+        "Su nombre procede de un río de Sudamérica, con la intención de ser el mayor.",
+        "Empezó vendiendo libros desde un garaje en Seattle y se convirtió en un gigante global."
+      ]
+    },
+    {
+      "word": "Tesla (fabricante estadounidense de coches eléctricos)",
+      "hints": [
+        "Fabricante de vehículos eléctricos fundado en California con una marca de innovación.",
+        "Su nombre rinde homenaje a un inventor de origen serbio dedicado a la corriente alterna.",
+        "Sus modelos de batería y su conducción asistida han revolucionado la industria del motor."
+      ]
+    },
+    {
+      "word": "Samsung (conglomerado surcoreano de electrónica)",
+      "hints": [
+        "Conglomerado de Corea del Sur que fabrica móviles y televisores.",
+        "Su nombre procede de un término coreano que significa tres estrellas.",
+        "Su sede principal está en Suwon y su influencia se extiende a la industria de semiconductores."
+      ]
+    },
+    {
+      "word": "Toyota (fabricante japonés de automóviles)",
+      "hints": [
+        "Fabricante japonés de vehículos conocido por sus híbridos.",
+        "Su modelo híbrido pionero ha marcado la transición hacia la movilidad verde.",
+        "Su fundador era hijo de un inventor de telares y empezó en el sector del textil."
+      ]
+    },
+    {
+      "word": "Volkswagen (fabricante alemán de automóviles)",
+      "hints": [
+        "Fabricante alemán de coches con un escarabajo como modelo emblemático.",
+        "Su nombre significa coche popular en la lengua de su país de origen.",
+        "Su modelo más icónico se produjo en muchos países durante décadas."
+      ]
+    },
+    {
+      "word": "Mercedes-Benz (fabricante alemán de automóviles de lujo)",
+      "hints": [
+        "Fabricante alemán de vehículos de lujo con una estrella de tres puntas.",
+        "Su emblema es una estrella de tres puntas que representa tierra, mar y aire.",
+        "Su nombre combina el de una persona y el de un inventor de coches a motor."
+      ]
+    },
+    {
+      "word": "BMW (fabricante alemán de automóviles y motocicletas)",
+      "hints": [
+        "Fabricante alemán de coches y motos con un logotipo de hélice.",
+        "Sus siglas corresponden a Baviera, la región donde nació la compañía.",
+        "Los colores de su logotipo son los de la bandera de Baviera."
+      ]
+    },
+    {
+      "word": "Ferrari (fabricante italiano de coches deportivos)",
+      "hints": [
+        "Fabricante italiano de coches deportivos de color rojo, fundado en Maranello.",
+        "Su caballo rampante sobre fondo amarillo es uno de los logotipos más famosos.",
+        "Su fundador fue un piloto de carreras que decidió crear sus propios vehículos."
+      ]
+    },
+    {
+      "word": "Lamborghini (fabricante italiano de superdeportivos)",
+      "hints": [
+        "Fabricante italiano de superdeportivos con el toro como símbolo.",
+        "Su emblema es un toro, en alusión al signo del zodíaco de su fundador.",
+        "Según una leyenda, su origen está en el desencuentro de su fundador con otra firma de vehículos de motor."
+      ]
+    },
+    {
+      "word": "Rolex (marca suiza de relojes de lujo)",
+      "hints": [
+        "Marca suiza de relojes de lujo con una corona como emblema.",
+        "Sus modelos de acero y oro son muy solicitados por coleccionistas.",
+        "Fue fundada en Londres a principios del siglo XX antes de trasladarse a Ginebra."
+      ]
+    },
+    {
+      "word": "Seiko (marca japonesa de relojería)",
+      "hints": [
+        "Marca japonesa de relojería que fabrica relojes de precisión desde el siglo XIX.",
+        "Su tradición en el cuarzo y la precisión la ha hecho pionera del sector.",
+        "Su fundador abrió una tienda en Tokio que fue el origen de una gran empresa."
+      ]
+    },
+    {
+      "word": "Danone (grupo alimentario francés de productos lácteos)",
+      "hints": [
+        "Grupo alimentario francés conocido por sus yogures y productos lácteos.",
+        "Su nombre procede del hijo de su fundador, que impulsó su expansión.",
+        "Su origen está en un pequeño obrador de yogur de Barcelona a comienzos del siglo XX."
+      ]
+    },
+    {
+      "word": "Nestlé (empresa suiza de alimentación)",
+      "hints": [
+        "Empresa suiza de alimentación con cientos de marcas en todo el mundo.",
+        "Su logotipo muestra un nido con pájaros y lleva el nombre de su fundador.",
+        "Su origen está en un farmacéutico de origen alemán que creó un producto infantil en Vevey."
+      ]
+    },
+    {
+      "word": "Pepsi (bebida refrescante estadounidense)",
+      "hints": [
+        "Bebida refrescante de cola que compite con otra gran marca mundial.",
+        "Su logotipo es un círculo rojo, azul y blanco que aparece en muchas tiendas.",
+        "Su invento data de una farmacia de New Bern, donde buscaban un tónico digestivo."
+      ]
+    },
+    {
+      "word": "Carglass (empresa de reparación de lunas de automóviles, conocida por su publicidad)",
+      "hints": [
+        "Empresa española de reparación de cristales de coches, muy conocida por sus anuncios.",
+        "Su eslogan se ha grabado en la gente gracias a una campaña de televisión.",
+        "Su nombre resume el material del producto que arregla en el parabrisas."
+      ]
+    },
+    {
+      "word": "IKEA (multinacional sueca de muebles y decoración)",
+      "hints": [
+        "Multinacional sueca de muebles y decoración que vende desmontados sus productos.",
+        "Su nombre es un acrónimo formado con las iniciales de su fundador y de su pueblo.",
+        "Su catálogo anual es célebre por sus páginas de ideas para el hogar."
+      ]
+    },
+    {
+      "word": "Leroy Merlin (cadena francesa de bricolaje y jardinería)",
+      "hints": [
+        "Cadena francesa de bricolaje con grandes tiendas para hogar y jardín.",
+        "Tiene tiendas de gran tamaño con secciones de herramientas y materiales de obra.",
+        "Su origen está en una pequeña tienda de materiales de construcción en el norte del país vecino."
+      ]
+    },
+    {
+      "word": "Decathlon (cadena francesa de artículos deportivos)",
+      "hints": [
+        "Cadena francesa de artículos deportivos con su propia marca de productos.",
+        "Sus tiendas organizan sus productos por actividades y ofrecen precios accesibles.",
+        "Su nombre combina un prefijo griego con la palabra que alude a un conjunto de diez pruebas."
+      ]
+    },
+    {
+      "word": "Carrefour (cadena francesa de hipermercados)",
+      "hints": [
+        "Cadena francesa de hipermercados con una gran presencia en Europa y América Latina.",
+        "Su nombre procede de una encrucijada o cruce de caminos en la lengua de su país.",
+        "Fue fundada en 1959 y es considerada una de las pioneras del formato de gran superficie."
+      ]
+    },
+    {
+      "word": "Alcampo (cadena francesa de hipermercados en España)",
+      "hints": [
+        "Cadena de hipermercados con sede en España, de origen francés.",
+        "Pertenece a un grupo comercial internacional que también opera tiendas de descuento.",
+        "Su formato de gran superficie se ha implantado en los alrededores de muchas ciudades."
+      ]
+    },
+    {
+      "word": "Lidl (cadena alemana de supermercados de descuento)",
+      "hints": [
+        "Cadena alemana de supermercados de descuento con productos a precios bajos.",
+        "Se caracteriza por ofertas semanales y marcas propias de bajo coste.",
+        "Su sede está en el sur de Europa central, en una localidad de Baden-Wurtemberg."
+      ]
+    },
+    {
+      "word": "Comsum(cadena Valenciana de supermercados de proximidad)",
+      "hints": [
+        "Cadena de supermercados de proximidad de la Comunitat Valenciana.",
+        "Su modelo se centra en tiendas cercanas a los barrios y en surtido local.",
+        "Su presencia se concentra en localidades del entorno de la capital regional."
+      ]
+    },
+    {
+      "word": "Día (cadena española de supermercados de proximidad)",
+      "hints": [
+        "Cadena de supermercados de barrio con tiendas pequeñas y cercanas.",
+        "Su nombre es una palabra corriente que indica una jornada.",
+        "Su formato urbano ha crecido con franquicias en muchas localidades de la península."
+      ]
+    },
+    {
+      "word": "Eroski (cooperativa española de distribución alimentaria)",
+      "hints": [
+        "Cooperativa de distribución alimentaria con sede en el País Vasco.",
+        "Sus tiendas se reparten por regiones del norte y del este del país.",
+        "Su forma jurídica es distinta a la de otras cadenas por su propiedad colectiva."
+      ]
+    },
+    {
+      "word": "Family Cash (cadena española de supermercados)",
+      "hints": [
+        "Cadena de supermercados con tiendas pequeñas en barrios y pueblos del país.",
+        "Su nombre en inglés alude a un tipo de pago en efectivo.",
+        "Su formato compacto la acerca a los vecinos en localidades de tamaño medio."
+      ]
+    },
+    {
+      "word": "Caprabo (cadena catalana de supermercados)",
+      "hints": [
+        "Cadena de supermercados nacida en Cataluña, con tiendas en varias comunidades.",
+        "Su imagen de tienda de barrio se ha asociado a productos de calidad y frescura.",
+        "Su historia se remonta a un comercio tradicional de su región hace muchas décadas."
+      ]
+    },
+    {
+      "word": "Hipercor (hipermercado de El Corte Inglés)",
+      "hints": [
+        "Formato de gran superficie vinculado a un conocido grupo de grandes almacenes.",
+        "Se ubica en centros comerciales de grandes ciudades y ofrece alimentación y moda.",
+        "Su nombre se formó con el prefijo de un formato de gran tamaño y el de una palabra de comercio."
+      ]
+    },
+    {
+      "word": "Telefónica (operadora de telecomunicaciones española, matriz de Movistar)",
+      "hints": [
+        "Operadora de telecomunicaciones con sede en Madrid y presencia internacional.",
+        "Es la empresa propietaria de una marca de móvil muy conocida en el país.",
+        "Fue una de las primeras compañías de comunicaciones del país, con raíces en el siglo XX."
+      ]
+    },
+    {
+      "word": "Orange (operador francés de telecomunicaciones)",
+      "hints": [
+        "Operador de telecomunicaciones con marca reconocible por su color naranja.",
+        "Su nombre es el de una fruta y su color corporativo es también el de esa fruta.",
+        "Su presencia en el sector de la telefonía móvil se ha reforzado con fusiones."
+      ]
+    },
+    {
+      "word": "Vodafone (operador británico de telefonía)",
+      "hints": [
+        "Operador de telefonía móvil con presencia en muchos países.",
+        "Su nombre combina dos palabras inglesas relacionadas con la voz y la conexión.",
+        "Ha crecido con adquisiciones de otras compañías en varios continentes."
+      ]
+    },
+    {
+      "word": "Jazztel (marca española de telecomunicaciones, absorbida por Orange)",
+      "hints": [
+        "Marca de telecomunicaciones que fue absorbida por otra gran operadora.",
+        "Su nombre combina el jazz con un término de telefonía de cobre.",
+        "Empezó como operadora de línea fija y luego impulsó la fibra óptica en el país."
+      ]
+    },
+    {
+      "word": "Pepe Jeans (marca española de ropa vaquera)",
+      "hints": [
+        "Firma de ropa vaquera con tiendas en numerosos países.",
+        "Su nombre combina un nombre propio con la palabra de la tela que la hizo célebre.",
+        "Sus prendas se basan en el denim y en cortes de gran aceptación juvenil."
+      ]
+    },
+    {
+      "word": "Camper (marca española de calzado)",
+      "hints": [
+        "Marca de calzado con sede en Mallorca y diseños de estilo informal.",
+        "Sus zapatos combinan comodidad y diseño y tienen una imagen muy reconocible.",
+        "Su nombre coincide con la palabra inglesa para una caravana."
+      ]
+    },
+    {
+      "word": "Tous (marca española de joyería y complementos)",
+      "hints": [
+        "Firma de joyería y accesorios conocida por sus osos de peluche.",
+        "Su logotipo se asocia a la figura de un osito con forma de colgante.",
+        "Su origen está en un negocio familiar de la región catalana."
+      ]
+    },
+    {
+      "word": "Chocolates Valor (marca española de chocolate)",
+      "hints": [
+        "Empresa de chocolate con tabletas de larga tradición en el mercado nacional.",
+        "Su empresa lleva casi un siglo en el sector de los dulces de cacao.",
+        "Sus tabletas son reconocibles por sus envoltorios de colores."
+      ]
+    },
+    {
+      "word": "ColaCao (marca española de cacao en polvo)",
+      "hints": [
+        "Cacao en polvo que se disuelve en leche, muy conocido en el país.",
+        "Se toma disuelto en leche caliente, sobre todo en los desayunos.",
+        "Su publicidad de desayunos con niños la hizo una referencia en los hogares."
+      ]
+    },
+    {
+      "word": "Nocilla (crema de cacao y avellanas española)",
+      "hints": [
+        "Crema untable de cacao y avellanas de producción española.",
+        "Es una pasta para untar que compite con una gran marca de chocolate.",
+        "Su sabor tostado es uno de los más reconocibles en el desayuno de muchos hogares."
+      ]
+    },
+    {
+      "word": "Cacaolat (bebida láctea de chocolate española)",
+      "hints": [
+        "Bebida de chocolate que se vende en envases para llevar.",
+        "Su formato de envase pequeño se hizo popular en las meriendas escolares.",
+        "Se vende en envases pequeños y se toma fría, con un sabor muy dulce."
+      ]
+    },
+    {
+      "word": "Grupo Siro (empresa alimentaria española)",
+      "hints": [
+        "Empresa alimentaria conocida por sus galletas y bollería.",
+        "Fabrica galletas y bollería, con sede en Galicia.",
+        "Sus productos llegan a muchos hogares con galletas de sabor clásico y de salvado."
+      ]
+    },
+    {
+      "word": "Campofrío (empresa cárnica española)",
+      "hints": [
+        "Empresa de fiambres y embutidos con gran presencia en la distribución.",
+        "Su marca es muy reconocible en el mostrador de charcutería.",
+        "Sus productos llegan a la mesa con un ritmo de envasado de gran escala."
+      ]
+    },
+    {
+      "word": "Gallo (marca española de pastas)",
+      "hints": [
+        "Marca de pastas con un gallo en el envase como símbolo.",
+        "Su emblema es un ave de corral que se repite en sus paquetes desde hace décadas.",
+        "Su nombre coincide con una palabra que designa a un ave doméstica y a un alimento básico de la cocina italiana."
+      ]
+    },
+    {
+      "word": "ElPozo (marca española de productos cárnicos)",
+      "hints": [
+        "Marca de embutidos y productos cárnicos de la región murciana.",
+        "Su nombre procede de una palabra común para un hueco de agua subterránea.",
+        "Sus embutidos son muy populares en los desayunos y en la hostelería."
+      ]
+    },
+    {
+      "word": "Dulcesol (marca española de bollería industrial)",
+      "hints": [
+        "Marca de bollería industrial con pastelitos de larga vida.",
+        "Su catálogo se centra en productos de pastelería envasada.",
+        "Sus bollos envasados se encuentran en muchos supermercados del país."
+      ]
+    },
+    {
+      "word": "Font Vella (marca española de agua mineral)",
+      "hints": [
+        "Marca de agua con una etiqueta de color verde.",
+        "Su nombre significa fuente vieja en catalán.",
+        "Su botella de vidrio y tapón de rosca la hacen muy reconocible en el mostrador."
+      ]
+    },
+    {
+      "word": "Lanjaron (marca española de agua mineral)",
+      "hints": [
+        "Marca de agua que procede de un pueblo de Granada.",
+        "Su nombre es el de una localidad de la Alpujarra y se asocia a las aguas de montaña.",
+        "Sus manantiales son conocidos por su baja carga de sales y su sabor suave."
+      ]
+    },
+    {
+      "word": "Freixenet (bodega española de cava)",
+      "hints": [
+        "Bodega de cava con sede en el Penedès y botellas de color dorado.",
+        "Su nombre procede de la palabra catalana para el fresno, árbol de la región.",
+        "Su burbuja fina y su imagen de fiesta la han hecho célebre en celebraciones de todo el mundo."
+      ]
+    },
+    {
+      "word": "Codorníu (bodega española de cava)",
+      "hints": [
+        "Bodega de cava con raíces en el siglo XVI y sede en Sant Sadurní.",
+        "Sus cavas son de las más antiguas de su región y se elaboran en barricas de roble.",
+        "Tiene un edificio modernista en la localidad catalana que alberga sus cavas históricas."
+      ]
+    },
+    {
+      "word": "Torres (bodega española de vinos y brandy)",
+      "hints": [
+        "Bodega de vinos y destilados con sede en Cataluña y gran tradición familiar.",
+        "Su nombre procede de una familia con varias generaciones de elaboradores de vino.",
+        "Su destilado de uva es uno de los más reconocidos del país y se elabora con cuidado."
+      ]
+    },
+    {
+      "word": "J&B (whisky de origen escocés, popular en España)",
+      "hints": [
+        "Whisky escocés muy popular en España, reconocible por su botella de color ámbar.",
+        "Su nombre procede de la firma londinense Justerini & Brooks.",
+        "Su estilo suave y su sabor ligero lo convierten en una bebida frecuente en las fiestas."
+      ]
+    },
+    {
+      "word": "Mahou (marca española de cerveza)",
+      "hints": [
+        "Cerveza española con una larga historia en Madrid y gran presencia en bares.",
+        "Su fábrica histórica se fundó en la capital del país en el siglo XIX.",
+        "Su nombre se asocia a la costumbre de tomar una caña en la terraza."
+      ]
+    },
+    {
+      "word": "San Miguel (cerveza española de origen filipino, con fábricas en España)",
+      "hints": [
+        "Cerveza de origen filipino que se produce en fábricas españolas.",
+        "Su nombre procede de una antigua factoría de Manila, hoy presente en muchos países.",
+        "Su etiqueta con un personaje de bigote y fez es un icono de la bebida en el país."
+      ]
+    },
+    {
+      "word": "Estrella Galicia (cerveza gallega)",
+      "hints": [
+        "Cerveza gallega conocida por su color dorado y su botella pequeña.",
+        "Su logotipo muestra un astro brillante con puntas.",
+        "Su fábrica está en A Coruña y su producción se extiende a muchos mercados."
+      ]
+    },
+    {
+      "word": "Cruzcampo (cerveza andaluza)",
+      "hints": [
+        "Cerveza andaluza de Sevilla que se sirve con frecuencia en bares de tapas.",
+        "Su nombre procede de un lugar de Sevilla y su imagen se asocia a la fiesta de la Feria.",
+        "Su fábrica histórica se encuentra en Sevilla."
+      ]
+    },
+    {
+      "word": "Damm (cerveza catalana)",
+      "hints": [
+        "Cerveza de Barcelona fundada en el siglo XIX.",
+        "Su nombre procede de un apellido de su fundador alemán afincado en la ciudad.",
+        "Su cartelería antigua se considera parte del patrimonio del diseño gráfico."
+      ]
+    },
+    {
+      "word": "Bacardí (ron cubano, ahora multinacional)",
+      "hints": [
+        "Marca de ron de origen cubano, con sede actual en Bermudas.",
+        "Su logotipo es un murciélago y su nombre procede de un apellido familiar.",
+        "Su fundador empezó su negocio en Santiago de Cuba a mediados del siglo XIX."
+      ]
+    },
+    {
+      "word": "Pony Malta (bebida colombiana, pero popular en cultura general)",
+      "hints": [
+        "Bebida no alcohólica de malta de color oscuro, muy conocida en Latinoamérica.",
+        "Se vende en envases de color oscuro sin alcohol, habitual en las tiendas.",
+        "Su sabor dulce y su presencia en tiendas de barrio la han convertido en un clásico de la región."
+      ]
+    },
+    {
+      "word": "Baygon (insecticida de la multinacional alemana Henkel)",
+      "hints": [
+        "Insecticida conocido en todo el mundo, cuyo nombre se usa para cualquier producto contra insectos.",
+        "Su aerosol es uno de los productos más usados para acabar con mosquitos y cucarachas.",
+        "Su nombre comercial se ha convertido en una palabra genérica del lenguaje cotidiano."
+      ]
+    },
+    {
+      "word": "Colgate (pasta de dientes estadounidense)",
+      "hints": [
+        "Marca de pasta de dientes con un logotipo de tres colores.",
+        "Su nombre procede del apellido de un jabonero de Nueva York del siglo XIX.",
+        "Su fórmula con flúor se ha usado en millones de cepillados diarios en todo el mundo."
+      ]
+    },
+    {
+      "word": "Gillete (marca de maquinillas de afeitar estadounidense)",
+      "hints": [
+        "Marca de maquinillas de afeitar con una cuchilla de doble filo en su historia.",
+        "Su nombre procede de un vendedor de Boston que inventó la hoja desechable.",
+        "Su modelo de hojas intercambiables transformó la forma de rasurarse a principios del siglo XX."
+      ]
+    },
+    {
+      "word": "Braun (marca alemana de pequeños electrodomésticos)",
+      "hints": [
+        "Marca alemana de pequeños electrodomésticos y afeitadoras eléctricas.",
+        "Su logotipo es sobrio y su diseño de productos ha sido estudiado por la escuela de diseño.",
+        "Su nombre procede del fundador que empezó con un taller de mecánica en Fráncfort."
+      ]
+    },
+    {
+      "word": "Philips (marca neerlandesa de electrónica)",
+      "hints": [
+        "Multinacional neerlandesa de electrónica con sede en Ámsterdam o en su región.",
+        "Su logotipo de escudo con líneas es uno de los más antiguos de la tecnología de consumo.",
+        "Sus lámparas y sus máquinas de afeitar la hicieron conocida en el siglo XX."
+      ]
+    },
+    {
+      "word": "Beko (marca turca de electrodomésticos)",
+      "hints": [
+        "Marca turca de electrodomésticos con gran presencia en Europa.",
+        "Su nombre es corto y fácil de recordar para un público internacional.",
+        "Su expansión europea incluyó la compra de fábricas de frigoríficos en distintos países."
+      ]
+    },
+    {
+      "word": "Balay (marca española de electrodomésticos, propiedad de BSH)",
+      "hints": [
+        "Marca de electrodomésticos integrada en un consorcio alemán.",
+        "Su nombre es el de una localidad y su catálogo abarca lavadoras, hornos y frigoríficos.",
+        "Desde hace años forma parte de un grupo que integra otras enseñas de hogar en el mundo."
+      ]
+    },
+    {
+      "word": "Fagor (antigua cooperativa española de electrodomésticos)",
+      "hints": [
+        "Cooperativa de electrodomésticos del País Vasco, hoy en desaparición.",
+        "Sus cocinas y lavadoras fueron muy populares en los hogares del país en el siglo XX.",
+        "Su nombre procede de un fundador que asoció su trayectoria a una comunidad de trabajadores."
+      ]
+    },
+    {
+      "word": "BSH (consorcio alemán que integra Bosch, Siemens, Balay)",
+      "hints": [
+        "Consorcio alemán que reúne varias marcas de electrodomésticos del hogar.",
+        "Sus siglas recogen los nombres de sus empresas originales y su sede está en Múnich.",
+        "Su estructura reúne fábricas de cocinas, lavadoras y frigoríficos bajo una misma dirección."
+      ]
+    },
+    {
+      "word": "Cecotec (marca española de pequeños electrodomésticos)",
+      "hints": [
+        "Marca de pequeños aparatos domésticos con productos de cocina y limpieza.",
+        "Sus robots de cocina y aspiradores son fáciles de identificar por su color.",
+        "Su modelo de negocio combina productos de bajo precio con innovaciones tecnológicas."
+      ]
+    },
+    {
+      "word": "Orbegozo (marca española de electrodomésticos)",
+      "hints": [
+        "Marca de electrodomésticos con gran presencia en el mercado doméstico.",
+        "Su nombre procede de un apellido vasco y su fábrica tiene una larga tradición.",
+        "Sus batidoras, freidoras y hornos son habituales en muchas cocinas del país."
+      ]
+    },
+    {
+      "word": "Jata (marca española de pequeños electrodomésticos)",
+      "hints": [
+        "Marca de pequeños aparatos domésticos con productos de cocina y belleza.",
+        "Su nombre es corto y pronunciable en varios idiomas, y su logotipo es sencillo.",
+        "Su catálogo incluye batidoras, cafeteras y planchas de precio contenido."
+      ]
+    },
+    {
+      "word": "Tauro (marca española de aspiradores y electrodomésticos)",
+      "hints": [
+        "Marca de electrodomésticos con un toro en el logotipo.",
+        "Su nombre es el de un signo zodiacal y el animal que aparece en su emblema.",
+        "Sus máquinas de limpieza y de cocina son habituales en los hogares del país."
+      ]
+    },
+    {
+      "word": "Indesit (marca italiana de electrodomésticos)",
+      "hints": [
+        "Marca italiana de lavadoras y frigoríficos de uso doméstico.",
+        "Su catálogo abarca lavadoras y frigoríficos para el hogar.",
+        "Fue fundada en Fabriano y ha pasado por varias adquisiciones a lo largo de los años."
+      ]
+    },
+    {
+      "word": "Miele (marca alemana de electrodomésticos de alta gama)",
+      "hints": [
+        "Marca alemana de electrodomésticos de gama alta, famosa por su calidad.",
+        "Su eslogan habla de durabilidad y la mayoría de sus aparatos se conservan durante décadas.",
+        "Su historia empezó en el siglo XIX en una localidad del noroeste de su país natal."
+      ]
+    },
+    {
+      "word": "AEG (marca alemana de electrodomésticos)",
+      "hints": [
+        "Marca alemana de electrodomésticos de larga trayectoria, hoy en manos de un grupo sueco.",
+        "Sus siglas proceden de una antigua compañía de energía de Berlín.",
+        "Sus primeros productos fueron lámparas y motores de hace más de un siglo."
+      ]
+    },
+    {
+      "word": "LG (marca surcoreana de electrónica)",
+      "hints": [
+        "Multinacional surcoreana de electrónica con televisores y electrodomésticos.",
+        "Sus siglas proceden de los nombres de dos empresas que se unieron en el siglo XX.",
+        "Su expansión internacional la llevó a fabricar pantallas para móviles y ordenadores."
+      ]
+    },
+    {
+      "word": "Panasonic (marca japonesa de electrónica)",
+      "hints": [
+        "Marca japonesa de electrónica con gran presencia en electrodomésticos y audio.",
+        "Su nombre combina el prefijo pan, que significa todo, con sonic, sonido.",
+        "Sus cámaras y sus televisores han sido referencias de calidad en distintos mercados."
+      ]
+    },
+    {
+      "word": "Sony (marca japonesa de electrónica)",
+      "hints": [
+        "Marca japonesa de electrónica famosa por sus consolas y sus televisores.",
+        "Su nombre procede de un término latino que alude al sonido y a la música.",
+        "Su historia empezó tras la posguerra en un pequeño taller de Tokio."
+      ]
+    },
+    {
+      "word": "Huawei (marca china de tecnología y telefonía)",
+      "hints": [
+        "Empresa china de tecnología y telefonía con gran presencia en Asia y Europa.",
+        "Sus móviles y sus equipos de red están presentes en muchos mercados globales.",
+        "Su fundador fue un antiguo ingeniero del ejército que creó la compañía en Shenzhen."
+      ]
+    },
+    {
+      "word": "Xiaomi (marca china de electrónica y dispositivos inteligentes)",
+      "hints": [
+        "Empresa china de electrónica conocida por sus teléfonos de precio ajustado.",
+        "Su nombre procede de un término chino que se traduce como pequeño arroz.",
+        "Su modelo de negocio combina productos de bajo coste con un ecosistema de aparatos conectados."
+      ]
+    },
+    {
+      "word": "Lenovo (marca china de ordenadores)",
+      "hints": [
+        "Fabricante de ordenadores con sede en Pekín y presencia mundial.",
+        "Su nombre combina una palabra de leyenda con una alusión a lo nuevo.",
+        "Compró una división de equipos de una empresa de Norteamérica con historia propia."
+      ]
+    },
+    {
+      "word": "HP (marca estadounidense de ordenadores e impresoras)",
+      "hints": [
+        "Empresa norteamericana de ordenadores e impresoras de larga trayectoria.",
+        "Sus siglas corresponden a los nombres de sus fundadores en un garaje de California.",
+        "Su historia empezó con un garaje en Palo Alto y un oscilador de audio."
+      ]
+    },
+    {
+      "word": "Dell (marca estadounidense de ordenadores)",
+      "hints": [
+        "Marca de ordenadores de Texas que vende directamente al consumidor.",
+        "Su nombre procede de un apellido de su fundador, que empezó en su habitación universitaria.",
+        "Su modelo de venta directa cambió la forma de comprar equipos informáticos en el mundo."
+      ]
+    },
+    {
+      "word": "Canon (marca japonesa de cámaras e impresoras)",
+      "hints": [
+        "Marca de cámaras e impresoras con sede en Tokio.",
+        "Su logotipo rojo se ha visto en muchos eventos y en el mundo de la fotografía.",
+        "Su historia empezó con un equipo de medición óptica en una capital asiática."
+      ]
+    },
+    {
+      "word": "Nikon (marca japonesa de fotografía)",
+      "hints": [
+        "Marca de fotografía con cámaras y objetivos de alta calidad.",
+        "Sus réflex y objetivos son muy apreciados por profesionales del disparo.",
+        "Su nombre procede de la unión de palabras que aluden a su país y a la óptica."
+      ]
+    }
+  ]
+}

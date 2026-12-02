@@ -1,0 +1,406 @@
+{
+  "id": "DEPORTISTAS_Y_REGLAS_FAMOSAS",
+  "name": "DEPORTISTAS_Y_REGLAS_FAMOSAS",
+  "words": [
+    {
+      "word": "Usain Bolt (atleta jamaicano, récord mundial 100 y 200 metros)",
+      "hints": [
+        "Velocista de Jamaica que ostenta los récords del mundo de los 100 y 200 metros.",
+        "Su estilo de carrera se reconoce por su gesto del rayo y su estatura por encima de la media.",
+        "Sus carreras de 2009 en Berlín rompieron marcas que parecían imbatibles durante años."
+      ]
+    },
+    {
+      "word": "Michael Jordan (baloncestista estadounidense de los Chicago Bulls)",
+      "hints": [
+        "Baloncestista considerado por muchos el mejor de todos los tiempos, de Chicago.",
+        "Su lengua fuera en el aire y su salto lo convirtieron en un ícono del deporte.",
+        "Ganó seis anillos de campeonato con un equipo que vestía de rojo y negro."
+      ]
+    },
+    {
+      "word": "Lionel Messi (futbolista argentino, máximo ganador del Balón de Oro)",
+      "hints": [
+        "Futbolista argentino de la plantilla de un club catalán, siete veces Balón de Oro.",
+        "Juega como delantero o extremo y es conocido por su regate y su zurda.",
+        "Su carrera se ha medido en goles, premios y récords de una generación irrepetible."
+      ]
+    },
+    {
+      "word": "Cristiano Ronaldo (futbolista portugués, múltiples Champions League)",
+      "hints": [
+        "Futbolista portugués, máximo goleador histórico de la selección de su país.",
+        "Su estilo de remate y su salto son reconocidos en las grandes competiciones de clubes.",
+        "Ha ganado títulos en tres grandes ligas europeas y en torneos de élite."
+      ]
+    },
+    {
+      "word": "Serena Williams (tenista estadounidense, 23 Grand Slams individuales)",
+      "hints": [
+        "Tenista estadounidense considerada una de las mejores jugadoras de la historia.",
+        "Ha levantado numerosos títulos de los torneos más importantes en su disciplina.",
+        "Su potencia desde la línea de fondo y su saque la convirtieron en referencia del circuito femenino."
+      ]
+    },
+    {
+      "word": "Roger Federer (tenista suizo, 20 Grand Slams)",
+      "hints": [
+        "Tenista suizo con una elegancia sobre la pista, de los más laureados del circuito.",
+        "Su revés a una mano y su juego de volea son los rasgos más recordados de su estilo.",
+        "Su pugna con dos figuras de la superficie de arcilla marcó una época inolvidable."
+      ]
+    },
+    {
+      "word": "Muhammad Ali (boxeador estadounidense, campeón mundial de pesos pesados)",
+      "hints": [
+        "Boxeador estadounidense conocido como el más grande de todos los tiempos.",
+        "Su célebre frase flota como una mariposa, pica como una abeja resume su estilo.",
+        "Tras su retirada forzada por un proceso judicial, volvió al ring y recuperó su título."
+      ]
+    },
+    {
+      "word": "Michael Phelps (nadador estadounidense, 23 medallas olímpicas de oro)",
+      "hints": [
+        "Nadador estadounidense con más preseas olímpicas que ningún otro atleta.",
+        "Su envergadura y su ritmo de brazada le dieron victorias en muchas pruebas de estilos.",
+        "Compitió en cuatro grandes citas del calendario y logró una cifra que nadie igualó."
+      ]
+    },
+    {
+      "word": "Simone Biles (gimnasta estadounidense, 25 medallas mundiales)",
+      "hints": [
+        "Gimnasta estadounidense considerada la mejor de la historia en su disciplina.",
+        "Sus giros y saltos son tan complejos que tienen nombre propio en el código de puntuación.",
+        "Su elección de retirarse de algunas pruebas por salud mental abrió un debate público."
+      ]
+    },
+    {
+      "word": "Diego Maradona (futbolista argentino, mundial 1986, Mano de Dios)",
+      "hints": [
+        "Futbolista argentino que brilló en el mundial de 1986 y se apodó con una frase religiosa.",
+        "Su gol irregular y su regate en solitario son dos de los episodios más celebrados del balompié.",
+        "Guió a un combinado a una final del torneo de selecciones y marcó un antes y un después en su país."
+      ]
+    },
+    {
+      "word": "Pelé (futbolista brasileño, tricampeón mundial 1958,1962,1970)",
+      "hints": [
+        "Futbolista brasileño, tres veces campeón del mundo con su selección.",
+        "Su nombre se asocia a un jugador de talento universal y a una carrera inmensa.",
+        "Anotó más de mil goles en su carrera y se le considera una leyenda del deporte."
+      ]
+    },
+    {
+      "word": "Tiger Woods (golfista estadounidense, 15 majors)",
+      "hints": [
+        "Golfista estadounidense que cambió el golf con su potencia y su disciplina.",
+        "Sus victorias en torneos de primer nivel se cuentan por decenas.",
+        "Su regreso tras una crisis personal y lesiones fue seguido por millones de aficionados."
+      ]
+    },
+    {
+      "word": "Lewis Hamilton (piloto de F1 británico, 7 campeonatos mundiales)",
+      "hints": [
+        "Piloto británico de Fórmula 1 con siete títulos mundiales.",
+        "Su carrera se ha medido en pole positions, victorias y récords de la categoría reina.",
+        "Su estilo al volante y su presencia en la pista le dieron un lugar en la historia de la velocidad."
+      ]
+    },
+    {
+      "word": "Rafael Nadal (tenista español, 14 títulos de Roland Garros)",
+      "hints": [
+        "Tenista español que es el rey de la tierra batida y de Roland Garros.",
+        "Su juego de fuerza y efectos lo convirtió en el gran referente de la arcilla.",
+        "Su historia incluye una carrera de lesiones y regresos que marcó generaciones."
+      ]
+    },
+    {
+      "word": "Novak Djokovic (tenista serbio, 24 Grand Slams)",
+      "hints": [
+        "Tenista serbio considerado uno de los mejores de la historia del deporte.",
+        "Su capacidad para restar y su resistencia física le permiten alargar los partidos.",
+        "Ha conquistado numerosos títulos en los torneos más prestigiosos y ha superado registros de longevidad."
+      ]
+    },
+    {
+      "word": "LeBron James (baloncestista estadounidense, máximo anotador histórico NBA)",
+      "hints": [
+        "Baloncestista estadounidense considerado uno de los mejores jugadores de la NBA.",
+        "Su físico poderoso y su visión de juego le permiten dominar en ambas áreas de la cancha.",
+        "Ha liderado a sus equipos a varios anillos y ha superado marcas de puntos."
+      ]
+    },
+    {
+      "word": "Tom Brady (jugador de fútbol americano, 7 Super Bowls)",
+      "hints": [
+        "Jugador de fútbol americano con siete Super Bowls, uno de los mayores de la NFL.",
+        "Su capacidad de lectura del campo y su precisión en el pase le dieron una longevidad excepcional.",
+        "Su carrera se alargó más de dos décadas en la liga profesional con una dirección ejemplar."
+      ]
+    },
+    {
+      "word": "Michael Schumacher (piloto de F1 alemán, 7 campeonatos)",
+      "hints": [
+        "Piloto alemán de Fórmula 1 con siete campeonatos mundiales.",
+        "Su estilo agresivo y su disciplina en la pista lo llevaron a cifras de victorias sin precedentes.",
+        "Sufrió un accidente de esquí que cambió su vida pública y el rumbo de su familia."
+      ]
+    },
+    {
+      "word": "Valentino Rossi (piloto de motociclismo italiano, 9 títulos mundiales)",
+      "hints": [
+        "Piloto italiano de motociclismo, uno de los más populares de la historia del motor.",
+        "Su número 46 se convirtió en un símbolo de su legión de seguidores en las carreras.",
+        "Ganó coronas en varias cilindradas y su pugna con otros competidores fue legendaria."
+      ]
+    },
+    {
+      "word": "Floyd Mayweather (boxeador estadounidense, invicto 50-0)",
+      "hints": [
+        "Boxeador estadounidense que terminó su carrera sin ninguna derrota.",
+        "Su estilo defensivo y su precisión lo hicieron uno de los más rentables del deporte.",
+        "Sus combates de gran expectación se convirtieron en eventos de altísima recaudación."
+      ]
+    },
+    {
+      "word": "Conor McGregor (luchador de MMA irlandés, campeón UFC dos divisiones)",
+      "hints": [
+        "Luchador irlandés de artes marciales mixtas que se hizo famoso en la UFC.",
+        "Su personalidad provocadora y sus declaraciones lo convirtieron en una figura mediática.",
+        "Su estilo de golpes de pierna y su gran carisma atraen a millones de seguidores."
+      ]
+    },
+    {
+      "word": "Regla del fuera de juego (offside, regla fundamental del fútbol)",
+      "hints": [
+        "Norma que penaliza la posición adelantada de un atacante respecto a la defensa rival.",
+        "Se evalúa en el momento del pase, con el último defensor como referencia.",
+        "Su aplicación depende de una línea imaginaria que el árbitro traza mentalmente en el campo."
+      ]
+    },
+    {
+      "word": "Regla del balón en juego en tenis (si bota dentro de la línea es buena)",
+      "hints": [
+        "Criterio que decide si una pelota que toca el suelo cerca de la marca es válida.",
+        "Se mide por el lugar exacto del primer contacto con la superficie de la cancha.",
+        "En las grandes competiciones se apoya en un sistema electrónico que ojea cada impacto."
+      ]
+    },
+    {
+      "word": "Regla de los tres segundos (baloncesto, no se puede estar más de 3 segundos en la zona)",
+      "hints": [
+        "Norma de baloncesto que impide al atacante permanecer demasiado tiempo bajo el aro rival.",
+        "Se sanciona con una falta técnica si un jugador se queda en la zona sin defender.",
+        "Su objetivo es evitar que un equipo se estacione junto a la canasta y gane ventaja."
+      ]
+    },
+    {
+      "word": "Regla del knock-on (rugby, pase hacia adelante con la mano es falta)",
+      "hints": [
+        "Infracción del rugby que consiste en dejar caer el balón hacia delante con la mano.",
+        "Un error con la mano en la trayectoria del balón detiene la jugada.",
+        "Se suele notar cuando el ejecutor se descuida y el óvalo cae tras de su control."
+      ]
+    },
+    {
+      "word": "Regla del fuera de banda (baloncesto y fútbol, el balón sale por la línea lateral)",
+      "hints": [
+        "Norma que establece qué ocurre cuando la pelota traspasa los límites del terreno de juego.",
+        "Quien toca el esférico por última vez pierde la posesión en favor del equipo rival.",
+        "Se marca el punto de saque en el lugar donde el objeto cruzó el límite exterior."
+      ]
+    },
+    {
+      "word": "Regla del penalti (fútbol, falta dentro del área se sanciona con tiro directo)",
+      "hints": [
+        "Lanzamiento directo a portería tras una infracción cometida en el área de castigo.",
+        "Se ejecuta a once metros de la portería, con el portero y el ejecutor frente a frente.",
+        "Su ejecución es un duelo psicológico en el que cada detalle cuenta."
+      ]
+    },
+    {
+      "word": "Regla del VAR (fútbol, asistentes de video para revisar jugadas)",
+      "hints": [
+        "Sistema de revisión por árbitros auxiliares que se usa en partidos de élite.",
+        "Permite al colegiado consultar las imágenes antes de confirmar una decisión clave.",
+        "Su intervención puede tardar minutos y el público la espera con tensión."
+      ]
+    },
+    {
+      "word": "Regla del golden point (en rugby league, punto de oro en prórroga)",
+      "hints": [
+        "Modalidad de desempate en la que el primer tanto decide el partido.",
+        "Se aplica cuando el marcador queda igualado al final del tiempo normal.",
+        "Es un desempate súbito que castiga cualquier error en el último momento."
+      ]
+    },
+    {
+      "word": "Regla del balk (béisbol, movimiento ilegal del lanzador)",
+      "hints": [
+        "Infracción del béisbol que sanciona un gesto engañoso del pitcher con corredores en base.",
+        "Permite a los corredores avanzar una base cuando el jugador hace una finta sospechosa.",
+        "Su aplicación depende del árbitro, que observa el ritmo y la intención del brazo."
+      ]
+    },
+    {
+      "word": "Regla del strike (béisbol, tres strikes y el bateador queda out)",
+      "hints": [
+        "Norma que determina las eliminaciones del béisbol tras una cantidad de lanzamientos fallidos.",
+        "Un lanzamiento fallido en la zona de bateo cuenta contra el jugador de turno.",
+        "Tras la tercera acción fallida, el turno termina y el equipo rival toma el control."
+      ]
+    },
+    {
+      "word": "Regla del fuera de juego en hockey hierba (similar al fútbol, pero con variantes)",
+      "hints": [
+        "Norma de posición adelantada en el deporte de palo y pelota sobre césped.",
+        "Su aplicación es parecida a la del deporte de balón, aunque con matices propios.",
+        "Las normas de ataque sobre la línea de fondo cambian según la posición del jugador."
+      ]
+    },
+    {
+      "word": "Regla del reloj de tiro (baloncesto, 24 segundos para lanzar a canasta)",
+      "hints": [
+        "Límite de tiempo que obliga al equipo con balón a intentar una canasta en poco tiempo.",
+        "El cronómetro se reinicia cuando el esférico toca el aro, con una cuenta regresiva visible.",
+        "Su objetivo es evitar las posesiones largas y las defensas de espera."
+      ]
+    },
+    {
+      "word": "Regla del doble bote (baloncesto, botar, parar y volver a botar es falta)",
+      "hints": [
+        "Infracción de baloncesto que consiste en dar un bote, detener la pelota y reanudar.",
+        "Un atleta no puede repetir el driblaje tras detener el esférico con ambas manos.",
+        "Se pita cuando el atacante vuelve a controlar la pelota sin soltarla."
+      ]
+    },
+    {
+      "word": "Regla de los 10 segundos en saque (baloncesto, el equipo atacante debe pasar al campo contrario en 10 segundos)",
+      "hints": [
+        "Límite temporal para que el equipo que tiene la posesión avance hacia la zona rival.",
+        "Si el cronómetro de tiempo expira, se pierde el esférico a favor del otro bando.",
+        "Su objetivo es evitar que un conjunto gaste tiempo en su propia mitad de cancha."
+      ]
+    },
+    {
+      "word": "Regla de la mano en el waterpolo (solo el portero puede tocar el balón con dos manos)",
+      "hints": [
+        "Norma del deporte acuático que limita el contacto con el esférico según la posición.",
+        "Solo un integrante específico tiene permiso para usar ambas extremidades y detener un lanzamiento.",
+        "El resto de integrantes solo tiene permiso para utilizar una extremidad y dominar la pelota."
+      ]
+    },
+    {
+      "word": "Regla del fuera de juego en waterpolo (no se puede recibir dentro de los 2 metros sin balón)",
+      "hints": [
+        "Norma que limita la presencia de atacantes en una zona próxima a la portería.",
+        "Impide que un jugador espere cerca del área sin tener la pelota.",
+        "Su control depende de la distancia y del momento exacto en que el esférico se mueve."
+      ]
+    },
+    {
+      "word": "Regla del apretón (waterpolo, falta por agarrar o hundir al rival)",
+      "hints": [
+        "Infracción del waterpolo que se da al sujetar a otro jugador con fuerza.",
+        "Se castiga cuando un nadador impide con presión que su oponente se mueva.",
+        "El árbitro observa si la presión es un contacto breve o un castigo prolongado."
+      ]
+    },
+    {
+      "word": "Regla del metro y medio (waterpolo, distancia mínima en faltas)",
+      "hints": [
+        "Norma del waterpolo que fija una separación obligatoria en ciertas jugadas.",
+        "Cuando se lanza un castigo, el defensor debe mantenerse a cierta separación.",
+        "Su aplicación busca que el lanzamiento no quede pegado a la barrera de jugadores."
+      ]
+    },
+    {
+      "word": "Regla del scrum (rugby, reanudación tras infracción menor)",
+      "hints": [
+        "Formación de empuje en la que ocho jugadores por equipo se unen para reanudar el juego.",
+        "Los delanteros se agachan y empujan en una formación compacta sobre el suelo.",
+        "Su objetivo es recuperar el balón con los pies y disputar la posesión sin placar."
+      ]
+    },
+    {
+      "word": "Regla del line-out (rugby, saque lateral con jugadores elevados)",
+      "hints": [
+        "Modalidad de reanudación del rugby donde dos bandos se alinean para un saque de banda.",
+        "Los compañeros suben a un integrante para capturar el esférico en el aire.",
+        "Es una maniobra de precisión entre dos filas enfrentadas que suele decidir una ventaja territorial."
+      ]
+    },
+    {
+      "word": "Regla del gol de oro (extinto, el primer gol en prórroga ganaba el partido)",
+      "hints": [
+        "Sistema de desempate ya retirado en el que el primer tanto decidía el encuentro.",
+        "Se usaba en el tiempo extra de algunas competiciones para evitar tandas de penaltis.",
+        "Su final era abrupto y dejaba a un equipo con la victoria sin un tiempo de descanso."
+      ]
+    },
+    {
+      "word": "Regla del fuera de juego en rugby (el jugador receptor debe estar detrás del pase)",
+      "hints": [
+        "Norma del rugby que sanciona posiciones adelantadas en el momento del pase hacia atrás.",
+        "El avance de un compañero se mide desde la línea del lance en curso.",
+        "Su aplicación obliga a retroceder en el campo hasta la posición del último que tocó el balón."
+      ]
+    },
+    {
+      "word": "Regla del tackle alto (rugby, placaje por encima de la línea de hombros es sancionado)",
+      "hints": [
+        "Infracción del rugby que castiga el derribo a un rival en la parte superior del cuerpo.",
+        "Un contacto por sobre el pecho y la cintura puede acabar en expulsión.",
+        "El árbitro considera la altura del choque y la intención del defensor."
+      ]
+    },
+    {
+      "word": "Regla del touch (rugby, balón sale por la línea lateral)",
+      "hints": [
+        "Zona lateral del campo de rugby donde se reanuda el juego tras la salida.",
+        "El lanzamiento de regreso al campo se realiza por dos equipos en fila.",
+        "La pelota abandona la cancha por el borde y se devuelve con gestos de manos."
+      ]
+    },
+    {
+      "word": "Regla del knock-out en boxeo (caída que no permite levantarse antes de 10 segundos)",
+      "hints": [
+        "Final de un combate de boxeo cuando un púgil no puede seguir tras un golpe.",
+        "Un combatiente que cae al suelo tiene un límite de tiempo para ponerse en pie.",
+        "La cuenta del árbitro marca el ritmo hasta el veredicto final del encuentro."
+      ]
+    },
+    {
+      "word": "Regla del clinch (boxeo y artes marciales, agarre prolongado para evitar golpes)",
+      "hints": [
+        "Situación de contacto cercano en un combate donde los púgiles se abrazan para frenar golpes.",
+        "El árbitro separa a los contendientes cuando el abrazo se alarga en exceso.",
+        "Su uso táctico permite recuperar el aliento sin ceder terreno en el ring."
+      ]
+    },
+    {
+      "word": "Regla del número de asaltos (boxeo profesional actualmente 12 asaltos)",
+      "hints": [
+        "Cantidad de rounds que determina la duración máxima de un combate profesional de este deporte.",
+        "Hoy en día se disputa un total de doce periodos en los campeonatos más reconocidos.",
+        "Antes el límite era mayor, y la reducción cambió la estrategia de los púgiles."
+      ]
+    },
+    {
+      "word": "Regla del peso por categoría (todos los deportes de combate, división por kg)",
+      "hints": [
+        "Norma que agrupa a los competidores según su masa corporal en cada disciplina de lucha.",
+        "Cada rango de masa tiene un límite máximo, medido en kilogramos.",
+        "Cuando un atleta supera el límite debe subir de nivel o perder la oportunidad."
+      ]
+    },
+    {
+      "word": "Regla de la volea de revés (en pádel, no se puede volear desde la zona de saque sin dejar botar)",
+      "hints": [
+        "Norma del pádel sobre un golpe a la red que se hace antes del rebote.",
+        "Un golpe en el aire antes del rebote está restringido en ciertas posiciones del campo.",
+        "Su fundamento es evitar que un competidor domine la red por su lado de la cancha."
+      ]
+    }
+  ]
+}

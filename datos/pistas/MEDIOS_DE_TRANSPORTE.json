@@ -1,0 +1,438 @@
+{
+  "id": "MEDIOS_DE_TRANSPORTE",
+  "name": "MEDIOS_DE_TRANSPORTE",
+  "words": [
+    {
+      "word": "Coche (vehículo automóvil terrestre de cuatro ruedas)",
+      "hints": [
+        "Vehículo de cuatro ruedas para transportar personas, el más común en las carreteras.",
+        "Su motor suele ser de combustión o eléctrico y su carrocería protege a los ocupantes.",
+        "Su invento en el siglo XIX cambió las ciudades y la forma de viajar."
+      ]
+    },
+    {
+      "word": "Motocicleta (vehículo automóvil terrestre de dos ruedas)",
+      "hints": [
+        "Vehículo de dos ruedas con motor, más ágil que el coche en la ciudad.",
+        "Tiene un motor de cilindrada variable y se conduce sentado a horcajadas.",
+        "Algunas versiones se usan en competiciones de velocidad, con piloto tumbado sobre el depósito."
+      ]
+    },
+    {
+      "word": "Autobús (vehículo terrestre para transporte público de pasajeros)",
+      "hints": [
+        "Vehículo grande que recorre rutas urbanas con paradas fijas.",
+        "Puede llevar decenas de personas sentadas y de pie, y suele tener puertas en la parte trasera.",
+        "Muchas ciudades lo eligen como columna de su movilidad diaria, con carriles reservados."
+      ]
+    },
+    {
+      "word": "Camión (vehículo terrestre para transporte de mercancías)",
+      "hints": [
+        "Vehículo pesado para transportar cargas por carretera, con caja o remolque.",
+        "Su motor diésel suele tener muchas marchas y un chasis reforzado.",
+        "Sus dimensiones están reguladas por normas que limitan su peso y su largo en cada país."
+      ]
+    },
+    {
+      "word": "Bicicleta (vehículo terrestre de propulsión humana con dos ruedas)",
+      "hints": [
+        "Vehículo de dos ruedas que se impulsa pedaleando, muy usado en ciudades.",
+        "Su cadena transmite la fuerza de los pedales al eje trasero.",
+        "Su diseño actual, con cuadro de rombo y dos apoyos iguales, se consolidó a finales del siglo XIX."
+      ]
+    },
+    {
+      "word": "Tren (vehículo ferroviario sobre raíles)",
+      "hints": [
+        "Conjunto de vagones que circula sobre dos rieles de acero.",
+        "Se mueve por una vía fija y puede arrastrar cientos de toneladas de carga.",
+        "Su primera máquina de vapor fue un invento británico del siglo XIX que cambió la economía."
+      ]
+    },
+    {
+      "word": "Metro (tren subterráneo para transporte urbano)",
+      "hints": [
+        "Red de trenes que circula bajo tierra en las grandes ciudades.",
+        "Sus estaciones suelen tener andenes con puertas de seguridad y mapas de colores.",
+        "Su nombre procede de un término griego para medida, aunque también se usa para una unidad."
+      ]
+    },
+    {
+      "word": "Tranvía (vehículo ferroviario urbano sobre raíles en superficie)",
+      "hints": [
+        "Vehículo eléctrico que circula por la calle sobre rieles, con paradas en las avenidas.",
+        "Su línea suele compartir espacio con los peatones y el tráfico.",
+        "Muchas ciudades lo recuperaron en el siglo XXI como alternativa al coche."
+      ]
+    },
+    {
+      "word": "Taxi (automóvil de alquiler con taxímetro)",
+      "hints": [
+        "Automóvil de servicio público que se contrata en la calle o por aplicación.",
+        "Tiene una luz en el techo que indica si está libre y un contador de la carrera.",
+        "Su precio se calcula según la distancia y el tiempo del trayecto, con tarifas por zonas."
+      ]
+    },
+    {
+      "word": "Furgoneta (vehículo utilitario cerrado de tamaño medio)",
+      "hints": [
+        "Vehículo comercial con carrocería cerrada para transportar mercancías o materiales.",
+        "Tiene espacio de carga detrás de los asientos y puertas en la parte trasera.",
+        "Muchas empresas de reparto usan modelos de esta familia para llegar a barrios estrechos."
+      ]
+    },
+    {
+      "word": "Tractor (vehículo agrícola para arrastre)",
+      "hints": [
+        "Máquina agrícola de grandes ruedas traseras que tira de aperos y remolques.",
+        "Tiene una toma de fuerza que mueve los aperos conectados a la parte trasera.",
+        "Su invento en el siglo XX sustituyó en muchas tierras a los animales de tiro."
+      ]
+    },
+    {
+      "word": "Carro de caballos (vehículo tirado por equinos)",
+      "hints": [
+        "Vehículo de carga o paseo tirado por animales, con dos ruedas o cuatro.",
+        "Antiguamente se usaba para transportar mercancías y personas por los caminos.",
+        "En las ciudades antiguas era habitual verlos en las calles con cocheros y herraduras."
+      ]
+    },
+    {
+      "word": "Patinete (vehículo de dos ruedas con plataforma y manillar)",
+      "hints": [
+        "Vehículo sencillo con una tabla estrecha y un manillar, que se impulsa con un pie.",
+        "Es muy popular entre los niños y en los trayectos cortos de la ciudad.",
+        "Su versión clásica se fabricaba en madera y metal, con soportes de goma maciza."
+      ]
+    },
+    {
+      "word": "Patinete eléctrico (vehículo personal de movilidad urbana con motor eléctrico)",
+      "hints": [
+        "Patinete con batería que se alquila por aplicación en muchas ciudades.",
+        "Alcanza velocidades moderadas y se controla con un acelerador en el manillar.",
+        "Su normativa en varios países exige límites de velocidad y zonas por donde circular."
+      ]
+    },
+    {
+      "word": "Monopatín (skateboard, tabla con ruedas)",
+      "hints": [
+        "Tabla sobre ruedas que se impulsa con un pie y se usa en el deporte urbano.",
+        "Sus trucos se practican en rampas, barandillas y escaleras de las ciudades.",
+        "Surgió en California en los años cincuenta, cuando los surfistas querían seguir las olas en tierra."
+      ]
+    },
+    {
+      "word": "Segway (vehículo personal autobalanceado de dos ruedas)",
+      "hints": [
+        "Vehículo de dos ruedas de equilibrio, con manillar central y plataforma.",
+        "Se mantiene en pie gracias a giroscopios y sensores que detectan cada inclinación.",
+        "Fue presentado como una revolución del transporte urbano, aunque su uso se limitó a empresas y turistas."
+      ]
+    },
+    {
+      "word": "Avión (aeronave de ala fija propulsada)",
+      "hints": [
+        "Aeronave de alas fijas que vuela impulsada por motores a reacción o hélices.",
+        "Sus alas generan sustentación gracias a la velocidad del aire que las recorre.",
+        "Los hermanos Wright lograron el primer vuelo motorizado y controlado en Carolina del Norte en 1903."
+      ]
+    },
+    {
+      "word": "Helicóptero (aeronave de alas rotatorias)",
+      "hints": [
+        "Aeronave con un rotor horizontal que le permite despegar y quedarse suspendida.",
+        "Puede volar hacia atrás y mantenerse inmóvil en el aire, algo que el avión no puede.",
+        "Su pala principal gira tan rápido que genera un ruido característico en el aire."
+      ]
+    },
+    {
+      "word": "Globo aerostático (aeronave de vuelo libre llena de aire caliente o gas)",
+      "hints": [
+        "Aeronave sin motor que se eleva con una cesta colgada bajo un enorme saco.",
+        "Su altura se controla con un quemador o con la válvula que suelta gas.",
+        "Los primeros viajes tripulados de la historia se hicieron con este invento, en Francia en 1783."
+      ]
+    },
+    {
+      "word": "Dirigible (aeronave más ligera que el aire con motor y control de dirección)",
+      "hints": [
+        "Aeronave alargada que flota gracias a un gas más ligero que el aire, y que se maneja.",
+        "Su estructura exterior de tela guarda bolsas de gas y tiene un habitáculo colgado.",
+        "Tuvo su época dorada en los años treinta, hasta que una catástrofe redujo su popularidad."
+      ]
+    },
+    {
+      "word": "Avioneta (aeronave pequeña de ala fija para pocos pasajeros)",
+      "hints": [
+        "Avión pequeño de un solo motor, usado en aeroclubes y vuelos privados.",
+        "Suele volar bajo y a poca velocidad, y se usa para formación de pilotos.",
+        "En su cabina caben apenas unas plazas y su motor suele ser de pistones."
+      ]
+    },
+    {
+      "word": "Cohete (vehículo propulsado por motores de reacción para vuelo espacial)",
+      "hints": [
+        "Vehículo que se impulsa expulsando gases a gran velocidad, capaz de salir de la atmósfera.",
+        "Lleva oxidante y combustible, y se usa para poner satélites en órbita.",
+        "Su invento tiene raíces en la China antigua, con artefactos de pólvora para ceremonias."
+      ]
+    },
+    {
+      "word": "Transbordador espacial (vehículo espacial reutilizable de la NASA)",
+      "hints": [
+        "Nave espacial parcialmente reutilizable que despegaba como un cohete y aterrizaba como un planeador.",
+        "Tenía alas y podía volver a tierra en pista, a diferencia de las cápsulas.",
+        "Su programa estadounidense terminó en 2011 después de 135 misiones."
+      ]
+    },
+    {
+      "word": "Barco (vehículo acuático de gran tamaño)",
+      "hints": [
+        "Embarcación de gran tamaño que flota y transporta personas o mercancías por mar.",
+        "Su casco de acero o madera está diseñado para flotar gracias al volumen de agua desplazada.",
+        "Desde la antigüedad, los navegantes fenicios y griegos construyeron naves con velas y remos."
+      ]
+    },
+    {
+      "word": "Lancha (embarcación pequeña a motor)",
+      "hints": [
+        "Bote pequeño que se impulsa con un motor fuera de borda.",
+        "Es ágil y permite recorrer costas y ríos con gran rapidez.",
+        "Su casco ligero se desliza sobre el agua cuando alcanza cierta velocidad."
+      ]
+    },
+    {
+      "word": "Yate (embarcación de recreo de lujo)",
+      "hints": [
+        "Barco de placer de gran tamaño, con camarotes y zonas de descanso en cubierta.",
+        "Tiene velas o motores potentes, y su tripulación suele incluir un capitán y marineros.",
+        "Muchos fueron construidos a medida por astilleros que trabajan con maderas nobles."
+      ]
+    },
+    {
+      "word": "Barca (embarcación pequeña de remo o vela)",
+      "hints": [
+        "Embarcación pequeña y abierta, que puede ser de remo o de vela.",
+        "Es de fondo plano o con quilla ligera y se usa en lagos, ríos o cerca de la costa.",
+        "En muchas localidades pesqueras se usa para llevar a los pescadores a las zonas de faena."
+      ]
+    },
+    {
+      "word": "Velero (barco propulsado por velas)",
+      "hints": [
+        "Embarcación que avanza gracias al viento que empuja sus telas.",
+        "Su aparejo se compone de mástiles, lonas y cabos que se ajustan según el viento.",
+        "Regatas de alto nivel se celebran con estas embarcaciones en mares abiertos y bahías."
+      ]
+    },
+    {
+      "word": "Submarino (vehículo acuático sumergible)",
+      "hints": [
+        "Buque capaz de navegar bajo el agua durante largos periodos.",
+        "Utiliza tanques de lastre para hundirse o emerger, y tiene periscopio.",
+        "Algunos fueron pioneros de la guerra naval en el siglo XX, con torpedos y sigilo."
+      ]
+    },
+    {
+      "word": "Portaaviones (buque de guerra con pista para despegue de aviones)",
+      "hints": [
+        "Gran buque de guerra con una cubierta plana para aeronaves de combate.",
+        "Puede embarcar decenas de aeronaves y sirve como base flotante de un grupo de combate.",
+        "Su cubierta de vuelo tiene un ángulo que evita choques durante las maniobras de salida y llegada."
+      ]
+    },
+    {
+      "word": "Canoa (embarcación ligera de remo, típicamente abierta)",
+      "hints": [
+        "Embarcación estrecha y alargada que se impulsa con una pala.",
+        "Puede ser de madera o de materiales modernos y se usa en ríos y lagos.",
+        "Muchos pueblos indígenas las fabricaban con troncos ahuecados para pescar y transportarse."
+      ]
+    },
+    {
+      "word": "Kayak (embarcación pequeña cerrada con doble pala)",
+      "hints": [
+        "Embarcación estrecha que se impulsa con una pala de dos palas.",
+        "El remero se sienta dentro, con las piernas estiradas y la cubierta ajustada a la cintura.",
+        "Su origen está en los pueblos inuit, que lo usaban para cazar en aguas heladas."
+      ]
+    },
+    {
+      "word": "Góndola (embarcación típica de los canales de Venecia)",
+      "hints": [
+        "Embarcación de fondo plano y proa curvada que se impulsa con un remo.",
+        "Quien la conduce la mueve con un único remo de popa, apoyado en un tolete.",
+        "Su forma asimétrica está diseñada para compensar el peso de quien la conduce."
+      ]
+    },
+    {
+      "word": "Ferri (barco para transporte de pasajeros y vehículos entre puertos cercanos)",
+      "hints": [
+        "Barco que une islas y costas cercanas, con espacio para coches y pasajeros.",
+        "Lleva rampas para cargar los coches y es muy habitual en los trayectos a las islas.",
+        "Muchos de ellos llegan y salen con un horario estricto, según la marea y el tráfico."
+      ]
+    },
+    {
+      "word": "Hidroavión (avión con flotadores para despegar y aterrizar en agua)",
+      "hints": [
+        "Avión provisto de flotadores que puede operar sobre lagos y mares.",
+        "Sus boyas sustituyen a las ruedas para posarse en la superficie del agua.",
+        "Fue muy usado en los años veinte y treinta para cruzar océanos y llegar a islas remotas."
+      ]
+    },
+    {
+      "word": "Zepelín (tipo de dirigible rígido histórico)",
+      "hints": [
+        "Dirigible de estructura metálica rígida que fue muy popular a comienzos del siglo XX.",
+        "Tenía un armazón metálico y celdas de gas, y se movía a poca velocidad.",
+        "Lleva el nombre de un conde alemán que impulsó su desarrollo y su uso comercial."
+      ]
+    },
+    {
+      "word": "Motonieve (vehículo de orugas para desplazarse sobre nieve)",
+      "hints": [
+        "Vehículo de orugas y manillar que se usa en pistas y zonas de montaña nevadas.",
+        "Se maneja con un manillar y tiene un esquí delantero para orientar el giro.",
+        "Muchos rescates en la alta montaña se hacen con equipos de este tipo."
+      ]
+    },
+    {
+      "word": "Quat (vehículo todoterreno de cuatro ruedas, también llamado ATV)",
+      "hints": [
+        "Vehículo para terrenos difíciles, con manillar en lugar de volante, también llamado ATV.",
+        "Se maneja con un manillar y se usa en granjas, caza y ocio fuera de carretera.",
+        "Sus neumáticos anchos de baja presión le dan agarre en barro y arena."
+      ]
+    },
+    {
+      "word": "Camión articulado (camió con remolque articulado para gran carga)",
+      "hints": [
+        "Camión con remolque unido mediante una quinta rueda, para gran volumen.",
+        "Su cabina se une al segundo cuerpo por un sistema giratorio que permite maniobrar en curvas.",
+        "Su largo y su peso están regulados por normativas, que limitan las rutas posibles."
+      ]
+    },
+    {
+      "word": "Furgón de cola (vagón de ferrocarril para equipajes)",
+      "hints": [
+        "Vagón final de un tren de mercancías, donde viajaba el personal de servicio.",
+        "Solía tener una pequeña cabina con ventanas para vigilar el convoy.",
+        "Su nombre viene de su posición al final del convoy, un puesto que daba el último vistazo."
+      ]
+    },
+    {
+      "word": "Tren de alta velocidad (AVE, TGV, tren que circula a más de 250 km/h)",
+      "hints": [
+        "Tren que circula en vías especiales y une grandes ciudades en pocas horas.",
+        "Sus vías son rectas y con curvas muy suaves, para mantener la rapidez.",
+        "Japón lo inauguró en 1964 y desde entonces se ha extendido por varios continentes."
+      ]
+    },
+    {
+      "word": "Monorraíl (tren que circula sobre una única viga elevada)",
+      "hints": [
+        "Tren de una sola vía elevada, que se sostiene sobre pilares y circula por aire.",
+        "Sus vagones se sujetan a la viga por encima, y su pendiente tiene límites.",
+        "Algunas líneas se han instalado en ciudades para unir barrios sin ocupar espacio en calles."
+      ]
+    },
+    {
+      "word": "Teleférico (vehículo de transporte aéreo por cable con cabinas colgadas)",
+      "hints": [
+        "Sistema de transporte por cable con cabinas que suben y bajan en pendientes.",
+        "Sus compartimentos se mueven gracias a un hilo de acero tensado entre estaciones.",
+        "Permite salvar desniveles en montañas sin carreteras y ofrece vistas espectaculares."
+      ]
+    },
+    {
+      "word": "Telesilla (teleférico con sillas abiertas para esquiadores)",
+      "hints": [
+        "Remonte de montaña con asientos individuales que se usa en estaciones de nieve.",
+        "Los pasajeros se sientan y se sujetan con una barra de seguridad.",
+        "Su ascenso es lento y permite contemplar el paisaje blanco del valle."
+      ]
+    },
+    {
+      "word": "Funicular (ferrocarril de cremallera para pendientes pronunciadas)",
+      "hints": [
+        "Vía férrea de pendiente muy empinada con dos vagones que se cruzan.",
+        "Sus vagones se unen por un cable y se equilibran al subir y bajar.",
+        "Muchas ciudades con colinas tienen uno, y se conserva como atractivo histórico."
+      ]
+    },
+    {
+      "word": "Ascensor (medio de transporte vertical para personas o carga)",
+      "hints": [
+        "Cabina que sube y baja dentro de un edificio, movida por motores o cables.",
+        "Tiene un sistema de frenos de seguridad y una botonera con los pisos.",
+        "Elisha Otis presentó en 1854 un sistema de frenado que evitaba las caídas."
+      ]
+    },
+    {
+      "word": "Escalera mecánica (transporte de personas en escalones móviles)",
+      "hints": [
+        "Escalera que se mueve sola y transporta a personas de un piso a otro.",
+        "Se compone de peldaños que se pliegan en una cinta sin fin.",
+        "Se inventó a principios del siglo XX y hoy es habitual en centros comerciales y estaciones."
+      ]
+    },
+    {
+      "word": "Cinta transportadora (sistema de transporte continuo para mercancías o personas en aeropuertos)",
+      "hints": [
+        "Banda sin fin que mueve equipajes o bultos en una línea de trabajo.",
+        "Está formada por una correa tensada entre dos rodillos y se acciona con un motor.",
+        "Hace posible el reparto de maletas en terminales de viajeros y el flujo de productos en fábricas."
+      ]
+    },
+    {
+      "word": "Carretilla elevadora (vehículo industrial para carga de palés)",
+      "hints": [
+        "Vehículo de almacén con horquillas delanteras para levantar mercancía paletizada.",
+        "Tiene un mástil vertical que sube y baja la mercancía y funciona con batería o gas.",
+        "Su manejo exige formación, porque el peso de la mercancía desplaza el centro de gravedad."
+      ]
+    },
+    {
+      "word": "Patinete de tres ruedas (para niños o movilidad reducida)",
+      "hints": [
+        "Patinete estable con tres apoyos, pensado para los más pequeños.",
+        "Su base ancha y su manillar bajo dan estabilidad en los primeros pasos.",
+        "Algunos modelos se usan para entrenar el equilibrio antes de pasar a dos apoyos."
+      ]
+    },
+    {
+      "word": "Hovercraft (vehículo que se desplaza sobre un colchón de aire, anfibio)",
+      "hints": [
+        "Vehículo que flota sobre el agua y sobre tierra gracias a un cojín de aire.",
+        "Lo impulsan hélices o ventiladores, y puede cruzar playas, pantanos y hielo.",
+        "Fue inventado por un ingeniero británico en los años cincuenta para cruzar el Canal de la Mancha."
+      ]
+    },
+    {
+      "word": "Helicóptero de rescate (helicóptero equipado para emergencias)",
+      "hints": [
+        "Aeronave de rotores equipada con camilla y personal médico, preparada para auxilios.",
+        "Puede aterrizar en zonas inaccesibles y en mar abierto con ayuda de un cabestrante.",
+        "Su cabestrante permite subir a un herido desde un barco o una montaña sin posarse."
+      ]
+    },
+    {
+      "word": "Dron de reparto (aeronave no tripulada para entregas)",
+      "hints": [
+        "Aeronave pequeña sin piloto a bordo, que puede llevar paquetes a domicilio.",
+        "Vuela con control remoto o con software y sigue rutas programadas por GPS.",
+        "Su autonomía limitada hace que se usen en trayectos cortos dentro de centros de distribución."
+      ]
+    },
+    {
+      "word": "Moto de agua (vehículo acuático de propulsión a chorro, también llamada jet ski)",
+      "hints": [
+        "Vehículo acuático de una sola plaza, pequeño y muy veloz, que se maneja de pie o sentado.",
+        "Se impulsa expulsando agua a presión por una tobera en la parte trasera.",
+        "Su nombre inglés alude a un esquí a reacción, y es popular en playas de verano."
+      ]
+    }
+  ]
+}

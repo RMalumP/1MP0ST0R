@@ -1,0 +1,814 @@
+{
+  "id": "INSTRUMENTOS_MUSICALES",
+  "name": "INSTRUMENTOS_MUSICALES",
+  "words": [
+    {
+      "word": "Piano (acústico o de cola)",
+      "hints": [
+        "Instrumento de teclado cuyas cuerdas se golpean con martillos al pulsar cada tecla.",
+        "Tiene 88 teclas y su mecanismo interno, la acción, transmite la fuerza del dedo a los martillos.",
+        "Bartolomeo Cristofori lo inventó en Florencia hacia 1700 para poder tocar suave o fuerte."
+      ]
+    },
+    {
+      "word": "Guitarra (clásica o acústica)",
+      "hints": [
+        "Cordófono de caja con seis cuerdas que se puntean o rasgan con los dedos.",
+        "Sus cuerdas de tripa o nailon se tañen con los dedos, sin púa en muchos estilos.",
+        "Antonio de Torres le dio la forma de caja que hoy usan los concertistas."
+      ]
+    },
+    {
+      "word": "Guitarra eléctrica (sólida o semihueca)",
+      "hints": [
+        "Guitarra que necesita amplificador para sonar, con pastillas magnéticas.",
+        "Sus pastillas captan la vibración de las cuerdas y la convierten en señal de corriente.",
+        "Leo Fender y Gibson diseñaron modelos que marcaron el rock de los años cincuenta."
+      ]
+    },
+    {
+      "word": "Guitarra acústica (con caja de resonancia)",
+      "hints": [
+        "Guitarra de caja hueca que suena sin necesidad de amplificador.",
+        "Su cuerpo hueco amplifica el sonido de las cuerdas de metal o nailon.",
+        "Su tapa armónica suele ser de abeto, y la madera influye en el timbre."
+      ]
+    },
+    {
+      "word": "Bajo eléctrico (bajo de cuatro cuerdas)",
+      "hints": [
+        "Instrumento de cuatro cuerdas graves que sostiene la base de la banda.",
+        "Su sonido grave sostiene el ritmo junto a la batería, y se toca con dedo o púa.",
+        "Sus frecuencias graves se sienten más en el cuerpo que en los oídos."
+      ]
+    },
+    {
+      "word": "Batería (bombo, redoblante, toms, platillos)",
+      "hints": [
+        "Conjunto de tambores y platillos que un solo músico toca con baquetas y pedales.",
+        "Tiene un tambor grande que golpea con un pedal y varios tambores de diferente tono.",
+        "Su nombre viene de un verbo que significa golpear o batir."
+      ]
+    },
+    {
+      "word": "Set de percusión (variado: congas, bongos, etc.)",
+      "hints": [
+        "Conjunto de instrumentos de percusión que se tocan con las manos.",
+        "Reúne tambores de mano de distintas alturas, sonajas y metales pequeños.",
+        "Su nombre procede del inglés, y se usa para hablar de un conjunto de piezas reunidas."
+      ]
+    },
+    {
+      "word": "Bongos (dos tambores pequeños unidos)",
+      "hints": [
+        "Par de tambores pequeños de origen cubano, que se tocan con las manos.",
+        "Se tocan sentado, sujetando el par entre las rodillas.",
+        "Su parche más agudo se llama hembra y el grave macho, según la costumbre."
+      ]
+    },
+    {
+      "word": "Congas (tambores altos de origen afrocubano)",
+      "hints": [
+        "Tambores altos de origen afrocubano que se tocan de pie con las manos.",
+        "Son de cuerpo de madera, de forma cilíndrica, con parche de piel de animal.",
+        "En el mundo latino se conocen también como tumbadoras."
+      ]
+    },
+    {
+      "word": "Timbales (tambores afinables de metal)",
+      "hints": [
+        "Tambores metálicos de parche grande y afinables, típicos de la orquesta.",
+        "Su cuerpo de cobre o aluminio se ajusta con una llave que tensa el parche.",
+        "Suelen tocarse en pareja, con instrumentos de distinto diámetro."
+      ]
+    },
+    {
+      "word": "Xilófono (láminas de madera)",
+      "hints": [
+        "Percusión de láminas de madera golpeadas con baquetas.",
+        "Sus teclas de palo dan notas agudas y secas, dispuestas como un teclado.",
+        "Su nombre griego alude a la materia de sus placas; la marimba es su pariente más grave."
+      ]
+    },
+    {
+      "word": "Marimba (xilófono con resonadores)",
+      "hints": [
+        "Percusión de teclas de madera con tubos resonadores debajo.",
+        "Sus láminas se disponen como un teclado y amplifican el sonido con tubos de bambú.",
+        "Es muy popular en Guatemala, y en ella se tocan piezas a cuatro manos."
+      ]
+    },
+    {
+      "word": "Vibrafón (percusión de metal con motor de vibrato)",
+      "hints": [
+        "Percusión de láminas metálicas con tubos y un mecanismo que hace temblar el sonido.",
+        "Tiene un mecanismo eléctrico que hace girar paletas en los tubos.",
+        "Su invento se popularizó en el jazz de los años treinta."
+      ]
+    },
+    {
+      "word": "Glokenspiel (campanas o láminas de metal)",
+      "hints": [
+        "Instrumento de placas de acero que se tocan con baquetas, con sonido brillante.",
+        "Sus placas dan notas muy agudas, como un carillón.",
+        "Su nombre alemán significa algo como juego de sonido, con notas muy agudas."
+      ]
+    },
+    {
+      "word": "Flauta travesera (flauta de la orquesta sinfónica)",
+      "hints": [
+        "Flauta que se sostiene de lado, de la familia de los vientos madera de la orquesta.",
+        "Se toca con los labios sobre un agujero lateral y tiene llaves de metal.",
+        "Hasta el siglo XIX se hacía de madera, y hoy casi siempre de metal con un soplo calmado."
+      ]
+    },
+    {
+      "word": "Flauta dulce (de pico, escolares)",
+      "hints": [
+        "Flauta de pico, sencilla y muy común en las escuelas.",
+        "Sopla por un bisel y tiene ocho orificios en total.",
+        "Fue muy popular en la música barroca, y de ahí su uso en el aprendizaje musical."
+      ]
+    },
+    {
+      "word": "Piccolo (flautín, más agudo)",
+      "hints": [
+        "Flauta muy pequeña, la más aguda de la orquesta.",
+        "Suena una octava por encima de la travesera, y su tubo es muy corto.",
+        "Su nombre italiano significa pequeño, y su timbre penetra en la orquesta."
+      ]
+    },
+    {
+      "word": "Oboe (instrumento de viento madera de doble lengüeta)",
+      "hints": [
+        "Instrumento de viento de madera con doble lengüeta, de sonido nasal.",
+        "Afinarlo exige cañas hechas a mano con cuidado, y su sonido es penetrante.",
+        "Da la nota de afinación a la orquesta antes de cada concierto."
+      ]
+    },
+    {
+      "word": "Clarinete (viento madera de lengüeta simple)",
+      "hints": [
+        "Instrumento de viento de madera con una sola lengüeta y registro muy amplio.",
+        "Su registro se divide en grave, medio y agudo, con un sonido cálido y redondo.",
+        "Mozart escribió para él un concierto muy célebre, pensando en un intérprete amigo."
+      ]
+    },
+    {
+      "word": "Fagot (viento madera grave de doble lengüeta)",
+      "hints": [
+        "Instrumento de viento de madera grave, de tubo largo y plegado.",
+        "Su tubo se pliega sobre sí mismo y se parece a un bastón largo.",
+        "En la orquesta suele ser el bajo de su sección, y su caña se fabrica a mano."
+      ]
+    },
+    {
+      "word": "Saxofón (saxo soprano, alto, tenor, barítono)",
+      "hints": [
+        "Instrumento de viento de metal con boquilla de lengüeta y cuerpo cónico.",
+        "Su cuerpo de metal tiene un tubo cónico y se toca con una sola lengüeta.",
+        "Su inventor fue un belga que quiso crear un instrumento a medio camino entre viento y metal."
+      ]
+    },
+    {
+      "word": "Trompeta (viento metal de pistones)",
+      "hints": [
+        "Instrumento de metal agudo, con tres pistones y boquilla de bordes.",
+        "Tiene tres émbolos que cambian la longitud del tubo para producir cada nota.",
+        "Fue fundamental en las fanfarrias militares y en las músicas de baile del siglo XX."
+      ]
+    },
+    {
+      "word": "Trombón (viento metal de varas)",
+      "hints": [
+        "Instrumento de metal que cambia de nota deslizando una vara.",
+        "Su tubo se alarga y acorta con un tramo móvil, y no tiene pistones.",
+        "Se usa en las orquestas y en el jazz, con un sonido que se parece a la voz humana."
+      ]
+    },
+    {
+      "word": "Tuba (viento metal grave)",
+      "hints": [
+        "Instrumento de metal muy grave, el más grande de la familia de metales.",
+        "Tiene un tubo muy largo y enrollado, con pistones o válvulas en su cuerpo.",
+        "En las bandas sinfónicas hace el papel de bajo."
+      ]
+    },
+    {
+      "word": "Corneta (viento metal similar a la trompeta pero de tubo cónico)",
+      "hints": [
+        "Instrumento de metal parecido a la trompeta, usado en toques militares.",
+        "Su tubo es más corto y su timbre resulta más redondo.",
+        "En Nueva Orleans y en el jazz de los primeros años, fue un instrumento protagonista."
+      ]
+    },
+    {
+      "word": "Fliscorno (similar a la trompeta pero más dulce)",
+      "hints": [
+        "Instrumento de metal de la familia de la trompeta, más dulce y redondo.",
+        "Su boquilla es parecida a la de sus parientes de metal, pero su tubo es más ancho.",
+        "Su timbre recuerda a la voz humana y es habitual en el jazz."
+      ]
+    },
+    {
+      "word": "Mellófono (viento metal en forma de trompa)",
+      "hints": [
+        "Instrumento de metal con forma circular parecido a la trompa.",
+        "Se parece a un cuerno enrollado, con una campana que mira hacia delante.",
+        "Se usa en las bandas de marcha y su timbre queda a medio camino de dos familias."
+      ]
+    },
+    {
+      "word": "Corno francés (trompa de llaves o pistones)",
+      "hints": [
+        "Instrumento de metal enrollado con una campana grande y sonido suave.",
+        "Su campana se abre hacia atrás y se usa la mano dentro de ella para afinar las notas.",
+        "Mozart escribió varios conciertos para este instrumento, que aún hoy se considera difícil."
+      ]
+    },
+    {
+      "word": "Armónica (harmónica, de fuelle pequeño)",
+      "hints": [
+        "Pequeño instrumento de viento de bolsillo que se sopla y aspira con lengüetas.",
+        "Sus lengüetas metálicas vibran al entrar o salir el aire, por cada uno de sus orificios.",
+        "Muy habitual en el blues, donde se modula el sonido con la mano ahuecada."
+      ]
+    },
+    {
+      "word": "Acordeón (instrumento de fuelle con teclado o botones)",
+      "hints": [
+        "Instrumento de fuelle con teclado o botones que se tocan mientras se abre y cierra.",
+        "Un lado tiene un tablero de notas para la melodía y otro pulsadores para los bajos.",
+        "Se inventó en el siglo XIX y se difundió por las tabernas y bailes populares de Europa."
+      ]
+    },
+    {
+      "word": "Órgano de tubos (órgano de iglesia)",
+      "hints": [
+        "Instrumento de teclado con tubos de aire, presente en iglesias y catedrales.",
+        "Su sonido proviene del aire que pasa por cañones de distintos tamaños, algunos de varios metros.",
+        "En algunas catedrales puede tener miles de cañones y varios teclados superpuestos."
+      ]
+    },
+    {
+      "word": "Órgano electrónico (Hammond o digital)",
+      "hints": [
+        "Teclado que imita el sonido de un órgano con sonidos generados electrónicamente.",
+        "Produce el sonido mediante osciladores y se puede tocar con varias voces a la vez.",
+        "En el rock de los años sesenta sonó con un timbre de tono cálido y cuerpo de madera."
+      ]
+    },
+    {
+      "word": "Clavecín (instrumento de cuerda pulsada del Renacimiento y Barroco)",
+      "hints": [
+        "Instrumento de teclado antiguo con cuerdas pulsadas por plectros, precursor del piano.",
+        "Sus hilos se tensan en un marco y se puntean con plumas.",
+        "Tiene dos teclados y registros que cambian el volumen sin variar la intensidad del toque."
+      ]
+    },
+    {
+      "word": "Mandolina (cuerda pulsada con púa)",
+      "hints": [
+        "Instrumento de cuerda pulsada pequeño, con forma de pera y varios pares de cuerdas.",
+        "Sus cuatro pares de hilos se tocan con una púa.",
+        "Es el instrumento principal de la música napolitana y se usa en la música popular de varios países."
+      ]
+    },
+    {
+      "word": "Bandurria (laúd español de 12 cuerdas)",
+      "hints": [
+        "Instrumento español de cuerda pulsada con cuerpo en forma de pera y cuello estrecho.",
+        "Sus seis órdenes se pulsan con una púa, y se usa en las tunas universitarias.",
+        "Su sonido agudo es muy característico en la jota y en la música de tuna."
+      ]
+    },
+    {
+      "word": "Laúd (instrumento de cuerda pulsada de origen árabe)",
+      "hints": [
+        "Instrumento de cuerda pulsada de caja de forma de pera y cuello corto.",
+        "Su caja abombada y sus pares de hilos le dan una sonoridad aterciopelada.",
+        "Su nombre procede de un término de procedencia oriental que alude a la madera."
+      ]
+    },
+    {
+      "word": "Arpa (arpas de pedal o celta)",
+      "hints": [
+        "Instrumento de cuerda pulsada, de gran tamaño, con triángulo de cuerdas.",
+        "Sus cuerdas se pulsan con los dedos de ambas manos, y el número de cuerdas es de 47.",
+        "Es un instrumento que aparece en el arte religioso medieval y en la mitología de Irlanda."
+      ]
+    },
+    {
+      "word": "Lira (instrumento antiguo de cuerda pulsada)",
+      "hints": [
+        "Antiguo instrumento de cuerda pulsada, símbolo de la antigua Grecia.",
+        "Tenía un cuerpo de caparazón de tortuga y brazos que sostenían los hilos.",
+        "Según el mito, un dios la inventó con un caparazón y la regaló a otro dios."
+      ]
+    },
+    {
+      "word": "Cítara (instrumento de cuerdas pulsadas, popular en Europa Central)",
+      "hints": [
+        "Instrumento de cuerda pulsada con caja plana y muchas cuerdas, muy popular en Austria.",
+        "Se apoya sobre una mesa y tiene decenas de hilos, de los que solo algunos son melódicos.",
+        "Su sonido protagoniza la banda sonora de una famosa película de intriga de 1949."
+      ]
+    },
+    {
+      "word": "Guzheng (cítara china)",
+      "hints": [
+        "Cítara china de cuerdas pulsadas con más de veinte cuerdas.",
+        "Se toca con uñas postizas, y sus puentes móviles afinan cada cuerda.",
+        "Su tradición se remonta a la antigüedad."
+      ]
+    },
+    {
+      "word": "Erhu (violín chino de dos cuerdas)",
+      "hints": [
+        "Instrumento chino de cuerda frotada con arco, de caja cubierta de piel de serpiente.",
+        "Su arco se mete entre los dos hilos y su caja cubierta de piel da un timbre nasal.",
+        "Se usa en la ópera tradicional y en la música de conjuntos de Pekín."
+      ]
+    },
+    {
+      "word": "Shamisen (instrumento japonés de tres cuerdas)",
+      "hints": [
+        "Laúd japonés de tres cuerdas, con caja cuadrada cubierta de piel.",
+        "Se toca con una púa grande, y su mástil no tiene trastes.",
+        "Se usa en el teatro kabuki y en el bunraku, donde sus sonidos acompañan la historia."
+      ]
+    },
+    {
+      "word": "Sitar (instrumento indio de cuerdas pulsadas)",
+      "hints": [
+        "Instrumento de cuerda con un gran mástil y resonador de calabaza.",
+        "Tiene hilos que vibran por simpatía y trastes móviles.",
+        "Un grupo británico famoso lo puso de moda en los años sesenta."
+      ]
+    },
+    {
+      "word": "Tabla (par de tambores de percusión india)",
+      "hints": [
+        "Par de tambores de percusión de India que se tocan con las manos.",
+        "Uno de sus parches es más grave y se toca con la palma de la mano.",
+        "Sus parches se afinan con pasta negra en el centro, lo que da un sonido muy característico."
+      ]
+    },
+    {
+      "word": "Didgeridoo (instrumento de viento aborigen australiano)",
+      "hints": [
+        "Instrumento de viento largo, de madera de eucalipto o termitas, de sonido grave.",
+        "Se toca soplando con los labios y se modula el sonido con la lengua, sin interrupciones.",
+        "Su tubo se forma a partir de un árbol que las termitas han vaciado por dentro."
+      ]
+    },
+    {
+      "word": "Maracas (sonajas de calabaza)",
+      "hints": [
+        "Sonajas de pareja que se agitan con la mano para marcar el ritmo.",
+        "Su cuerpo hueco se rellena con granos o semillas, y se tocan en parejas.",
+        "Están presentes en la música del Caribe y en la salsa de toda Latinoamérica."
+      ]
+    },
+    {
+      "word": "Güiro (instrumento de percusión raspado)",
+      "hints": [
+        "Instrumento de percusión de calabaza alargada con estrías, que se raspa.",
+        "Se toca frotando un palo sobre sus estrías y produce un sonido seco y rascado.",
+        "Su cuerpo suele ser un fruto seco de cáscara dura, vaciado y con ranuras."
+      ]
+    },
+    {
+      "word": "Pandereta (aro con sonajas)",
+      "hints": [
+        "Instrumento formado por un aro con parche y sonajas.",
+        "Su parche se golpea con la mano o se frota, y lleva chapas metálicas en el borde que tintinean.",
+        "Es habitual en las verbenas y en las romerías populares de España."
+      ]
+    },
+    {
+      "word": "Pandereta plana (sin sonajas, se golpea)",
+      "hints": [
+        "Pandereta sin sonajas, con parche que se golpea para marcar el ritmo.",
+        "Solo tiene un parche tenso, que se percute con la palma de la mano.",
+        "Su sonido seco se usa para marcar compases en cantos populares y danzas de corro."
+      ]
+    },
+    {
+      "word": "Pandero (tamboril con sonajas o sin)",
+      "hints": [
+        "Tamboril de aro y parche, muy usado en la música popular.",
+        "Tiene un parche de piel tensado sobre un aro de madera que se golpea con la mano.",
+        "Acompaña danzas y romances antiguos en varias regiones de España."
+      ]
+    },
+    {
+      "word": "Tamboril (tambor pequeño usado con flauta tradicional)",
+      "hints": [
+        "Tambor pequeño de un solo parche, que suele tocarse con una flauta.",
+        "Se cuelga del brazo y se toca con una sola baqueta.",
+        "Su pareja clásica es un instrumento de viento de madera de pocos agujeros, muy extendido en las fiestas."
+      ]
+    },
+    {
+      "word": "Tambora (tambor de dos parches)",
+      "hints": [
+        "Tambor grande de dos parches, con cuerpo cilíndrico y sonido profundo.",
+        "Se toca con baquetas o con la mano, y su cuerpo se tensa con cuerdas o tirantes.",
+        "Es habitual en la música de merengue del Caribe, donde marca el compás."
+      ]
+    },
+    {
+      "word": "Tambor (instrumento de percusión membranófono)",
+      "hints": [
+        "Instrumento de percusión de membrana que se golpea con baquetas o con las manos.",
+        "Tiene una piel tensada sobre un cuerpo hueco, que vibra al golpear.",
+        "Es uno de los aparatos más antiguos de la humanidad, presente en casi todas las culturas."
+      ]
+    },
+    {
+      "word": "Tambor militar (redoblante)",
+      "hints": [
+        "Tambor de caja metálica o madera con bordón de cuerdas, usado en desfiles.",
+        "Tiene un sonido seco con un mecanismo de cuerdas tensas en su parte inferior.",
+        "Su ritmo marcaba el paso de las tropas y todavía se escucha en las bandas de desfile."
+      ]
+    },
+    {
+      "word": "Rebañador (instrumento vasco de madera con muesca, raspador)",
+      "hints": [
+        "Instrumento de percusión vasco hecho de madera con muescas, que se raspa.",
+        "Se frota con un palo, y su cuerpo tiene ranuras para producir un ritmo áspero.",
+        "Se usa en el folclore del norte de la península, con ritmos de rascado."
+      ]
+    },
+    {
+      "word": "Txalaparta (instrumento de percusión vasco de tablones de madera)",
+      "hints": [
+        "Instrumento de percusión de tablones de madera que se golpean con palos.",
+        "Dos intérpretes la tocan a la vez con mazos, en un ritmo alternado.",
+        "Se usa en la tradición vasca, con ritmos alternados y muy precisos."
+      ]
+    },
+    {
+      "word": "Alboka (instrumento de viento vasco de lengüeta)",
+      "hints": [
+        "Instrumento de viento con caña y cuerpo de cuerno, de sonido nasal.",
+        "Tiene doble caña de boquilla, y su cuerpo suele ser de cuerno y caña.",
+        "Su nombre procede de una palabra árabe que alude a una trompeta."
+      ]
+    },
+    {
+      "word": "Silbote (silbato canario de madera)",
+      "hints": [
+        "Silbato de madera de Canarias con sonido agudo, usado en fiestas.",
+        "Tiene un tubo con un pequeño agujero y se hace sonar soplando con fuerza.",
+        "Se asocia a una comunicación a distancia con sonidos agudos en un archipiélago del Atlántico."
+      ]
+    },
+    {
+      "word": "Gaita galega (gaita de Gallega)",
+      "hints": [
+        "Instrumento de viento con bolsa de aire y tubos, típico del noroeste de España.",
+        "Su bolsa de aire se llena al soplar y el sonido sale por varios tubos con lengüetas.",
+        "Su bordón es el tubo grave que suena sin parar, sostenido como un zumbido de fondo."
+      ]
+    },
+    {
+      "word": "Gaita asturiana (similar a la gallega)",
+      "hints": [
+        "Gaita tradicional del norte de España, de sonido potente y con bolsa de cuero.",
+        "Tiene una bolsa de cuero, un puntero con agujeros para la melodía y varios bordones.",
+        "Su sonido llega lejos y acompaña danzas y fiestas de la región."
+      ]
+    },
+    {
+      "word": "Gaita escocesa (Great Highland bagpipe)",
+      "hints": [
+        "Gaita escocesa con bolsa de aire y varios tubos bordones de sonido sostenido.",
+        "Su bolsa de aire se presiona con el brazo y los bordones dan un sonido fijo.",
+        "Es el emblema de los regimientos del ejército británico y se toca en ceremonias."
+      ]
+    },
+    {
+      "word": "Uilleann pipes (gaita irlandesa)",
+      "hints": [
+        "Gaita irlandesa que se infla con un fuelle en lugar de la boca.",
+        "Se infla con un fuelle que se coloca bajo el brazo, y sus tubos tienen llaves.",
+        "Tiene un sonido suave y delicado, y su nombre hace referencia al codo en gaélico."
+      ]
+    },
+    {
+      "word": "Whistle (tin whistle, flauta irlandesa de seis agujeros)",
+      "hints": [
+        "Flauta irlandesa pequeña, de metal y con seis agujeros.",
+        "Es barata y sencilla, pero su técnica exige mucha precisión en el soplido.",
+        "Es el instrumento con el que se aprende la música tradicional de varios países."
+      ]
+    },
+    {
+      "word": "Acordeón diatónico (trikitixa, típico del País Vasco)",
+      "hints": [
+        "Acordeón de botones, más sencillo que el cromático, muy usado en el folk.",
+        "Tiene botones que dan notas distintas al abrir y al cerrar el fuelle.",
+        "Su ritmo alegre lo convierte en protagonista de las fiestas de las provincias del norte."
+      ]
+    },
+    {
+      "word": "Violín (instrumento de cuerda frotada)",
+      "hints": [
+        "Instrumento de cuerda frotada, el más agudo de la familia de la cuerda.",
+        "Se apoya bajo la barbilla y se toca con un arco de crin de caballo.",
+        "Los luthiers de Cremona fabricaron ejemplares que hoy son muy valorados."
+      ]
+    },
+    {
+      "word": "Viola (similar al violín pero más grave)",
+      "hints": [
+        "Instrumento de cuerda frotada del tamaño intermedio entre el violín y el violonchelo.",
+        "Su registro es más profundo que el de los hermanos agudos del grupo, y su cuerpo es algo mayor.",
+        "Es la voz intermedia del cuarteto de cuerda, y en la orquesta lleva muchas veces la armonía."
+      ]
+    },
+    {
+      "word": "Violonchelo (cello)",
+      "hints": [
+        "Instrumento de cuerda frotada de gran tamaño que se toca sentado y entre las piernas.",
+        "Se apoya entre las rodillas y tiene una púa metálica para clavarse en el suelo.",
+        "Bach compuso seis suites para este instrumento, que se consideran de las obras más exigentes."
+      ]
+    },
+    {
+      "word": "Contrabajo (instrumento de cuerda frotada grave)",
+      "hints": [
+        "Instrumento de cuerda frotada más grande de la orquesta, con sonido muy grave.",
+        "Se toca de pie o sentado sobre un taburete, con un arco largo o con los dedos.",
+        "En el jazz suele pulsarse con los dedos y marca la base del ritmo."
+      ]
+    },
+    {
+      "word": "Harpa (arp, ya listado arpa)",
+      "hints": [
+        "Otro nombre escrito del arpa, la cuerda pulsada de cuerpo triangular.",
+        "Se toca con las dos manos sobre un cuerpo de cuerdas que forman un triángulo.",
+        "Se trata de una grafía alternativa de la misma familia de cordófonos de pedal."
+      ]
+    },
+    {
+      "word": "Teclado electrónico (sintetizador con teclas)",
+      "hints": [
+        "Instrumento de teclas que genera sonidos mediante circuitos, y que imita muchos otros.",
+        "Permite cambiar los timbres de forma inmediata, con sonidos de piano, cuerda y viento.",
+        "Fue muy usado en el pop de los años ochenta, con timbres brillantes y ligeros."
+      ]
+    },
+    {
+      "word": "Sintetizador (generador electrónico de sonidos)",
+      "hints": [
+        "Aparato electrónico que genera sonidos y los moldea con filtros y ondas.",
+        "Crea tonos desde cero con osciladores, filtros y envolventes.",
+        "Robert Moog popularizó los primeros modelos modulares, con cables que conectaban sus módulos."
+      ]
+    },
+    {
+      "word": "Sampler (muestreador)",
+      "hints": [
+        "Aparato que graba un sonido real y lo reproduce a distintos tonos.",
+        "Permite tocar sonidos grabados en un teclado, cortando y reordenando fragmentos.",
+        "Revolucionó la música electrónica con fragmentos de discos antiguos y voces reconocibles."
+      ]
+    },
+    {
+      "word": "Caja de ritmos (drum machine)",
+      "hints": [
+        "Aparato electrónico que reproduce patrones de percusión programados.",
+        "Permite programar secuencias de golpes y repetirlas en bucle con tempo fijo.",
+        "Un modelo de los años ochenta marcó el sonido del pop y del hip hop."
+      ]
+    },
+    {
+      "word": "Tornamesa (tocadiscos, para DJs)",
+      "hints": [
+        "Aparato que hace girar discos de vinilo para reproducir su sonido.",
+        "Un brazo con aguja recorre el surco del disco y transforma el movimiento en sonido.",
+        "Los DJs la manejan a mano para mezclar y rascar, con el disco girando bajo sus dedos."
+      ]
+    },
+    {
+      "word": "Mellotron (teclado que reproduce cintas magnéticas)",
+      "hints": [
+        "Teclado que reproduce sonidos grabados en cintas magnéticas, usado en el rock progresivo.",
+        "Cada nota dispara una grabación con un instrumento real, como cuerdas, flauta o coro.",
+        "Sonó en canciones de los Beatles y en el rock de los años sesenta y setenta."
+      ]
+    },
+    {
+      "word": "Theremin (instrumento electrónico tocado sin contacto)",
+      "hints": [
+        "Instrumento electrónico que se toca sin contacto, moviendo las manos cerca de dos antenas.",
+        "Tiene dos antenas: una controla el tono y la otra el volumen.",
+        "Su sonido inquietante se asocia a bandas sonoras de películas de ciencia ficción de los años cincuenta."
+      ]
+    },
+    {
+      "word": "Ondas Martenot (instrumento electrónico de los años 20)",
+      "hints": [
+        "Instrumento electrónico francés de teclado con un anillo para controlar el sonido.",
+        "Lo inventó un violonchelista y se usaba para dar un timbre etéreo en orquestas.",
+        "Su timbre etéreo aparece en obras de Messiaen."
+      ]
+    },
+    {
+      "word": "Serpentón (instrumento de viento bajo de paredes cónicas, antiguo)",
+      "hints": [
+        "Antiguo instrumento de viento de metal o madera de cuerpo sinuoso, usado en iglesias.",
+        "Su cuerpo se enrolla en forma de serpiente y se tocaba con boquilla de metal.",
+        "Acompañaba al canto litúrgico, y su nombre alude a su forma sinuosa."
+      ]
+    },
+    {
+      "word": "Corneta de posta (instrumento de señales)",
+      "hints": [
+        "Instrumento de viento de metal usado por carteros para anunciar su llegada.",
+        "Sirve para dar avisos a lo lejos, con un tono claro y penetrante.",
+        "Se usaba en los caminos reales para avisar del cambio de caballos en las paradas."
+      ]
+    },
+    {
+      "word": "Clarinete bajo (clarinete en registro grave)",
+      "hints": [
+        "Clarinete de registro grave, más largo y con una curva en el tubo.",
+        "Su tubo tiene una curva en la parte inferior y un pabellón metálico.",
+        "Lo usaron compositores del romanticismo para dar color oscuro a los pasajes de la orquesta."
+      ]
+    },
+    {
+      "word": "Saxo soprano (saxo recto en si bemol)",
+      "hints": [
+        "Saxofón más agudo de la familia, recto y con aspecto de clarinete.",
+        "Su tubo es casi sin curvas, con un timbre brillante en los agudos.",
+        "Fue popular en el jazz de los años veinte y en la música de cine de la misma época."
+      ]
+    },
+    {
+      "word": "Saxo alto (saxo en mi bemol)",
+      "hints": [
+        "Saxofón de tamaño intermedio, el más habitual en las bandas de jazz.",
+        "Es el saxofón más extendido en las escuelas de música y en las big bands.",
+        "Su tesitura corresponde a la voz de contralto, de ahí su nombre."
+      ]
+    },
+    {
+      "word": "Saxo tenor (saxo en si bemol)",
+      "hints": [
+        "Saxofón grave de la familia, con sonido cálido y masculino.",
+        "Es el saxofón protagonista de muchos solos de jazz, con un timbre rico y cálido.",
+        "Su nombre alude a la voz masculina más aguda del coro."
+      ]
+    },
+    {
+      "word": "Saxo barítono (saxo en mi bemol)",
+      "hints": [
+        "Saxofón de registro grave, el más grande de los habituales en las bandas.",
+        "Tiene un tubo grande y curvado, y un sonido denso y profundo.",
+        "Muchas bandas lo usan como base de la sección de saxofones por su peso sonoro."
+      ]
+    },
+    {
+      "word": "Flauta de pan (zampoña, varios tubos)",
+      "hints": [
+        "Instrumento de viento formado por varios tubos de distinta longitud atados juntos.",
+        "Se sopla en la boca de cada tubo, y cada uno produce una nota distinta.",
+        "Se encuentra en culturas de todo el mundo, desde Oceanía hasta los Andes."
+      ]
+    },
+    {
+      "word": "Ocarina (instrumento de viento de barro con forma de patata)",
+      "hints": [
+        "Pequeño instrumento de viento de cerámica con forma de huevo o de patata.",
+        "Tiene varios orificios para los dedos y una boquilla en un extremo, y suena como una flauta.",
+        "Su nombre significa pequeño ganso en italiano."
+      ]
+    },
+    {
+      "word": "Ronroco (charango grande de 10 cuerdas)",
+      "hints": [
+        "Instrumento andino de cuerda pulsada, parecido a un charango pero más grande.",
+        "Tiene pares de hilos y se usa tanto para la melodía como para el acompañamiento.",
+        "Es un pariente mayor del instrumento andino más típico de los Andes."
+      ]
+    },
+    {
+      "word": "Charango (instrumento andino de 10 cuerdas, hecho con caparazón de armadillo)",
+      "hints": [
+        "Pequeño instrumento andino de cuerda pulsada, de caja abombada.",
+        "Su caja abombada se hacía tradicionalmente con la concha de un mamífero de coraza.",
+        "Su sonido brillante es típico de la música del altiplano, y hoy se hace también de madera."
+      ]
+    },
+    {
+      "word": "Cuatro venezolano (instrumento de cuatro cuerdas)",
+      "hints": [
+        "Pequeño instrumento de cuatro cuerdas de origen venezolano, parecido al ukelele.",
+        "Se toca con rasgueos rápidos sobre un cuerpo pequeño de madera.",
+        "Es protagonista del joropo, una música de baile de los llanos."
+      ]
+    },
+    {
+      "word": "Tiple colombiano (instrumento de la familia de la guitarra)",
+      "hints": [
+        "Cordófono de la familia de la guitarra con doce cuerdas en seis órdenes, típico andino.",
+        "Sus hilos, agrupados en órdenes, se puntean con un ritmo muy vivo.",
+        "Es habitual en la música andina del país de los cafetales."
+      ]
+    },
+    {
+      "word": "Requinto (guitarra pequeña de sonido agudo)",
+      "hints": [
+        "Guitarra pequeña de sonido agudo, que se usa para solos en conjuntos.",
+        "Tiene un tamaño reducido y se afina más alto que el instrumento normal de su familia.",
+        "En la música de mariachi lleva las líneas melódicas más brillantes del conjunto."
+      ]
+    },
+    {
+      "word": "Quena (flauta andina de filo recto)",
+      "hints": [
+        "Flauta andina de caña abierta en un extremo, sin boquilla.",
+        "Se sopla contra un borde afilado de la muesca, y tiene varios agujeros delanteros.",
+        "Su sonido sutil acompaña el paisaje de la sierra con melodías de viento."
+      ]
+    },
+    {
+      "word": "Zampoña (panflauta)",
+      "hints": [
+        "Instrumento de viento formado por varias cañas de distinta longitud, unidas en fila.",
+        "Cada caña da una nota fija, y se toca alternando el soplido de un lado y de otro.",
+        "Su técnica en pareja, en la que dos intérpretes intercalan notas, es conocida como hocket."
+      ]
+    },
+    {
+      "word": "Pututu (instrumento de viento andino de caracola)",
+      "hints": [
+        "Trompeta andina hecha con un caracol marino, usada para comunicar a distancia.",
+        "Se hace con la concha de un gran molusco y su sonido es grave y profundo.",
+        "Se usaba en ceremonias y para avisar a las comunidades en la sierra de los Andes."
+      ]
+    },
+    {
+      "word": "Erquencho (cuerno andino de cabra o vaca)",
+      "hints": [
+        "Cuerno de animal usado como instrumento de viento en los Andes.",
+        "Se sopla por un extremo y se obtiene un sonido grave y ronco.",
+        "Su sonido ronco se escucha a gran distancia en las comunidades de montaña."
+      ]
+    },
+    {
+      "word": "Vihuela mexicana (guitarrilla de fondo convexo)",
+      "hints": [
+        "Instrumento de cuerda pulsada mexicano de fondo abombado, con cinco cuerdas.",
+        "Su caja tiene un perfil bombeado y se usa para el acompañamiento del canto.",
+        "Fue popular en España y en la Nueva España durante el Renacimiento."
+      ]
+    },
+    {
+      "word": "Guitarrón mexicano (bajo de mariachi)",
+      "hints": [
+        "Gran instrumento de cuerda del mariachi, un bajo de cuerpo ancho y tonalidad grave.",
+        "Tiene un cuerpo muy grande y sus cuerdas se pulsan con las dos manos.",
+        "Su cuerpo voluminoso lleva el ritmo y la armonía en los conjuntos norteños."
+      ]
+    },
+    {
+      "word": "Contrabajo de jazz (de pie o eléctrico)",
+      "hints": [
+        "Contrabajo de madera usado en el jazz, tocado de pie o eléctrico.",
+        "Se toca con cuerdas pulsadas o con arco, y marca el pulso de la base rítmica.",
+        "Su línea de bajo que camina de nota en nota se llama walking bass."
+      ]
+    },
+    {
+      "word": "Batería de jazz (más pequeña y con platillos especiales)",
+      "hints": [
+        "Batería de tamaño reducido usada en el jazz, con platillos especiales.",
+        "Tiene menos tambores que el kit de rock y se toca con escobillas.",
+        "Su ritmo sincopado procede de patrones que se tocaban en los clubes de Nueva Orleans."
+      ]
+    },
+    {
+      "word": "Vibráfono de jazz (similar al vibrafón clásico)",
+      "hints": [
+        "Vibráfono usado en jazz, con sonido más cálido y sostenido.",
+        "Sus láminas de metal se hacen sonar con mazas y su sonido se extiende en el espacio.",
+        "Lionel Hampton lo hizo célebre en el swing de los años treinta y cuarenta."
+      ]
+    },
+    {
+      "word": "Marimba de teclas (marimba moderna)",
+      "hints": [
+        "Marimba moderna con teclas de madera o sintéticas, usada en música actual.",
+        "Sus láminas se sostienen sobre tubos resonadores y se tocan con dos o cuatro mazas.",
+        "En su versión más extendida permite a un solo intérprete tocar acordes de cuatro sonidos."
+      ]
+    }
+  ]
+}

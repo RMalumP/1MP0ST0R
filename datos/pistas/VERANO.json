@@ -1,0 +1,806 @@
+{
+  "id": "VERANO",
+  "name": "VERANO",
+  "words": [
+    {
+      "word": "Playa (zona de arena junto al mar)",
+      "hints": [
+        "Lugar de la costa donde la gente toma el sol y se baña en verano.",
+        "Orilla de tierra fina donde se extiende la toalla para tomar el sol.",
+        "Destino típico del verano, con sombrillas y chiringuitos al borde de las olas."
+      ]
+    },
+    {
+      "word": "Piscina (instalación para nadar y refrescarse)",
+      "hints": [
+        "Gran depósito de agua donde se practica natación y se refresca la gente en verano.",
+        "Vaso de agua en un recinto cerrado o al aire libre, con socorristas y bañistas.",
+        "Estanque artificial con escalera y bordillo, al que se acude para bañarse en días de calor."
+      ]
+    },
+    {
+      "word": "Sol (estrella que proporciona luz y calor)",
+      "hints": [
+        "Astro que ilumina la Tierra y da lugar a los días de verano.",
+        "Astro de fuego en el centro de nuestro sistema que nos da vida y energía.",
+        "Se le llama también astro rey; desde unos 150 millones de kilómetros ilumina el planeta."
+      ]
+    },
+    {
+      "word": "Arena (partículas de roca en playas y desiertos)",
+      "hints": [
+        "Material fino de granos sueltos que cubre la costa y donde se tumban los bañistas.",
+        "Granos finos de roca desgastada que se pegan a la piel tras un día de sol.",
+        "Sedimento que se forma tras el desgaste de las rocas y que forma dunas en las costas."
+      ]
+    },
+    {
+      "word": "Mar (masa de agua salada)",
+      "hints": [
+        "Gran extensión de agua salada que baña las costas del planeta.",
+        "Enorme masa azul de agua que se mueve con las mareas y baña playas.",
+        "Océano que se ve desde la costa, con olas y peces, y cuyo color cambia con la luz."
+      ]
+    },
+    {
+      "word": "Ola (movimiento de la superficie del mar)",
+      "hints": [
+        "Onda de agua que avanza sobre el mar y rompe en la orilla.",
+        "Elevación de agua que rompe en la orilla y que los surfistas buscan con su tabla.",
+        "Onda que se forma por el viento y que rompe al llegar a la costa poco profunda."
+      ]
+    },
+    {
+      "word": "Toalla (paño para secarse o tumbarse)",
+      "hints": [
+        "Tela absorbente que se usa tras la ducha o para descansar en la playa.",
+        "Pieza de tejido grueso que absorbe el agua del cuerpo tras bañarse.",
+        "Tejido de felpa que se extiende sobre la arena y sirve para absorber el agua de la piel mojada."
+      ]
+    },
+    {
+      "word": "Gafas de sol (protección ocular contra el sol)",
+      "hints": [
+        "Accesorio con cristales oscuros que se lleva en la cara en días soleados.",
+        "Lentes oscuras que se ponen en los ojos para evitar el deslumbramiento de la luz.",
+        "Complemento de moda y de uso práctico que reduce el brillo intenso del día."
+      ]
+    },
+    {
+      "word": "Protector solar (crema para evitar quemaduras)",
+      "hints": [
+        "Crema que se aplica en la piel antes de tomar el sol para no quemarse.",
+        "Loción con filtro que guarda la piel del daño de los rayos y se extiende antes de exponerse.",
+        "Producto con índice numérico que se renueva cada dos horas en la piel expuesta."
+      ]
+    },
+    {
+      "word": "Sombrilla (parasol portátil de playa o terraza)",
+      "hints": [
+        "Tela redonda con mástil clavada en la arena para dar sombra a la familia.",
+        "Cubierta de tela con varillas que da frescor clavada en la arena; se usa al borde del agua.",
+        "Toldo con palo central, pensado para proteger del sol en días calurosos."
+      ]
+    },
+    {
+      "word": "Chanclas (calzado abierto de deda)",
+      "hints": [
+        "Zapatos ligeros de goma o tiras que se usan en la piscina y la playa.",
+        "Zapato de suela plana con tiras entre los dedos que se pone para ir a la ducha.",
+        "Lo que muchos se ponen para ir al mar, sujetas por una tira que cruza entre los dedos."
+      ]
+    },
+    {
+      "word": "Bañador (traje de baño)",
+      "hints": [
+        "Prenda que se usa para nadar y que cubre la parte inferior del cuerpo.",
+        "Pieza de tela elástica para meterse al agua en la piscina o en la playa.",
+        "Prenda ajustada que se lleva en el agua y que a veces se combina con un bikini."
+      ]
+    },
+    {
+      "word": "Helado (postre congelado dulce)",
+      "hints": [
+        "Dulce frío que se toma en cucurucho o en tarrina en los días de calor.",
+        "Crema fría de leche, fruta o chocolate que se sirve en cono o en vaso.",
+        "Golosina de temperatura baja que muchos niños piden en el parque cuando hace calor."
+      ]
+    },
+    {
+      "word": "Sandía (fruta roja muy hidratante)",
+      "hints": [
+        "Fruta verde por fuera y roja por dentro, con muchas pepitas negras.",
+        "Fruto de gran tamaño con corteza verde a rayas y pulpa jugosa, casi toda agua.",
+        "Cucurbitácea de sabor dulce y muy refrescante que aparece en los mercados en julio."
+      ]
+    },
+    {
+      "word": "Melón (fruta anaranjada de verano)",
+      "hints": [
+        "Fruto dulce con piel en forma de red, muy típico de la temporada estival.",
+        "Cucurbitácea de pulpa dulce y jugosa, con corteza rugosa y semillas en el centro.",
+        "Fruto de la misma familia que el pepino, con perfume intenso y sabor azucarado."
+      ]
+    },
+    {
+      "word": "Gazpacho (sopa fría de tomate y verduras)",
+      "hints": [
+        "Sopa fría de origen andaluz, con tomate, pepino y pimiento, que se bebe en verano.",
+        "Crema refrescante de hortalizas trituradas, servida en vaso con dados de pan.",
+        "Preparado andaluz sin cocción que se toma muy frío cuando aprieta el calor."
+      ]
+    },
+    {
+      "word": "Salmorejo (crema fría de tomate y pan, típica de Córdoba)",
+      "hints": [
+        "Crema espesa andaluza, parecida al gazpacho pero más densa, con jamón y huevo.",
+        "Plato frío y denso de pan triturado, aceite y ajo, que se corona con huevo cocido.",
+        "Receta de la campiña andaluza de textura muy espesa y que lleva pan empapado."
+      ]
+    },
+    {
+      "word": "Cerveza (bebida alcohólica refrescante)",
+      "hints": [
+        "Bebida fermentada de cebada y lúpulo que se sirve bien fría en verano.",
+        "Líquido dorado con espuma que se obtiene de cereales fermentados y se sirve en caña.",
+        "Líquido muy popular en las terrazas, con un lúpulo que le da su amargor característico."
+      ]
+    },
+    {
+      "word": "Tinto de verano (bebida de vino tinto con gaseosa o limón)",
+      "hints": [
+        "Mezcla fresca de vino rojo con refresco de limón, muy típica de las terrazas.",
+        "Combinado con soda y cubitos, de color rojizo, muy popular en los bares.",
+        "Mezcla de vino de color rojizo que se sirve con hielo y cítricos, en jarras grandes."
+      ]
+    },
+    {
+      "word": "Sangría (bebida de vino con frutas)",
+      "hints": [
+        "Bebida de vino con trozos de fruta, azúcar y a veces un poco de licor.",
+        "Jarra de vino con trozos de manzana, naranja y canela, que se bebe en las fiestas.",
+        "Mezcla fría que se prepara con vino tinto, cítricos y un chorro de brandy en una jarra."
+      ]
+    },
+    {
+      "word": "Limonada (bebida refrescante de limón)",
+      "hints": [
+        "Bebida fría de agua, azúcar y zumo de cítricos, muy típica en verano.",
+        "Preparado casero de zumo ácido y agua con azúcar, servido con hielo.",
+        "Preparado de agua, azúcar y zumo de cítricos que se sirve con menta y hielo en vasos altos."
+      ]
+    },
+    {
+      "word": "Granizado (bebida de hielo picado con sabor)",
+      "hints": [
+        "Bebida muy fría de hielo triturado con jarabe, muy típica de las playas.",
+        "Mezcla de temporada hecha con agua congelada y jarabe de fresa o limón, triturada.",
+        "Refresco de nieve triturada con colores, típico de las terrazas en las tardes sofocantes."
+      ]
+    },
+    {
+      "word": "Horchata (bebida de chufa, típica valenciana)",
+      "hints": [
+        "Bebida blanca y dulce de la huerta levantina, que se toma con fartons.",
+        "Líquido lechoso de tubérculos molidos con agua y azúcar, muy frío en los puestos de la plaza.",
+        "Líquido que se sirve con un bastoncillo de pan dulce, originario de la huerta de Alboraya."
+      ]
+    },
+    {
+      "word": "Vacaciones (periodo de descanso laboral)",
+      "hints": [
+        "Tiempo libre del trabajo que se disfruta en viajes o en casa.",
+        "Días sin obligaciones de oficina, pensados para viajar, relajarse y olvidarse del trabajo.",
+        "Temporada en la que la gente deja de lado el empleo para disfrutar de la playa o el campo."
+      ]
+    },
+    {
+      "word": "Veraneo (acción de pasar el verano fuera del lugar habitual)",
+      "hints": [
+        "Temporada de estancia en la costa o en la montaña durante la época más calurosa.",
+        "Estancia prolongada en otro sitio, con playa, piscina o montaña, durante los meses cálidos.",
+        "Tiempo en el que se cambia de casa para huir del calor de las ciudades."
+      ]
+    },
+    {
+      "word": "Campamento (actividad al aire libre con tiendas de campaña)",
+      "hints": [
+        "Grupo de niños o jóvenes que duermen en tiendas durante unos días de verano.",
+        "Lugar de acampada con monitores y juegos, donde se duerme en cabañas o bajo lonas.",
+        "Experiencia de vacaciones con juegos, excursiones y noches al raso en una pradera."
+      ]
+    },
+    {
+      "word": "Viaje (desplazamiento a otro lugar por ocio)",
+      "hints": [
+        "Salida de casa para conocer otro sitio, con maleta, billetes y destino.",
+        "Recorrido a otra ciudad o país para descansar, visitar sitios o conocer gente.",
+        "Trayecto que suele incluir maleta, reserva de hotel y un itinerario planeado con antelación."
+      ]
+    },
+    {
+      "word": "Aire acondicionado (sistema de refrigeración del aire)",
+      "hints": [
+        "Aparato que enfría el ambiente de una habitación con un compresor.",
+        "Equipo de climatización que se instala en la pared y que baja la temperatura del hogar.",
+        "Máquina que baja la temperatura de un local y expulsa el calor hacia el exterior."
+      ]
+    },
+    {
+      "word": "Ventilador (aparato que mueve el aire)",
+      "hints": [
+        "Aparato con aspas que da frescor girando a gran velocidad en casa.",
+        "Máquina de hélices giratorias que agita la atmósfera de una estancia para refrescarla.",
+        "Dispositivo doméstico de palas que empuja el viento y se apaga con un botón."
+      ]
+    },
+    {
+      "word": "Abanico (instrumento manual para dar aire)",
+      "hints": [
+        "Objeto plegable de mano que se mueve de un lado a otro para refrescarse.",
+        "Accesorio de tela o papel plegado en varillas que se abre para dar frescor.",
+        "Utensilio tradicional de la cultura española que se agita con la muñeca en el calor."
+      ]
+    },
+    {
+      "word": "Cielo azul (atmósfera despejada sin nubes)",
+      "hints": [
+        "Vista del firmamento de día, limpio y de color intenso, sin ninguna nube.",
+        "Color que aparece sobre nosotros en un día luminoso y sin rastro de humedad.",
+        "Tono que se contempla en un día de sol intenso, cuando el aire está seco y transparente."
+      ]
+    },
+    {
+      "word": "Calor (sensación de temperatura elevada)",
+      "hints": [
+        "Sensación de sudor y ganas de buscar sombra cuando sube el termómetro.",
+        "Estado del ambiente cuando los grados suben y se busca un lugar fresco.",
+        "Condición en la que el cuerpo suda con facilidad y busca el aire fresco de una habitación."
+      ]
+    },
+    {
+      "word": "Bochorno (calor húmedo y sofocante)",
+      "hints": [
+        "Aire pesado y caliente, típico de tardes sin brisa en pleno verano.",
+        "Ambiente espeso y cálido, que dificulta respirar y deja la ropa pegada.",
+        "Condición de aire denso en la que el sudor no se evapora con facilidad."
+      ]
+    },
+    {
+      "word": "Ola de calor (periodo de temperaturas anormalmente altas)",
+      "hints": [
+        "Episodio de días muy sofocantes en el que los termómetros marcan cifras extremas.",
+        "Racha de jornadas con cifras extremas, en la que se recomienda beber mucha agua.",
+        "Racha de días muy por encima de la media, con noches tórridas y avisos de la AEMET."
+      ]
+    },
+    {
+      "word": "Noche de verano (atardecer tardío y frescor)",
+      "hints": [
+        "Momento en el que el sol se pone tarde y la temperatura baja al fin del día.",
+        "Periodo nocturno del estío en el que el aire ya no quema y la gente sale a pasear.",
+        "Hora en la que el día se apaga despacio y las terrazas se llenan de vecinos y música."
+      ]
+    },
+    {
+      "word": "Cigarra (insecto que canta en verano)",
+      "hints": [
+        "Insecto de cuerpo grande y ojos saltones que emite un zumbido ruidoso al mediodía.",
+        "Bicho de alas transparentes que produce un sonido estridente con su abdomen.",
+        "Chicharra del campo que pasa años bajo tierra antes de salir a emitir su sonido en el estío."
+      ]
+    },
+    {
+      "word": "Hormiga (insecto muy activo en verano)",
+      "hints": [
+        "Insecto que avanza en fila y transporta comida hacia su hormiguero.",
+        "Pequeño animal social que trabaja sin descanso y almacena granos en un nido subterráneo.",
+        "Trabajadora de colonia, que lleva migas al nido en fila y es un símbolo de la laboriosidad."
+      ]
+    },
+    {
+      "word": "Mosquito (insecto volador que pica)",
+      "hints": [
+        "Animal diminuto que zumba de noche cerca de las orejas y deja bultos.",
+        "Díptero de patas largas que se alimenta de sangre y deja un picor molesto.",
+        "Pequeño parásito que zumba al acercarse y aprovecha la humedad de las noches de verano."
+      ]
+    },
+    {
+      "word": "Abeja (insecto polinizador activo en verano)",
+      "hints": [
+        "Insecto que produce miel y ayuda a las flores a reproducirse.",
+        "Animal de rayas amarillas y negras que recoge néctar de las flores y fabrica panales.",
+        "Animal social que vive en colmenas, donde elabora una sustancia dulce y pegajosa."
+      ]
+    },
+    {
+      "word": "Mariposa (insecto de colores vivos)",
+      "hints": [
+        "Insecto de alas grandes y llamativas que vuela de flor en flor.",
+        "Animal de alas escamosas y patas finas, que pasa de oruga a adulto con gran transformación.",
+        "Animal que tuvo fase de gusano y se convierte en adulto de alas con manchas llamativas."
+      ]
+    },
+    {
+      "word": "Vaquilla (festejo taurino popular en pueblos)",
+      "hints": [
+        "Fiesta de toros jóvenes en la que se corren animales sueltos por calles.",
+        "Espectáculo con reses por la calle en el que los vecinos sortean los cuernos.",
+        "Festividad de toros en la que se sortean astas en plazas y calles de localidades de Levante."
+      ]
+    },
+    {
+      "word": "Feria (celebración popular con atracciones y casetas)",
+      "hints": [
+        "Fiesta de varios días con norias, música y puestos en un recinto abierto.",
+        "Evento de verano con norias y tiovivos, y tenderetes donde se baila por la noche.",
+        "Gran fiesta anual en la que se monta un recinto de ruedas gigantes y baile por la noche."
+      ]
+    },
+    {
+      "word": "Verbena (fiesta nocturna al aire libre)",
+      "hints": [
+        "Baile popular que se celebra en la calle hasta la madrugada, con orquesta.",
+        "Jolgorio de pueblo con música en vivo y bailes hasta el amanecer en la plaza.",
+        "Celebración de barrio con orquesta, faroles y dulces que suele terminar al alba."
+      ]
+    },
+    {
+      "word": "Hoguera (fuego ceremonial, típica de San Juan)",
+      "hints": [
+        "Montón de leña que se enciende en la noche de San Juan para saltar.",
+        "Lumbre ardiente en la playa, a la que la gente salta en la noche más corta del año.",
+        "Llamas que se encienden la víspera de San Juan y simbolizan la purificación."
+      ]
+    },
+    {
+      "word": "Fuegos artificiales (espectáculo pirotécnico)",
+      "hints": [
+        "Espectáculo nocturno de luces de colores que estallan en el cielo con ruido.",
+        "Cohetes de colores que explotan en lo alto y se ven desde lejos, con estruendo.",
+        "Show nocturno de explosiones coloreadas, a menudo en fiestas patronales y bodas."
+      ]
+    },
+    {
+      "word": "Castillo hinchable (atracción infantil de aire)",
+      "hints": [
+        "Estructura de colores que se infla con aire y sirve de juego para niños.",
+        "Construcción de tela con torres y toboganes que se llena de aire con un motor.",
+        "Estructura de juego de vinilo que se mantiene en pie gracias al soplido de una turbina."
+      ]
+    },
+    {
+      "word": "Patio de vecindad (lugar adornado con flores en Córdoba)",
+      "hints": [
+        "Espacio interior con macetas y geranios, muy típico de la ciudad andaluza.",
+        "Rincón enjalbegado y con macetas rebosantes, en el que suele haber una fuente.",
+        "Recinto andaluz de corral interior con macetas colgadas, premiado en un concurso anual."
+      ]
+    },
+    {
+      "word": "Terrazas de bares (espacio exterior para consumir)",
+      "hints": [
+        "Zona al aire libre con mesas y sillas donde se toma algo en verano.",
+        "Mesas dispuestas en la acera, a la sombra o al sol, para tomar algo con los amigos.",
+        "Veladores al aire libre donde se sirven cañas, tapas y cafés en las tardes calurosas."
+      ]
+    },
+    {
+      "word": "Sombrero de paja (accesorio para proteger la cabeza del sol)",
+      "hints": [
+        "Prenda de ala ancha tejida con fibras vegetales para usar en la playa.",
+        "Tocado de fibra natural con ala amplia que evita el sol en el rostro y la nuca.",
+        "Gorro de verano de fibra vegetal, con ala grande que cubre la frente y los ojos."
+      ]
+    },
+    {
+      "word": "Mango (fruta tropical dulce)",
+      "hints": [
+        "Fruta de piel amarilla y carne anaranjada, muy jugosa, de origen asiático.",
+        "Fruto de hueso grande con carne suave, naranja, muy azucarada y aromática.",
+        "Árbol de origen indio cuyo fruto tiene una pulpa perfumada y un hueso plano."
+      ]
+    },
+    {
+      "word": "Piña (fruta tropical de pulpa amarilla)",
+      "hints": [
+        "Fruta de corona verde y piel escamosa, muy dulce y de sabor ácido.",
+        "Fruto grande con forma de cono y hojas en lo alto, que se corta en rodajas.",
+        "Ananás de carne jugosa y dulce, que madura en campos cálidos de América del Sur."
+      ]
+    },
+    {
+      "word": "Coco (fruto tropical con agua y pulpa blanca)",
+      "hints": [
+        "Fruto de palmera con cáscara marrón y una leche dulce en su interior.",
+        "Fruta grande y dura que se vende entera y tiene un líquido refrescante dentro.",
+        "Palmera que da una gran cáscara con leche dulce y carne clara que se usa en repostería."
+      ]
+    },
+    {
+      "word": "Limón (cítrico ácido muy usado en bebidas)",
+      "hints": [
+        "Fruto amarillo y ácido que se exprime en el pescado y en las bebidas.",
+        "Fruto de piel gruesa y zumo agrio que da frescor a muchos refrescos y platos.",
+        "Fruta amarilla de sabor agrio, con la que se prepara un zumo muy refrescante."
+      ]
+    },
+    {
+      "word": "Naranja (cítrico dulce de temporada parcial)",
+      "hints": [
+        "Fruta redonda de piel naranja, muy dulce, que se exprime para hacer zumo.",
+        "Fruto de corteza fina y gajos jugosos, muy común en los desayunos de invierno.",
+        "Árbol que da frutos de corteza fina y de cuya flor se extrae el azahar."
+      ]
+    },
+    {
+      "word": "Fresas (fruto rojo de primavera-verano)",
+      "hints": [
+        "Fruto rojo y pequeño, con semillas por fuera, muy dulce y muy aromático.",
+        "Baya roja y aromática, con semillas en la piel, que se cultiva en huertas soleadas.",
+        "Frutilla de forma cónica y aroma intenso, que se recoge a inicios del estío."
+      ]
+    },
+    {
+      "word": "Cerezas (fruto rojo de hueso)",
+      "hints": [
+        "Fruto pequeño y redondo que sale en pequeños racimos, con un hueso dentro.",
+        "Baya de color rojo oscuro que se toma con el rabo, y que es muy dulce.",
+        "Árbol frutal de flores blancas, cuya baya de carne jugosa guarda un núcleo duro."
+      ]
+    },
+    {
+      "word": "Nectarina (variedad de melocotón lisa)",
+      "hints": [
+        "Fruta parecida al durazno pero de piel lisa y brillante, sin pelusa.",
+        "Fruta de hueso con piel sin vello y pulpa muy jugosa, de color anaranjado.",
+        "Fruta de hueso con piel sin pelusa y pulpa dulce, de la misma familia que la ciruela."
+      ]
+    },
+    {
+      "word": "Higo (fruto del higuera, muy veraniego)",
+      "hints": [
+        "Fruto dulce y blando, con piel morada o verdosa y muchas semillas pequeñas.",
+        "Fruta de piel fina que se abre en cuatro al madurar, con pulpa rosada y miel.",
+        "Baya de un árbol de hojas grandes, con interior de pequeños granos y sabor muy dulce."
+      ]
+    },
+    {
+      "word": "Paraguas (similar a la sombrilla pero para la lluvia)",
+      "hints": [
+        "Objeto plegable de tela que se abre sobre la cabeza cuando llueve.",
+        "Accesorio con varillas y tela que protege del agua y se sujeta con un mango.",
+        "Utensilio que se despliega en días de chubascos para no mojarse al caminar por la calle."
+      ]
+    },
+    {
+      "word": "Repelente (loción anti mosquitos)",
+      "hints": [
+        "Crema o spray que se echa sobre la piel para ahuyentar insectos y picaduras.",
+        "Producto que se aplica en la piel y que aleja a los bichos voladores durante la noche.",
+        "Líquido aplicado en el cuerpo para alejar a los zancudos y evitar las picaduras."
+      ]
+    },
+    {
+      "word": "After sun (crema hidratante post-sol)",
+      "hints": [
+        "Producto que se aplica en la piel tras la exposición al sol para calmar la quemadura.",
+        "Loción calmante que se usa al volver de la playa para reparar la piel tras el sol.",
+        "Bálsamo refrescante para la piel tras la exposición, que alivia el enrojecimiento."
+      ]
+    },
+    {
+      "word": "Camiseta de tirantes (prenda ligera sin mangas)",
+      "hints": [
+        "Prenda de verano con dos finos cordones en los hombros, muy cómoda para el calor.",
+        "Top amplio de tela fresca que deja los brazos al aire, usado para estar en casa.",
+        "Top fino con cuello ancho y espalda al aire, de moda en los veranos mediterráneos."
+      ]
+    },
+    {
+      "word": "Pantalón corto (short o bermuda)",
+      "hints": [
+        "Prenda inferior que llega por encima de la rodilla y se usa en verano.",
+        "Pieza de ropa de la cintura a la mitad del muslo, muy común en el campo y en la playa.",
+        "Prenda de tela fresca que deja al descubierto las piernas hasta media altura."
+      ]
+    },
+    {
+      "word": "Vestido fresco (prenda ligera de una pieza)",
+      "hints": [
+        "Prenda femenina de tela ligera que cubre todo el cuerpo de una sola vez.",
+        "Traje de cuerpo entero en tejido suave, de tirantes finos o mangas cortas, pensado para el calor.",
+        "Ropa de tela fina, generalmente con falda larga, que se pone en las fiestas de temporada."
+      ]
+    },
+    {
+      "word": "Falda (prenda femenina abierta por abajo)",
+      "hints": [
+        "Prenda con cintura que cae desde la cadera hasta los tobillos o las rodillas.",
+        "Tela que se ajusta en la cintura y cae en vuelo, con diferentes largos.",
+        "Pieza de vestir de cintura hacia la rodilla, con vuelo y muy cómoda para el verano."
+      ]
+    },
+    {
+      "word": "Sombrilla de playa (gran parasol fijo en arena)",
+      "hints": [
+        "Toldo grande clavado en la orilla para protegerse del sol durante el día.",
+        "Toldo de gran tamaño, fijado a la tierra blanda del litoral, con varillas y tela.",
+        "Cubierta de tela con mástil central, que se hunde en el suelo blando para resistir el viento."
+      ]
+    },
+    {
+      "word": "Manta playera (tela grande para tender en la arena)",
+      "hints": [
+        "Tejido grande que se extiende en el suelo para sentarse o tumbarse al sol.",
+        "Lienzo amplio con estampados que sirve de base para descansar en la orilla.",
+        "Paño de fibra ligera que se extiende en la costa para no tocar la tierra."
+      ]
+    },
+    {
+      "word": "Hielo (agua congelada para enfriar bebidas)",
+      "hints": [
+        "Cubitos de agua helada que se ponen en los refrescos para que estén fríos.",
+        "Agua solidificada a bajas temperaturas que se echa en vasos para dar frescor.",
+        "Sólido transparente que se forma en el frigorífico y que se introduce en las copas."
+      ]
+    },
+    {
+      "word": "Nevera portátil (cooler para conservar frío)",
+      "hints": [
+        "Caja aislante que se lleva a la playa o al campo para mantener las bebidas frías.",
+        "Contenedor térmico con asa que se llena de hielo para llevar comida al aire libre.",
+        "Recipiente aislado con tapa hermética que mantiene los alimentos a baja temperatura en excursiones."
+      ]
+    },
+    {
+      "word": "Termo (recipiente que mantiene la temperatura)",
+      "hints": [
+        "Botella de doble pared que conserva líquidos calientes o fríos durante horas.",
+        "Envase cilíndrico de acero con tapón que guarda la bebida caliente durante la excursión.",
+        "Vasija aislada con tapón de rosca, pensada para conservar un café caliente en el monte."
+      ]
+    },
+    {
+      "word": "Refresco (bebida carbonatada fría)",
+      "hints": [
+        "Bebida con burbujas y sabor dulce que se sirve bien fría en los bares.",
+        "Líquido gaseoso y azucarado que se toma sobre hielo o directamente de la lata.",
+        "Gaseosa de sabor dulce y con burbujas que se consume en verano, sin alcohol."
+      ]
+    },
+    {
+      "word": "Batido (bebida espesa de leche y fruta)",
+      "hints": [
+        "Bebida cremosa hecha con fruta triturada y leche, que se toma con pajita.",
+        "Mezcla triturada de frutos y lácteos, densa y dulce, muy popular en las meriendas.",
+        "Mezcla de frutos y lácteos licuada hasta quedar muy cremosa, con un toque de azúcar."
+      ]
+    },
+    {
+      "word": "Smoothie (batido de frutas sin leche)",
+      "hints": [
+        "Bebida fría de fruta triturada, muy de moda en el desayuno de verano.",
+        "Preparado denso de frutos y hielo, a menudo con yogur, servido en vaso alto.",
+        "Mezcla de frutos licuados con zumo, a veces con semillas, que se toma para el desayuno."
+      ]
+    },
+    {
+      "word": "Polo de hielo (helado de agua con sabor)",
+      "hints": [
+        "Helado en tubo de plástico que se hace de agua y jarabe y se chupa.",
+        "Refresco congelado en tubito, muy común en los parques de verano y hecho de zumo y agua.",
+        "Golosina fría de colores, que se congela en un molde con palito para chupar."
+      ]
+    },
+    {
+      "word": "Cucurucho (cono de barquillo para helado)",
+      "hints": [
+        "Recipiente en forma de cono hecho de galleta crujiente para poner una bola de helado.",
+        "Envoltorio de masa crujiente en forma de cono que sujeta una bola de crema fría.",
+        "Cono de oblea que se sirve con una bola de sabor encima, aunque a veces se gotea."
+      ]
+    },
+    {
+      "word": "Barquillo (galleta en forma de cono o plano)",
+      "hints": [
+        "Oblea fina y crujiente que se enrolla en forma de tubo o de cono.",
+        "Pasta dulce y delgada, enrollable, que sirve de soporte para el helado.",
+        "Pasta fina de harina y azúcar que se enrolla mientras está caliente."
+      ]
+    },
+    {
+      "word": "Toldos (estructura textil para dar sombra)",
+      "hints": [
+        "Cubierta de tela que se monta en la terraza para protegerse del sol y la lluvia.",
+        "Lona que se despliega sobre la calle o el patio para resguardar de los rayos solares.",
+        "Cubierta extensible de lona que protege del astro del día en bares y balcones."
+      ]
+    },
+    {
+      "word": "Carpa (tienda de campaña grande)",
+      "hints": [
+        "Gran refugio portátil de lona que se monta en el campo para varias personas.",
+        "Refugio de tela sostenido por varillas, amplio y con cremallera, para dormir en el monte.",
+        "Cobijo textil de gran tamaño con postes y estacas, que se monta en un prado o un camping."
+      ]
+    },
+    {
+      "word": "Hamaca (tela colgante para descansar)",
+      "hints": [
+        "Lecho de tela o red que se cuelga entre dos árboles para echarse a descansar.",
+        "Red o lona suspendida de dos puntos, en la que la gente se mece en el jardín.",
+        "Cama de cuerda o tela que se sujeta con cuerdas a postes o árboles, muy usada en las playas tropicales."
+      ]
+    },
+    {
+      "word": "Silla plegable (asiento portátil de camping)",
+      "hints": [
+        "Asiento de tela y tubos metálicos que se cierra para llevarlo a cualquier sitio.",
+        "Mueble ligero que se guarda en el maletero y se abre en un momento para sentarse.",
+        "Mueble con estructura que se pliega para guardarse, muy práctico en excursiones y acampadas."
+      ]
+    },
+    {
+      "word": "Mesa plegable (superficie portátil)",
+      "hints": [
+        "Tablero de patas que se pliega para comer al aire libre sin muebles fijos.",
+        "Mueble de patas abatibles que se guarda en el coche tras el día de campo.",
+        "Tablero desmontable con patas que se pliegan, práctico para comidas en la playa o el monte."
+      ]
+    },
+    {
+      "word": "Barbacoa (parrilla para cocinar al aire libre)",
+      "hints": [
+        "Aparato de metal con rejilla sobre brasas que sirve para asar carne en el jardín.",
+        "Estructura de hierro donde se asan chuletas y verduras sobre carbón, al aire.",
+        "Horno de brasas abierto, donde se asan carnes y pescados en reuniones familiares."
+      ]
+    },
+    {
+      "word": "Carbón (combustible para barbacoa)",
+      "hints": [
+        "Material negro y quemable hecho de madera que se enciende para asar.",
+        "Leña quemada, de color negro y que se consume lentamente en una parrilla.",
+        "Residuo vegetal calcinado que arde lentamente y se vende en sacos para las brasas."
+      ]
+    },
+    {
+      "word": "Espeto (pincho de sardinas, típico de Málaga)",
+      "hints": [
+        "Varilla de metal con pescados ensartados, que se asa al fuego en la playa.",
+        "Brocheta de pescado azul asada a la vera de la costa, con sal gorda y mucho aceite.",
+        "Plato de pescado ensartado en una vara de metal, y asado al fuego en la costa andaluza."
+      ]
+    },
+    {
+      "word": "Sardinillas (pescado pequeño típico de espeto)",
+      "hints": [
+        "Pez azul pequeño y plateado, muy económico, que se fríe o se asa entero.",
+        "Pez diminuto de cuerpo plateado, muy barato, que se come entero y frito.",
+        "Pez de pocos centímetros, con escamas plateadas y espina fina, habitual en las costas del sur."
+      ]
+    },
+    {
+      "word": "Paella (arroz con mariscos o carne, típico valenciano)",
+      "hints": [
+        "Plato de arroz amarillo con azafrán, cocinado en una sartén grande de hierro.",
+        "Guiso de cereal con caldo, azafrán y verduras, cocido en un recipiente llano y ancho.",
+        "Receta levantina de cereal, azafrán y caldo, que se cuece en un recipiente con leña."
+      ]
+    },
+    {
+      "word": "Ensalada (plato frío de vegetales)",
+      "hints": [
+        "Plato de lechuga, tomate y otros ingredientes frescos, que se aliña con aceite.",
+        "Combinación de hortalizas crudas con aderezo, ideal para días de calor.",
+        "Mezcla fresca de verduras crudas y aliño de vinagreta, sin necesidad de cocinarla."
+      ]
+    },
+    {
+      "word": "Ceviche (pescado marinado en cítricos, típico peruano)",
+      "hints": [
+        "Pescado crudo curado con zumo de lima y cebolla, muy típico de Latinoamérica.",
+        "Preparación fresca de pez en zumo de lima, con cebolla y ají, que se sirve muy frío.",
+        "Plato sudamericano de mariscos curados en zumo de lima con ajíes y cebolla morada."
+      ]
+    },
+    {
+      "word": "Frutos rojos (frambuesas, moras, arándanos)",
+      "hints": [
+        "Pequeños frutos de color intenso que se usan en mermeladas y yogures.",
+        "Bayas pequeñas de tonos oscuros y ácidos, que aparecen en el verano con los batidos.",
+        "Conjunto de bayas intensas que se venden en cestas y se usan en tartas y mermeladas."
+      ]
+    },
+    {
+      "word": "Limonada de fresa (variante dulce)",
+      "hints": [
+        "Bebida fría de zumo de cítricos y fruta roja, con azúcar y hielo.",
+        "Refresco agrio y azucarado de agua, zumo de cítricos y una fruta de color rojo intenso.",
+        "Versión más azucarada del clásico refresco, con sabor a baya roja que se sirve con hielo."
+      ]
+    },
+    {
+      "word": "Agua (bebida más hidratante)",
+      "hints": [
+        "Líquido transparente y sin sabor que el cuerpo necesita a diario para vivir.",
+        "Sustancia incolora y sin calorías, la mejor opción para no deshidratarse en verano.",
+        "Elemento vital en forma de líquido, presente en ríos y mares, sin azúcar ni calorías."
+      ]
+    },
+    {
+      "word": "Deporte de playa (fútbol, voleibol, palas)",
+      "hints": [
+        "Actividades al aire libre sobre la arena, con balón y raquetas, al sol.",
+        "Juegos de balón y raqueta que se practican en la orilla y en la arena al mediodía.",
+        "Modalidades practicadas en la costa, como el balón sobre arena o el juego de raquetas."
+      ]
+    },
+    {
+      "word": "Vela (deporte náutico de tablas con vela)",
+      "hints": [
+        "Deporte de navegación con una lona triangular sujeta a un mástil, muy común en el mar.",
+        "Navegación a bordo de un barco ligero con lona, en la que el viento impulsa la embarcación.",
+        "Práctica acuática en la que el viento empuja una embarcación ligera con un trapo de tela."
+      ]
+    },
+    {
+      "word": "Paddle surf (deporte de tabla y remo)",
+      "hints": [
+        "Deporte en el que se rema de pie sobre una tabla grande en el agua.",
+        "Práctica de deslizarse sobre el mar con un remo largo, de pie y con equilibrio.",
+        "Modalidad acuática, de equilibrio y cadencia de paladas sobre una plancha flotante."
+      ]
+    },
+    {
+      "word": "Esnórquel (tubo para respirar bajo el agua)",
+      "hints": [
+        "Tubo de plástico con boquilla que permite ver los peces bajo el agua sin bucear.",
+        "Instrumento que se sujeta a la cara y deja la nariz fuera, para nadar en la superficie.",
+        "Accesorio con boquilla curvada que se lleva al mar para observar la vida marina sin sumergirse."
+      ]
+    },
+    {
+      "word": "Aletas (equipo de buceo en pies)",
+      "hints": [
+        "Calzado de goma grande que se pone en los pies para nadar más rápido.",
+        "Accesorio plano que se ajusta al pie para impulsarse en el agua con más fuerza.",
+        "Palas de goma que cubren el pie y ayudan a avanzar con menos esfuerzo en el mar."
+      ]
+    },
+    {
+      "word": "Casco de buceo (capacete submarino, aunque poco común)",
+      "hints": [
+        "Cubierta rígida para la cabeza que llevan los buzos en las inmersiones profundas.",
+        "Protección cerrada que cubre la cabeza y se conecta a un tubo con aire.",
+        "Prenda de cúpula metálica para la cabeza, usada en inmersiones antiguas."
+      ]
+    },
+    {
+      "word": "Gafas de buceo (máscara facial)",
+      "hints": [
+        "Visor de cristal y goma que se pone sobre los ojos y la nariz para ver bajo el agua.",
+        "Visor transparente de goma que aísla los ojos y la nariz al sumergirse.",
+        "Protección de cristal con marco de goma que permite ver con nitidez al nadar a pulmón."
+      ]
+    },
+    {
+      "word": "Flotador (dispositivo para mantenerse a flote)",
+      "hints": [
+        "Aro o cojín hinchable que se pone en la cintura para no hundirse en el agua.",
+        "Aparato inflable que sostiene al bañista en la superficie del mar o la piscina.",
+        "Objeto hinchado de aire que se coloca en el cuerpo al nadar para no ahogarse."
+      ]
+    },
+    {
+      "word": "Colchoneta inflable (colchón para flotar o tumbarse)",
+      "hints": [
+        "Lámina de plástico con aire que se usa para tumbarse sobre el agua en la piscina.",
+        "Plancha hinchable con forma de animal o figura, para descansar sobre el mar.",
+        "Almohadón de aire, de vinilo, que sostiene al bañador en el agua sin hundirse."
+      ]
+    }
+  ]
+}

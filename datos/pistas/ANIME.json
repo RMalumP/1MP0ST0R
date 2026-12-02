@@ -1,0 +1,1774 @@
+{
+  "id": "ANIME",
+  "name": "ANIME",
+  "words": [
+    {
+      "word": "Goku (Dragon Ball, saiyan)",
+      "hints": [
+        "Protagonista de la serie creada por Akira Toriyama, de origen extraterrestre.",
+        "Su manga empezó a publicarse en 1984 en la revista Weekly Shonen Jump.",
+        "En la historia original se llama Kakarotto cuando es niño."
+      ]
+    },
+    {
+      "word": "Vegeta (Dragon Ball, príncipe saiyan)",
+      "hints": [
+        "Príncipe de la raza guerrera que se convierte en rival de Goku.",
+        "Su orgullo y su rivalidad con Goku son el eje de la saga de los guerreros.",
+        "Aparece en la serie con un peinado de punta muy característico."
+      ]
+    },
+    {
+      "word": "Freezer (Dragon Ball, emperador galáctico)",
+      "hints": [
+        "Villano galáctico que domina planetas y es emperador del universo.",
+        "Es un tirano de color blanco que destruye planetas con su rayo.",
+        "Su especie es de gran tamaño y tiene una gran cola."
+      ]
+    },
+    {
+      "word": "Cell (Dragon Ball, bioandroide perfecto)",
+      "hints": [
+        "Villano androide creado a partir de células de varios guerreros.",
+        "Es un ser nacido de un laboratorio a partir de células robadas.",
+        "Su nombre procede de las células de distintos personajes de la serie."
+      ]
+    },
+    {
+      "word": "Majin Buu (Dragon Ball, mago demonio)",
+      "hints": [
+        "Villano rosa y mágico que aparece al final de la saga de Dragon Ball.",
+        "Es un ser de carácter infantil que puede destruir ciudades enteras.",
+        "Su aspecto recuerda a un caramelo rosa y su poder cambia con las emociones."
+      ]
+    },
+    {
+      "word": "Piccolo (Dragon Ball, namekiano)",
+      "hints": [
+        "Ser verde de la raza de los guerreros que se convierte en aliado de Goku.",
+        "Es un antiguo villano que se transforma en mentor del hijo de Goku.",
+        "Su aspecto tiene antenas en la cabeza y una capa blanca."
+      ]
+    },
+    {
+      "word": "Gohan (Dragon Ball, hijo mayor de Goku)",
+      "hints": [
+        "Hijo mayor de Goku, con gran potencial en la serie Dragon Ball.",
+        "Es un chico que se entrena con su padre y con Piccolo.",
+        "Es el primogénito de Goku y tiene un gran talento para el estudio."
+      ]
+    },
+    {
+      "word": "Trunks (Dragon Ball, espadachín del futuro)",
+      "hints": [
+        "Guerrero del futuro que viaja al pasado para salvar a su mundo.",
+        "Es un joven armado que llega del porvenir para avisar del peligro.",
+        "Su pelo lila es uno de los más reconocibles de la serie."
+      ]
+    },
+    {
+      "word": "Krillin (Dragon Ball, humano amigo fiel)",
+      "hints": [
+        "Amigo calvo y fiel de Goku desde la infancia en Dragon Ball.",
+        "Es un combatiente de baja estatura pero de gran corazón.",
+        "Es el compañero de la infancia más cercano de Goku."
+      ]
+    },
+    {
+      "word": "Bulma (Dragon Ball, científica genio)",
+      "hints": [
+        "Científica genio que construye cápsulas y vehículos en Dragon Ball.",
+        "Es una inventora de la empresa Capsule Corporation y esposa de un príncipe.",
+        "Tiene el pelo azul y es una de las pocas mujeres de la serie."
+      ]
+    },
+    {
+      "word": "Beerus (Dragon Ball, dios de la destrucción)",
+      "hints": [
+        "Dios de la destrucción con aspecto de gato, de gran poder en Dragon Ball.",
+        "Es una deidad felina que despierta para luchar contra Goku.",
+        "Su mascota es un gato que come sin parar."
+      ]
+    },
+    {
+      "word": "Whis (Dragon Ball, ángel instructor)",
+      "hints": [
+        "Ángel instructor que acompaña al dios de la destrucción en Dragon Ball.",
+        "Es un ser celestial que entrena a Goku en la nueva saga.",
+        "Lleva un báculo y siempre sonríe con calma."
+      ]
+    },
+    {
+      "word": "Broly (Dragon Ball, saiyan legendario)",
+      "hints": [
+        "Guerrero legendario de gran fuerza, con un papel clave en las películas.",
+        "Es un guerrero de pelo verde que alcanza un poder enorme.",
+        "Aparece en películas de la franquicia con un aspecto muy violento."
+      ]
+    },
+    {
+      "word": "Naruto Uzumaki (Naruto, ninja hiperactivo)",
+      "hints": [
+        "Ninja hiperactivo protagonista de la serie de Masashi Kishimoto.",
+        "Es un shinobi de la aldea de la hoja, con marcas en las mejillas.",
+        "Tiene en su interior a un zorro demoníaco de nueve colas."
+      ]
+    },
+    {
+      "word": "Sasuke Uchiha (Naruto, último uchiha vengador)",
+      "hints": [
+        "Ninja vengador, último de su clan, rival de Naruto.",
+        "Es un ninja de la aldea de la hoja con el sharingan.",
+        "Su historia gira en torno a una búsqueda de justicia contra su hermano mayor."
+      ]
+    },
+    {
+      "word": "Sakura Haruno (Naruto, kunoichi médica)",
+      "hints": [
+        "Kunoichi médica del equipo 7 de la serie Naruto.",
+        "Es una chica de pelo rosa que se forma en curación en la aldea de la hoja.",
+        "Es la compañera de los dos protagonistas en el grupo de la hoja."
+      ]
+    },
+    {
+      "word": "Kakashi Hatake (Naruto, sensei del equipo 7)",
+      "hints": [
+        "Sensei del equipo 7 de la serie Naruto, con un ojo tapado.",
+        "Es un ninja de la aldea de la hoja que oculta su rostro con una máscara.",
+        "Su sharingan le permite copiar técnicas de otros ninjas."
+      ]
+    },
+    {
+      "word": "Itachi Uchiha (Naruto, hermano de Sasuke)",
+      "hints": [
+        "Hermano mayor de Sasuke y ninja de la aldea de la hoja.",
+        "Es un ninja de gran talento que se enfrenta a su propio clan.",
+        "Su nombre aparece en la serie como antagonista y figura trágica."
+      ]
+    },
+    {
+      "word": "Madara Uchiha (Naruto, villano legendario)",
+      "hints": [
+        "Ninja legendario del clan Uchiha, villano de la serie Naruto.",
+        "Es un guerrero antiguo que vuelve tras siglos de sueño.",
+        "Tiene una máscara que cubre su rostro en la mayor parte de la serie."
+      ]
+    },
+    {
+      "word": "Obito Uchiha (Naruto, detonante de la guerra)",
+      "hints": [
+        "Ninja del clan Uchiha, uno de los detonantes de la gran guerra en Naruto.",
+        "Es un ninja que sufre un accidente en su juventud y se convierte en villano.",
+        "Usa una máscara naranja y es compañero de Kakashi en su infancia."
+      ]
+    },
+    {
+      "word": "Jiraiya (Naruto, sapo ermitaño)",
+      "hints": [
+        "Ermitaño sapo de la serie Naruto, maestro de Naruto.",
+        "Es un ninja que escribe novelas y entrena al protagonista.",
+        "Su apodo alude a su aspecto de batracio y su carácter."
+      ]
+    },
+    {
+      "word": "Orochimaru (Naruto, científico loco inmortal)",
+      "hints": [
+        "Ninja científico que busca la inmortalidad en la serie Naruto.",
+        "Es un ninja que experimenta con humanos para vivir eternamente.",
+        "Es un antiguo alumno de Jiraiya y tiene un aspecto muy pálido."
+      ]
+    },
+    {
+      "word": "Tsunade (Naruto, quinta hokage)",
+      "hints": [
+        "Quinta hokage de la aldea de la hoja en la serie Naruto.",
+        "Es la líder de la aldea y gran médica ninja de la serie.",
+        "Es discípula de Jiraiya y famosa por su fuerza física."
+      ]
+    },
+    {
+      "word": "Rock Lee (Naruto, taijutsu de cejas pobladas)",
+      "hints": [
+        "Ninja de la aldea de la hoja, especializado en taijutsu y de cejas pobladas.",
+        "Es un ninja que domina el combate cuerpo a cuerpo sin usar ninjutsu.",
+        "Es compañero del equipo 7 y tiene un estilo de lucha muy intenso."
+      ]
+    },
+    {
+      "word": "Gaara (Naruto, kazekage de arena)",
+      "hints": [
+        "Kazekage de la aldea de la arena en la serie Naruto.",
+        "Es un shinobi que controla la tierra del desierto y lidera la aldea.",
+        "Tiene una gran calabaza llena de polvo en su espalda."
+      ]
+    },
+    {
+      "word": "Shikamaru Nara (Naruto, inteligencia perezosa)",
+      "hints": [
+        "Ninja de gran inteligencia y carácter perezoso de la serie Naruto.",
+        "Es un estratega de la aldea de la hoja que siempre busca no esforzarse.",
+        "Juega shogi con mucha habilidad y piensa estrategias."
+      ]
+    },
+    {
+      "word": "Hinata Hyuga (Naruto, amorosa por Naruto)",
+      "hints": [
+        "Kunoichi tímida del clan Hyuga, enamorada de Naruto.",
+        "Es una ninja con los ojos blancos del byakugan y de carácter tímido.",
+        "Su clan tiene el byakugan, un ojo que ve a través de las cosas."
+      ]
+    },
+    {
+      "word": "Monkey D. Luffy (One Piece, capitán de los piratas de Sombrero de Paja)",
+      "hints": [
+        "Capitán de los piratas de Sombrero de Paja en One Piece, creado por Eiichiro Oda.",
+        "Es un joven que ha comido una fruta de goma y busca el tesoro final.",
+        "Su gorra es su símbolo y la recibió de un viejo amigo de su infancia."
+      ]
+    },
+    {
+      "word": "Roronoa Zoro (One Piece, espadachín de tres espadas)",
+      "hints": [
+        "Espadachín que usa tres espadas a la vez en One Piece.",
+        "Es el combatiente de la tripulación que maneja tres sables y es rival de sí mismo.",
+        "Lleva tres sables en la boca y el pelo verde."
+      ]
+    },
+    {
+      "word": "Nami (One Piece, navegante)",
+      "hints": [
+        "Navegante y cartógrafa de la tripulación de Luffy en One Piece.",
+        "Es la encargada de la ruta del barco, con gran interés por el dinero.",
+        "Domina las corrientes marinas y dibuja mapas de los mares."
+      ]
+    },
+    {
+      "word": "Usopp (One Piece, francotirador mentiroso)",
+      "hints": [
+        "Francotirador y mentiroso de la tripulación de Luffy en One Piece.",
+        "Es el artillero del grupo y gran fabricante de inventos.",
+        "Es un artillero con honda y tiene fama de exagerar mucho sus relatos."
+      ]
+    },
+    {
+      "word": "Sanji (One Piece, cocinero de pierna negra)",
+      "hints": [
+        "Cocinero de la tripulación de Luffy, con una gran técnica de patadas.",
+        "Es el chef del barco y un gran luchador de patadas.",
+        "Lleva un cigarro y es el chef de la tripulación."
+      ]
+    },
+    {
+      "word": "Tony Tony Chopper (One Piece, reno médico)",
+      "hints": [
+        "Reno médico de la tripulación de Luffy en One Piece.",
+        "Es un animal que se convierte en sanador del barco tras comer una fruta.",
+        "Su sombrero azul tiene un símbolo de sanador."
+      ]
+    },
+    {
+      "word": "Nico Robin (One Piece, arqueóloga)",
+      "hints": [
+        "Arqueóloga de la tripulación de Luffy en One Piece, con poderes de flores.",
+        "Es una estudiosa que habla varios idiomas y conoce la historia del mundo.",
+        "Su poder le permite multiplicar partes de su cuerpo."
+      ]
+    },
+    {
+      "word": "Franky (One Piece, cyborg carpintero)",
+      "hints": [
+        "Carpintero y cyborg de la tripulación de Luffy en One Piece.",
+        "Es el constructor del barco y tiene su cuerpo lleno de mecanismos.",
+        "Construye el barco de la tripulación y tiene un gran gusto por el cola."
+      ]
+    },
+    {
+      "word": "Brook (One Piece, esqueleto músico)",
+      "hints": [
+        "Esqueleto músico de la tripulación de Luffy en One Piece.",
+        "Es un muerto viviente que toca el violín y se unió al barco tras años de viaje.",
+        "Su gran afición es tocar el violín y tiene un humor muy particular."
+      ]
+    },
+    {
+      "word": "Jinbe (One Piece, hombre-pez timonel)",
+      "hints": [
+        "Hombre-pez timonel de la tripulación de Luffy en One Piece.",
+        "Es un pez gigante que se une a la tripulación del sombrero de paja.",
+        "Es un guía del océano con gran sabiduría sobre el mar."
+      ]
+    },
+    {
+      "word": "Gol D. Roger (One Piece, rey de los piratas)",
+      "hints": [
+        "Rey de los piratas de One Piece, padre de la gran era pirata.",
+        "Es el legendario soberano que reveló el secreto de su tesoro antes de morir.",
+        "Su tesoro final da nombre a la serie y es el motivo de la búsqueda."
+      ]
+    },
+    {
+      "word": "Shanks (One Piece, emperador pelirrojo)",
+      "hints": [
+        "Emperador pirata de pelo rojo en One Piece, amigo de Luffy desde niño.",
+        "Es un capitán pirata de pelo rojo que dio el sombrero de paja a Luffy.",
+        "Su brazo perdido es una historia clave de la serie."
+      ]
+    },
+    {
+      "word": "Barbablanca (One Piece, Edward Newgate, el hombre más fuerte)",
+      "hints": [
+        "Emperador pirata de One Piece, conocido como el hombre más fuerte del mundo.",
+        "Es un capitán de una gran flota conocido por su gran poder.",
+        "Es el padre de la era pirata y su muerte marca un punto de la serie."
+      ]
+    },
+    {
+      "word": "Kaido (One Piece, emperador de las bestias)",
+      "hints": [
+        "Emperador de las bestias en One Piece, con poderes de dragón.",
+        "Es un pirata que puede transformarse en un dragón gigante.",
+        "Es uno de los cuatro soberanos más peligrosos de la serie."
+      ]
+    },
+    {
+      "word": "Big Mom (One Piece, emperadora glotona)",
+      "hints": [
+        "Emperadora pirata glotona de One Piece, con una gran cantidad de hijos.",
+        "Es una pirata de gran tamaño que come sin parar.",
+        "Tiene decenas de hijos y su poder está ligado a la comida."
+      ]
+    },
+    {
+      "word": "Doraemon (Doraemon, gato cósmico de bolsillo)",
+      "hints": [
+        "Gato cósmico azul que llega del futuro para ayudar a Nobita en la serie de Fujiko F. Fujio.",
+        "Saca inventos de un cajón del porvenir.",
+        "Su manga original se publicó en 1969 en la revista Coro Coro."
+      ]
+    },
+    {
+      "word": "Nobita Nobi (Doraemon, niño perezoso)",
+      "hints": [
+        "Niño perezoso que recibe la ayuda de Doraemon en la serie japonesa.",
+        "Es un niño de gafas que se mete en líos y pide ayuda a su robot amigo.",
+        "Vive con su familia en Tokio y suele sacar malas notas."
+      ]
+    },
+    {
+      "word": "Shizuka Minamoto (Doraemon, vecina amable)",
+      "hints": [
+        "Niña amable que es amiga de Nobita en la serie de Doraemon.",
+        "Es la chica del grupo, muy buena en la escuela y de carácter dulce.",
+        "Es una de las amigas de Nobita en su clase."
+      ]
+    },
+    {
+      "word": "Takeshi Goda (Gian, Doraemon, matón)",
+      "hints": [
+        "Niño bravucón compañero de clase de Nobita en la serie Doraemon.",
+        "Es el bravucón del grupo, con gran fuerza física y pocas luces.",
+        "En la serie se le conoce con el apodo de Gian."
+      ]
+    },
+    {
+      "word": "Suneo Honekawa (Doraemon, presumido)",
+      "hints": [
+        "Niño presumido compañero de clase de Nobita en la serie Doraemon.",
+        "Alardea de la fortuna de su familia y de sus juguetes caros.",
+        "Su nombre suele ser el de un chico rico del grupo de amigos."
+      ]
+    },
+    {
+      "word": "Doraemi (Doraemon, hermana gata)",
+      "hints": [
+        "Hermana gata de Doraemon en la serie japonesa de Fujiko F. Fujio.",
+        "Es una robot felina que viene del futuro.",
+        "Es la pequeña de la familia en la serie."
+      ]
+    },
+    {
+      "word": "Pokémon (anime, franquicia)",
+      "hints": [
+        "Franquicia japonesa de criaturas que se capturan y entrenan para combatir.",
+        "Es una serie de criaturas que luchan entre ellas y que se capturan con esferas.",
+        "Empezó con juegos de una compañía japonesa en 1996."
+      ]
+    },
+    {
+      "word": "Ash Ketchum (Pokémon, entrenador de Pallet)",
+      "hints": [
+        "Entrenador de Pokémon protagonista de la serie, de la ciudad de Pueblo Paleta.",
+        "Es un niño que sueña con ser maestro de criaturas y viaja por regiones.",
+        "Su gorra es un símbolo de la serie."
+      ]
+    },
+    {
+      "word": "Pikachu (Pokémon, ratón eléctrico)",
+      "hints": [
+        "Pokémon ratón eléctrico, el más famoso de la franquicia.",
+        "Es un roedor amarillo que genera energía en sus mejillas.",
+        "Es la criatura compañera de Ash en la serie."
+      ]
+    },
+    {
+      "word": "Misty (Pokémon, líder de gimnasio acuático)",
+      "hints": [
+        "Líder de gimnasio acuático y compañera de Ash en la serie Pokémon.",
+        "Es una entrenadora de criaturas de agua con gran carácter.",
+        "Es la entrenadora pelirroja de la serie."
+      ]
+    },
+    {
+      "word": "Brock (Pokémon, criador)",
+      "hints": [
+        "Criador de Pokémon de piedra y compañero de Ash en la serie.",
+        "Es un cocinero y médico que cuida criaturas con gran dedicación.",
+        "Es el compañero de Ash que tiene interés por las mujeres."
+      ]
+    },
+    {
+      "word": "Team Rocket (Pokémon, Jessie, James y Meowth)",
+      "hints": [
+        "Equipo villano de la serie Pokémon, formado por tres ladrones.",
+        "Son tres ladrones que siempre fracasan en sus planes contra los protagonistas.",
+        "Su lema empieza con una presentación muy larga antes de atacar."
+      ]
+    },
+    {
+      "word": "Mewtwo (Pokémon, legendario clon)",
+      "hints": [
+        "Pokémon legendario creado por científicos en laboratorio, clon de otro.",
+        "Es una criatura muy poderosa creada a partir de ADN de otra criatura.",
+        "Protagoniza una película de la franquicia como clon."
+      ]
+    },
+    {
+      "word": "Charizard (Pokémon, dragón de fuego)",
+      "hints": [
+        "Pokémon dragón de fuego, evolución final de Charmander.",
+        "Es una criatura voladora que lanza llamas y evoluciona de Charmander.",
+        "Es una de las criaturas más populares de la franquicia."
+      ]
+    },
+    {
+      "word": "Light Yagami (Death Note, estudiante portador de la libreta)",
+      "hints": [
+        "Estudiante que encuentra una libreta que mata a quien escribe su nombre en Death Note.",
+        "Es un joven brillante que se cree un justiciero y quiere crear un mundo sin criminales.",
+        "Su alias es Kira y es el protagonista de la serie."
+      ]
+    },
+    {
+      "word": "L (Death Note, detective excéntrico)",
+      "hints": [
+        "Detective excéntrico que persigue a Kira en la serie Death Note.",
+        "Es un investigador de gran inteligencia que come dulces con una postura peculiar.",
+        "Su identidad completa es un secreto en la serie."
+      ]
+    },
+    {
+      "word": "Ryuk (Death Note, shinigami amante de las manzanas)",
+      "hints": [
+        "Shinigami que deja caer la libreta del asesinato en el mundo humano.",
+        "Es un dios de la muerte que disfruta con las frutas.",
+        "Es el dios de la muerte que sigue a Light en la serie."
+      ]
+    },
+    {
+      "word": "Misa Amane (Death Note, idol portadora del segundo cuaderno)",
+      "hints": [
+        "Idol que posee el segundo cuaderno de la muerte en la serie Death Note.",
+        "Es una cantante que quiere encontrar al asesino de su familia.",
+        "Es la chica que ayuda a Light en su plan."
+      ]
+    },
+    {
+      "word": "Near (Death Note, sucesor de L)",
+      "hints": [
+        "Sucesor de L en la serie Death Note, de carácter reservado.",
+        "Es un joven detective con gran inteligencia y un aire muy serio.",
+        "Su gusto por los juguetes lo distingue de otros detectives."
+      ]
+    },
+    {
+      "word": "Mello (Death Note, sucesor rebelde)",
+      "hints": [
+        "Sucesor rebelde de L en la serie Death Note.",
+        "Es un chico que se enfrenta a Near en la investigación de Kira.",
+        "Le gusta el chocolate y tiene un aspecto muy particular."
+      ]
+    },
+    {
+      "word": "Inazuma Eleven (serie de fútbol)",
+      "hints": [
+        "Serie japonesa de fútbol con equipos de escuela y técnicas especiales.",
+        "Es una producción juvenil de balón con tiros muy espectaculares.",
+        "Su manga inicial se publicó en 2008."
+      ]
+    },
+    {
+      "word": "Mark Evans (Endou Mamoru, Inazuma Eleven, portero)",
+      "hints": [
+        "Portero protagonista de Inazuma Eleven, de nombre Endou Mamoru en la versión original.",
+        "Es el guardameta de la escuela y capitán del equipo.",
+        "Su nombre original es distinto del que se usa en la versión española."
+      ]
+    },
+    {
+      "word": "Axel Blaze (Gouenji Shuuya, Inazuma Eleven, delantero fuego)",
+      "hints": [
+        "Delantero de Inazuma Eleven con un tiro de fuego, de nombre original Gouenji Shuuya.",
+        "Es un atacante de gran fuerza y tiro muy potente.",
+        "Su técnica de tiro se llama tiro de llamas en la serie."
+      ]
+    },
+    {
+      "word": "Jude Sharp (Kidou Yuuto, Inazuma Eleven, estratega)",
+      "hints": [
+        "Estratega del equipo de Inazuma Eleven, de nombre original Kidou Yuuto.",
+        "Es un joven capitán que organiza las jugadas del equipo.",
+        "Su papel es el de organizador del grupo."
+      ]
+    },
+    {
+      "word": "Nathan Swift (Kazemaru Ichirouta, Inazuma Eleven, velocidad)",
+      "hints": [
+        "Jugador rápido de Inazuma Eleven, de nombre original Kazemaru Ichirouta.",
+        "Es un defensa muy veloz que corre a gran ritmo.",
+        "Su ritmo es su gran virtud en el campo."
+      ]
+    },
+    {
+      "word": "Kevin Dragonfly (Someoka Ryuugo, Inazuma Eleven, dragón)",
+      "hints": [
+        "Jugador de Inazuma Eleven con una técnica de dragón, de nombre original Someoka Ryuugo.",
+        "Es un jugador rival que usa técnicas de bestia alada.",
+        "Su técnica suele ir acompañada de la figura de un animal alado."
+      ]
+    },
+    {
+      "word": "Bobby Shearer (Kabeyama Heigorou, Inazuma Eleven, defensa muro)",
+      "hints": [
+        "Defensa de Inazuma Eleven, de nombre original Kabeyama Heigorou.",
+        "Es un jugador muy fuerte, conocido por ser una barrera en el campo.",
+        "Tiene una gran corpulencia en la línea de atrás."
+      ]
+    },
+    {
+      "word": "Silvia Woods (Kino Aki, Inazuma Eleven, mánager)",
+      "hints": [
+        "Mánager del equipo de Inazuma Eleven, de nombre original Kino Aki.",
+        "Es la coordinadora del equipo y organiza los entrenamientos.",
+        "Es una de las dos coordinadoras del equipo de la serie."
+      ]
+    },
+    {
+      "word": "Celia Hills (Otonashi Haruna, Inazuma Eleven, mánager)",
+      "hints": [
+        "Mánager del equipo de Inazuma Eleven, de nombre original Otonashi Haruna.",
+        "Es la coordinadora del equipo y apoya a los jugadores.",
+        "Es la otra coordinadora del equipo de la serie."
+      ]
+    },
+    {
+      "word": "Daisuke Endou (abuelo de Mark Evans, Inazuma Eleven)",
+      "hints": [
+        "Abuelo del portero de Inazuma Eleven, en la versión española del personaje.",
+        "Es un anciano de la familia del guardameta y antiguo jugador de fútbol.",
+        "Es el antepasado del protagonista, según la versión española."
+      ]
+    },
+    {
+      "word": "Técnicas de fútbol (Inazuma Eleven, tiro de fuego, tiro celestial)",
+      "hints": [
+        "Movimientos especiales de la serie Inazuma Eleven, con nombres de efectos.",
+        "Son tiros con poderes especiales que dejan a los porteros sin reacción.",
+        "Algunos golpes se llaman golpe de llamas o disparo del cielo."
+      ]
+    },
+    {
+      "word": "Attack on Titan (Shingeki no Kyojin)",
+      "hints": [
+        "Serie japonesa de Hajime Isayama sobre humanos que luchan contra gigantes.",
+        "Es una serie de acción sobre humanos que se defienden de gigantes en murallas.",
+        "Su manga original se publicó desde 2009."
+      ]
+    },
+    {
+      "word": "Eren Jaeger (AoT, titán de ataque)",
+      "hints": [
+        "Protagonista de la serie Attack on Titan, que se convierte en titán.",
+        "Es un joven que quiere exterminar a los gigantes tras la caída de su ciudad.",
+        "Tiene un poder de transformación en gigante del asalto."
+      ]
+    },
+    {
+      "word": "Mikasa Ackerman (AoT, hábil espadachina)",
+      "hints": [
+        "Espadachina del grupo de Attack on Titan, amiga de Eren desde la infancia.",
+        "Es una soldado diestra con el arma blanca y leal a su amigo de la infancia.",
+        "Es la hermana adoptiva de Eren en la serie."
+      ]
+    },
+    {
+      "word": "Armin Arlert (AoT, estratega)",
+      "hints": [
+        "Estratega del grupo de Attack on Titan, amigo de la infancia de Eren.",
+        "Es un joven muy inteligente que aporta planes para el grupo.",
+        "Su papel de cerebro del grupo es clave en la serie."
+      ]
+    },
+    {
+      "word": "Levi Ackerman (AoT, capitán más fuerte)",
+      "hints": [
+        "Capitán de la Legión de Reconocimiento, considerado el soldado más fuerte de Attack on Titan.",
+        "Es un soldado de gran habilidad en combate y de carácter frío.",
+        "Es un oficial muy diestro con el equipo de maniobras."
+      ]
+    },
+    {
+      "word": "Erwin Smith (AoT, comandante)",
+      "hints": [
+        "Comandante de la Legión de Reconocimiento en la serie Attack on Titan.",
+        "Es el líder que dirige a los soldados en las expediciones fuera de las murallas.",
+        "Tiene una gran ambición y dirige la Legión con decisiones difíciles."
+      ]
+    },
+    {
+      "word": "Titan Colosal (AoT, destructor de murallas)",
+      "hints": [
+        "Titán de gran tamaño de Attack on Titan, capaz de destruir murallas.",
+        "Es un gigante de enorme tamaño que derriba muros de la ciudad.",
+        "Es uno de los gigantes más poderosos de la serie."
+      ]
+    },
+    {
+      "word": "Titan Acorazado (Reiner Braun)",
+      "hints": [
+        "Titán con piel muy resistente en Attack on Titan, de nombre Reiner Braun.",
+        "Es un gigante con una coraza casi impenetrable.",
+        "Su identidad se revela como un antiguo soldado del grupo enemigo."
+      ]
+    },
+    {
+      "word": "Titan Bestia (Zeke Jaeger)",
+      "hints": [
+        "Titán con forma de bestia en Attack on Titan, de nombre Zeke Jaeger.",
+        "Es un gigante que controla a otros gigantes a distancia.",
+        "Es el hermano de Eren en la serie."
+      ]
+    },
+    {
+      "word": "My Hero Academia (Boku no Hero)",
+      "hints": [
+        "Serie de Kohei Horikoshi sobre un mundo donde casi todos tienen poderes.",
+        "Es una serie sobre estudiantes de héroes que aprenden a usar sus poderes.",
+        "Su manga empezó a publicarse en 2014."
+      ]
+    },
+    {
+      "word": "Izuku Midoriya (Deku, MHA, heredero de One For All)",
+      "hints": [
+        "Protagonista de My Hero Academia, heredero de un poder muy especial.",
+        "Es un chico sin poderes que recibe la fuerza de un gran luchador.",
+        "Su apodo es Deku en la serie."
+      ]
+    },
+    {
+      "word": "Katsuki Bakugo (MHA, explosión)",
+      "hints": [
+        "Compañero de clase de Izuku en My Hero Academia, con poderes de explosión.",
+        "Es un joven que domina las detonaciones con las manos y tiene carácter fuerte.",
+        "Su rivalidad con el protagonista es un eje de la serie."
+      ]
+    },
+    {
+      "word": "All Might (MHA, símbolo de la paz)",
+      "hints": [
+        "Héroe símbolo de la paz en My Hero Academia, con gran fuerza.",
+        "Es el héroe número uno que transmite su poder a un joven.",
+        "Su forma normal es muy distinta a su forma de héroe."
+      ]
+    },
+    {
+      "word": "Shigaraki Tomura (MHA, líder de la Liga de Villanos)",
+      "hints": [
+        "Líder de la Liga de Villanos en My Hero Academia.",
+        "Es un jefe malvado que puede destruir cualquier cosa que toque.",
+        "Su poder le permite desintegrar objetos con las manos."
+      ]
+    },
+    {
+      "word": "Todoroki Shoto (MHA, mitad frío mitad calor)",
+      "hints": [
+        "Estudiante de My Hero Academia, con un lado de hielo y otro de fuego.",
+        "Es un joven que tiene dos poderes, uno de hielo y otro de fuego.",
+        "Su padre le impuso un entrenamiento muy duro desde niño."
+      ]
+    },
+    {
+      "word": "Eraserhead (MHA, profesor Shota Aizawa)",
+      "hints": [
+        "Profesor héroe de My Hero Academia, de nombre Shota Aizawa.",
+        "Es un docente que anula los poderes de sus enemigos con la mirada.",
+        "Lleva un traje de tela negra que le envuelve el cuerpo."
+      ]
+    },
+    {
+      "word": "Fullmetal Alchemist Brotherhood",
+      "hints": [
+        "Serie de alquimia de Hiromu Arakawa basada en el manga de 2001.",
+        "Es una serie sobre dos hermanos que intentan recuperar sus cuerpos mediante la alquimia.",
+        "Su manga original se publicó desde 2001."
+      ]
+    },
+    {
+      "word": "Edward Elric (FMA, alquimista de acero)",
+      "hints": [
+        "Alquimista protagonista de Fullmetal Alchemist, con un brazo de metal.",
+        "Es un joven mago de la transmutación que perdió una pierna en un intento de resurrección.",
+        "Es el hermano mayor de Alphonse en la serie."
+      ]
+    },
+    {
+      "word": "Alphonse Elric (FMA, alma en armadura)",
+      "hints": [
+        "Hermano menor de Edward en Fullmetal Alchemist, que vive en una armadura.",
+        "Es un espíritu que ocupa un traje de metal.",
+        "Su cuerpo perdido es el motor de la historia."
+      ]
+    },
+    {
+      "word": "Roy Mustang (FMA, coronel de llamas)",
+      "hints": [
+        "Coronel alquimista de Fullmetal Alchemist, que controla el fuego.",
+        "Es un militar que chasquea los dedos para generar fuego.",
+        "Su objetivo es llegar a ser el jefe del ejército."
+      ]
+    },
+    {
+      "word": "Riza Hawkeye (FMA, francotiradora)",
+      "hints": [
+        "Militar francotiradora de Fullmetal Alchemist, de confianza del coronel.",
+        "Es una soldado de gran puntería y lealtad al coronel.",
+        "Es la teniente que siempre protege a su superior."
+      ]
+    },
+    {
+      "word": "One Punch Man",
+      "hints": [
+        "Serie de ONE sobre un héroe capaz de vencer a cualquier enemigo con un solo golpe.",
+        "Es una serie de humor sobre un héroe que se aburre de ganar tan fácil.",
+        "Su versión original es un webcómic con dibujos de Yusuke Murata."
+      ]
+    },
+    {
+      "word": "Saitama (OPM, héroe calvo)",
+      "hints": [
+        "Héroe calvo de One Punch Man que vence a sus enemigos con un solo golpe.",
+        "Es un luchador que se aburre de ganar y busca un rival digno.",
+        "Perdió el pelo tras un entrenamiento de tres años."
+      ]
+    },
+    {
+      "word": "Genos (OPM, cyborg discípulo)",
+      "hints": [
+        "Cyborg discípulo de Saitama en One Punch Man.",
+        "Es un ser mecánico que quiere ser más fuerte y sigue a su mentor.",
+        "Su motor de energía es el centro de su fuerza."
+      ]
+    },
+    {
+      "word": "Mumen Rider (OPM, héroe de bicicleta)",
+      "hints": [
+        "Héroe de One Punch Man que va en bicicleta y es muy entusiasta.",
+        "Es un luchador de bajo rango que monta un vehículo de dos ruedas.",
+        "Su nombre viene del vehículo de dos ruedas que usa en la serie."
+      ]
+    },
+    {
+      "word": "Boros (OPM, señor de la oscuridad)",
+      "hints": [
+        "Villano de One Punch Man, señor de la oscuridad que ataca la ciudad.",
+        "Es un alien de gran poder que quiere dominar el planeta.",
+        "Es uno de los villanos más poderosos de la serie."
+      ]
+    },
+    {
+      "word": "Hunter x Hunter",
+      "hints": [
+        "Serie de Yoshihiro Togashi sobre cazadores de élite y sus aventuras.",
+        "Es una serie sobre cazadores profesionales que buscan tesoros y personas.",
+        "Su manga empezó en 1998 en la revista Weekly Shonen Jump."
+      ]
+    },
+    {
+      "word": "Gon Freecss (HxH, niño aventurero)",
+      "hints": [
+        "Protagonista de Hunter x Hunter, niño que quiere encontrar a su padre.",
+        "Es un chico que busca a su padre, un cazador famoso.",
+        "Su apodo es un diminutivo de su nombre en la serie."
+      ]
+    },
+    {
+      "word": "Killua Zoldyck (HxH, asesino rebelde)",
+      "hints": [
+        "Asesino rebelde que se une a Gon en Hunter x Hunter.",
+        "Es un chico de familia de sicarios que se hace amigo del protagonista.",
+        "Su familia tiene una gran mansión en las montañas."
+      ]
+    },
+    {
+      "word": "Kurapika (HxH, último clã Kurta)",
+      "hints": [
+        "Último miembro de un clan destruido en Hunter x Hunter, con cadenas de poder.",
+        "Es un joven que busca vengar a su clan.",
+        "Sus ojos cambian de color al usar su poder."
+      ]
+    },
+    {
+      "word": "Hisoka (HxH, mago psicópata)",
+      "hints": [
+        "Mago psicópata de Hunter x Hunter, muy poderoso en el combate.",
+        "Es un mago que disfruta con los combates y tiene un carácter inquietante.",
+        "Lleva un traje muy llamativo y un gesto de juego en la serie."
+      ]
+    },
+    {
+      "word": "Meruem (HxH, rey hormiga quimera)",
+      "hints": [
+        "Rey hormiga quimera de Hunter x Hunter, con gran poder.",
+        "Es un soberano de insectos de gran poder y gran ambición.",
+        "Es el villano más poderoso de la serie."
+      ]
+    },
+    {
+      "word": "Sailor Moon",
+      "hints": [
+        "Serie japonesa de Naoko Takeuchi sobre chicas guerreras con poderes mágicos.",
+        "Es una serie de chicas guerreras que defienden la Tierra del mal.",
+        "Su manga empezó en 1991 en la revista Nakayoshi."
+      ]
+    },
+    {
+      "word": "Usagi Tsukino (Sailor Moon, guerrera del amor)",
+      "hints": [
+        "Protagonista de Sailor Moon, que se transforma en guerrera del amor.",
+        "Es una chica que se convierte en una heroína del amor y la justicia.",
+        "Su cabello rubio recogido en coletas es muy reconocible."
+      ]
+    },
+    {
+      "word": "Sailor Mercury (Ami Mizuno)",
+      "hints": [
+        "Guerrera de Sailor Moon, de nombre original Ami Mizuno.",
+        "Es una chica inteligente que se transforma en guerrera del agua.",
+        "Su poder está ligado al agua."
+      ]
+    },
+    {
+      "word": "Sailor Mars (Rei Hino)",
+      "hints": [
+        "Guerrera de Sailor Moon, de nombre original Rei Hino.",
+        "Es una chica con poderes de fuego y gran carácter.",
+        "Su poder está ligado al fuego."
+      ]
+    },
+    {
+      "word": "Tuxedo Mask (Mamoru Chiba)",
+      "hints": [
+        "Héroe de Sailor Moon, de nombre original Mamoru Chiba.",
+        "Es un joven con una máscara que ayuda a las guerreras.",
+        "Oculta su identidad con una máscara y un traje elegante."
+      ]
+    },
+    {
+      "word": "Reina Beryl (villana)",
+      "hints": [
+        "Villana de la serie Sailor Moon, con gran poder de la oscuridad.",
+        "Es una soberana malvada que quiere conquistar la Tierra con su poder.",
+        "Su rostro aparece con una frente adornada."
+      ]
+    },
+    {
+      "word": "Evangelion",
+      "hints": [
+        "Serie de anime de 1995 dirigida por Hideaki Anno, sobre pilotos de robots gigantes.",
+        "Trata de adolescentes que combaten a criaturas llamadas ángeles en una ciudad futura.",
+        "Fue dirigida por Hideaki Anno y su estreno en televisión fue en 1995."
+      ]
+    },
+    {
+      "word": "Shinji Ikari (Evangelion, piloto del EVA-01)",
+      "hints": [
+        "Protagonista de Neon Genesis Evangelion, piloto del EVA-01.",
+        "Es un adolescente que maneja un robot gigante contra ángeles.",
+        "Su padre es el comandante de la organización NERV."
+      ]
+    },
+    {
+      "word": "Rei Ayanami (Evangelion, clon)",
+      "hints": [
+        "Piloto del EVA-00 en Neon Genesis Evangelion, de carácter reservado.",
+        "Es una chica de pelo azul que pilota un robot y tiene un pasado misterioso.",
+        "Es una joven que parece un clon en la historia."
+      ]
+    },
+    {
+      "word": "Asuka Langley Soryu (Evangelion, piloto del EVA-02)",
+      "hints": [
+        "Piloto del EVA-02 en Neon Genesis Evangelion, de carácter fuerte.",
+        "Es una joven de origen alemán y de carácter orgulloso que controla un robot.",
+        "Es una de las tres combatientes principales de la serie."
+      ]
+    },
+    {
+      "word": "Misato Katsuragi (Evangelion, comandante)",
+      "hints": [
+        "Comandante de la organización NERV en Neon Genesis Evangelion.",
+        "Es una oficial que cuida de Shinji y dirige las operaciones.",
+        "Es una mujer con gran afición a la cerveza."
+      ]
+    },
+    {
+      "word": "Cowboy Bebop",
+      "hints": [
+        "Serie de anime de 1998 dirigida por Shinichirō Watanabe, de ambiente espacial.",
+        "Sigue a una tripulación de cazarrecompensas que viaja por el espacio en una nave.",
+        "Su banda sonora de jazz fue compuesta por Yoko Kanno."
+      ]
+    },
+    {
+      "word": "Spike Spiegel (Cowboy Bebop, cazarrecompensas)",
+      "hints": [
+        "Cazarrecompensas protagonista de Cowboy Bebop, con gran destreza.",
+        "Es un hombre que caza fugitivos por dinero y trabaja en una nave espacial.",
+        "Es uno de los cuatro tripulantes de la nave de la serie."
+      ]
+    },
+    {
+      "word": "Jet Black (Cowboy Bebop, ex-policía)",
+      "hints": [
+        "Ex policía y socio de Spike en Cowboy Bebop.",
+        "Es un exagente que dirige la nave con mucha paciencia.",
+        "Le gusta cocinar y tiene un brazo mecánico."
+      ]
+    },
+    {
+      "word": "Faye Valentine (Cowboy Bebop, estafadora)",
+      "hints": [
+        "Estafadora de Cowboy Bebop, miembro de la tripulación de la nave.",
+        "Es una mujer que vive de engaños y tiene un pasado misterioso.",
+        "Es la única mujer de la tripulación de la nave."
+      ]
+    },
+    {
+      "word": "Ed (Cowboy Bebop, hacker)",
+      "hints": [
+        "Hacker joven de Cowboy Bebop, muy despistada y con gran talento técnico.",
+        "Es una joven con gran talento técnico que trabaja con la tripulación.",
+        "Es una chica que siempre lleva un sombrero."
+      ]
+    },
+    {
+      "word": "Ein (perro)",
+      "hints": [
+        "Perro inteligente de Cowboy Bebop, que siempre acompaña a la tripulación.",
+        "Es un can muy listo que aparece en la nave espacial.",
+        "Es un animal que sabe usar un ordenador."
+      ]
+    },
+    {
+      "word": "Demon Slayer (Kimetsu no Yaiba)",
+      "hints": [
+        "Serie japonesa de Koyoharu Gotouge sobre cazadores de demonios.",
+        "Es una serie de acción sobre un chico que busca curar a su hermana.",
+        "Su manga empezó en 2016 en la revista Weekly Shonen Jump."
+      ]
+    },
+    {
+      "word": "Tanjiro Kamado (Demon Slayer, respiración del agua)",
+      "hints": [
+        "Protagonista de Demon Slayer, que usa la respiración del agua.",
+        "Es un chico que se convierte en exterminador de monstruos para salvar a su hermana.",
+        "Lleva una cicatriz en la frente y un aro en la cara."
+      ]
+    },
+    {
+      "word": "Nezuko Kamado (Demon Slayer, demonio con bozal)",
+      "hints": [
+        "Hermana de Tanjiro en Demon Slayer, que se ha convertido en demonio.",
+        "Es una joven transformada en criatura nocturna que protege a su hermano.",
+        "Su mordaza de madera es muy reconocible."
+      ]
+    },
+    {
+      "word": "Zenitsu Agatsuma (Demon Slayer, relámpago al dormir)",
+      "hints": [
+        "Cazador de demonios de Demon Slayer, que se desmaya y ataca con relámpagos.",
+        "Es un chico miedoso que se vuelve muy fuerte cuando duerme.",
+        "Su técnica se basa en el trueno."
+      ]
+    },
+    {
+      "word": "Inosuke Hashibira (Demon Slayer, máscara de jabalí)",
+      "hints": [
+        "Cazador de demonios de Demon Slayer, con máscara de jabalí.",
+        "Es un chico salvaje que lucha con dos espadas y lleva un casco animal.",
+        "Su casco animal es su rasgo más distintivo."
+      ]
+    },
+    {
+      "word": "Muzan Kibutsuji (Demon Slayer, rey demonio)",
+      "hints": [
+        "Rey demonio de Demon Slayer, creador de los demonios.",
+        "Es el ser original que transforma a las personas en criaturas nocturnas.",
+        "Tiene un aspecto humano y busca la inmortalidad."
+      ]
+    },
+    {
+      "word": "Jujutsu Kaisen",
+      "hints": [
+        "Serie de Gege Akutami sobre estudiantes de hechicería que luchan contra maldiciones.",
+        "Es una serie de estudiantes de magia que combaten espíritus malignos.",
+        "Su manga empezó en 2018 en la revista Weekly Shonen Jump."
+      ]
+    },
+    {
+      "word": "Yuji Itadori (Jujutsu, portador de Sukuna)",
+      "hints": [
+        "Protagonista de Jujutsu Kaisen, que alberga a un demonio poderoso.",
+        "Es un estudiante con gran fuerza física que come un dedo maldito.",
+        "Su poder se activa al unirse a un espíritu antiguo."
+      ]
+    },
+    {
+      "word": "Megumi Fushiguro (Jujutsu, sombras)",
+      "hints": [
+        "Estudiante de Jujutsu Kaisen que controla las sombras.",
+        "Es un joven hechicero que usa técnicas de tinieblas.",
+        "Su técnica consiste en invocar criaturas de tinieblas."
+      ]
+    },
+    {
+      "word": "Nobara Kugisaki (Jujutsu, martillo y paja)",
+      "hints": [
+        "Estudiante de Jujutsu Kaisen que usa clavos y un martillo.",
+        "Es una joven hechicera con gran carácter y una técnica de clavos.",
+        "Su técnica consiste en clavar objetos."
+      ]
+    },
+    {
+      "word": "Satoru Gojo (Jujutsu, técnico más fuerte)",
+      "hints": [
+        "Hechicero más fuerte de Jujutsu Kaisen, con ojos vendados.",
+        "Es un profesor que controla el infinito y lleva los ojos vendados.",
+        "Su poder de infinito es uno de los más poderosos de la serie."
+      ]
+    },
+    {
+      "word": "Ryomen Sukuna (Rey de las maldiciones)",
+      "hints": [
+        "Rey de las maldiciones en Jujutsu Kaisen, espíritu de gran poder.",
+        "Es un espíritu antiguo que habita en el cuerpo de un estudiante.",
+        "Tiene cuatro brazos y un rostro con marcas."
+      ]
+    },
+    {
+      "word": "Tokyo Revengers",
+      "hints": [
+        "Serie de Ken Wakui sobre un hombre que viaja en el tiempo para salvar a su novia.",
+        "Es una serie de viajes en el tiempo con pandillas y venganza.",
+        "Su manga empezó en 2017."
+      ]
+    },
+    {
+      "word": "Manjiro Sano (Mikey, líder de Toman)",
+      "hints": [
+        "Líder de la pandilla Toman en Tokyo Revengers, de apodo Mikey.",
+        "Es un joven jefe de pandilla con gran carisma y carácter explosivo.",
+        "Es una de las figuras más carismáticas de la serie."
+      ]
+    },
+    {
+      "word": "Ken Ryuguji (Draken)",
+      "hints": [
+        "Miembro de la pandilla Toman en Tokyo Revengers, de apodo Draken.",
+        "Es un joven fuerte y leal que forma parte de la pandilla.",
+        "Es uno de los miembros más leales de su pandilla."
+      ]
+    },
+    {
+      "word": "Takemichi Hanagaki (viajero del tiempo)",
+      "hints": [
+        "Protagonista de Tokyo Revengers, que viaja en el tiempo.",
+        "Es un joven que vuelve al pasado para salvar a su novia.",
+        "Su retorno a otra etapa es el eje de la serie."
+      ]
+    },
+    {
+      "word": "Kisaki Tetta (manipulador)",
+      "hints": [
+        "Personaje manipulador de Tokyo Revengers, rival del protagonista.",
+        "Es un personaje que utiliza a otros para sus propios fines.",
+        "Es uno de los villanos más inteligentes de la serie."
+      ]
+    },
+    {
+      "word": "Fairy Tail",
+      "hints": [
+        "Serie de Hiro Mashima sobre un gremio de magos.",
+        "Es una serie de magos que viajan y combaten en un gremio.",
+        "Su manga empezó en 2006 en la revista Weekly Shonen Magazine."
+      ]
+    },
+    {
+      "word": "Natsu Dragneel (Fairy Tail, dragón de fuego)",
+      "hints": [
+        "Mago de fuego del gremio de Fairy Tail, criado por un dragón.",
+        "Es un joven mago que lucha con llamas y tiene una gran energía.",
+        "Fue educado por una criatura de llamas llamada Igneel."
+      ]
+    },
+    {
+      "word": "Lucy Heartfilia (Fairy Tail, maga celestial)",
+      "hints": [
+        "Maga celestial del gremio de Fairy Tail, con llaves de espíritus.",
+        "Es una joven que usa llaves para invocar espíritus del cielo.",
+        "Sus llaves permiten invocar a espíritus del cielo."
+      ]
+    },
+    {
+      "word": "Gray Fullbuster (Fairy Tail, hielo)",
+      "hints": [
+        "Mago de hielo del gremio de Fairy Tail, que suele estar sin ropa.",
+        "Es un mago que controla el frío y tiene un carácter directo.",
+        "Su magia de frío es su poder principal."
+      ]
+    },
+    {
+      "word": "Erza Scarlet (Fairy Tail, requip)",
+      "hints": [
+        "Maga guerrera del gremio de Fairy Tail, con magia de reequipamiento.",
+        "Es una guerrera que cambia de armadura según el combate.",
+        "Su pelo rojo es muy reconocible."
+      ]
+    },
+    {
+      "word": "Happy (gato azul volador)",
+      "hints": [
+        "Gato azul volador del gremio de Fairy Tail, compañero de Natsu.",
+        "Es un gato azul que vuela y acompaña al mago de fuego.",
+        "Es un gato con alas que aparece en la serie."
+      ]
+    },
+    {
+      "word": "Bleach",
+      "hints": [
+        "Serie de Tite Kubo sobre un joven que puede ver espíritus y cazar almas.",
+        "Es una serie de espíritus y muertos que luchan contra demonios.",
+        "Su manga empezó en 2001 en la revista Weekly Shonen Jump."
+      ]
+    },
+    {
+      "word": "Ichigo Kurosaki (Bleach, sustituto de shinigami)",
+      "hints": [
+        "Protagonista de Bleach, que puede ver espíritus y empuña una espada gigante.",
+        "Es un joven que se convierte en reemplazo de un ser de la muerte.",
+        "Su pelo naranja es muy reconocible."
+      ]
+    },
+    {
+      "word": "Rukia Kuchiki (Bleach, shinigami de hielo)",
+      "hints": [
+        "Shinigami de la serie Bleach que se da a conocer a Ichigo.",
+        "Es una dama de la muerte que usa poderes de frío.",
+        "Su poder de frío es su gran virtud."
+      ]
+    },
+    {
+      "word": "Renji Abarai (Bleach, leal)",
+      "hints": [
+        "Shinigami leal de la serie Bleach, amigo de Rukia.",
+        "Es un guerrero del Gotei 13 con una espada de gran tamaño.",
+        "Su pelo rojo es muy característico."
+      ]
+    },
+    {
+      "word": "Aizen Sosuke (Bleach, villano)",
+      "hints": [
+        "Villano de la serie Bleach, de gran inteligencia y ambición.",
+        "Es un capitán de Seireitei que traiciona a la sociedad de almas.",
+        "Su plan se desarrolla durante gran parte de la serie."
+      ]
+    },
+    {
+      "word": "Zangetsu (espada de Ichigo)",
+      "hints": [
+        "Espada de Ichigo en Bleach, con un espíritu interno.",
+        "Es un arma con un espíritu que habla con su portador.",
+        "Su forma de cuchilla es enorme."
+      ]
+    },
+    {
+      "word": "Gintama",
+      "hints": [
+        "Serie de Hideaki Sorachi con humor y samuráis en una época de cambios.",
+        "Es una comedia de samuráis con mucho humor y parodias.",
+        "Su manga empezó en 2003 en la revista Weekly Shonen Jump."
+      ]
+    },
+    {
+      "word": "Gintoki Sakata (Gintama, samurái perezoso)",
+      "hints": [
+        "Samurái perezoso protagonista de Gintama, con pelo plateado.",
+        "Es un guerrero que trabaja como ayudante en una tienda y tiene mucho humor.",
+        "Su pelo plateado es muy reconocible."
+      ]
+    },
+    {
+      "word": "Shinpachi Shimura (Gintama, gafas)",
+      "hints": [
+        "Amigo de Gintoki en Gintama, con gafas y mucho carácter.",
+        "Es un joven que practica la espada y tiene un carácter muy serio.",
+        "Sus lentes son muy reconocibles en la serie."
+      ]
+    },
+    {
+      "word": "Kagura (Gintama, Yato)",
+      "hints": [
+        "Chica extraterrestre de la serie Gintama, con gran fuerza.",
+        "Es una joven de la raza de los yato con gran fuerza.",
+        "Es una chica muy fuerte que se une a Gintoki y su grupo."
+      ]
+    },
+    {
+      "word": "Hijikata Toshiro (Gintama, mayonesa)",
+      "hints": [
+        "Vicecomandante de la policía de Shinsengumi en Gintama.",
+        "Es un oficial con gran afición a un condimento blanco.",
+        "Es un personaje con gran afición a un condimento blanco."
+      ]
+    },
+    {
+      "word": "Code Geass",
+      "hints": [
+        "Serie de Sunrise con un príncipe que obtiene un poder de control mental.",
+        "Es una serie sobre un chico que obtiene poderes para cambiar el mundo.",
+        "Su poder se activa con un símbolo en el ojo."
+      ]
+    },
+    {
+      "word": "Lelouch vi Britannia (Code Geass, geass en el ojo)",
+      "hints": [
+        "Protagonista de Code Geass, con el poder de controlar mentes.",
+        "Es un príncipe exiliado que quiere derrotar al imperio.",
+        "Su ojo tiene un símbolo de poder."
+      ]
+    },
+    {
+      "word": "Suzaku Kuruguri (Code Geass, honor)",
+      "hints": [
+        "Caballero de Code Geass, amigo de la infancia de Lelouch.",
+        "Es un joven que sirve al imperio pero conserva sus valores.",
+        "Es un piloto de robot con un gran sentido del deber."
+      ]
+    },
+    {
+      "word": "C.C. (Code Geass, inmortal)",
+      "hints": [
+        "Chica inmortal de Code Geass que da el poder a Lelouch.",
+        "Es una joven que tiene un vínculo con el protagonista y vive desde hace siglos.",
+        "Es una chica que no envejece y guarda muchos secretos."
+      ]
+    },
+    {
+      "word": "Steins;Gate",
+      "hints": [
+        "Serie de viajes en el tiempo basada en una novela visual de 2009.",
+        "Es una serie sobre un científico que descubre cómo enviar mensajes al pasado.",
+        "La novela visual original se publicó en 2009."
+      ]
+    },
+    {
+      "word": "Rintaro Okabe (Steins;Gate, loco científico)",
+      "hints": [
+        "Protagonista de Steins;Gate, científico que se hace llamar Hououin Kyouma.",
+        "Es un joven que se cree un investigador excéntrico y viaja en el tiempo.",
+        "Su alias es Hououin Kyouma."
+      ]
+    },
+    {
+      "word": "Kurisu Makise (Steins;Gate, neurocientífica)",
+      "hints": [
+        "Neurocientífica de Steins;Gate, compañera de Okabe.",
+        "Es una científica joven que trabaja en el laboratorio con Okabe.",
+        "Es una científica que investiga el tiempo."
+      ]
+    },
+    {
+      "word": "Mayuri Shiina (Steins;Gate, tuturú)",
+      "hints": [
+        "Amiga de Okabe en Steins;Gate, muy amable.",
+        "Es una chica que siempre repite una frase muy famosa.",
+        "Es conocida por una frase muy repetida en la serie."
+      ]
+    },
+    {
+      "word": "Madoka Magica",
+      "hints": [
+        "Serie de animación sobre chicas que luchan contra brujas con un contrato.",
+        "Es una serie de jóvenes que firman un pacto para luchar contra criaturas.",
+        "Su estudio fue Shaft y se emitió en 2011."
+      ]
+    },
+    {
+      "word": "Homura Akemi (Madoka Magica, tiempo)",
+      "hints": [
+        "Chica de Madoka Magica que viaja en el tiempo para proteger a su amiga.",
+        "Es una chica con la capacidad de retroceder en el reloj.",
+        "Su capacidad de retroceso es clave en la serie."
+      ]
+    },
+    {
+      "word": "Madoka Kaname (Madoka Magica, diosa)",
+      "hints": [
+        "Protagonista de Madoka Magica, que puede convertirse en una diosa.",
+        "Es una chica tímida que tiene un destino trascendental.",
+        "Su destino es el eje de la serie."
+      ]
+    },
+    {
+      "word": "Kyubey (Madoka Magica, contratante)",
+      "hints": [
+        "Criatura que ofrece contratos a las chicas en Madoka Magica.",
+        "Es un ser que ofrece deseos a cambio de convertirse en guerreras.",
+        "Su aspecto recuerda a un animal pequeño."
+      ]
+    },
+    {
+      "word": "JoJo's Bizarre Adventure",
+      "hints": [
+        "Serie de Hirohiko Araki sobre la familia Joestar y sus poderes.",
+        "Es una serie de aventuras de una familia con poderes espirituales.",
+        "Su manga empezó en 1987."
+      ]
+    },
+    {
+      "word": "Jonathan Joestar (JoJo, caballero)",
+      "hints": [
+        "Caballero de la familia Joestar, primer protagonista de JoJo.",
+        "Es un noble inglés que se enfrenta a su hermanastro.",
+        "Es el primer protagonista de la saga de la familia."
+      ]
+    },
+    {
+      "word": "Joseph Joestar (JoJo, trucos)",
+      "hints": [
+        "Descendiente de la familia Joestar que usa trucos y estrategias.",
+        "Es un hombre de gran astucia y muy hábil con las trampas.",
+        "Es el nieto de un protagonista de la saga."
+      ]
+    },
+    {
+      "word": "Jotaro Kujo (JoJo, Star Platinum)",
+      "hints": [
+        "Protagonista de la tercera parte de JoJo, con un poder llamado Star Platinum.",
+        "Es un joven que controla un espíritu guerrero con gran fuerza.",
+        "Su gorra y su postura son muy reconocibles."
+      ]
+    },
+    {
+      "word": "Dio Brando (JoJo, vampiro)",
+      "hints": [
+        "Villano de JoJo, vampiro que domina con su poder.",
+        "Es un villano chupasangre que quiere dominar a una familia.",
+        "Su rivalidad con Jonathan es el eje de la primera parte."
+      ]
+    },
+    {
+      "word": "Jolyne Cujoh (JoJo, stone free)",
+      "hints": [
+        "Protagonista de la sexta parte de JoJo, con un poder llamado Stone Free.",
+        "Es una joven que controla hilos y trabaja en una prisión.",
+        "Su poder se basa en hilos que controla."
+      ]
+    },
+    {
+      "word": "Sword Art Online",
+      "hints": [
+        "Serie de Reki Kawahara sobre jugadores atrapados en un videojuego de realidad virtual.",
+        "Es una serie de jugadores atrapados en un mundo virtual donde la muerte es real.",
+        "Su novela original se publicó en 2009."
+      ]
+    },
+    {
+      "word": "Kirito (SAO, dual blades)",
+      "hints": [
+        "Protagonista de Sword Art Online, con dos espadas.",
+        "Es un jugador que usa dos espadas y se mueve con mucha habilidad.",
+        "Es un espadachín que lucha con dos espadas."
+      ]
+    },
+    {
+      "word": "Asuna Yuuki (SAO, rapière)",
+      "hints": [
+        "Espadachina de Sword Art Online, con una rapiera muy rápida.",
+        "Es una jugadora que usa un estoque muy ligero.",
+        "Es la compañera de Kirito en el mundo virtual."
+      ]
+    },
+    {
+      "word": "Yui (SAO, IA)",
+      "hints": [
+        "Inteligencia artificial de Sword Art Online, hija de Kirito y Asuna en la serie.",
+        "Es una niña IA que vive en el mundo virtual.",
+        "Es la hija virtual de los dos protagonistas."
+      ]
+    },
+    {
+      "word": "Yu-Gi-Oh!",
+      "hints": [
+        "Serie de anime basada en el manga de Kazuki Takahashi, sobre juegos de cartas.",
+        "Gira en torno a duelos con cartas de monstruos y un antiguo rompecabezas.",
+        "Su manga empezó en 1996 en la revista Weekly Shonen Jump."
+      ]
+    },
+    {
+      "word": "Yugi Mutou (Yu-Gi-Oh!, rey de juegos)",
+      "hints": [
+        "Protagonista de Yu-Gi-Oh!, campeón de juegos de cartas.",
+        "Es un chico que disputa partidas de cartas con un espíritu antiguo.",
+        "Su rompecabezas del milenio es clave en la serie."
+      ]
+    },
+    {
+      "word": "Seto Kaiba (Yu-Gi-Oh!, empresario)",
+      "hints": [
+        "Empresario rival de Yugi en Yu-Gi-Oh!, con gran fortuna.",
+        "Es un magnate de juegos que gana duelos con su dragón.",
+        "Su dragón blanco de ojos azules es su carta estrella."
+      ]
+    },
+    {
+      "word": "Atem (Yu-Gi-Oh!, faraón oscuro)",
+      "hints": [
+        "Faraón oscuro de Yu-Gi-Oh! que habita en el rompecabezas de Yugi.",
+        "Es un soberano antiguo que se comunica con el protagonista.",
+        "Es el espíritu que habita en el rompecabezas del protagonista."
+      ]
+    },
+    {
+      "word": "Digimon",
+      "hints": [
+        "Serie de compañeros digitales que evolucionan en combate.",
+        "Es una serie de monstruos digitales que luchan con sus compañeros humanos.",
+        "La franquicia nació en 1997 como mascota virtual de Bandai."
+      ]
+    },
+    {
+      "word": "Tai Kamiya (Digimon, agumon)",
+      "hints": [
+        "Protagonista de Digimon, compañero de Agumon.",
+        "Es un chico que llega a un mundo digital con su compañero.",
+        "Es el líder del grupo de niños elegidos."
+      ]
+    },
+    {
+      "word": "Matt Ishida (Digimon, gabumon)",
+      "hints": [
+        "Compañero de Tai en Digimon, con el digimon Gabumon.",
+        "Es un chico que tiene un monstruo digital de piel de lobo.",
+        "Es el hermano menor de un grupo de elegidos."
+      ]
+    },
+    {
+      "word": "Agumon (Digimon, pequeño dinosaurio)",
+      "hints": [
+        "Digimon dinosaurio, compañero de Tai en la serie Digimon.",
+        "Es una criatura digital que evoluciona en combate.",
+        "Su evolución se llama Greymon."
+      ]
+    },
+    {
+      "word": "Greymon (Digimon, evolución de Agumon)",
+      "hints": [
+        "Evolución de Agumon en la serie Digimon, con gran fuerza.",
+        "Es un dinosaurio grande que lucha con gran poder.",
+        "Es la forma adulta de un compañero de Tai."
+      ]
+    },
+    {
+      "word": "Inuyasha (Inuyasha, medio demonio)",
+      "hints": [
+        "Serie de Rumiko Takahashi sobre un medio demonio y una chica de otro tiempo.",
+        "Es una historia de fantasía con seres mitad y un pozo que une dos mundos.",
+        "Su manga empezó en 1996 en la revista Weekly Shonen Sunday."
+      ]
+    },
+    {
+      "word": "Kagome Higurashi (Inuyasha, arca)",
+      "hints": [
+        "Chica que viaja al pasado a través de un pozo en Inuyasha.",
+        "Es una estudiante que llega al Japón feudal y usa un arco.",
+        "Su arco y sus flechas son su arma principal."
+      ]
+    },
+    {
+      "word": "Sesshomaru (Inuyasha, hermano demonio)",
+      "hints": [
+        "Hermano mayor de Inuyasha en la serie de fantasía de Rumiko Takahashi.",
+        "Es un ser poderoso con una espada de gran fuerza y un aire elegante.",
+        "Tiene un aspecto elegante y una luna en la frente."
+      ]
+    },
+    {
+      "word": "Saint Seiya (Los Caballeros del Zodiaco)",
+      "hints": [
+        "Serie de Masami Kurumada sobre caballeros que protegen a Athena.",
+        "Es una serie de guerreros con armaduras que luchan por una diosa.",
+        "Su manga empezó en 1986 en Weekly Shonen Jump."
+      ]
+    },
+    {
+      "word": "Seiya (Saint Seiya, Pegaso)",
+      "hints": [
+        "Caballero de Pegaso en Saint Seiya, protagonista de la serie.",
+        "Es un caballero que protege a la diosa Athena.",
+        "Su armadura es la de un caballo alado."
+      ]
+    },
+    {
+      "word": "Shiryu (Saint Seiya, Dragón)",
+      "hints": [
+        "Caballero de Dragón en Saint Seiya, con gran fuerza.",
+        "Es un caballero de armadura verde que lucha con técnicas de bestia alada.",
+        "Su armadura tiene forma de criatura alada."
+      ]
+    },
+    {
+      "word": "Hyoga (Saint Seiya, Cisne)",
+      "hints": [
+        "Caballero de Cisne en Saint Seiya, que usa el hielo.",
+        "Es un caballero que domina el hielo y lleva la armadura del ave acuática.",
+        "Su técnica de hielo es clave en la serie."
+      ]
+    },
+    {
+      "word": "Shun (Saint Seiya, Andrómeda)",
+      "hints": [
+        "Caballero de Andrómeda en Saint Seiya, con cadenas.",
+        "Es un caballero que usa cadenas para combatir.",
+        "Es el caballero más sensible del grupo."
+      ]
+    },
+    {
+      "word": "Ikki (Saint Seiya, Fénix)",
+      "hints": [
+        "Caballero de Fénix en Saint Seiya, con gran poder.",
+        "Es un caballero que puede resucitar tras la muerte.",
+        "Su armadura tiene forma de ave."
+      ]
+    },
+    {
+      "word": "Saori Kido (Saint Seiya, Athena)",
+      "hints": [
+        "Reencarnación de Athena en Saint Seiya, protectora de la Tierra.",
+        "Es una joven que protege a los caballeros y a la humanidad.",
+        "Es la diosa de la sabiduría y la guerra en la serie."
+      ]
+    },
+    {
+      "word": "Elfen Lied",
+      "hints": [
+        "Serie de Lynn Okamoto sobre una chica con poderes y un pasado violento.",
+        "Es una serie de violencia sobre una chica con poderes especiales.",
+        "Su manga empezó en 2002."
+      ]
+    },
+    {
+      "word": "Lucy (Elfen Lied, diclonius)",
+      "hints": [
+        "Protagonista de Elfen Lied, de la especie diclonius con cuernos.",
+        "Es una joven con poderes psíquicos y un pasado de laboratorio.",
+        "Tiene dos cuernos en la cabeza que la distinguen."
+      ]
+    },
+    {
+      "word": "Akira (Akira, Tetsuo Shima)",
+      "hints": [
+        "Película de Katsuhiro Otomo sobre una moto y un poder que destruye ciudades.",
+        "Es una película de ciencia ficción con moto y poderes psíquicos.",
+        "Se estrenó en 1988 y se basa en un manga de Katsuhiro Otomo."
+      ]
+    },
+    {
+      "word": "Kaneda (Akira, moto roja)",
+      "hints": [
+        "Chico de la moto roja de Akira, amigo de Tetsuo.",
+        "Es un chico que conduce una moto roja por las calles de Neo-Tokio.",
+        "Su moto roja es el símbolo de la película."
+      ]
+    },
+    {
+      "word": "Mononoke Hime",
+      "hints": [
+        "Película de Hayao Miyazaki de 1997 sobre una guerra entre humanos y naturaleza.",
+        "Es una película de animación sobre una lucha entre humanos y espíritus del bosque.",
+        "Se estrenó en 1997 en Japón."
+      ]
+    },
+    {
+      "word": "San (Princesa Mononoke, loba humana)",
+      "hints": [
+        "Chica criada por lobos en la película de Miyazaki, de nombre Princesa Mononoke.",
+        "Es una joven criada por una criatura salvaje en el bosque.",
+        "Su nombre proviene de la infancia con los lobos."
+      ]
+    },
+    {
+      "word": "Ashitaka (Mononoke Hime, príncipe maldito)",
+      "hints": [
+        "Príncipe de la película de Miyazaki que queda maldito por un demonio.",
+        "Es un joven guerrero que intenta curar una condena.",
+        "Su brazo marcado es el motor de su viaje."
+      ]
+    },
+    {
+      "word": "Moro (Mononoke Hime, diosa loba)",
+      "hints": [
+        "Diosa loba de la película de Miyazaki, madre adoptiva de San.",
+        "Es una loba gigante que protege el bosque.",
+        "Es la madre adoptiva de la protagonista."
+      ]
+    },
+    {
+      "word": "Howl's Moving Castle",
+      "hints": [
+        "Película de Hayao Miyazaki de 2004 sobre un castillo mágico.",
+        "Es una historia de magia y amor con un castillo que camina.",
+        "Está basada en una novela de Diana Wynne Jones."
+      ]
+    },
+    {
+      "word": "Howl (mago vanidoso)",
+      "hints": [
+        "Mago vanidoso de la película de Miyazaki que vive en un castillo.",
+        "Es un hechicero de gran encanto y orgullo.",
+        "Vive en un castillo que se mueve."
+      ]
+    },
+    {
+      "word": "Sophie (sombrerera vieja)",
+      "hints": [
+        "Sombrerera que se convierte en anciana por un hechizo en la película de Miyazaki.",
+        "Es una chica que se convierte en una anciana por una maldición.",
+        "Trabaja en una tienda de accesorios antes del hechizo."
+      ]
+    },
+    {
+      "word": "Calcifer (fuego demonio)",
+      "hints": [
+        "Demonio de fuego que mueve el castillo en la película de Miyazaki.",
+        "Es un espíritu ardiente que vive en la chimenea y mueve el castillo.",
+        "Es un ser de llamas con gran poder."
+      ]
+    },
+    {
+      "word": "Ponyo (Ponyo en el acantilado)",
+      "hints": [
+        "Pececita protagonista de la película de Miyazaki de 2008.",
+        "Es una pez que quiere convertirse en niña y vive con un humano.",
+        "Es la protagonista de un cuento del mar."
+      ]
+    },
+    {
+      "word": "Ponyo (pececita niña)",
+      "hints": [
+        "Pececita protagonista de la película de Miyazaki de 2008.",
+        "Es una pez que quiere convertirse en niña y vive con un humano.",
+        "Es la protagonista de un cuento del mar."
+      ]
+    },
+    {
+      "word": "Sosuke (niño)",
+      "hints": [
+        "Niño de la película Ponyo de Miyazaki, amigo de la pez.",
+        "Es un chico que cuida a la pez en la costa.",
+        "Vive en un acantilado junto al mar."
+      ]
+    },
+    {
+      "word": "El viaje de Chihiro (Spirited Away)",
+      "hints": [
+        "Película de Hayao Miyazaki de 2001 sobre una niña en el mundo de los espíritus.",
+        "Es una película sobre una niña atrapada en un mundo de espíritus.",
+        "Ganó el Óscar a la mejor película de animación en 2003."
+      ]
+    },
+    {
+      "word": "Chihiro Ogino (Spirited Away, niña en el mundo de los espíritus)",
+      "hints": [
+        "Protagonista de El viaje de Chihiro, niña que trabaja en un balneario de espíritus.",
+        "Es una niña que trabaja para una bruja en un balneario.",
+        "Su nombre cambia durante la película."
+      ]
+    },
+    {
+      "word": "Sin Cara (No-Face, devorador)",
+      "hints": [
+        "Espíritu sin rostro de El viaje de Chihiro, que devora a otros.",
+        "Es un espíritu que come a otros y tiene una máscara blanca.",
+        "Su apariencia es la de una sombra sin rostro."
+      ]
+    },
+    {
+      "word": "Yubaba (bruja)",
+      "hints": [
+        "Bruja que dirige el balneario de espíritus en El viaje de Chihiro.",
+        "Es una hechicera que controla el balneario y tiene una hermana gemela.",
+        "Tiene una gran nariz y un bebé gigante."
+      ]
+    },
+    {
+      "word": "Haku (dragón)",
+      "hints": [
+        "Dragón joven que ayuda a Chihiro en El viaje de Chihiro.",
+        "Es un espíritu de río que ayuda a la protagonista.",
+        "Su verdadero nombre es el de un río."
+      ]
+    },
+    {
+      "word": "El castillo en el cielo (Laputa)",
+      "hints": [
+        "Película de Hayao Miyazaki de 1986 sobre una ciudad volante.",
+        "Es una historia de aventuras en una urbe que flota sobre las nubes.",
+        "Su título original en japonés tiene otro nombre distinto al español."
+      ]
+    },
+    {
+      "word": "Sheeta (heredera)",
+      "hints": [
+        "Heredera de la ciudad volante en El castillo en el cielo de Miyazaki.",
+        "Es una joven con un colgante que tiene poderes de la ciudad.",
+        "Su colgante mágico es la clave de la historia."
+      ]
+    },
+    {
+      "word": "Pazu (aprendiz)",
+      "hints": [
+        "Aprendiz de minero en El castillo en el cielo de Miyazaki.",
+        "Es un chico que busca la ciudad volante.",
+        "Trabaja en una mina y es amigo de la protagonista."
+      ]
+    },
+    {
+      "word": "Robot gigante (espada flor)",
+      "hints": [
+        "Robot gigante de la animación japonesa.",
+        "Las máquinas colosales son un género clásico del anime y del manga.",
+        "En muchas series, la máquina se pilota desde dentro por uno o varios humanos."
+      ]
+    }
+  ]
+}

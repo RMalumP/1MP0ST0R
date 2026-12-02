@@ -1,0 +1,886 @@
+{
+  "id": "TITULOS_DE_PELICULAS_CLASICAS_Y_FAMOSAS",
+  "name": "TITULOS_DE_PELICULAS_CLASICAS_Y_FAMOSAS",
+  "words": [
+    {
+      "word": "El Padrino (Francis Ford Coppola, 1972)",
+      "hints": [
+        "Drama sobre una familia de mafiosos neoyorquinos y la sucesión de su jefe.",
+        "Su protagonista es el hijo menor de la familia, que al principio se aleja de los negocios.",
+        "Su banda sonora con un tema de trompeta se reconoce al instante por casi cualquier espectador."
+      ]
+    },
+    {
+      "word": "La lista de Schindler (Steven Spielberg, 1993)",
+      "hints": [
+        "Drama sobre un empresario que salva a cientos de personas durante la ocupación nazi.",
+        "Está rodada en blanco y negro y se basa en hechos reales de la Segunda Guerra Mundial.",
+        "Su protagonista se convierte en un personaje que pasa de la indiferencia a la compasión."
+      ]
+    },
+    {
+      "word": "Casablanca (Michael Curtiz, 1942)",
+      "hints": [
+        "Romance y drama político ambientado en una ciudad del norte de África durante la guerra.",
+        "Un dueño de un local nocturno tiene un pasado sentimental con una mujer que reaparece.",
+        "Su frase final sobre el inicio de una amistad se ha vuelto una de las más citadas del cine."
+      ]
+    },
+    {
+      "word": "Lo que el viento se llevó (Victor Fleming, 1939)",
+      "hints": [
+        "Epopeya romántica ambientada en el sur de Estados Unidos durante la guerra civil.",
+        "Su protagonista es una mujer orgullosa que lucha por sobrevivir tras la contienda.",
+        "Su estreno en 1939 fue un evento social y su duración la convierte en una superproducción clásica."
+      ]
+    },
+    {
+      "word": "Titanic (James Cameron, 1997)",
+      "hints": [
+        "Drama romántico sobre un barco que se hunde en su viaje inaugural en el Atlántico.",
+        "Un joven artista y una joven de la alta sociedad se conocen a bordo del barco.",
+        "Su éxito en taquilla fue enorme, y la canción principal fue un hit mundial."
+      ]
+    },
+    {
+      "word": "E.T. el extraterrestre (Steven Spielberg, 1982)",
+      "hints": [
+        "Película de ciencia ficción sobre un visitante que se hace amigo de un niño.",
+        "El niño protagonista esconde al visitante en su casa y ayuda a su regreso.",
+        "Su bicicleta volando frente a la luna es una de las imágenes más recordadas del cine."
+      ]
+    },
+    {
+      "word": "Star Wars: Una nueva esperanza (George Lucas, 1977)",
+      "hints": [
+        "Primera entrega de la saga espacial de George Lucas, estrenada en 1977.",
+        "Un joven granjero se une a una rebelión contra un imperio que controla la galaxia.",
+        "Un maestro Jedi entrena al protagonista y le enseña a usar la Fuerza."
+      ]
+    },
+    {
+      "word": "El Imperio contraataca (Irvin Kershner, 1980)",
+      "hints": [
+        "Segunda entrega de la saga espacial, con el imperio dominando buena parte de la galaxia.",
+        "Un héroe rebelde es enviado a un planeta pantanoso para entrenar con un maestro.",
+        "Su final, con una revelación familiar, es uno de los más famosos de la historia del cine."
+      ]
+    },
+    {
+      "word": "El retorno del Jedi (Richard Marquand, 1983)",
+      "hints": [
+        "Tercera entrega de la saga espacial que cierra la trilogía original.",
+        "Los rebeldes atacan una estación espacial imperial que aún no está terminada.",
+        "En su final aparece un ser de la familia del protagonista, con una celebración en un bosque."
+      ]
+    },
+    {
+      "word": "Indiana Jones: En busca del arca perdida (Steven Spielberg, 1981)",
+      "hints": [
+        "Aventura de acción sobre un arqueólogo que busca un artefacto bíblico.",
+        "Su protagonista viaja por Egipto y lucha contra nazis que persiguen el mismo objeto.",
+        "Su sombrero y su látigo son parte de la imagen del personaje."
+      ]
+    },
+    {
+      "word": "La guerra de las galaxias (saga, ya incluida)",
+      "hints": [
+        "Nombre con el que se conoce en español la saga espacial de George Lucas.",
+        "Sus primeras entregas comenzaron en 1977 y forman una de las sagas más rentables.",
+        "Contiene un maestro Jedi con un sable láser y una nave conocida como Halcón Milenario."
+      ]
+    },
+    {
+      "word": "Tiburón (Steven Spielberg, 1975)",
+      "hints": [
+        "Película de suspense de Steven Spielberg sobre un escualo que aterroriza una isla veraniega.",
+        "El protagonista es un jefe de policía que debe cerrar las playas en pleno verano.",
+        "Su banda sonora de dos notas se ha vuelto una de las más reconocibles del cine."
+      ]
+    },
+    {
+      "word": "Parque Jurásico (Steven Spielberg, 1993)",
+      "hints": [
+        "Aventura de ciencia ficción sobre un parque temático con dinosaurios clonados.",
+        "Un grupo de visitantes descubre que los animales escapan de sus recintos.",
+        "Usa efectos digitales pioneros que combinaban con marionetas y animatrónica."
+      ]
+    },
+    {
+      "word": "Terminator 2: El juicio final (James Cameron, 1991)",
+      "hints": [
+        "Acción de ciencia ficción sobre un androide enviado a proteger a un niño del futuro.",
+        "Un robot de metal líquido persigue a un joven y a su madre en un viaje por el tiempo.",
+        "Su efecto de transformación de metal se convirtió en un hito de los efectos especiales."
+      ]
+    },
+    {
+      "word": "Alien (Ridley Scott, 1979)",
+      "hints": [
+        "Terror espacial sobre una tripulación que encuentra una criatura en una nave.",
+        "La tripulación de un carguero recoge una señal en un planeta desconocido.",
+        "Su protagonista, una oficial de la nave, se convirtió en un icono de la ciencia ficción."
+      ]
+    },
+    {
+      "word": "Blade Runner (Ridley Scott, 1982)",
+      "hints": [
+        "Ciencia ficción sobre un policía que caza androides en una ciudad lluviosa del futuro.",
+        "Su protagonista debe retirar a unos replicantes que han escapado de las colonias.",
+        "Su monólogo final sobre lágrimas en la lluvia es uno de los más citados."
+      ]
+    },
+    {
+      "word": "Matrix (Lana y Lilly Wachowski, 1999)",
+      "hints": [
+        "Acción de ciencia ficción sobre un programador que descubre que el mundo es una simulación.",
+        "Un hacker recibe la visita de una mujer que le revela una verdad inquietante.",
+        "Sus escenas de acción con cámara lenta crearon una imitación en todo el cine."
+      ]
+    },
+    {
+      "word": "Pulp Fiction (Quentin Tarantino, 1994)",
+      "hints": [
+        "Película de crimen con historias entrelazadas en una ciudad de California.",
+        "Varias historias se cruzan con un boxeador, dos sicarios y una pareja que atraca un local.",
+        "Su estructura desordenada y sus diálogos largos la hicieron célebre en los noventa."
+      ]
+    },
+    {
+      "word": "Reservoir Dogs (Quentin Tarantino, 1992)",
+      "hints": [
+        "Thriller sobre un atraco fallido que se narra con escenas no lineales.",
+        "Un grupo de criminales se conoce y planea un robo, pero algo sale muy mal.",
+        "Su escena de la oreja con música de la época es una de las más recordadas."
+      ]
+    },
+    {
+      "word": "Kill Bill: Volumen 1 (Quentin Tarantino, 2003)",
+      "hints": [
+        "Película de acción sobre una mujer que busca venganza contra su antiguo equipo de asesinos.",
+        "La protagonista despierta de un coma y decide cazar a los que la traicionaron.",
+        "Sus escenas de combate con espadas se inspiran en el cine de artes marciales."
+      ]
+    },
+    {
+      "word": "El bueno",
+      "hints": [
+        "Primera parte del título de un western italiano de Sergio Leone de 1966.",
+        "Describe al pistolero más sereno de un trío que persigue un tesoro durante una guerra.",
+        "En el trío de pistoleros, este personaje es el que lleva la mejor puntería en los duelos."
+      ]
+    },
+    {
+      "word": "el feo y el malo (Sergio Leone, 1966)",
+      "hints": [
+        "Segunda parte del título de un western de Sergio Leone, con tres pistoleros.",
+        "Describe a un personaje de mirada cruel y a un pistolero de pocas palabras en el trío.",
+        "Los tres protagonistas se disputan un botín escondido en un cementerio durante una guerra."
+      ]
+    },
+    {
+      "word": "La dolce vita (Federico Fellini, 1960)",
+      "hints": [
+        "Película de Federico Fellini sobre un periodista que recorre la vida nocturna de Roma.",
+        "Un periodista se mueve entre fiestas, escándalos y encuentros con la alta sociedad.",
+        "Su escena en una fuente de Roma con una actriz rubia es una de las imágenes más famosas del cine."
+      ]
+    },
+    {
+      "word": "Ocho y medio (Federico Fellini, 1963)",
+      "hints": [
+        "Película de Federico Fellini sobre un director de cine en plena crisis creativa.",
+        "Un director en dificultades mezcla recuerdos, sueños y su vida personal en un rodaje.",
+        "Su nombre alude a su número de películas hasta ese momento."
+      ]
+    },
+    {
+      "word": "Ciudadano Kane (Orson Welles, 1941)",
+      "hints": [
+        "Drama sobre un magnate de la prensa cuya vida se reconstruye tras su muerte.",
+        "Un periodista investiga el significado de una última palabra pronunciada por un millonario.",
+        "Su estructura en flashback y su uso de la profundidad de campo la convirtieron en un referente."
+      ]
+    },
+    {
+      "word": "Psicosis (Alfred Hitchcock, 1960)",
+      "hints": [
+        "Thriller de terror sobre un motel aislado y una mujer que desaparece en la ducha.",
+        "Una joven huye con dinero robado y se aloja en un motel dirigido por un hombre inquietante.",
+        "Su escena de la ducha y su música de cuerdas son muy recordadas."
+      ]
+    },
+    {
+      "word": "Los pájaros (Alfred Hitchcock, 1963)",
+      "hints": [
+        "Thriller de terror sobre aves que atacan a los habitantes de un pueblo costero.",
+        "Una joven llega a un pueblo costero y las aves empiezan a atacar a sus habitantes.",
+        "Sus efectos sonoros de aves y la escena del colegio son muy conocidos."
+      ]
+    },
+    {
+      "word": "La ventana indiscreta (Alfred Hitchcock, 1954)",
+      "hints": [
+        "Thriller sobre un fotógrafo que observa a sus vecinos desde su apartamento.",
+        "Un fotógrafo con la pierna escayolada vigila los movimientos de sus vecinos.",
+        "Casi toda la acción transcurre en un patio de vecinos y desde un cristal."
+      ]
+    },
+    {
+      "word": "Vértigo (Alfred Hitchcock, 1958)",
+      "hints": [
+        "Thriller psicológico sobre un exdetective con miedo a las alturas que sigue a una mujer.",
+        "Un antiguo policía acepta seguir a la esposa de un amigo y se obsesiona con ella.",
+        "Su secuencia con el zoom de la cámara y la sensación de caída es una de las más estudiadas del cine."
+      ]
+    },
+    {
+      "word": "Con faldas y a lo loco (Billy Wilder, 1959)",
+      "hints": [
+        "Comedia sobre dos músicos que escapan de la mafia disfrazados de mujeres.",
+        "Dos músicos sin trabajo se disfrazan para huir de unos gánsteres tras presenciar un crimen.",
+        "Su final con la famosa frase sobre la identidad es uno de los más citados de la comedia."
+      ]
+    },
+    {
+      "word": "El apartamento (Billy Wilder, 1960)",
+      "hints": [
+        "Comedia romántica sobre un empleado que presta su piso a sus jefes para ascender.",
+        "Un oficinista presta su casa a directivos para sus encuentros y se enamora de una ascensorista.",
+        "Ganó varios Óscar y es una de las comedias más recordadas del cine de los sesenta."
+      ]
+    },
+    {
+      "word": "Cantando bajo la lluvia (Stanley Donen, 1952)",
+      "hints": [
+        "Musical sobre el paso del cine mudo al sonoro en Hollywood.",
+        "Un actor de cine mudo enfrenta el cambio tecnológico con la ayuda de su amigo y de una actriz.",
+        "Su escena del protagonista bailando bajo un paraguas es una de las más reproducidas del cine."
+      ]
+    },
+    {
+      "word": "Sonrisas y lágrimas (Robert Wise, 1965)",
+      "hints": [
+        "Musical sobre una joven que se convierte en institutriz de siete niños en Austria.",
+        "Una novicia se va a trabajar a una casa con niños y trae la música a su vida.",
+        "Sus canciones sobre colinas y cantos se han hecho muy populares en todo el mundo."
+      ]
+    },
+    {
+      "word": "Lawrence de Arabia (David Lean, 1962)",
+      "hints": [
+        "Epopeya sobre un oficial británico que se une a los árabes durante la guerra mundial.",
+        "Un militar inglés se integra en una revuelta en el desierto contra el Imperio otomano.",
+        "Su fotografía de desiertos y su banda sonora son referentes del cine épico."
+      ]
+    },
+    {
+      "word": "Doctor Zhivago (David Lean, 1965)",
+      "hints": [
+        "Drama romántico ambientado en Rusia durante la revolución y la guerra civil.",
+        "Un médico y poeta vive un amor imposible con una mujer durante los años de la revolución.",
+        "Su tema musical con violín es uno de los más famosos del cine de los sesenta."
+      ]
+    },
+    {
+      "word": "El puente sobre el río Kwai (David Lean, 1957)",
+      "hints": [
+        "Drama bélico sobre prisioneros aliados que construyen un puente para un ejército enemigo.",
+        "Un oficial británico dirige a sus hombres para construir una estructura en la jungla.",
+        "Su tema musical con silbido se hizo famoso en todo el mundo."
+      ]
+    },
+    {
+      "word": "2001: Una odisea del espacio (Stanley Kubrick, 1968)",
+      "hints": [
+        "Ciencia ficción de Stanley Kubrick sobre la evolución humana y un monolito misterioso.",
+        "Un monolito aparece en distintas épocas y acompaña el viaje de una nave hacia Júpiter.",
+        "Su escena inicial con un hueso lanzado al aire se ha convertido en un icono del cine."
+      ]
+    },
+    {
+      "word": "La naranja mecánica (Stanley Kubrick, 1971)",
+      "hints": [
+        "Drama de Stanley Kubrick sobre un joven violento que se somete a un tratamiento.",
+        "Un joven de gustos violentos es sometido a un tratamiento para cambiar su conducta.",
+        "Su lenguaje inventado y su estética de vestuario la hicieron polémica y célebre."
+      ]
+    },
+    {
+      "word": "El resplandor (Stanley Kubrick, 1980)",
+      "hints": [
+        "Terror psicológico sobre un escritor que cuida un hotel aislado en invierno.",
+        "Una familia se queda sola en un hotel de montaña durante la temporada de nieve.",
+        "Su frase con la cabeza de una puerta se ha convertido en un icono del terror."
+      ]
+    },
+    {
+      "word": "Apocalypse Now (Francis Ford Coppola, 1979)",
+      "hints": [
+        "Drama bélico ambientado en la guerra de Vietnam, con un viaje por un río.",
+        "Un capitán recibe la misión de remontar un río para encontrar a un coronel rebelde.",
+        "Su rodaje fue tan complicado que dio lugar a un documental sobre la producción."
+      ]
+    },
+    {
+      "word": "Uno de los nuestros (Martin Scorsese, 1990)",
+      "hints": [
+        "Drama criminal sobre un joven que se integra en una banda mafiosa de Nueva York.",
+        "Un chico de barrio asciende en el mundo del crimen organizado durante años.",
+        "Su banda sonora de rock y su ritmo de montaje la hacen una de las más vibrantes del género."
+      ]
+    },
+    {
+      "word": "Taxi Driver (Martin Scorsese, 1976)",
+      "hints": [
+        "Drama sobre un taxista solitario de Nueva York que vive al margen de la sociedad.",
+        "Un conductor insomne recorre la ciudad de noche y observa su degradación.",
+        "Su protagonista se ha convertido en un icono de la soledad urbana."
+      ]
+    },
+    {
+      "word": "Toro salvaje (Martin Scorsese, 1980)",
+      "hints": [
+        "Biopic sobre un boxeador con temperamento violento y gran talento.",
+        "Un púgil se enfrenta a sus demonios personales mientras busca el título.",
+        "Su blanco y negro y sus escenas de combate son de las más elogiadas del cine."
+      ]
+    },
+    {
+      "word": "El irlandés (Martin Scorsese, 2019)",
+      "hints": [
+        "Drama criminal sobre un hombre que recuerda su vida como sicario de la mafia.",
+        "Un antiguo camionero cuenta sus años con un líder sindical desaparecido.",
+        "Utiliza técnicas de rejuvenecimiento digital para sus protagonistas en distintas etapas."
+      ]
+    },
+    {
+      "word": "Gladiator (Ridley Scott, 2000)",
+      "hints": [
+        "Épica sobre un general romano traicionado que se convierte en luchador en la arena.",
+        "Un militar es reducido a la esclavitud y lucha en un anfiteatro para vengar a su familia.",
+        "Su banda sonora con percusión y voces se ha convertido en un icono del cine épico."
+      ]
+    },
+    {
+      "word": "Braveheart (Mel Gibson, 1995)",
+      "hints": [
+        "Épica sobre un guerrero escocés que lidera una revuelta contra un rey inglés.",
+        "Un noble de las Tierras Altas se levanta contra la ocupación de su país.",
+        "Sus escenas de batalla con pintura azul de guerra son muy recordadas."
+      ]
+    },
+    {
+      "word": "El sexto sentido (M. Night Shyamalan, 1999)",
+      "hints": [
+        "Thriller psicológico sobre un niño que puede ver a personas fallecidas.",
+        "Un psicólogo infantil atiende a un niño que habla con espíritus de la casa.",
+        "Su final sorprendente es uno de los más comentados del cine de terror de los noventa."
+      ]
+    },
+    {
+      "word": "El silencio de los corderos (Jonathan Demme, 1991)",
+      "hints": [
+        "Thriller sobre una agente que consulta a un asesino caníbal para atrapar a otro criminal.",
+        "Una joven aprendiz de la policía visita a un psiquiatra preso para perseguir a un asesino.",
+        "Su personaje del psiquiatra caníbal es uno de los villanos más recordados del cine."
+      ]
+    },
+    {
+      "word": "Cadena perpetua (Frank Darabont, 1994)",
+      "hints": [
+        "Drama carcelario sobre un banquero injustamente condenado que traba amistad con otro preso.",
+        "Un hombre acusado del asesinato de su esposa se hace amigo de un recluso en una prisión.",
+        "Su final con una escena en una playa se ha convertido en un clásico del cine."
+      ]
+    },
+    {
+      "word": "Forrest Gump (Robert Zemeckis, 1994)",
+      "hints": [
+        "Drama y comedia sobre un hombre sencillo que vive hitos de la historia de Estados Unidos.",
+        "Un hombre con poca capacidad intelectual se encuentra con personajes clave de décadas enteras.",
+        "Su frase sobre una caja de bombones se ha vuelto muy citada."
+      ]
+    },
+    {
+      "word": "Regreso al futuro (Robert Zemeckis, 1985)",
+      "hints": [
+        "Ciencia ficción sobre un adolescente que viaja al pasado en un coche modificado.",
+        "Un joven viaja a los años cincuenta y debe asegurar que sus padres se conozcan.",
+        "Su coche deportivo transformado en máquina del tiempo es uno de los más icónicos del cine."
+      ]
+    },
+    {
+      "word": "Volver al futuro II (1989)",
+      "hints": [
+        "Segunda entrega de la trilogía de ciencia ficción sobre viajes en el tiempo.",
+        "Un joven regresa al porvenir y descubre que su vida se ha torcido en una línea temporal.",
+        "Presenta un porvenir lleno de coches voladores y patinetas aéreas."
+      ]
+    },
+    {
+      "word": "Volver al futuro III (1990)",
+      "hints": [
+        "Tercera entrega de la trilogía de ciencia ficción, ambientada en el Oeste estadounidense.",
+        "El protagonista se traslada al pasado lejano y se encuentra con un tren y un enemigo.",
+        "Cierra la historia con una máquina del tiempo que llega a un pueblo del siglo XIX."
+      ]
+    },
+    {
+      "word": "Back to the Future (ya, incluyo trilogía junta)",
+      "hints": [
+        "Trilogía de ciencia ficción sobre viajes en el tiempo y un adolescente y su científico amigo.",
+        "Un joven y un inventor excéntrico usan un vehículo que puede viajar a distintas épocas.",
+        "Sus tres entregas se estrenaron entre 1985 y 1990."
+      ]
+    },
+    {
+      "word": "Grease (1978)",
+      "hints": [
+        "Musical sobre el amor de verano entre dos jóvenes en un instituto de los años cincuenta.",
+        "Una pareja se reencuentra en el instituto y tiene que ajustar su relación con sus amigos.",
+        "Sus canciones pegadizas y su coreografía de baile se han vuelto populares en todo el mundo."
+      ]
+    },
+    {
+      "word": "Dirty Dancing (Emile Ardolino, 1987)",
+      "hints": [
+        "Romance y baile sobre una joven que aprende a bailar en un complejo vacacional.",
+        "Una adolescente se enamora de un profesor de baile en un hotel de montaña.",
+        "Su escena final de elevación en el aire se ha vuelto una de las más imitadas."
+      ]
+    },
+    {
+      "word": "Ghost (Jerry Zucker, 1990)",
+      "hints": [
+        "Romance y fantasía sobre un fallecido que cuida desde el más allá a su pareja.",
+        "Un hombre asesinado no puede dejar a su novia y recurre a una médium para comunicarse.",
+        "Su escena de alfarería con las manos entrelazadas es una de las más reconocidas."
+      ]
+    },
+    {
+      "word": "Pretty Woman (Garry Marshall, 1990)",
+      "hints": [
+        "Comedia romántica sobre una joven que es contratada por un hombre de negocios por unos días.",
+        "Un empresario contrata a una joven de la calle para acompañarle a eventos durante una semana.",
+        "Su escena en un descapotable por una avenida de Los Ángeles es una de las más recordadas."
+      ]
+    },
+    {
+      "word": "Notting Hill (Roger Michell, 1999)",
+      "hints": [
+        "Comedia romántica sobre una librera y un actor famoso en un barrio de Londres.",
+        "Una dependienta de una tienda de viajes se enamora de una estrella de cine en una calle de Londres.",
+        "Uno de sus temas musicales lo interpreta Ronan Keating."
+      ]
+    },
+    {
+      "word": "Love Actually (Richard Curtis, 2003)",
+      "hints": [
+        "Comedia coral sobre varias historias de amor entrelazadas en la Navidad londinense.",
+        "Un primer ministro, un escritor, un actor y varias parejas viven historias de amor en Londres.",
+        "Su escena con carteles en el aeropuerto es una de las más emotivas."
+      ]
+    },
+    {
+      "word": "Cuatro bodas y un funeral (Mike Newell, 1994)",
+      "hints": [
+        "Comedia romántica sobre un grupo de amigos que se reúne en varias bodas y un funeral.",
+        "Un inglés soltero asiste a varias celebraciones de enlace y busca el amor en distintas ceremonias.",
+        "Su tono de humor británico y su amor a primera vista la hicieron muy popular."
+      ]
+    },
+    {
+      "word": "El diario de Noa (Nick Cassavetes, 2004)",
+      "hints": [
+        "Drama romántico sobre una pareja de ancianos que se reencuentra en una residencia.",
+        "Un anciano con demencia recuerda el amor de su juventud mientras su esposa lee su historia.",
+        "Su estructura se basa en la lectura de un cuaderno escrito por el protagonista."
+      ]
+    },
+    {
+      "word": "Tres metros sobre el cielo (Fernando González Molina, 2010) – popular en España",
+      "hints": [
+        "Romance juvenil sobre un chico rebelde y una chica de buena familia en Barcelona.",
+        "Un joven impulsivo se enamora de una chica sensata en la ciudad condal.",
+        "Fue un fenómeno juvenil con una banda sonora de pop nacional."
+      ]
+    },
+    {
+      "word": "Los amantes pasajeros (Pedro Almodóvar, 2013)",
+      "hints": [
+        "Comedia de Pedro Almodóvar sobre un avión con problemas técnicos y pasajeros inusuales.",
+        "Un avión no puede aterrizar y su tripulación tiene que mantener entretenidos a los viajeros.",
+        "Su tono es de humor absurdo y se desarrolla casi por completo dentro del avión."
+      ]
+    },
+    {
+      "word": "Mujeres al borde de un ataque de nervios (Pedro Almodóvar, 1988)",
+      "hints": [
+        "Comedia de Pedro Almodóvar sobre una actriz abandonada que busca a su amante en Madrid.",
+        "Una actriz de doblaje intenta encontrar a su pareja mientras sus amigas la acompañan.",
+        "Su tono de comedia de enredo y su ritmo de sainete la hicieron célebre."
+      ]
+    },
+    {
+      "word": "Todo sobre mi madre (Pedro Almodóvar, 1999)",
+      "hints": [
+        "Drama de Pedro Almodóvar sobre una mujer que busca al padre de su hijo en Barcelona.",
+        "Una progenitora viuda viaja a Barcelona para encontrar a alguien del pasado de su hijo.",
+        "Ganó el Óscar a la mejor película extranjera y tiene un tono de homenaje a la mujer."
+      ]
+    },
+    {
+      "word": "Hable con ella (Pedro Almodóvar, 2002)",
+      "hints": [
+        "Drama de Pedro Almodóvar sobre dos hombres que cuidan a mujeres en coma.",
+        "Dos hombres se hacen amigos mientras cuidan a dos mujeres en un hospital.",
+        "Su escena de la danza en un teatro es una de las más comentadas del cine reciente."
+      ]
+    },
+    {
+      "word": "Volver (Pedro Almodóvar, 2006)",
+      "hints": [
+        "Drama de Pedro Almodóvar sobre tres generaciones de mujeres que se reencuentran en un pueblo manchego.",
+        "Una mujer regresa a su pueblo para cuidar a su tía y se reencuentra con su madre.",
+        "Su tema principal lo interpreta su protagonista."
+      ]
+    },
+    {
+      "word": "Dolor y gloria (Pedro Almodóvar, 2019)",
+      "hints": [
+        "Drama de Pedro Almodóvar sobre un director en crisis que repasa su vida y su infancia.",
+        "Un cineasta envejecido con problemas de salud recupera recuerdos de su juventud.",
+        "Su protagonista se parece en parte a la figura del autor y mezcla realidad y ficción."
+      ]
+    },
+    {
+      "word": "La mala educación (Pedro Almodóvar, 2004)",
+      "hints": [
+        "Drama de Pedro Almodóvar sobre dos amigos de la infancia que se reencuentran en Madrid.",
+        "Un director de cine recibe la visita de un antiguo compañero de colegio que le pide una historia.",
+        "Su estructura de historias encajadas la hace una de las más complejas del autor."
+      ]
+    },
+    {
+      "word": "Átame (Pedro Almodóvar, 1990)",
+      "hints": [
+        "Comedia negra de Pedro Almodóvar sobre un joven que secuestra a una actriz para que se enamore de él.",
+        "Un joven recién salido de un psiquiátrico secuestra a una actriz de cine y le propone matrimonio.",
+        "Su tono de comedia de enredo y su pasión la convirtieron en una polémica celebrada."
+      ]
+    },
+    {
+      "word": "La comunidad (Álex de la Iglesia, 2000)",
+      "hints": [
+        "Comedia negra sobre un grupo de vecinos que se enfrenta por la herencia de un piso.",
+        "Una finca de Madrid se convierte en un campo de batalla cuando alguien muere en ella.",
+        "Su tono de humor negro y su reparto coral la hicieron un éxito de taquilla."
+      ]
+    },
+    {
+      "word": "El día de la bestia (Álex de la Iglesia, 1995)",
+      "hints": [
+        "Comedia de terror sobre un cura que intenta invocar al diablo en Madrid.",
+        "Un sacerdote con afición al ocultismo busca el lugar de nacimiento del anticristo en la capital.",
+        "Su tono de humor negro y su parodia religiosa la hacen una de las más recordadas del cine español."
+      ]
+    },
+    {
+      "word": "La isla mínima (Alberto Rodríguez, 2014)",
+      "hints": [
+        "Thriller policial sobre dos policías que investigan unos crímenes en las marismas del Guadalquivir.",
+        "Dos agentes llegan a un pueblo de marisma para resolver la desaparición de unas jóvenes.",
+        "Está ambientada en los años ochenta, en plena transición española."
+      ]
+    },
+    {
+      "word": "Celda 211 (Daniel Monzón, 2009)",
+      "hints": [
+        "Drama carcelario sobre un funcionario que se encuentra con un preso amotinado.",
+        "Un nuevo funcionario de prisiones queda atrapado en un cuarto durante un motín.",
+        "Su tensión se mantiene casi todo el tiempo dentro de una prisión."
+      ]
+    },
+    {
+      "word": "Mientras dure la guerra (Alejandro Amenábar, 2019)",
+      "hints": [
+        "Drama histórico sobre un intelectual que vive los primeros meses de la guerra civil.",
+        "Un escritor de prestigio afronta las tensiones del conflicto civil en Salamanca.",
+        "Su protagonista se inspira en una figura pública de la cultura española."
+      ]
+    },
+    {
+      "word": "Mar adentro (Alejandro Amenábar, 2004)",
+      "hints": [
+        "Drama sobre un hombre tetrapléjico que lucha por el derecho a morir.",
+        "Un marinero que quedó paralizado tras un accidente pide legalmente el derecho a decidir su final.",
+        "Ganó un Óscar a la mejor película extranjera y un Goya a la mejor película."
+      ]
+    },
+    {
+      "word": "Los otros (Alejandro Amenábar, 2001)",
+      "hints": [
+        "Thriller de terror sobre una madre que vive con sus hijos en una casa en la que hay algo extraño.",
+        "Una madre aislada en una mansión con sus hijos empieza a sospechar de unos visitantes.",
+        "Su giro final es uno de los más sorprendentes del cine de terror español."
+      ]
+    },
+    {
+      "word": "Abre los ojos (Alejandro Amenábar, 1997)",
+      "hints": [
+        "Thriller psicológico sobre un joven con una vida difícil que sufre un accidente.",
+        "Un hombre atractivo sufre un accidente que altera su realidad y su percepción del tiempo.",
+        "Fue la base de un remake de Hollywood con otro título en inglés."
+      ]
+    },
+    {
+      "word": "Tesis (Alejandro Amenábar, 1996)",
+      "hints": [
+        "Thriller sobre una estudiante de cine que investiga un caso de violencia en un grabado.",
+        "Una joven de cine descubre una grabación de una muerte violenta en su facultad.",
+        "Es el primer largometraje de su director, y fue un éxito de crítica."
+      ]
+    },
+    {
+      "word": "El orfanato (J.A. Bayona, 2007)",
+      "hints": [
+        "Terror de J.A. Bayona sobre una mujer que vuelve a la casa donde creció.",
+        "Una mujer regresa a un antiguo internado con su marido y su hijo, que tiene un amigo invisible.",
+        "Su producción está ligada a un nombre de terror de Guillermo del Toro."
+      ]
+    },
+    {
+      "word": "Lo imposible (J.A. Bayona, 2012)",
+      "hints": [
+        "Drama de J.A. Bayona sobre una familia que sobrevive a un tsunami en Tailandia.",
+        "Una familia de turistas es separada por una gran ola en un hotel de un país asiático.",
+        "Se basa en la historia real de una familia y en el tsunami de 2004."
+      ]
+    },
+    {
+      "word": "Un monstruo viene a verme (J.A. Bayona, 2016)",
+      "hints": [
+        "Fantasía de J.A. Bayona sobre un niño que recibe la visita de un árbol gigante.",
+        "Un niño que enfrenta la enfermedad de su progenitora recibe por la noche la visita de una criatura.",
+        "Está basada en una novela de Patrick Ness y tiene una animación de la criatura muy elaborada."
+      ]
+    },
+    {
+      "word": "REC (Jaume Balagueró y Paco Plaza, 2007)",
+      "hints": [
+        "Terror en formato de cámara en mano sobre una periodista que entra en un bloque de viviendas.",
+        "Una reportera graba la intervención de los bomberos en un edificio y todo se complica.",
+        "Su final encerrado en un piso ha sido imitado por muchas películas posteriores."
+      ]
+    },
+    {
+      "word": "Balada triste de trompeta (Álex de la Iglesia, 2010)",
+      "hints": [
+        "Comedia negra sobre dos payasos que se enfrentan por una mujer en plena guerra civil.",
+        "Un payaso se enfrenta a otro por una trapecista en una guerra civil con mucha violencia.",
+        "Su tono de humor negro y su estética circense la hacen un título muy singular."
+      ]
+    },
+    {
+      "word": "Las brujas de Zugarramurdi (Álex de la Iglesia, 2013)",
+      "hints": [
+        "Comedia de terror sobre un grupo de atracadores que acaba en un pueblo de brujas.",
+        "Un grupo de ladrones huye y llega a un pueblo navarro con una leyenda terrible.",
+        "Su tono de humor negro y su parodia de la brujería la hacen muy particular."
+      ]
+    },
+    {
+      "word": "El espinazo del diablo (Guillermo del Toro, 2001, coproducción España-México)",
+      "hints": [
+        "Terror en un orfanato de la guerra civil, con un fantasma en el patio.",
+        "Un niño llega a un internado durante la contienda y descubre una presencia extraña en el edificio.",
+        "Su director también firma El laberinto del fauno, con un ambiente de posguerra."
+      ]
+    },
+    {
+      "word": "El laberinto del fauno (Guillermo del Toro, 2006)",
+      "hints": [
+        "Fantasía y drama ambientados en la posguerra española, con una niña que descubre un mundo mágico.",
+        "Una niña llega con su madre a un campamento militar y descubre un mundo de criaturas.",
+        "Su protagonista se enfrenta a un capitán cruel y a un mundo de criaturas mágicas."
+      ]
+    },
+    {
+      "word": "Blancanieves (Pablo Berger, 2012)",
+      "hints": [
+        "Versión muda y en blanco y negro del cuento de hadas en la España de los años veinte.",
+        "Una joven torera sufre la maldad de su madrastra en una versión silente del cuento.",
+        "Su estética de cine mudo y su protagonista de torera la hacen única."
+      ]
+    },
+    {
+      "word": "Todos lo saben (Asghar Farhadi, 2018, rodada en España)",
+      "hints": [
+        "Thriller familiar del director iraní Asghar Farhadi, rodado en España.",
+        "Una mujer regresa a su pueblo natal para la boda de su hermana y el secreto familiar reaparece.",
+        "Protagonizada por Penélope Cruz y Javier Bardem, con actores de primera fila."
+      ]
+    },
+    {
+      "word": "Ocho apellidos vascos (Emilio Martínez-Lázaro, 2014)",
+      "hints": [
+        "Comedia de Emilio Martínez-Lázaro sobre un andaluz que se enamora de una vasca.",
+        "Un sevillano viaja al norte del país y debe fingir que es de la zona para conquistar a una chica.",
+        "Fue uno de los mayores éxitos de taquilla del cine español."
+      ]
+    },
+    {
+      "word": "Ocho apellidos catalanes (Emilio Martínez-Lázaro, 2015)",
+      "hints": [
+        "Comedia de Emilio Martínez-Lázaro, continuación de una comedia sobre diferencias regionales.",
+        "Una pareja andaluza se traslada a la otra región del noreste y debe enfrentarse a la familia de su novio.",
+        "Es la continuación de una comedia de gran éxito en la taquilla."
+      ]
+    },
+    {
+      "word": "Kiki",
+      "hints": [
+        "Título de una comedia de Paco León sobre relaciones de pareja de 2016.",
+        "Es el nombre de una protagonista de una comedia con muchos malentendidos.",
+        "Forma parte de un título que combina un nombre propio con una expresión sobre el amor."
+      ]
+    },
+    {
+      "word": "el amor se hace (Paco León, 2016)",
+      "hints": [
+        "Segunda parte del título de una comedia de Paco León de 2016.",
+        "Expresa la idea de que el romance se construye con esfuerzo.",
+        "Es la parte del título que habla del sentimiento de pareja, en tono de comedia coral."
+      ]
+    },
+    {
+      "word": "La llamada (Javier Calvo y Javier Ambrossi, 2017)",
+      "hints": [
+        "Comedia de Javier Calvo y Javier Ambrossi sobre una familia que organiza una fiesta para una llamada.",
+        "Dos jóvenes esperan una noticia importante y su familia se ve envuelta en un caos.",
+        "Es un musical con canciones y un tono de comedia romántica."
+      ]
+    },
+    {
+      "word": "Campeones (Javier Fesser, 2018)",
+      "hints": [
+        "Comedia de Javier Fesser sobre un entrenador que tiene que dirigir un equipo de personas con discapacidad.",
+        "Un entrenador profesional es condenado a entrenar a un equipo de personas con discapacidad intelectual.",
+        "Fue un gran éxito de taquilla y se basó en una historia real."
+      ]
+    },
+    {
+      "word": "Campeonex (Javier Fesser, 2023)",
+      "hints": [
+        "Comedia de Javier Fesser, secuela de una película de deporte con personas con discapacidad.",
+        "Un grupo de atletas con discapacidad participa en una competición con un entrenador.",
+        "Es la continuación del éxito de la película de deporte con el mismo espíritu."
+      ]
+    },
+    {
+      "word": "Amanece",
+      "hints": [
+        "Primera palabra del título de una comedia de José Luis Cuerda de 1989.",
+        "Es un verbo que alude al inicio del día y a la luz de la mañana.",
+        "Es el comienzo de una expresión que suele añadir una frase con tono de humor rural."
+      ]
+    },
+    {
+      "word": "que no es poco (José Luis Cuerda, 1989)",
+      "hints": [
+        "Segunda parte del título de una comedia de José Luis Cuerda de 1989.",
+        "Remata una expresión con la idea de que algo es valioso o considerable.",
+        "Completa un refrán que destaca una situación con tono de humor rural."
+      ]
+    },
+    {
+      "word": "El bosque animado (José Luis Cuerda, 1987)",
+      "hints": [
+        "Fantasía de José Luis Cuerda sobre un hombre que encuentra un bosque con vida propia.",
+        "Un leñador descubre una arboleda que cobra vida y se mueve por la naturaleza.",
+        "Es una película de dibujos con tono de fábula y música tradicional."
+      ]
+    },
+    {
+      "word": "La lengua de las mariposas (José Luis Cuerda, 1999)",
+      "hints": [
+        "Drama de José Luis Cuerda sobre un maestro y un niño en la Galicia de la guerra civil.",
+        "Un maestro de un pueblo gallego se enfrenta a la guerra civil junto a un alumno.",
+        "Su historia de amistad y de aprendizaje está llena de ternura y de nostalgia."
+      ]
+    },
+    {
+      "word": "Asignatura aprobada (José Luis Garci, 1987)",
+      "hints": [
+        "Comedia dramática de José Luis Garci sobre un periodista que vuelve a su escuela de juventud.",
+        "Un hombre maduro recuerda su juventud mientras enfrenta la nostalgia del pasado.",
+        "El mismo director firmó El crack, un thriller policial."
+      ]
+    },
+    {
+      "word": "El crack (José Luis Garci, 1981)",
+      "hints": [
+        "Thriller policial de José Luis Garci sobre un inspector que investiga una serie de asesinatos.",
+        "Un inspector de policía debe resolver un caso que se complica con un chantaje.",
+        "Su trama de intriga y su ambiente de Madrid la hicieron una referencia del cine policiaco español."
+      ]
+    },
+    {
+      "word": "El viaje a ninguna parte (Fernando Fernán Gómez, 1986)",
+      "hints": [
+        "Drama de Fernando Fernán Gómez sobre una compañía de cómicos que recorre pueblos.",
+        "Una compañía de teatro itinerante recorre pueblos de España durante la posguerra.",
+        "Es una mirada nostálgica al mundo de los cómicos y a la vida de provincias."
+      ]
+    },
+    {
+      "word": "Belle Époque (Fernando Trueba, 1992)",
+      "hints": [
+        "Comedia romántica de Fernando Trueba ambientada en la España de la Segunda República.",
+        "Un desertor del ejército llega a casa de un pintor y se enamora de sus cuatro hijas.",
+        "Ganó el Óscar a la mejor película extranjera y es una comedia de época muy querida."
+      ]
+    },
+    {
+      "word": "La niña de tus ojos (Fernando Trueba, 1998)",
+      "hints": [
+        "Drama de Fernando Trueba sobre un director de cine que rueda en la España de la posguerra.",
+        "Un grupo de cineastas viaja a la Alemania nazi para filmar una película musical.",
+        "Su tono de comedia y drama se mezcla con el cine dentro del cine."
+      ]
+    },
+    {
+      "word": "El amor brujo (Carlos Saura, 1986)",
+      "hints": [
+        "Película musical de Carlos Saura basada en el ballet de Manuel de Falla.",
+        "Una joven se enfrenta a un espíritu que se interpone entre ella y su nuevo amor, con baile flamenco.",
+        "Su coreografía de flamenco y su estética de montaje son célebres."
+      ]
+    },
+    {
+      "word": "Carmen (Carlos Saura, 1983)",
+      "hints": [
+        "Película musical de Carlos Saura sobre un grupo de bailarines que prepara un montaje de la ópera.",
+        "Un coreógrafo prepara un espectáculo de baile con su pareja y se enamora de una bailarina.",
+        "Su escena de baile en un almacén es una de las más recordadas del cine español."
+      ]
+    },
+    {
+      "word": "Cría cuervos (Carlos Saura, 1976)",
+      "hints": [
+        "Drama de Carlos Saura sobre tres hermanas que viven con su padre en una casa familiar.",
+        "Una niña observa la vida de su familia con el recuerdo de su madre fallecida.",
+        "Su título procede de un refrán sobre el cuidado de las aves que se vuelve contra quien las cría."
+      ]
+    },
+    {
+      "word": "La caza (Carlos Saura, 1966)",
+      "hints": [
+        "Drama de Carlos Saura sobre tres amigos que salen de caza en una zona de la meseta.",
+        "Tres hombres que se conocen desde la guerra salen de caza y sus tensiones afloran.",
+        "Es una metáfora sobre la violencia y el pasado de la guerra civil española."
+      ]
+    }
+  ]
+}

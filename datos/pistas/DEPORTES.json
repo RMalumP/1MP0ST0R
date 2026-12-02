@@ -1,0 +1,766 @@
+{
+  "id": "DEPORTES",
+  "name": "DEPORTES",
+  "words": [
+    {
+      "word": "Fútbol (11 jugadores)",
+      "hints": [
+        "Deporte de equipo más seguido del mundo, que se juega con un balón y sin usar las manos.",
+        "Dos equipos de once personas intentan meter el balón en la portería rival.",
+        "Solo el portero puede tocar el balón con las manos dentro de su área."
+      ]
+    },
+    {
+      "word": "Fútbol sala (fútbol de salón)",
+      "hints": [
+        "Variante del fútbol que se juega en pista cubierta, con balón de bote más lento.",
+        "Se juega en pista cubierta con equipos de cinco jugadores de campo.",
+        "Sus cambios son ilimitados y el balón bota menos, lo que favorece el control."
+      ]
+    },
+    {
+      "word": "Baloncesto (basketball)",
+      "hints": [
+        "Deporte de canasta en el que se encesta un balón por encima del aro.",
+        "Se juega con equipos de cinco, en pistas con un tablero y un aro de metal.",
+        "Su inventor usó originalmente cestas de melocotón clavadas en una pared."
+      ]
+    },
+    {
+      "word": "Tenis (individual o dobles)",
+      "hints": [
+        "Deporte de raqueta en el que se golpea la pelota por encima de una red.",
+        "Se juega en una pista dividida por una red, con dos jugadores o cuatro.",
+        "Sus puntuaciones usan los valores 15, 30 y 40, y el marcador tiene juegos y sets."
+      ]
+    },
+    {
+      "word": "Atletismo (carreras, saltos, lanzamientos)",
+      "hints": [
+        "Conjunto de pruebas de correr, saltar y lanzar que se practica en un estadio.",
+        "Incluye pruebas de velocidad, resistencia, altura y distancia.",
+        "Su prueba reina es el decatlón, que combina diez pruebas distintas a lo largo de dos días."
+      ]
+    },
+    {
+      "word": "Natación (piscina o aguas abiertas)",
+      "hints": [
+        "Deporte en el que se nada con estilos como crol, espalda, braza o mariposa.",
+        "Sus pruebas de cuatro estilos se nadan en pistas de 50 o 25 metros según el recinto.",
+        "Un nadador estadounidense acumula el mayor número de medallas olímpicas de la historia."
+      ]
+    },
+    {
+      "word": "Ciclismo (ruta, pista, mountain bike)",
+      "hints": [
+        "Deporte que se practica sobre dos ruedas impulsadas por el propio cuerpo.",
+        "Puede hacerse en carretera, en un velódromo cubierto o por caminos de tierra.",
+        "Uno de sus grandes premios se disputa cada julio y dura tres semanas."
+      ]
+    },
+    {
+      "word": "Motociclismo (velocidad, motocross)",
+      "hints": [
+        "Deporte de velocidad sobre motos de competición en circuitos y caminos.",
+        "Se disputa en circuitos asfaltados y en pistas de tierra con saltos.",
+        "Su campeonato mundial de rapidez se disputa en varias categorías de cilindrada."
+      ]
+    },
+    {
+      "word": "Fórmula 1 (automovilismo de monoplazas)",
+      "hints": [
+        "Competición reina del automovilismo, con coches de alto rendimiento en circuitos de todo el mundo.",
+        "Sus coches tienen ruedas descubiertas y alerones muy aerodinámicos.",
+        "En los cambios de neumáticos, los equipos pueden tardar apenas unos segundos."
+      ]
+    },
+    {
+      "word": "Rally (automovilismo de etapas)",
+      "hints": [
+        "Carrera de automóviles por carreteras abiertas y caminos, cronometrada por tramos.",
+        "Los pilotos salen de uno en uno y el tiempo se suma en tramos especiales.",
+        "Su navegante lee un cuaderno de notas con instrucciones sobre cada curva."
+      ]
+    },
+    {
+      "word": "Boxeo (combate de puños)",
+      "hints": [
+        "Deporte de combate con guantes en el que se golpea al rival con los puños.",
+        "Los púgiles luchan en asaltos dentro de un cuadrilátero de cuerdas, vigilados por un árbitro.",
+        "Un enfrentamiento termina por nocaut, por puntos o por abandono del rival."
+      ]
+    },
+    {
+      "word": "Artes marciales mixtas (MMA, Ultimate Fighting)",
+      "hints": [
+        "Combate que mezcla técnicas de lucha, boxeo y patadas, dentro de una jaula o ring.",
+        "Los luchadores usan guantes ligeros y pueden hacer agarres, derribos y golpes en el suelo.",
+        "Su gran organización se llama UFC y nació en 1993."
+      ]
+    },
+    {
+      "word": "Judo (arte marcial olímpico)",
+      "hints": [
+        "Arte marcial olímpico que busca derribar al rival con agarres y proyecciones.",
+        "Se practica sobre un tatami con cinturón, y se gana por ippon o por puntos.",
+        "Su fundador, Jigoro Kano, lo creó a partir de técnicas de jiu-jitsu clásico."
+      ]
+    },
+    {
+      "word": "Karate (arte marcial, disciplina de katas y kumite)",
+      "hints": [
+        "Arte marcial japonés de golpes con manos y pies, con formas de movimiento y combates.",
+        "Sus cinturones de colores marcan el grado del practicante en la mayoría de escuelas.",
+        "Su origen está en Okinawa, donde se mezclaban técnicas chinas con tradiciones locales."
+      ]
+    },
+    {
+      "word": "Taekwondo (arte marcial de patadas)",
+      "hints": [
+        "Arte marcial coreano centrado en patadas rápidas y precisas.",
+        "Sus combates puntúan según el impacto de golpes de pie en el peto y en la cabeza.",
+        "Es deporte olímpico desde 2000, y su nombre combina palabras que significan pie y puño."
+      ]
+    },
+    {
+      "word": "Esgrima (sable, florete, espada)",
+      "hints": [
+        "Deporte de combate con armas blancas, con toques registrados por un sistema eléctrico.",
+        "Los toques se registran con un cable conectado a un sistema eléctrico en la ropa.",
+        "Sus tres armas tienen reglas distintas sobre dónde se puede dar el toque."
+      ]
+    },
+    {
+      "word": "Lucha libre olímpica (lucha grecorromana y estilo libre)",
+      "hints": [
+        "Deporte de combate cuerpo a cuerpo que se practica sin golpes ni patadas.",
+        "Los encuentros se disputan sobre una colchoneta circular y se gana por caídas o puntos.",
+        "Su tradición llega a la antigua Grecia, donde ya estaba presente en los Juegos."
+      ]
+    },
+    {
+      "word": "Halterofilia (levantamiento de pesas olímpico)",
+      "hints": [
+        "Deporte olímpico en el que se levanta una barra cargada con discos en dos movimientos.",
+        "La barra cargada con discos se eleva del suelo y se clasifica por categorías de peso corporal.",
+        "Sus dos movimientos clásicos son el arranque y el dos tiempos, de explosión y fuerza."
+      ]
+    },
+    {
+      "word": "Gimnasia artística (ejercicios de suelo, salto, barras, etc.)",
+      "hints": [
+        "Deporte de ejercicios sobre aparatos y suelo con acrobacias y equilibrio.",
+        "Se evalúan con puntuaciones por dificultad y ejecución, y el jurado es clave.",
+        "Su nombre procede de una palabra griega que significa desnudo."
+      ]
+    },
+    {
+      "word": "Gimnasia rítmica (con aro, pelota, cinta, etc.)",
+      "hints": [
+        "Deporte de gimnasia con aparatos manuales y coreografías musicales.",
+        "Las deportistas trabajan con aro, mazas, cuerda o balón, siempre con música.",
+        "Solo participan mujeres en su modalidad olímpica, y sus rutinas duran alrededor de un minuto y medio."
+      ]
+    },
+    {
+      "word": "Patinaje artístico (sobre hielo)",
+      "hints": [
+        "Deporte sobre hielo en el que se combinan saltos, giros y coreografías con música.",
+        "Los saltos se puntúan según su dificultad, y las parejas hacen levantamientos.",
+        "El salto axel lleva el nombre de un deportista noruego de finales del siglo XIX."
+      ]
+    },
+    {
+      "word": "Patinaje de velocidad (sobre hielo)",
+      "hints": [
+        "Deporte sobre hielo en el que los patinadores compiten en carreras contra el reloj.",
+        "Corren en pistas ovaladas, con curvas cerradas y rapidez superior a los 50 km/h.",
+        "Los deslizadores se inclinan en las curvas y usan un traje ajustado y casco."
+      ]
+    },
+    {
+      "word": "Hockey sobre hielo (en pista de hielo)",
+      "hints": [
+        "Deporte de equipo en pista de hielo, con palos curvos y un disco de goma.",
+        "Se juega con seis jugadores por equipo y el disco de goma se impulsa con un palo.",
+        "Sus partidos se dividen en tres periodos y tienen un portero con máscara."
+      ]
+    },
+    {
+      "word": "Hockey sobre césped (hierba)",
+      "hints": [
+        "Deporte de equipo con palo curvo y pelota, que se juega en un campo de hierba.",
+        "Cada equipo tiene once jugadores y el palo solo puede golpear la pelota por un lado.",
+        "Su pelota es dura y se impulsa con el lado plano del palo."
+      ]
+    },
+    {
+      "word": "Hockey patines (so ruedas)",
+      "hints": [
+        "Deporte de equipo sobre patines de ruedas con un bastón y una pelota pequeña.",
+        "Se juega con cinco jugadores de campo y un portero, sobre una pista de cemento.",
+        "Tiene una pista rodeada por barandillas que sirven de banda."
+      ]
+    },
+    {
+      "word": "Waterpolo (deporte acuático con pelota)",
+      "hints": [
+        "Deporte acuático de equipo con un balón y porterías, nadando sin tocar el fondo.",
+        "Se juega en piscina con dos porterías, y cada equipo tiene siete jugadores en el agua.",
+        "Sus partidos duran cuatro periodos de ocho minutos."
+      ]
+    },
+    {
+      "word": "Voleibol (equipos de seis)",
+      "hints": [
+        "Deporte de equipo en el que el balón se golpea sobre una red sin dejarlo caer.",
+        "Cada conjunto tiene seis jugadores y los puntos se ganan sin dejar caer el balón al suelo.",
+        "Los jugadores rotan de posición cada vez que recuperan el saque."
+      ]
+    },
+    {
+      "word": "Voleibol playa (dos contra dos)",
+      "hints": [
+        "Variante del voleibol en arena, con parejas que juegan en un campo pequeño.",
+        "Cada lado lo ocupan dos jugadores, y no hay cambios de posición como en pista.",
+        "Sus partidos se juegan al mejor de tres sets, y el viento influye en el saque."
+      ]
+    },
+    {
+      "word": "Beisbol (bate y pelota)",
+      "hints": [
+        "Deporte de bate y pelota en el que un lanzador intenta eliminar al bateador.",
+        "Se juega en un diamante de cuatro bases, con nueve jugadores por equipo.",
+        "Cada carrera se puntúa al recorrer las cuatro bases, y el juego se divide en entradas."
+      ]
+    },
+    {
+      "word": "Sóftbol (variante del béisbol)",
+      "hints": [
+        "Variante del beisbol jugada con pelota más grande y campo más pequeño.",
+        "Los lanzamientos se hacen con el brazo por debajo del hombro, con pelota más grande.",
+        "Estuvo en los Juegos Olímpicos en algunas ediciones y se practica en muchos países."
+      ]
+    },
+    {
+      "word": "Squash (pelota contra pared en una sala cerrada)",
+      "hints": [
+        "Deporte de raqueta en el que dos jugadores golpean una pelota contra las paredes de una sala cerrada.",
+        "Se juega con raquetas de cabeza pequeña, en una cancha de cuatro muros.",
+        "Su nombre alude al sonido que hace la bola al aplastarse en el muro."
+      ]
+    },
+    {
+      "word": "Bádminton (volante y raqueta)",
+      "hints": [
+        "Deporte de raqueta con un volante que se golpea por encima de una red alta.",
+        "El proyectil es de plumas o plástico y debe caer dentro de la pista del rival.",
+        "Es uno de los deportes con golpes más rápidos, y sus remates superan los 300 km/h."
+      ]
+    },
+    {
+      "word": "Pádel (pala y pelota en recinto acristalado)",
+      "hints": [
+        "Deporte de raqueta sin cordaje, con pala agujereada en pistas rodeadas de cristal.",
+        "Se juega en parejas, en pistas rodeadas de cristal y muros que rebotan la bola.",
+        "Se inventó en Acapulco en 1969, según la versión más extendida."
+      ]
+    },
+    {
+      "word": "Pelota vasca (modalidades de frontón)",
+      "hints": [
+        "Juego tradicional del País Vasco con pelota dura y varias modalidades de frontón.",
+        "Su variante más conocida usa una cesta curva llamada cesta punta.",
+        "Se juega con una bola de goma dura que puede viajar a gran velocidad."
+      ]
+    },
+    {
+      "word": "Raquetas de frontón (raqueta en frontón)",
+      "hints": [
+        "Modalidad de pelota en la que se usa una raqueta para golpear sobre un frontón.",
+        "Es una modalidad de pala de la familia de la pelota vasca, con un palo de madera.",
+        "Sus jugadores dan efectos a la pelota para dificultar la devolución del rival."
+      ]
+    },
+    {
+      "word": "Frontón (cancha de pelota vasca)",
+      "hints": [
+        "Recinto de pared lisa y suelo plano donde se juega a la pelota vasca.",
+        "Es un espacio cerrado en tres lados, con una pared de rebote de piedra o hormigón.",
+        "Muchos pueblos del norte de España tienen uno en su plaza, donde se celebran partidos."
+      ]
+    },
+    {
+      "word": "Esquí alpino (descenso, slalom)",
+      "hints": [
+        "Modalidad de esquí en la que se baja por pistas de nieve con puertas y curvas.",
+        "Los deportistas pasan entre banderas o puertas marcadas en la pista.",
+        "Su gran cita son los Juegos Olímpicos de invierno, con pruebas de velocidad y técnica."
+      ]
+    },
+    {
+      "word": "Esquí nórdico (fondo, salto, combinada nórdica)",
+      "hints": [
+        "Familia de modalidades de esquí de fondo y salto, con talón libre en los esquís.",
+        "Incluye pruebas de resistencia por llano de varios kilómetros y vuelos desde una rampa.",
+        "Nació como medio de transporte en invierno en los países escandinavos."
+      ]
+    },
+    {
+      "word": "Esquí de fondo (largos recorridos)",
+      "hints": [
+        "Modalidad de esquí en la que se recorren largas distancias por terreno llano y en subidas.",
+        "Las tablas van paralelas y se impulsan con los bastones en cada zancada.",
+        "Las pistas tienen dos surcos de nieve marcados, donde se desliza el material."
+      ]
+    },
+    {
+      "word": "Snowboard (tabla en nieve)",
+      "hints": [
+        "Deporte de nieve que se practica de pie sobre una tabla única.",
+        "Sus modalidades incluyen el halfpipe, con rampas en forma de tubo.",
+        "Sus practicantes se llaman boarders y calzan botas fijadas a la plancha."
+      ]
+    },
+    {
+      "word": "Salto de esquí (trampolín)",
+      "hints": [
+        "Modalidad de esquí en la que se vuela desde una rampa y se busca la mayor distancia.",
+        "Se puntúa por la distancia de vuelo y por el estilo al aterrizar.",
+        "Los atletas vuelan con sus tablas en forma de V, buscando la mayor sustentación."
+      ]
+    },
+    {
+      "word": "Biatlón (esquí de fondo + tiro)",
+      "hints": [
+        "Combinación de esquí de fondo y tiro, con paradas para disparar.",
+        "Recorren un circuito y se detienen para disparar con carabina sobre dianas.",
+        "Quien falla un disparo debe recorrer una penalización en la pista, perdiendo tiempo."
+      ]
+    },
+    {
+      "word": "Combinada nórdica (salto + esquí de fondo)",
+      "hints": [
+        "Prueba de dos partes con salto y carrera de fondo sobre esquís.",
+        "Las puntuaciones del vuelo determinan la salida de la carrera de resistencia.",
+        "Su nombre une dos disciplinas que suelen entrenarse por separado."
+      ]
+    },
+    {
+      "word": "Curling (piedra sobre hielo con escobas)",
+      "hints": [
+        "Deporte de precisión sobre hielo en el que se deslizan piedras hacia una diana.",
+        "Cada equipo tiene cuatro jugadores y cada uno lanza dos rocas por ronda.",
+        "Se originó en Escocia, donde se practicaba desde hace siglos en estanques helados."
+      ]
+    },
+    {
+      "word": "Bobsleigh (trineo de carreras en hielo)",
+      "hints": [
+        "Deporte de velocidad en trineo multiplaza que baja por una pista de hielo con curvas.",
+        "Su pista tiene curvas peraltadas y se toman a gran velocidad.",
+        "Los atletas empujan el vehículo en los primeros metros antes de subirse a él."
+      ]
+    },
+    {
+      "word": "Skeleton (trineo boca abajo)",
+      "hints": [
+        "Deporte de trineo en el que el deportista baja boca abajo, de cabeza, en una pista de hielo.",
+        "Se baja por una pista de hielo con curvas, sujetándose el vehículo con las manos.",
+        "Se practica en la misma pista que el bobsleigh, con cascos de protección."
+      ]
+    },
+    {
+      "word": "Luge (trineo individual)",
+      "hints": [
+        "Deporte de trineo individual en el que el deportista va tumbado de espaldas, con los pies por delante.",
+        "Pueden alcanzar gran velocidad, y se usan guantes y botas con agarres para dirigir.",
+        "Su nombre viene del francés, y se compite solo o por parejas."
+      ]
+    },
+    {
+      "word": "Surf (tabla sobre olas)",
+      "hints": [
+        "Deporte acuático en el que el practicante se desliza de pie sobre una tabla en la ola.",
+        "Se cabalga una ola de pie, en equilibrio, para ganar velocidad y hacer maniobras.",
+        "Su origen está en Polinesia, donde los nativos se deslizaban por troncos."
+      ]
+    },
+    {
+      "word": "Bodyboard (tabla corta en olas)",
+      "hints": [
+        "Deporte de olas en el que se cabalga tumbado o de rodillas sobre una tabla corta.",
+        "Se cabalga una ola tumbado, sobre una plancha ligera de poco tamaño.",
+        "Su plancha fue inventada en los años setenta por un surfista estadounidense."
+      ]
+    },
+    {
+      "word": "Kitesurf (cometa y tabla)",
+      "hints": [
+        "Deporte acuático que combina una cometa tirada por el viento con una tabla.",
+        "Se desplaza sobre el agua con una plancha y un ala volante que tira del cuerpo.",
+        "Los kiters aprovechan el viento para saltar y dar piruetas en el aire."
+      ]
+    },
+    {
+      "word": "Windsurf (vela y tabla)",
+      "hints": [
+        "Deporte acuático de tabla con vela sujeta a un mástil que se maniobra con las manos.",
+        "El velista se mueve sobre la plancha y cambia el rumbo inclinando el aparejo.",
+        "Se inventó en los años sesenta uniendo una plancha con un velamen."
+      ]
+    },
+    {
+      "word": "Vela (deporte náutico)",
+      "hints": [
+        "Deporte náutico en el que un barco se mueve impulsado por el viento a través de velas.",
+        "Hay regatas en barcos de una o varias personas, y gana el que llega antes a la meta.",
+        "Usa términos como barlovento y sotavento para indicar la dirección del viento."
+      ]
+    },
+    {
+      "word": "Remo (botes largos con remos)",
+      "hints": [
+        "Deporte de propulsión con remos en una embarcación alargada, con uno o varios remeros.",
+        "Se impulsa una embarcación estrecha con palas, a un ritmo sincronizado.",
+        "En las regatas olímpicas, las pruebas son de 2.000 metros en aguas tranquilas."
+      ]
+    },
+    {
+      "word": "Kayak (piragua cerrada)",
+      "hints": [
+        "Embarcación ligera cerrada en la que el remero va sentado con un remo de dos palas.",
+        "Se impulsa con remos de dos palas, alternando una a cada lado.",
+        "Su nombre procede de una palabra inuit que significa bote de cazador."
+      ]
+    },
+    {
+      "word": "Canoa (piragua abierta)",
+      "hints": [
+        "Embarcación ligera abierta en la que el remero rema de rodillas o sentado con una pala.",
+        "En competición, los remeros van de rodillas y usan una pala de una sola hoja.",
+        "Algunos pueblos indígenas de América la usaban para cazar y transportarse."
+      ]
+    },
+    {
+      "word": "Piragüismo (competición de kayak y canoa)",
+      "hints": [
+        "Deporte de remo en kayak y canoa, en ríos o aguas tranquilas.",
+        "Las pruebas de velocidad en aguas tranquilas son de 200, 500 o 1.000 metros.",
+        "Es muy popular en los países del norte de Europa, donde se practica en lagos."
+      ]
+    },
+    {
+      "word": "Tiro con arco (arquearco)",
+      "hints": [
+        "Deporte de precisión en el que se lanzan flechas hacia una diana a distancia.",
+        "Las dianas tienen anillos de puntuación y se miden en centímetros.",
+        "En la antigüedad se usaba en la guerra y la caza, y hoy es un deporte de precisión."
+      ]
+    },
+    {
+      "word": "Tiro olímpico (carabina, pistola, etc.)",
+      "hints": [
+        "Modalidad de disparo deportivo con carabina o pistola contra dianas a distancia fija.",
+        "Se mide la precisión de cada disparo en anillos, y la puntuación se suma al final.",
+        "Los tiradores deben controlar la respiración y el pulso antes de apretar el gatillo."
+      ]
+    },
+    {
+      "word": "Pentatlón moderno (esgrima, natación, equitación, tiro, carrera combinada)",
+      "hints": [
+        "Prueba combinada de cinco disciplinas, de la esgrima a la carrera y la natación.",
+        "Fue ideado para medir a un oficial completo, con pruebas que exigían destreza y resistencia.",
+        "Lo propuso un barón francés para los Juegos de 1912."
+      ]
+    },
+    {
+      "word": "Triatlón (natación, ciclismo, carrera a pie)",
+      "hints": [
+        "Prueba de resistencia combinada de nado, bicicleta y carrera a pie, en orden.",
+        "Los tres segmentos se cronometran y se suman, con transiciones entre ellos.",
+        "Sus distancias olímpicas son de 1.500 metros de nado, 40 km en bici y 10 km a pie."
+      ]
+    },
+    {
+      "word": "Duatlón (carrera, bicicleta, carrera)",
+      "hints": [
+        "Prueba combinada de dos carreras a pie separadas por una etapa en bicicleta.",
+        "Se corre primero, luego se pedalea y se termina con otro tramo de correr.",
+        "Su fórmula es parecida al triatlón, sin tramo acuático."
+      ]
+    },
+    {
+      "word": "Maratón (42,195 km)",
+      "hints": [
+        "Carrera de fondo de 42,195 kilómetros que suele correrse por calles de una ciudad.",
+        "Es una prueba de fondo muy larga, por encima de cuarenta kilómetros.",
+        "Según una leyenda, su origen está en un mensajero que corrió desde una batalla hasta Atenas."
+      ]
+    },
+    {
+      "word": "Carrera de montaña (trail running)",
+      "hints": [
+        "Carrera a pie por senderos y montañas, con fuertes desniveles y terreno irregular.",
+        "Los corredores afrontan subidas y bajadas técnicas, a menudo con mochila de hidratación.",
+        "Algunas pruebas recorren cientos de kilómetros con gran desnivel positivo."
+      ]
+    },
+    {
+      "word": "Crossfit (entrenamiento de alta intensidad competitivo)",
+      "hints": [
+        "Entrenamiento físico de alta intensidad con ejercicios variados y competiciones.",
+        "Combina levantamiento, gimnasia y cardio en rutinas cronometradas.",
+        "Un preparador estadounidense lo creó en los años noventa."
+      ]
+    },
+    {
+      "word": "Levantamiento de piedra (prueba de fuerza, Highland Games)",
+      "hints": [
+        "Prueba de fuerza en la que se levantan piedras pesadas, típica de los Highland Games.",
+        "Gana quien alza el peso más grande o lo sube a mayor altura en un tiempo límite.",
+        "Es tradición de las fiestas escocesas, donde se mide el vigor de los participantes."
+      ]
+    },
+    {
+      "word": "Golf (palos y hoyos)",
+      "hints": [
+        "Deporte de precisión en el que se impulsa una pelota con palos hasta meterla en hoyos.",
+        "Un recorrido completo suele tener 18 agujeros, con calles de césped cortado.",
+        "Su origen se suele atribuir a Escocia, donde se practicaba en campos de dunas."
+      ]
+    },
+    {
+      "word": "Bolo (bolos, distintos tipos: bolo palma, bolo cántabro, etc.)",
+      "hints": [
+        "Juego tradicional de bolos en el que se derriban piezas lanzando una bola.",
+        "Su nombre se asocia con las modalidades regionales de España, con reglas muy variadas.",
+        "En una modalidad se lanza la bola con la mano a varias decenas de metros."
+      ]
+    },
+    {
+      "word": "Billar (taco y bolas)",
+      "hints": [
+        "Juego de mesa con bolas que se impulsan con un taco, con troneras en los bordes.",
+        "Los jugadores buscan embocar las piezas en las troneras, por orden o por puntos.",
+        "Se juega con piezas numeradas y tiene variantes como la carambola."
+      ]
+    },
+    {
+      "word": "Snooker (variante del billar)",
+      "hints": [
+        "Variante del billar con bolas de colores de distintos valores.",
+        "Las bolas rojas dan un punto cada una y las de colores tienen valores distintos.",
+        "Se desarrolló en la India británica a finales del siglo XIX entre oficiales."
+      ]
+    },
+    {
+      "word": "Pool (billar americano)",
+      "hints": [
+        "Variante del billar americano con bolas numeradas y mesa de seis troneras.",
+        "Los jugadores meten las bolas de su grupo, lisas o rayadas, en los agujeros.",
+        "Su tradición está en las salas de bar de Estados Unidos y se popularizó en el cine."
+      ]
+    },
+    {
+      "word": "Dardos (proyectiles a diana)",
+      "hints": [
+        "Juego de lanzamiento en el que se tiran flechas pequeñas hacia una diana circular.",
+        "El tablero tiene anillos dobles y triples que dan más puntos, y el objetivo es llegar a cero desde 501 o 301.",
+        "Su tabla de números tiene una disposición que combina valores muy desiguales."
+      ]
+    },
+    {
+      "word": "Tiro al plato (escopeta contra platos de barro)",
+      "hints": [
+        "Modalidad de tiro con escopeta que dispara a platos de barro lanzados al aire.",
+        "Los discos se lanzan con una máquina y los tiradores disparan desde varias posiciones.",
+        "Su nombre inglés alude a la arcilla de los blancos, que se rompen al ser alcanzados."
+      ]
+    },
+    {
+      "word": "Cetrería (caza con aves rapaces)",
+      "hints": [
+        "Arte de cazar con aves rapaces entrenadas por el cazador.",
+        "El cazador lleva un ave rapaz en el brazo y la suelta para capturar presas.",
+        "Se usan halcones, águilas o azores entrenados para volver al puño del cazador."
+      ]
+    },
+    {
+      "word": "Paracaidismo (caída libre controlada)",
+      "hints": [
+        "Deporte aéreo de caída libre con paracaídas y maniobras en el aire.",
+        "Los saltadores se lanzan desde un avión y frenan el descenso al abrir una vela de tela.",
+        "Un inventor francés saltó desde un globo en 1797, abriendo una vela de tela."
+      ]
+    },
+    {
+      "word": "Alpinismo (ascenso a altas montañas)",
+      "hints": [
+        "Actividad de ascensión a montañas altas, con equipo técnico y cuerdas.",
+        "Se usan piolets, crampones y cuerdas para avanzar por hielo y roca.",
+        "Su gran reto son las cumbres del Himalaya, de más de ocho mil metros."
+      ]
+    },
+    {
+      "word": "Escalada deportiva (pared artificial o roca)",
+      "hints": [
+        "Escalada con vías marcadas en rocódromo o roca, usando cuerdas y puntos de apoyo.",
+        "Las presas son los puntos de agarre sujetos a la superficie.",
+        "Sus competiciones incluyen velocidad, bloque y dificultad, en vías de distinta altura."
+      ]
+    },
+    {
+      "word": "Espeleología (exploración de cuevas)",
+      "hints": [
+        "Exploración y estudio de cuevas y simas subterráneas.",
+        "Se recorren grutas y simas bajo tierra con equipo de luz y cuerdas.",
+        "Hay grutas que se extienden durante cientos de kilómetros bajo tierra."
+      ]
+    },
+    {
+      "word": "Buceo (inmersión con equipo autónomo)",
+      "hints": [
+        "Inmersión bajo el agua con equipo autónomo para explorar el medio marino.",
+        "Se bucea con botella de aire a la espalda y regulador en la boca.",
+        "Los buceadores deben subir despacio para evitar el mal de descompresión."
+      ]
+    },
+    {
+      "word": "Apnea (buceo sin respiración artificial)",
+      "hints": [
+        "Buceo sin equipo de respiración, en el que se aguanta la respiración para descender.",
+        "Se bucea conteniendo el aire, sin botellas.",
+        "Los apneístas usan aletas y un lastre, y bajan a gran profundidad."
+      ]
+    },
+    {
+      "word": "Pesca deportiva (captura y suelta)",
+      "hints": [
+        "Actividad de pesca por placer, con captura y suelta de peces.",
+        "Se practica por placer con caña, carrete o sedal, y muchos peces se devuelven al agua.",
+        "Algunos aficionados emplean cebos artificiales que imitan insectos o pequeños peces."
+      ]
+    },
+    {
+      "word": "Caza (actividad cinegética)",
+      "hints": [
+        "Actividad de búsqueda y captura de animales silvestres, regulada por licencias.",
+        "Se persigue a animales silvestres con armas o trampas, según la temporada permitida.",
+        "En muchos países se regula con licencias, cupos y periodos de veda."
+      ]
+    },
+    {
+      "word": "Carreras de galgos (greyhounds)",
+      "hints": [
+        "Competición en la que perros galgos persiguen una liebre mecánica en una pista.",
+        "Los perros salen de cajas de salida y se cronometran por distancias.",
+        "Es una práctica muy extendida en Reino Unido y en el levante español."
+      ]
+    },
+    {
+      "word": "Carreras de caballos (turf)",
+      "hints": [
+        "Competición de caballos de carrera sobre pista de césped o arena.",
+        "Los jinetes llevan una gorra de colores y la pista marca distancias en metros.",
+        "En algunas modalidades se apuestan sumas de dinero en las taquillas."
+      ]
+    },
+    {
+      "word": "Enduro (motocicletas todoterreno de larga distancia)",
+      "hints": [
+        "Modalidad de motociclismo de larga distancia por terreno natural, con pruebas cronometradas.",
+        "Los pilotos deben cumplir un tiempo máximo en cada tramo y no pueden perderse.",
+        "En algunas pruebas, las etapas recorren varios días por caminos y montes."
+      ]
+    },
+    {
+      "word": "Descenso de ríos (rafting)",
+      "hints": [
+        "Actividad de bajada por un río en embarcación, con rápidos y tramos tranquilos.",
+        "Se clasifican los tramos por su dificultad, de fáciles a muy técnicos.",
+        "Se practica a menudo como deporte de aventura en grupos con guías."
+      ]
+    },
+    {
+      "word": "Rafting (descenso con balsa neumática)",
+      "hints": [
+        "Descenso de ríos en balsa neumática con remos, en grupo guiado.",
+        "Se baja en grupo por el río en una embarcación hinchable con remos.",
+        "Los rápidos se clasifican por grados de dificultad, del I al VI."
+      ]
+    },
+    {
+      "word": "Slalom en canoa (piragüismo de aguas bravas)",
+      "hints": [
+        "Competición de piragüismo en aguas bravas, sorteando puertas por un río rápido.",
+        "Se navega un río de corriente rápida, atravesando puertas colgadas sobre el agua.",
+        "Es una prueba olímpica desde 1972, y se compite con embarcaciones de un solo ocupante."
+      ]
+    },
+    {
+      "word": "Kayak slalom (similar al anterior)",
+      "hints": [
+        "Modalidad de kayak en la que se sortean puertas en aguas rápidas.",
+        "Los palistas se sujetan con un faldón a la embarcación para mantenerse secos.",
+        "Cada puerta mal pasada suma penalización de segundos al tiempo final."
+      ]
+    },
+    {
+      "word": "Tejo (deporte de precisión lanzando discos metálicos)",
+      "hints": [
+        "Juego tradicional en el que se lanzan discos metálicos para acercarse a una diana.",
+        "Una pieza que cae sobre la diana o cerca de ella suma más puntos.",
+        "Es tradicional en varias regiones de la España del norte."
+      ]
+    },
+    {
+      "word": "Chinchorro (variante de tejo típica de Bolivia)",
+      "hints": [
+        "Variante boliviana del tejo, con piezas que se lanzan hacia un blanco en el suelo.",
+        "Se juega con piezas que se lanzan hacia un blanco en el suelo.",
+        "Su nombre se relaciona con una cultura precolombina de la costa del norte de Chile."
+      ]
+    },
+    {
+      "word": "Colpbol (deporte valenciano mixto de contacto)",
+      "hints": [
+        "Deporte de equipo valenciano de contacto con balón y un muro.",
+        "Mezcla de voleibol, baloncesto y balonmano, con un balón que se golpea con las manos.",
+        "Se juega en equipos de hombres y mujeres juntos, sobre todo en la costa levantina."
+      ]
+    },
+    {
+      "word": "Pelota mano (disciplina de pelota vasca)",
+      "hints": [
+        "Modalidad de pelota vasca en la que la pelota se golpea con la mano desnuda, en un frontón.",
+        "Es una de las modalidades más antiguas dentro de los juegos de frontón.",
+        "Se juega en parejas y se cuentan tantos cuando el rival no devuelve el balón."
+      ]
+    },
+    {
+      "word": "Frontenis (frontón con raqueta de tenis)",
+      "hints": [
+        "Deporte de pista con raqueta de tenis contra una pared, similar al frontón.",
+        "Su pared se usa para rebotar la pelota como en otros deportes de muro.",
+        "Su pista se parece a la de otras modalidades de pared, con rebotes laterales."
+      ]
+    },
+    {
+      "word": "Gimnasia acrobática (ejercicios en pareja o grupo)",
+      "hints": [
+        "Deporte de gimnasia en parejas o grupos, con levantamientos y acrobacias sincronizadas.",
+        "Las figuras se puntúan por dificultad y por la sincronía del conjunto.",
+        "Sus competiciones incluyen rutinas de dos, tres y cuatro personas."
+      ]
+    },
+    {
+      "word": "Kick boxing (combate de piernas y puños)",
+      "hints": [
+        "Deporte de combate en el que se pelea con puños y piernas, con golpes de pie.",
+        "Sus enfrentamientos se disputan en asaltos con guantes y protecciones.",
+        "Mezcla técnicas de boxeo tradicional con patadas procedentes de artes marciales orientales."
+      ]
+    }
+  ]
+}
