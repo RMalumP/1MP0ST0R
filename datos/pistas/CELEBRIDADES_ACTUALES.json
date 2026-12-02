@@ -1,0 +1,806 @@
+{
+  "id": "CELEBRIDADES_ACTUALES",
+  "name": "CELEBRIDADES ACTUALES",
+  "words": [
+    {
+      "word": "Taylor Swift",
+      "hints": [
+        "Cantante estadounidense de pop y country, autora de 'Shake It Off' y 'Love Story'.",
+        "Su gira Eras Tour fue la más taquillera de la historia; su público llena estadios enteros.",
+        "Nació en West Reading, Pensilvania, en 1989; regrabó sus primeros discos para recuperar sus másters."
+      ]
+    },
+    {
+      "word": "Beyoncé",
+      "hints": [
+        "Cantante estadounidense apodada 'Queen Bey', autora de 'Single Ladies'.",
+        "Lideró el trío Destiny's Child y está casada con Jay-Z.",
+        "Nació en Houston en 1981; su álbum visual de 2016 se titula 'Lemonade'."
+      ]
+    },
+    {
+      "word": "Juan Carlos I",
+      "hints": [
+        "Rey emérito de España, padre de Felipe VI.",
+        "Abdicó en 2014 en favor de su hijo; vive en Abu Dabi desde 2020.",
+        "Nació en Roma en 1938; fue proclamado rey en 1975 tras la muerte de Franco."
+      ]
+    },
+    {
+      "word": "Drake",
+      "hints": [
+        "Rapero y cantante canadiense de Toronto, autor de 'God's Plan' y 'Hotline Bling'.",
+        "Antes de la música actuó en la serie juvenil 'Degrassi: The Next Generation'.",
+        "Nació en Toronto en 1986 y fundó el sello OVO; su padre fue baterista en Memphis."
+      ]
+    },
+    {
+      "word": "Ed Sheeran",
+      "hints": [
+        "Cantante británico pelirrojo de 'Shape of You' y 'Perfect', siempre con su guitarra.",
+        "Graba capas de sonido en directo con una pedalera de bucles.",
+        "Nació en Hebden Bridge, Inglaterra, en 1991 y creció en Framlingham, Suffolk."
+      ]
+    },
+    {
+      "word": "Billie Eilish",
+      "hints": [
+        "Cantante estadounidense de 'Bad Guy' y 'What Was I Made For?'.",
+        "Ganó cinco Grammy en una sola noche en 2020, con 18 años; viste ropa muy holgada.",
+        "Nació en Los Ángeles en 2001; compone y produce con su hermano Finneas."
+      ]
+    },
+    {
+      "word": "Ariana Grande",
+      "hints": [
+        "Cantante estadounidense de 'Thank U, Next' y '7 Rings', con coleta alta.",
+        "Empezó en Nickelodeon con la serie 'Victorious' y fue Glinda en 'Wicked'.",
+        "Nació en Boca Ratón (Florida) en 1993; es célebre por su amplio registro vocal."
+      ]
+    },
+    {
+      "word": "Dua Lipa",
+      "hints": [
+        "Cantante británica de 'Levitating' y 'New Rules', de familia albanokosovar.",
+        "Su álbum 'Future Nostalgia' (2020) la consagró como estrella del disco-pop.",
+        "Nació en Londres en 1995; sus padres son originarios de Kosovo."
+      ]
+    },
+    {
+      "word": "Harry Styles",
+      "hints": [
+        "Cantante británico, exmiembro de One Direction, autor de 'Watermelon Sugar'.",
+        "Sus boas de plumas y trajes coloridos marcaron la moda; debutó en el cine en 'Dunkerque'.",
+        "Nació en Redditch, Inglaterra, en 1994; saltó a la fama en 'The X Factor'."
+      ]
+    },
+    {
+      "word": "Rosalía",
+      "hints": [
+        "Cantante española de flamenco pop, autora de 'Malamente' y 'Despechá'.",
+        "Su disco 'El mal querer' (2018) reinterpreta una novela medieval; después publicó 'Motomami'.",
+        "Nació en Sant Cugat del Vallès en 1992 y estudió en la Escola Superior de Música de Catalunya."
+      ]
+    },
+    {
+      "word": "Shakira",
+      "hints": [
+        "Cantante colombiana de 'Hips Don't Lie' y 'Waka Waka'.",
+        "Cantó el himno del Mundial de 2010 y grabó una sesión con Bizarrap en 2023.",
+        "Nació en Barranquilla en 1977; su padre es de origen libanés."
+      ]
+    },
+    {
+      "word": "Karol G",
+      "hints": [
+        "Cantante colombiana de reguetón, autora de 'Bichota' y 'Tusa'.",
+        "Su disco 'Mañana Será Bonito' (2023) alcanzó el número 1 en el Billboard 200.",
+        "Nació en Medellín en 1991; empezó en el programa de talentos 'Factor X' de Colombia."
+      ]
+    },
+    {
+      "word": "The Weeknd",
+      "hints": [
+        "Cantante canadiense de 'Blinding Lights' y 'Starboy'.",
+        "Actuó en el descanso de la Super Bowl LV (2021) con el rostro vendado.",
+        "Nació en Toronto en 1990, hijo de inmigrantes etíopes."
+      ]
+    },
+    {
+      "word": "Bruno Mars",
+      "hints": [
+        "Cantante estadounidense de 'Uptown Funk' y 'Just the Way You Are'.",
+        "Forma el dúo Silk Sonic con Anderson .Paak.",
+        "Nació en Honolulu, Hawái, en 1985; de niño imitaba a Elvis en espectáculos."
+      ]
+    },
+    {
+      "word": "Lady Gaga",
+      "hints": [
+        "Cantante estadounidense de 'Poker Face' y 'Bad Romance', de looks extravagantes.",
+        "Ganó el Óscar a mejor canción por 'Shallow', de la película 'A Star Is Born'.",
+        "Nació en Nueva York en 1986 y encarnó a Patrizia Reggiani en 'House of Gucci'."
+      ]
+    },
+    {
+      "word": "Rihanna",
+      "hints": [
+        "Cantante de Barbados de 'Umbrella' y 'Diamonds'.",
+        "Fundó Fenty Beauty y actuó embarazada en el descanso de la Super Bowl de 2023.",
+        "Nació en Saint Michael en 1988; su país la nombró Heroína Nacional en 2021."
+      ]
+    },
+    {
+      "word": "Kanye West",
+      "hints": [
+        "Rapero y productor estadounidense de 'Gold Digger' y 'Stronger', hoy llamado Ye.",
+        "Su álbum debut fue 'The College Dropout' (2004); fundó la marca Yeezy.",
+        "Nació en Atlanta en 1977 y creció en Chicago."
+      ]
+    },
+    {
+      "word": "Eminem",
+      "hints": [
+        "Rapero de Detroit con el alter ego Slim Shady, autor de 'Lose Yourself'.",
+        "Ganó el Óscar a mejor canción original por el tema de una película semiautobiográfica de 2002.",
+        "Nació en St. Joseph, Misuri, en 1972; su alias sale de pronunciar sus iniciales."
+      ]
+    },
+    {
+      "word": "Adele",
+      "hints": [
+        "Cantante británica de 'Rolling in the Deep' y 'Hello'.",
+        "Su álbum '21' (2011) arrasó en los Grammy; después publicó '25'.",
+        "Nació en Tottenham, Londres, en 1988; tuvo una residencia de conciertos en Las Vegas."
+      ]
+    },
+    {
+      "word": "Justin Bieber",
+      "hints": [
+        "Cantante canadiense de 'Baby' y 'Sorry'.",
+        "Scooter Braun lo descubrió por sus vídeos en YouTube.",
+        "Nació en London (Ontario) en 1994 y creció en Stratford."
+      ]
+    },
+    {
+      "word": "BTS (grupo)",
+      "hints": [
+        "Grupo surcoreano de K-pop de 'Dynamite' y 'Butter'.",
+        "Siete integrantes (RM, Jin, Suga, J-Hope, Jimin, V y Jungkook); su fandom se llama ARMY.",
+        "Debutó en 2013 bajo el sello Big Hit; sus miembros hicieron el servicio militar desde 2022."
+      ]
+    },
+    {
+      "word": "Blackpink (grupo)",
+      "hints": [
+        "Grupo femenino surcoreano de K-pop de 'DDU-DU DDU-DU' y 'Kill This Love'.",
+        "Cuatro integrantes (Jisoo, Jennie, Rosé y Lisa); fueron cabezas de cartel de Coachella en 2023.",
+        "Debutaron en agosto de 2016 bajo el sello YG Entertainment."
+      ]
+    },
+    {
+      "word": "Lionel Messi",
+      "hints": [
+        "Futbolista argentino, campeón del Mundial 2022 y ocho veces Balón de Oro.",
+        "Pasó dos décadas en el Barça, jugó en el PSG y fichó por el Inter Miami en 2023.",
+        "Nació en Rosario en 1987; de niño recibió tratamiento por un déficit de hormona del crecimiento."
+      ]
+    },
+    {
+      "word": "Cristiano Ronaldo",
+      "hints": [
+        "Futbolista portugués, máximo goleador de la historia, celebra con su 'Siu'.",
+        "Ganó cinco Champions League; jugó en Sporting, Manchester United, Real Madrid, Juventus y Al Nassr.",
+        "Nació en Funchal, isla de Madeira, en 1985."
+      ]
+    },
+    {
+      "word": "Kylian Mbappé",
+      "hints": [
+        "Futbolista francés, campeón del mundo en 2018 y jugador del Real Madrid.",
+        "Marcó un triplete en la final del Mundial 2022; dejó el PSG en 2024.",
+        "Nació en París en 1998 y creció en Bondy."
+      ]
+    },
+    {
+      "word": "Neymar Jr.",
+      "hints": [
+        "Futbolista brasileño, ídolo de Santos, Barcelona y PSG.",
+        "Formó la tripleta MSN en el Barça; en 2017 el PSG pagó 222 millones por él.",
+        "Nació en Mogi das Cruzes (São Paulo) en 1992; se formó en Santos."
+      ]
+    },
+    {
+      "word": "LeBron James",
+      "hints": [
+        "Baloncestista estadounidense apodado 'King', máximo anotador histórico de la NBA.",
+        "Ha ganado cuatro anillos con Heat, Cavaliers y Lakers.",
+        "Nació en Akron, Ohio, en 1984; saltó del instituto a la NBA en 2003."
+      ]
+    },
+    {
+      "word": "Stephen Curry",
+      "hints": [
+        "Base estadounidense de los Golden State Warriors y mejor triplista de la historia.",
+        "Ha ganado cuatro anillos y dos MVP seguidos, el primero por unanimidad.",
+        "Nació en Akron, Ohio, en 1988 mientras su padre jugaba en la NBA; estudió en Davidson."
+      ]
+    },
+    {
+      "word": "Kevin Durant",
+      "hints": [
+        "Alero estadounidense apodado 'KD', campeón con Golden State.",
+        "Fue MVP de la NBA en 2014 con Oklahoma City y ganó dos anillos con los Warriors.",
+        "Nació en Washington D. C. en 1988 y jugó un año en la Universidad de Texas."
+      ]
+    },
+    {
+      "word": "Serena Williams",
+      "hints": [
+        "Tenista estadounidense con 23 títulos individuales de Grand Slam.",
+        "Su hermana mayor Venus también fue número uno; se retiró en el US Open 2022.",
+        "Nació en Saginaw, Míchigan, en 1981 y se crió en Compton, California."
+      ]
+    },
+    {
+      "word": "Rafael Nadal",
+      "hints": [
+        "Tenista español, rey de la tierra batida con 14 Roland Garros.",
+        "Ganó 22 Grand Slam y el oro olímpico individual en Pekín 2008.",
+        "Nació en Manacor (Mallorca) en 1986; se despidió del tenis en Málaga en 2024."
+      ]
+    },
+    {
+      "word": "Novak Djokovic",
+      "hints": [
+        "Tenista serbio con 24 títulos de Grand Slam.",
+        "Ha sido número uno del mundo más semanas que nadie; ganó el oro olímpico en París 2024.",
+        "Nació en Belgrado en 1987; su primera entrenadora fue Jelena Genčić."
+      ]
+    },
+    {
+      "word": "Carlos Alcaraz",
+      "hints": [
+        "Tenista murciano, campeón de Wimbledon y del US Open.",
+        "Fue número uno del mundo con 19 años y ganó Roland Garros en 2024.",
+        "Nació en El Palmar (Murcia) en 2003; su técnico, Ferrero, también fue número uno."
+      ]
+    },
+    {
+      "word": "Lewis Hamilton",
+      "hints": [
+        "Piloto británico de F1 con siete títulos mundiales.",
+        "Ganó seis títulos con Mercedes y en 2025 fichó por Ferrari.",
+        "Nació en Stevenage en 1985; fue armado caballero en 2021."
+      ]
+    },
+    {
+      "word": "Max Verstappen",
+      "hints": [
+        "Piloto neerlandés de Red Bull, cuatro veces campeón de F1.",
+        "Su padre Jos también corrió en F1; ganó su primer título en 2021 en Abu Dabi.",
+        "Nació en Hasselt, Bélgica, en 1997 y debutó en F1 con 17 años."
+      ]
+    },
+    {
+      "word": "Conor McGregor",
+      "hints": [
+        "Luchador irlandés de MMA apodado 'The Notorious'.",
+        "Fue campeón de la UFC en dos categorías de peso a la vez.",
+        "Nació en Dublín en 1988; boxeó contra Floyd Mayweather en 2017."
+      ]
+    },
+    {
+      "word": "Simone Biles",
+      "hints": [
+        "Gimnasta estadounidense, la más laureada de la historia.",
+        "Varios elementos de gimnasia llevan su nombre; se retiró de pruebas en Tokio 2020 por salud mental.",
+        "Nació en Columbus, Ohio, en 1997 y se crió en Spring, Texas."
+      ]
+    },
+    {
+      "word": "Michael Phelps",
+      "hints": [
+        "Nadador estadounidense con 23 oros olímpicos.",
+        "Ganó ocho oros en unos solos Juegos, los de Pekín 2008.",
+        "Nació en Baltimore en 1985; se retiró tras Río 2016."
+      ]
+    },
+    {
+      "word": "Tom Brady",
+      "hints": [
+        "Quarterback estadounidense con siete Super Bowls.",
+        "Ganó seis con New England y uno con Tampa Bay; fue elegido en el puesto 199 del draft de 2000.",
+        "Nació en San Mateo (California) en 1977; se retiró definitivamente en 2023."
+      ]
+    },
+    {
+      "word": "Usain Bolt",
+      "hints": [
+        "Velocista jamaicano con récords del mundo en 100 y 200 m y ocho oros olímpicos.",
+        "Corrió los 100 m en 9,58 s en Berlín 2009.",
+        "Nació en Sherwood Content, Jamaica, en 1986."
+      ]
+    },
+    {
+      "word": "Dwayne Johnson (The Rock)",
+      "hints": [
+        "Actor y exluchador estadounidense, conocido como 'La Roca' (The Rock).",
+        "Prestó su voz a Maui en 'Vaiana' y protagonizó 'Jumanji' y 'Black Adam'.",
+        "Nació en Hayward, California, en 1972; su padre y su abuelo materno fueron luchadores profesionales."
+      ]
+    },
+    {
+      "word": "Ryan Reynolds",
+      "hints": [
+        "Actor canadiense de Vancouver que interpreta a Deadpool.",
+        "Es copropietario del Wrexham AFC junto a Rob McElhenney.",
+        "Nació en Vancouver en 1976; está casado con una actriz de 'Gossip Girl'."
+      ]
+    },
+    {
+      "word": "Tom Cruise",
+      "hints": [
+        "Actor estadounidense de 'Top Gun' y 'Misión: Imposible'.",
+        "Hace sus propias acrobacias, como colgarse de un avión en 'Rogue Nation'.",
+        "Nació en Siracusa (Nueva York) en 1962 y es miembro destacado de la cienciología."
+      ]
+    },
+    {
+      "word": "Brad Pitt",
+      "hints": [
+        "Actor estadounidense de 'El club de la lucha' y 'Ocean's Eleven'.",
+        "Ganó el Óscar a mejor actor de reparto por 'Érase una vez en... Hollywood'.",
+        "Nació en Shawnee, Oklahoma, en 1963 y creció en Springfield, Misuri."
+      ]
+    },
+    {
+      "word": "Leonardo DiCaprio",
+      "hints": [
+        "Actor estadounidense de 'Titanic' y 'El renacido'.",
+        "Tras varias nominaciones, ganó el Óscar a mejor actor en 2016 por interpretar a un cazador.",
+        "Nació en Los Ángeles en 1974; preside una fundación dedicada al medioambiente."
+      ]
+    },
+    {
+      "word": "Robert Downey Jr.",
+      "hints": [
+        "Actor estadounidense que interpretó a Iron Man en el UCM.",
+        "Fue Sherlock Holmes en el cine y ganó un Óscar de reparto por 'Oppenheimer'.",
+        "Nació en Nueva York en 1965; su carrera se frenó por problemas de adicción."
+      ]
+    },
+    {
+      "word": "Scarlett Johansson",
+      "hints": [
+        "Actriz estadounidense, la Viuda Negra del UCM.",
+        "Protagonizó 'Lost in Translation' y puso voz a la IA de la película 'Her'.",
+        "Nació en Nueva York en 1984; tiene un hermano gemelo."
+      ]
+    },
+    {
+      "word": "Zendaya",
+      "hints": [
+        "Actriz y cantante estadounidense de 'Euphoria' y 'Dune'.",
+        "Ha ganado dos Emmy a mejor actriz de drama y es MJ en las películas de Spider-Man.",
+        "Nació en Oakland, California, en 1996; empezó en 'Shake It Up' de Disney Channel."
+      ]
+    },
+    {
+      "word": "Timothée Chalamet",
+      "hints": [
+        "Actor estadounidense-francés de 'Dune' y 'Call Me by Your Name'.",
+        "Interpretó a Willy Wonka y a Bob Dylan en el cine.",
+        "Nació en Nueva York en 1995; estudió en la escuela de artes escénicas LaGuardia."
+      ]
+    },
+    {
+      "word": "Margot Robbie",
+      "hints": [
+        "Actriz australiana, protagonista de 'Barbie'.",
+        "Fue Harley Quinn y produjo 'Barbie'.",
+        "Nació en Dalby, Queensland, en 1990 y se crió en la Gold Coast."
+      ]
+    },
+    {
+      "word": "Will Smith",
+      "hints": [
+        "Actor y rapero estadounidense de 'Men in Black' y 'El príncipe de Bel-Air'.",
+        "Ganó el Óscar a mejor actor en 2022; esa noche abofeteó a Chris Rock en la gala.",
+        "Nació en Filadelfia en 1968; empezó en un dúo de hip hop con DJ Jazzy Jeff."
+      ]
+    },
+    {
+      "word": "Chris Hemsworth",
+      "hints": [
+        "Actor australiano que interpreta a Thor en el UCM.",
+        "También protagonizó 'Rescate' y 'Furiosa'.",
+        "Nació en Melbourne en 1983; su hermano Liam también es actor."
+      ]
+    },
+    {
+      "word": "Jennifer Lawrence",
+      "hints": [
+        "Actriz estadounidense, Katniss en 'Los juegos del hambre'.",
+        "Ganó el Óscar a mejor actriz por 'El lado bueno de las cosas'.",
+        "Nació en Louisville, Kentucky, en 1990; fue Mystique en los 'X-Men'."
+      ]
+    },
+    {
+      "word": "Pedro Pascal",
+      "hints": [
+        "Actor chileno-estadounidense de 'The Mandalorian' y 'The Last of Us'.",
+        "Fue Oberyn Martell en 'Juego de tronos'.",
+        "Nació en Santiago de Chile en 1975; su familia se exilió a Dinamarca durante la dictadura."
+      ]
+    },
+    {
+      "word": "Selena Gomez",
+      "hints": [
+        "Cantante y actriz estadounidense de 'Los magos de Waverly Place'.",
+        "Fundó Rare Beauty y protagoniza 'Only Murders in the Building'.",
+        "Nació en Grand Prairie, Texas, en 1992; de niña coincidió en televisión con Demi Lovato."
+      ]
+    },
+    {
+      "word": "Miley Cyrus",
+      "hints": [
+        "Cantante y actriz estadounidense de 'Hannah Montana' y 'Wrecking Ball'.",
+        "Ganó un Grammy por su éxito 'Flowers' (2023).",
+        "Nació en Franklin, Tennessee, en 1992; es hija de un cantante de country."
+      ]
+    },
+    {
+      "word": "Jennifer Lopez",
+      "hints": [
+        "Cantante y actriz estadounidense apodada JLo, de 'On the Floor'.",
+        "Protagonizó la película 'Selena' y 'Hustlers'.",
+        "Nació en el Bronx (Nueva York) en 1969, de familia puertorriqueña."
+      ]
+    },
+    {
+      "word": "Kim Kardashian",
+      "hints": [
+        "Empresaria y celebridad estadounidense de reality shows, fundadora de SKIMS.",
+        "Su familia protagonizó un reality de E! con veinte temporadas; también estudió Derecho.",
+        "Nació en Los Ángeles en 1980; su padre fue abogado de O. J. Simpson."
+      ]
+    },
+    {
+      "word": "Kylie Jenner",
+      "hints": [
+        "Empresaria estadounidense, fundadora de Kylie Cosmetics.",
+        "Es la menor de las hermanas de una famosa familia televisiva y madre de Stormi.",
+        "Nació en Los Ángeles en 1997; en 2019 Forbes la presentó como la multimillonaria más joven."
+      ]
+    },
+    {
+      "word": "Kendall Jenner",
+      "hints": [
+        "Modelo estadounidense de pasarela, hermana de Kylie.",
+        "Ha desfilado para Chanel y Versace y fundó la marca de tequila 818.",
+        "Nació en Los Ángeles en 1995; su padre fue decatleta olímpico."
+      ]
+    },
+    {
+      "word": "Khloé Kardashian",
+      "hints": [
+        "Celebridad estadounidense de reality shows, hermana de Kim.",
+        "Fundó la marca de vaqueros Good American.",
+        "Nació en Los Ángeles en 1984; tuvo un hijo con el baloncestista Tristan Thompson."
+      ]
+    },
+    {
+      "word": "Paris Hilton",
+      "hints": [
+        "Empresaria y celebridad estadounidense, bisnieta del fundador de los hoteles Hilton.",
+        "Protagonizó el reality 'The Simple Life' y popularizó la frase 'That's hot'.",
+        "Nació en Nueva York en 1981; es DJ y empresaria de perfumes."
+      ]
+    },
+    {
+      "word": "MrBeast (Jimmy Donaldson)",
+      "hints": [
+        "Youtuber estadounidense de retos y filantropía, con el canal más suscrito del mundo.",
+        "Sus vídeos regalan fortunas y recrearon 'El juego del calamar'.",
+        "Nació en Wichita, Kansas, en 1998; fundó la marca de chocolates Feastables."
+      ]
+    },
+    {
+      "word": "PewDiePie (Felix Kjellberg)",
+      "hints": [
+        "Youtuber sueco de videojuegos, durante años el canal más suscrito de YouTube.",
+        "Se mudó a Japón con su esposa; sus fans se llaman 'Bro Army'.",
+        "Nació en Gotemburgo en 1989; dejó la universidad para dedicarse a YouTube."
+      ]
+    },
+    {
+      "word": "Ibai Llanos",
+      "hints": [
+        "Streamer español de Twitch, organizador de La Velada del Año.",
+        "Fundó el equipo de esports KOI y empezó como comentarista de League of Legends.",
+        "Nació en Bilbao en 1995; empezó narrando partidas en la LVP."
+      ]
+    },
+    {
+      "word": "AuronPlay",
+      "hints": [
+        "Streamer y youtuber español de humor y reacciones.",
+        "Hace directos en Twitch y vídeos de humor en YouTube, con millones de suscriptores.",
+        "Nació en Badalona en 1988; su nombre real es Raúl Álvarez Genes."
+      ]
+    },
+    {
+      "word": "Ninja (Tyler Blevins)",
+      "hints": [
+        "Streamer estadounidense de Fortnite, de pelo teñido.",
+        "Jugó con Drake y Travis Scott un directo de Fortnite que batió récords en Twitch.",
+        "Nació en Detroit en 1991; en 2019 firmó en exclusiva con Mixer."
+      ]
+    },
+    {
+      "word": "Charli D'Amelio",
+      "hints": [
+        "Tiktoker estadounidense de baile, hermana de Dixie.",
+        "Fue la primera persona con 100 millones de seguidores en TikTok.",
+        "Nació en Norwalk, Connecticut, en 2004; participó en 'Dancing with the Stars'."
+      ]
+    },
+    {
+      "word": "Addison Rae",
+      "hints": [
+        "Tiktoker y actriz estadounidense de baile.",
+        "Protagonizó la película de Netflix 'Él es todo eso'.",
+        "Nació en Lafayette (Luisiana) en 2000; su sencillo 'Diet Pepsi' fue un éxito."
+      ]
+    },
+    {
+      "word": "Bella Poarch",
+      "hints": [
+        "Tiktoker y cantante filipino-estadounidense, famosa por un vídeo con 'M to the B'.",
+        "Se hizo viral sincronizando los labios con una canción en un vídeo con 'Buttons'.",
+        "Nació en Filipinas en 1997; sirvió en la Marina de EE. UU."
+      ]
+    },
+    {
+      "word": "Elon Musk",
+      "hints": [
+        "Empresario dueño de Tesla y SpaceX.",
+        "Compró Twitter en 2022 y lo rebautizó X.",
+        "Nació en Pretoria, Sudáfrica, en 1971; cofundó PayPal."
+      ]
+    },
+    {
+      "word": "Jeff Bezos",
+      "hints": [
+        "Fundador de Amazon y de Blue Origin.",
+        "Empezó vendiendo libros por internet desde un garaje en 1994.",
+        "Nació en Albuquerque en 1964; es dueño de The Washington Post desde 2013."
+      ]
+    },
+    {
+      "word": "Bill Gates",
+      "hints": [
+        "Cofundador de Microsoft y filántropo.",
+        "Su fundación combate la malaria y la polio; la creó junto a su exesposa Melinda.",
+        "Nació en Seattle en 1955; dejó Harvard para fundar su empresa con Paul Allen."
+      ]
+    },
+    {
+      "word": "Mark Zuckerberg",
+      "hints": [
+        "Fundador de Facebook, hoy Meta.",
+        "Creó Facebook en 2004 desde su residencia universitaria en Harvard.",
+        "Nació en White Plains, Nueva York, en 1984."
+      ]
+    },
+    {
+      "word": "Greta Thunberg",
+      "hints": [
+        "Activista climática sueca de las huelgas escolares.",
+        "Su protesta frente al Parlamento sueco inició el movimiento 'Fridays for Future'.",
+        "Nació en Estocolmo en 2003; su madre es cantante de ópera."
+      ]
+    },
+    {
+      "word": "Malala Yousafzai",
+      "hints": [
+        "Activista paquistaní por la educación de las niñas.",
+        "Los talibanes le dispararon en 2012 cuando iba a la escuela.",
+        "Nació en Mingora, valle de Swat, en 1997; es la persona más joven con el Nobel de la Paz."
+      ]
+    },
+    {
+      "word": "Kamala Harris",
+      "hints": [
+        "Política estadounidense, primera mujer vicepresidenta de su país.",
+        "Fue fiscal general de California y candidata demócrata en 2024.",
+        "Nació en Oakland en 1964; su madre era india y su padre jamaicano."
+      ]
+    },
+    {
+      "word": "Volodymyr Zelensky",
+      "hints": [
+        "Presidente de Ucrania.",
+        "Fue actor y comediante, protagonista de la serie 'Servidor del pueblo'.",
+        "Nació en Krivói Rog en 1978; ganó las elecciones de 2019 con cerca del 73 % de los votos."
+      ]
+    },
+    {
+      "word": "Joe Biden",
+      "hints": [
+        "Presidente de EE. UU. de 2021 a 2025, vicepresidente de Obama.",
+        "Renunció a la reelección en 2024 en favor de su vicepresidenta.",
+        "Nació en Scranton, Pensilvania, en 1942; fue senador por Delaware durante 36 años."
+      ]
+    },
+    {
+      "word": "Emmanuel Macron",
+      "hints": [
+        "Presidente de Francia desde 2017.",
+        "Fue ministro de Economía y fundó el movimiento 'En Marcha!'.",
+        "Nació en Amiens en 1977; su esposa Brigitte fue su profesora."
+      ]
+    },
+    {
+      "word": "Olivia Rodrigo",
+      "hints": [
+        "Cantante estadounidense de 'Drivers License' y 'Vampire'.",
+        "Protagonizó la serie 'High School Musical: The Musical: The Series'.",
+        "Nació en Temecula, California, en 2003; su álbum debut se titula 'Sour'."
+      ]
+    },
+    {
+      "word": "Doja Cat",
+      "hints": [
+        "Rapera y cantante estadounidense de 'Say So' y 'Paint the Town Red'.",
+        "Se hizo viral con 'Mooo!', una canción sobre una vaca, en 2014.",
+        "Nació en Los Ángeles en 1995; su padre es sudafricano."
+      ]
+    },
+    {
+      "word": "Megan Thee Stallion",
+      "hints": [
+        "Rapera estadounidense de Houston, de 'Savage' y 'WAP'.",
+        "Es apodada 'Hot Girl' y se graduó en administración sanitaria.",
+        "Nació en San Antonio, Texas, en 1995; se crió en Houston."
+      ]
+    },
+    {
+      "word": "Cardi B",
+      "hints": [
+        "Rapera estadounidense de 'Bodak Yellow' y 'WAP'.",
+        "Antes de la música se hizo viral en Instagram y fue estrella de 'Love & Hip Hop: New York'.",
+        "Nació en el Bronx (Nueva York) en 1992; su padre es dominicano y su madre trinitense."
+      ]
+    },
+    {
+      "word": "Nicki Minaj",
+      "hints": [
+        "Rapera trinitense-estadounidense de 'Super Bass' y 'Anaconda'.",
+        "Se la conoce como 'Harajuku Barbie' y 'Queen of Rap'.",
+        "Nació en Puerto España, Trinidad y Tobago, en 1982; se crió en Queens."
+      ]
+    },
+    {
+      "word": "Shawn Mendes",
+      "hints": [
+        "Cantante canadiense de 'Stitches' y 'Señorita'.",
+        "Se hizo famoso con vídeos de seis segundos en Vine.",
+        "Nació en Toronto en 1998; creció en Pickering, Ontario."
+      ]
+    },
+    {
+      "word": "Sam Smith",
+      "hints": [
+        "Cantante británico de 'Stay with Me' y 'Unholy'.",
+        "Ganó el Óscar a mejor canción por el tema de James Bond 'Writing's on the Wall'.",
+        "Nació en Londres en 1992; es una persona no binaria."
+      ]
+    },
+    {
+      "word": "Lizzo",
+      "hints": [
+        "Cantante, rapera y flautista estadounidense de 'Truth Hurts'.",
+        "Su canción 'About Damn Time' ganó el Grammy a grabación del año.",
+        "Nació en Detroit en 1988 y se crió en Houston."
+      ]
+    },
+    {
+      "word": "Hozier",
+      "hints": [
+        "Cantante irlandés de 'Take Me to Church'.",
+        "Su gran éxito mezcla gospel con una crítica a la Iglesia.",
+        "Nació en Bray, Irlanda, en 1990; pasó brevemente por el Trinity College de Dublín."
+      ]
+    },
+    {
+      "word": "Pharrell Williams",
+      "hints": [
+        "Productor y cantante de 'Happy', director creativo de Louis Vuitton Men.",
+        "Forma parte del dúo The Neptunes y del grupo N.E.R.D.",
+        "Nació en Virginia Beach en 1973."
+      ]
+    },
+    {
+      "word": "David Beckham",
+      "hints": [
+        "Exfutbolista inglés, estrella del Manchester United y del Real Madrid.",
+        "Jugó en LA Galaxy y es copropietario del Inter Miami.",
+        "Nació en Leytonstone, Londres, en 1975; está casado con una exSpice Girl."
+      ]
+    },
+    {
+      "word": "Zlatan Ibrahimović",
+      "hints": [
+        "Exfutbolista sueco de goles acrobáticos y personalidad egocéntrica.",
+        "Jugó en Ajax, Juventus, Inter, Barcelona, Milan, PSG y Manchester United.",
+        "Nació en Malmö en 1981; su padre es bosnio y su madre croata."
+      ]
+    },
+    {
+      "word": "Mike Tyson",
+      "hints": [
+        "Exboxeador estadounidense apodado 'Iron Mike'.",
+        "Fue el campeón de los pesos pesados más joven de la historia, con 20 años.",
+        "Nació en Brooklyn en 1966; en 1997 lo descalificaron por morder la oreja de Holyfield."
+      ]
+    },
+    {
+      "word": "Jake Paul",
+      "hints": [
+        "Youtuber y boxeador estadounidense, hermano de Logan.",
+        "Se hizo famoso en Vine y en Disney Channel con la serie 'Bizaardvark'.",
+        "Nació en Cleveland, Ohio, en 1997; en 2024 derrotó a Mike Tyson."
+      ]
+    },
+    {
+      "word": "Logan Paul",
+      "hints": [
+        "Youtuber, boxeador y luchador de WWE estadounidense, hermano de Jake.",
+        "Cofundó la bebida Prime junto a KSI.",
+        "Nació en Westlake, Ohio, en 1995; luchó contra The Miz en WrestleMania."
+      ]
+    },
+    {
+      "word": "Anya Taylor-Joy",
+      "hints": [
+        "Actriz argentino-británica de 'Gambito de dama'.",
+        "También protagonizó 'La bruja' y 'Furiosa'.",
+        "Nació en Miami en 1996; se crió entre Buenos Aires y Londres."
+      ]
+    },
+    {
+      "word": "Florence Pugh",
+      "hints": [
+        "Actriz británica de 'Midsommar'.",
+        "Interpretó a Amy en 'Mujercitas' y a Yelena en 'Viuda Negra'.",
+        "Nació en Oxford en 1996; fue nominada al Óscar por 'Mujercitas'."
+      ]
+    },
+    {
+      "word": "Sydney Sweeney",
+      "hints": [
+        "Actriz estadounidense de 'Euphoria' y 'Anyone But You'.",
+        "Ha aparecido en 'The White Lotus' y 'Madame Web'.",
+        "Nació en Spokane, Washington, en 1997; fundó su productora Fifty-Fifty Films."
+      ]
+    },
+    {
+      "word": "Jenna Ortega",
+      "hints": [
+        "Actriz estadounidense, protagonista de 'Miércoles'.",
+        "Además de la serie de Netflix, actuó en 'Scream' y 'Beetlejuice Beetlejuice'.",
+        "Nació en el valle de Coachella (California) en 2002; empezó de niña en 'Jane the Virgin'."
+      ]
+    },
+    {
+      "word": "Vin Diesel",
+      "hints": [
+        "Actor estadounidense de acción de la saga 'Fast & Furious'.",
+        "Pone voz a Groot en 'Guardianes de la Galaxia'.",
+        "Nació en Nueva York en 1967; empezó en el teatro infantil."
+      ]
+    }
+  ]
+}

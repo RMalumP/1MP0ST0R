@@ -1,0 +1,806 @@
+{
+  "id": "PERSONAJES_PELICULAS_SERIES",
+  "name": "PERSONAJES PELICULAS SERIES",
+  "words": [
+    {
+      "word": "Indiana Jones",
+      "hints": [
+        "Arqueólogo aventurero con sombrero de ala ancha y látigo, héroe de Spielberg.",
+        "Busca el Arca de la Alianza antes que los nazis; lo interpreta Harrison Ford.",
+        "Adopta como apodo el nombre de un perro; las serpientes le dan pavor."
+      ]
+    },
+    {
+      "word": "Han Solo",
+      "hints": [
+        "Contrabandista de Star Wars, piloto del Halcón Milenario y amigo de Chewbacca.",
+        "Es congelado en carbonita y entregado a Jabba; lo interpreta Harrison Ford.",
+        "Presume de haber cubierto la ruta de Kessel en menos de doce pársecs."
+      ]
+    },
+    {
+      "word": "Princesa Leia Organa",
+      "hints": [
+        "Princesa de Alderaan y líder rebelde de Star Wars, hermana gemela de Luke.",
+        "Cautiva en la Estrella de la Muerte, luego lleva un bikini dorado ante Jabba.",
+        "Peina sus cabellos en dos rosquillas laterales y mata a Jabba con su propia cadena."
+      ]
+    },
+    {
+      "word": "Luke Skywalker",
+      "hints": [
+        "Joven granjero de Tatooine que se hace Jedi y destruye la Estrella de la Muerte.",
+        "Pierde una mano en un duelo en Bespin; lo interpreta Mark Hamill.",
+        "Criado por sus tíos bajo dos soles, su sable pasa del azul al verde."
+      ]
+    },
+    {
+      "word": "Darth Vader (Anakin Skywalker)",
+      "hints": [
+        "Lord Sith de armadura negra y respiración mecánica; padre de Luke.",
+        "De joven fue el Elegido de una profecía Jedi, seducido por Palpatine tras perder a su esposa.",
+        "Su respiración es banda sonora del miedo; acaba arrojando a su emperador a un abismo."
+      ]
+    },
+    {
+      "word": "Yoda",
+      "hints": [
+        "Maestro Jedi pequeño y verde de orejas puntiagudas que habla con sintaxis invertida.",
+        "Vive exiliado en el pantano de Dagobah y entrena a Luke; mide poco más de medio metro.",
+        "Casi novecientos años de vida, un bastón y la idea de que el tamaño no importa."
+      ]
+    },
+    {
+      "word": "James Bond (007)",
+      "hints": [
+        "Agente secreto británico del MI6 con licencia para matar, creado por Ian Fleming.",
+        "Pide su martini 'agitado, no revuelto' y conduce un Aston Martin.",
+        "Se presenta diciendo primero el apellido y luego el nombre; su superior es M."
+      ]
+    },
+    {
+      "word": "Jack Sparrow (Piratas del Caribe)",
+      "hints": [
+        "Pirata excéntrico de rastas y tricornio, capitán del Perla Negra.",
+        "Su brújula no marca el norte sino lo que más desea; lo encarna Johnny Depp.",
+        "Camina haciendo eses, escapa de la horca y se pregunta por qué ha desaparecido el ron."
+      ]
+    },
+    {
+      "word": "Tony Stark (Iron Man)",
+      "hints": [
+        "Multimillonario de Industrias Stark que construye la armadura de Iron Man.",
+        "Genio inventor casado con Pepper Potts; lo interpreta Robert Downey Jr.",
+        "Se define como genio, multimillonario, playboy y filántropo."
+      ]
+    },
+    {
+      "word": "Steve Rogers (Capitán América)",
+      "hints": [
+        "Supersoldado de la II Guerra Mundial con un escudo de estrellas y rayas.",
+        "Frágil joven de Brooklyn transformado por un suero; pasó décadas congelado.",
+        "Dice que puede seguir así todo el día y es digno de levantar el martillo de un dios."
+      ]
+    },
+    {
+      "word": "Natasha Romanoff (Black Widow)",
+      "hints": [
+        "Espía rusa de pelo rojo, la Viuda Negra de los Vengadores.",
+        "Entrenada de niña en la Habitación Roja; la interpreta Scarlett Johansson.",
+        "Se lanza desde un acantilado en Vormir para que sus amigos obtengan la Gema del Alma."
+      ]
+    },
+    {
+      "word": "Thor (Thor Odinson)",
+      "hints": [
+        "Dios nórdico del trueno que blande el martillo Mjolnir.",
+        "Príncipe de Asgard, hijo de Odín y hermano adoptivo de Loki; lo interpreta Chris Hemsworth.",
+        "Pierde un ojo, luego un martillo, y gana un hacha llamada Rompetormentas."
+      ]
+    },
+    {
+      "word": "Thanos",
+      "hints": [
+        "Titán loco y morado con el Guantelete del Infinito.",
+        "Reúne las seis Gemas del Infinito para borrar a media población del universo.",
+        "Sacrifica a su hija adoptiva Gamora en Vormir para conseguir una gema."
+      ]
+    },
+    {
+      "word": "Peter Parker (Spider-Man)",
+      "hints": [
+        "Joven neoyorquino con poderes de araña, el amigable vecino de Nueva York.",
+        "Huérfano criado por su tío Ben y su tía May; trabaja de fotógrafo para el Daily Bugle.",
+        "Su tío le enseñó que un gran poder conlleva una gran responsabilidad."
+      ]
+    },
+    {
+      "word": "Wolverine (Logan)",
+      "hints": [
+        "Mutante de los X-Men con garras retráctiles y factor curativo.",
+        "Sus huesos están recubiertos de adamantium; lo interpreta Hugh Jackman.",
+        "Nacido en el siglo XIX como James Howlett; su alias es un feroz mustélido del norte."
+      ]
+    },
+    {
+      "word": "Charles Xavier (Profesor X)",
+      "hints": [
+        "Telépata calvo en silla de ruedas, fundador de los X-Men.",
+        "Dirige una escuela para jóvenes mutantes en Westchester; lo interpretan Patrick Stewart y James McAvoy.",
+        "Su mente alcanza cualquier cabeza con el aparato Cerebro; su mejor amigo fue su rival."
+      ]
+    },
+    {
+      "word": "Magneto (Erik Lehnsherr)",
+      "hints": [
+        "Mutante que domina el magnetismo; archienemigo de los X-Men.",
+        "Superviviente de Auschwitz que se enfrenta a la humanidad en nombre de los mutantes.",
+        "Domina el hierro y el acero; un casco lo protege de su antiguo amigo telépata."
+      ]
+    },
+    {
+      "word": "Neo (Thomas Anderson)",
+      "hints": [
+        "Hacker de Matrix, el Elegido que esquiva balas.",
+        "Descubre la verdad al tomar la pastilla roja; lo interpreta Keanu Reeves.",
+        "Tiene un empleo gris de programador hasta que le dicen que siga al conejo blanco."
+      ]
+    },
+    {
+      "word": "Trinity (Trinity)",
+      "hints": [
+        "Hacker de Matrix vestida de cuero negro, pareja de Neo.",
+        "Pilota helicópteros y se enamora del Elegido; la interpreta Carrie-Anne Moss.",
+        "Se le atribuye haber hackeado la base de datos de Hacienda; Neo creía que era un hombre."
+      ]
+    },
+    {
+      "word": "Morfeo (Morpheus)",
+      "hints": [
+        "Capitán del Nabucodonosor que ofrece la pastilla roja o la azul.",
+        "Líder de la resistencia humana que cree que Neo es el Elegido; lo encarna Laurence Fishburne.",
+        "Lleva el nombre del dios griego de los sueños y viste gafas estrechas y abrigo largo."
+      ]
+    },
+    {
+      "word": "John Wick (Jardani Jovonovich)",
+      "hints": [
+        "Asesino retirado que regresa a la acción tras la muerte de su perro, regalo de su esposa.",
+        "Antiguo sicario al que apodan Baba Yagá; lo interpreta Keanu Reeves.",
+        "Un cachorro de su esposa fallecida y un coche robado reabren su pasado de asesino."
+      ]
+    },
+    {
+      "word": "John McClane (Jungla de Cristal)",
+      "hints": [
+        "Policía de Nueva York que combate a terroristas en el rascacielos Nakatomi.",
+        "Descalzo y con camiseta sin mangas, lo interpreta Bruce Willis.",
+        "Enemigo de Hans Gruber; viaja a Los Ángeles para ver a su esposa en Navidad."
+      ]
+    },
+    {
+      "word": "Rocky Balboa (Rocky)",
+      "hints": [
+        "Boxeador de Filadelfia, el Semental Italiano que sube las escaleras del museo.",
+        "Entrena golpeando carne en una cámara frigorífica; lo interpreta Sylvester Stallone.",
+        "Apollo Creed le ofrece una oportunidad por el título; al acabar grita '¡Adrian!'."
+      ]
+    },
+    {
+      "word": "Rambo (John Rambo)",
+      "hints": [
+        "Veterano de Vietnam y boina verde que lucha solo contra un ejército.",
+        "Un sheriff lo provoca en Hope y se desata una cacería en el bosque; lo interpreta Sylvester Stallone.",
+        "Su cuchillo de supervivencia es icónico; arrastra traumas de guerra y de cautiverio."
+      ]
+    },
+    {
+      "word": "Ellen Ripley (Alien)",
+      "hints": [
+        "Teniente de la nave Nostromo que sobrevive al xenomorfo.",
+        "Interpretada por Sigourney Weaver; se enfrenta a la reina con una cargadora mecánica.",
+        "Escapa en una lanzadera con un gato llamado Jonesy."
+      ]
+    },
+    {
+      "word": "Terminator (T-800)",
+      "hints": [
+        "Cyborg asesino enviado del futuro, con gafas oscuras y chaqueta de cuero.",
+        "Interpretado por Arnold Schwarzenegger; dice 'Volveré'.",
+        "Tiene tejido vivo sobre un endoesqueleto metálico y, en la secuela, protege a un niño."
+      ]
+    },
+    {
+      "word": "Sarah Connor (Terminator)",
+      "hints": [
+        "Camarera que descubre que su hijo salvará a la humanidad y la persigue un robot.",
+        "Interpretada por Linda Hamilton; pasa de camarera a guerrera.",
+        "Sus pesadillas de apocalipsis nuclear la llevan a un psiquiátrico; su hijo se llama John."
+      ]
+    },
+    {
+      "word": "RoboCop (Alex Murphy)",
+      "hints": [
+        "Policía de Detroit reconstruido como cyborg tras ser asesinado.",
+        "Agente asesinado por la banda de Clarence Boddicker y resucitado por la corporación OCP.",
+        "Tiene cuatro directivas y la última, secreta, le impide dañar a los directivos de OCP."
+      ]
+    },
+    {
+      "word": "Hannibal Lecter (El silencio de los corderos)",
+      "hints": [
+        "Psiquiatra caníbal encarcelado, interpretado por Anthony Hopkins.",
+        "Ayuda a una agente del FBI a cazar a Buffalo Bill desde su celda.",
+        "Se come un hígado con habas y un buen Chianti."
+      ]
+    },
+    {
+      "word": "Clarice Starling (El silencio de los corderos)",
+      "hints": [
+        "Agente del FBI en formación que visita al doctor caníbal en su celda.",
+        "Interpretada por Jodie Foster; busca a Buffalo Bill.",
+        "Un secreto de infancia en un rancho la persigue; debe salvar a la hija de una senadora."
+      ]
+    },
+    {
+      "word": "Norman Bates (Psicosis)",
+      "hints": [
+        "Joven encargado de un motel que habla con la voz de su madre.",
+        "Hitchcock lo hizo célebre con una ducha mortal; lo interpretó Anthony Perkins.",
+        "Aficionado a la taxidermia, vive en una casa sobre una colina junto a su negocio."
+      ]
+    },
+    {
+      "word": "Michael Myers (Halloween)",
+      "hints": [
+        "Asesino enmascarado de Haddonfield que persigue a Laurie Strode en la noche de Halloween.",
+        "Tras matar a su hermana de niño, escapa del manicomio y viste mono azul.",
+        "Su psiquiatra, el doctor Loomis, lo considera el mal puro; su máscara blanca es la de un capitán interestelar."
+      ]
+    },
+    {
+      "word": "Freddy Krueger (Pesadilla en Elm Street)",
+      "hints": [
+        "Asesino de sueños con guante de cuchillas y jersey de rayas.",
+        "Ataca a adolescentes cuando se duermen; lo interpreta Robert Englund.",
+        "Fue quemado por los padres de sus víctimas y regresa en sueños ajenos."
+      ]
+    },
+    {
+      "word": "Jason Voorhees (Viernes 13)",
+      "hints": [
+        "Asesino de máscara de hockey y machete en el campamento Crystal Lake.",
+        "De niño se ahogó en el lago; su madre inició la venganza.",
+        "Se esconde tras una máscara de portero; no habla, no corre y nunca muere."
+      ]
+    },
+    {
+      "word": "Leatherface (La matanza de Texas)",
+      "hints": [
+        "Asesino de motosierra con máscara de piel humana.",
+        "Vive con una familia de caníbales en el sur de EE.UU.; Tobe Hooper lo estrenó en 1974.",
+        "Se cose caras ajenas y baila con su arma en una carretera al amanecer."
+      ]
+    },
+    {
+      "word": "Patrick Bateman (American Psycho)",
+      "hints": [
+        "Banquero de Wall Street obsesionado con las tarjetas de visita y con matar.",
+        "Interpretado por Christian Bale; su rutina de belleza matutina es famosa.",
+        "Mata a un colega con un hacha mientras comenta la música de Huey Lewis."
+      ]
+    },
+    {
+      "word": "Tyler Durden (El club de la lucha)",
+      "hints": [
+        "Vendedor de jabón carismático que funda un club de peleas clandestino.",
+        "Primera regla: no hablar del club; lo interpreta Brad Pitt.",
+        "Existe solo en la mente de un narrador que sufre de insomnio."
+      ]
+    },
+    {
+      "word": "Jules Winnfield (Pulp Fiction)",
+      "hints": [
+        "Sicario filosófico de peinado afro que cita Ezequiel 25:17.",
+        "Su compañero se llama Vincent; lo interpreta Samuel L. Jackson.",
+        "Tras sobrevivir de milagro a un tiroteo, decide retirarse y vagar por el mundo."
+      ]
+    },
+    {
+      "word": "Vincent Vega (Pulp Fiction)",
+      "hints": [
+        "Sicario heroinómano que sale a cenar con la esposa de su jefe.",
+        "Compañero de Jules; lo interpreta John Travolta.",
+        "Muere al salir del baño de un apartamento con un libro en la mano."
+      ]
+    },
+    {
+      "word": "Mia Wallace (Pulp Fiction)",
+      "hints": [
+        "Esposa del gángster Marsellus que baila el twist con Vincent.",
+        "Interpretada por Uma Thurman; cena en un restaurante de los años 50.",
+        "Sufre una sobredosis y la salva una jeringuilla clavada en el pecho."
+      ]
+    },
+    {
+      "word": "Don Vito Corleone (El Padrino)",
+      "hints": [
+        "Jefe de la familia mafiosa más famosa del cine, interpretado por Marlon Brando.",
+        "Hace una oferta que no se puede rechazar y acaricia a un gato durante una reunión.",
+        "Emigró de Sicilia de niño y sufre un atentado cuando se niega a traficar con droga."
+      ]
+    },
+    {
+      "word": "Michael Corleone (El Padrino)",
+      "hints": [
+        "Hijo menor y héroe de guerra que acaba dirigiendo la familia mafiosa.",
+        "Interpretado por Al Pacino; mata a un policía y a un rival en un restaurante.",
+        "Se casa con Kay Adams y ordena eliminar a sus enemigos mientras bautizan a su sobrino."
+      ]
+    },
+    {
+      "word": "Forrest Gump (Forrest Gump)",
+      "hints": [
+        "Hombre bondadoso de Alabama que corre por todo el país.",
+        "Dice que la vida es como una caja de bombones; lo encarna Tom Hanks.",
+        "Cuenta su vida desde un banco mientras espera el autobús; fue pionero del ping-pong con China."
+      ]
+    },
+    {
+      "word": "Benjamin Button (El curioso caso de Benjamin Button)",
+      "hints": [
+        "Hombre que nace con aspecto de anciano y rejuvenece con los años.",
+        "Inspirado en un relato de F. Scott Fitzgerald; lo interpreta Brad Pitt en la versión de David Fincher.",
+        "Se enamora de Daisy, una bailarina; solo coinciden en edad a mitad de sus vidas."
+      ]
+    },
+    {
+      "word": "Maximus Decimus Meridius (Gladiator)",
+      "hints": [
+        "General romano convertido en gladiador que busca vengar a su familia.",
+        "Esclavo que desafía a un emperador en el Coliseo; lo interpreta Russell Crowe.",
+        "Al perder a su familia jura venganza 'en esta vida o en la otra'."
+      ]
+    },
+    {
+      "word": "William Wallace (Braveheart)",
+      "hints": [
+        "Héroe de la independencia de Escocia en el siglo XIII.",
+        "Un filme de 1995 de Mel Gibson lo muestra con la cara pintada de azul y falda escocesa.",
+        "Venció en el puente de Stirling y murió descuartizado en Londres."
+      ]
+    },
+    {
+      "word": "Alex DeLarge (La naranja mecánica)",
+      "hints": [
+        "Joven delincuente que lidera una banda de 'drugos' y adora a Beethoven.",
+        "Le aplican la técnica Ludovico para curarlo de su violencia.",
+        "Habla un argot ruso-inglés llamado nadsat y bebe leche con drogas."
+      ]
+    },
+    {
+      "word": "Jack Torrance (El resplandor)",
+      "hints": [
+        "Escritor y cuidador invernal del hotel Overlook que enloquece.",
+        "Interpretado por Jack Nicholson; derriba una puerta con un hacha.",
+        "Escribe una frase sobre trabajo y diversión una y otra vez en cientos de folios."
+      ]
+    },
+    {
+      "word": "Harry Potter (Harry Potter)",
+      "hints": [
+        "Niño mago de Hogwarts con una cicatriz de rayo en la frente.",
+        "Sobrevivió a la maldición asesina de Voldemort; vivió bajo la escalera de sus tíos.",
+        "Huérfano criado bajo una escalera; juega de buscador y habla con serpientes."
+      ]
+    },
+    {
+      "word": "Hermione Granger (Harry Potter)",
+      "hints": [
+        "Bruja brillante de Gryffindor, amiga de Harry y Ron.",
+        "Hija de dentistas muggles; usa un giratiempo en tercer curso.",
+        "Lucha por la libertad de los elfos domésticos con su plataforma P.E.D.D.O."
+      ]
+    },
+    {
+      "word": "Ron Weasley (Harry Potter)",
+      "hints": [
+        "Pelirrojo mejor amigo de Harry; sexto hijo de una familia de magos.",
+        "Su familia vive en La Madriguera; su rata Scabbers era en realidad un mago.",
+        "Teme a las arañas y juega de guardián en quidditch."
+      ]
+    },
+    {
+      "word": "Lord Voldemort (Tom Riddle)",
+      "hints": [
+        "Mago oscuro sin nariz que mató a los padres de Harry.",
+        "Heredero de Slytherin con pupilas rasgadas que busca la inmortalidad.",
+        "Dividió su alma en fragmentos ocultos en objetos; sus seguidores lo llaman el Señor Tenebroso."
+      ]
+    },
+    {
+      "word": "Severus Snape (Harry Potter)",
+      "hints": [
+        "Profesor de Pociones de Hogwarts, de túnica negra y pelo grasiento.",
+        "Antiguo mortífago que protegió a escondidas al hijo de su amor de juventud.",
+        "Su patronus es una cierva; su último deseo es que lo mire a los ojos."
+      ]
+    },
+    {
+      "word": "Katniss Everdeen (Los juegos del hambre)",
+      "hints": [
+        "Arquera del Distrito 12, la chica en llamas.",
+        "Se ofrece voluntaria en la cosecha para salvar a su hermana Prim; la interpreta Jennifer Lawrence.",
+        "Su emblema es un sinsajo; debe elegir entre Peeta y Gale."
+      ]
+    },
+    {
+      "word": "Tris Prior (Divergente)",
+      "hints": [
+        "Joven de Abnegación que elige la facción Osadía y resulta ser divergente.",
+        "Se somete a una simulación que mide sus miedos; la interpreta Shailene Woodley.",
+        "Lleva tres aves tatuadas en la clavícula en honor a su familia."
+      ]
+    },
+    {
+      "word": "Bella Swan (Crepúsculo)",
+      "hints": [
+        "Adolescente humana de Forks que se enamora de un vampiro.",
+        "Hija del jefe de policía Charlie; la interpreta Kristen Stewart.",
+        "Su hija, medio humana y medio vampira, se llama Renesmee."
+      ]
+    },
+    {
+      "word": "Edward Cullen (Crepúsculo)",
+      "hints": [
+        "Vampiro adolescente de piel que brilla al sol, enamorado de Bella.",
+        "Lee mentes salvo la de su amada; lo interpreta Robert Pattinson.",
+        "Nació en Chicago en 1901 y fue transformado durante la gripe de 1918."
+      ]
+    },
+    {
+      "word": "Frodo Bolsón (El Señor de los Anillos)",
+      "hints": [
+        "Hobbit de la Comarca portador del Anillo Único.",
+        "Hereda de su tío Bilbo una joya maldita y parte hacia Mordor con Sam; lo interpreta Elijah Wood.",
+        "Pierde un dedo en el Monte del Destino, mordido por una criatura obsesionada."
+      ]
+    },
+    {
+      "word": "Gandalf (El Señor de los Anillos)",
+      "hints": [
+        "Mago gris que luego se vuelve blanco, guía de la Comunidad.",
+        "Cae en Moria enfrentando a un Balrog y vuelve más poderoso; lo interpreta Ian McKellen.",
+        "Su caballo es Sombragrís y fabrica fuegos artificiales para fiestas de hobbits."
+      ]
+    },
+    {
+      "word": "Gollum (Sméagol)",
+      "hints": [
+        "Criatura de las cavernas que susurra 'mi tesoro' y habla consigo misma.",
+        "Vivió siglos bajo las montañas Nubladas hasta perder su joya a manos de un hobbit.",
+        "Discute consigo mismo con dos voces y devora peces crudos en la oscuridad."
+      ]
+    },
+    {
+      "word": "Aragorn (El Señor de los Anillos)",
+      "hints": [
+        "Montaraz heredero del trono de Gondor, conocido como Trancos.",
+        "Hijo de Arathorn, se enamora de Arwen; lo interpreta Viggo Mortensen.",
+        "Lleva la espada reforjada Andúril y recorre el Sendero de los Muertos."
+      ]
+    },
+    {
+      "word": "Legolas (El Señor de los Anillos)",
+      "hints": [
+        "Elfo arquero de la Comunidad, hijo del rey Thranduil.",
+        "Amigo del enano Gimli, con quien compite contando orcos; lo interpreta Orlando Bloom.",
+        "Se desliza por una escalera sobre un escudo y camina sobre la nieve sin hundirse."
+      ]
+    },
+    {
+      "word": "Daenerys Targaryen (Juego de Tronos)",
+      "hints": [
+        "Reina rubia platino de la Casa Targaryen, la Madre de Dragones.",
+        "Sale ilesa del fuego tras la muerte de su esposo Drogo; Emilia Clarke la interpreta.",
+        "Sus tres crías de reptil alado nacen de huevos de piedra."
+      ]
+    },
+    {
+      "word": "Jon Snow (Juego de Tronos)",
+      "hints": [
+        "Bastardo de Invernalia que sirve en la Guardia de la Noche.",
+        "Su lobo huargo es Fantasma; revive tras ser apuñalado por sus hermanos; Kit Harington.",
+        "Una salvaje pelirroja le repite que no sabe nada; su padre no es quien creía."
+      ]
+    },
+    {
+      "word": "Tyrion Lannister (Juego de Tronos)",
+      "hints": [
+        "Hijo enano de Lord Tywin, ingenioso y bebedor de vino.",
+        "Es Mano del Rey y luego de la Reina; lo interpreta Peter Dinklage.",
+        "Mata a su padre con una ballesta mientras este está sentado en el retrete."
+      ]
+    },
+    {
+      "word": "Cersei Lannister (Juego de Tronos)",
+      "hints": [
+        "Reina de los Siete Reinos, madre de Joffrey, Myrcella y Tommen.",
+        "Su hermano gemelo es su amante; hace estallar el Septo de Baelor con fuego valyrio.",
+        "Contempla con una copa de vino cómo arde un gran templo."
+      ]
+    },
+    {
+      "word": "Arya Stark (Juego de Tronos)",
+      "hints": [
+        "Niña de Invernalia, hermana de Sansa y Bran, que repite una lista de nombres.",
+        "Se entrena como asesina sin rostro en Braavos; su espada Aguja fue regalo de Jon.",
+        "Clava una daga de acero valyrio al Rey de la Noche en Invernalia."
+      ]
+    },
+    {
+      "word": "Walter White (Breaking Bad)",
+      "hints": [
+        "Profesor de química enfermo de cáncer que cocina droga bajo el alias Heisenberg.",
+        "Fabrica metanfetamina azul con una pureza altísima; su socio es un antiguo alumno.",
+        "Trabaja en un lavadero de coches además de dar clases, hasta que le diagnostican cáncer."
+      ]
+    },
+    {
+      "word": "Jesse Pinkman (Breaking Bad)",
+      "hints": [
+        "Antiguo alumno de Walter y socio en el negocio de la droga.",
+        "Interpretado por Aaron Paul; dice 'bitch' a menudo y trabaja con su antiguo profesor.",
+        "Se escapa riendo y llorando de un cautiverio como esclavo de una banda neonazi."
+      ]
+    },
+    {
+      "word": "Saul Goodman (Better Call Saul)",
+      "hints": [
+        "Abogado chabacano de anuncios llamativos que defiende a narcos.",
+        "Su nombre real es Jimmy McGill, hermano de Chuck; lo interpreta Bob Odenkirk.",
+        "Con otro nombre, Gene, trabaja de gerente en una pastelería de Omaha."
+      ]
+    },
+    {
+      "word": "Don Draper (Mad Men)",
+      "hints": [
+        "Director creativo de la agencia Sterling Cooper en Madison Avenue.",
+        "Nacido como Dick Whitman, robó la identidad de un compañero muerto en Corea.",
+        "Vende nostalgia con un proyector de diapositivas en una presentación llamada Carrusel."
+      ]
+    },
+    {
+      "word": "Peggy Olson (Mad Men)",
+      "hints": [
+        "Secretaria que asciende a redactora publicitaria en los años 60.",
+        "Oculta un embarazo hasta dar a luz de forma sorpresiva en una agencia de Nueva York.",
+        "Se marcha a otra agencia por un mejor sueldo y deja a su mentor."
+      ]
+    },
+    {
+      "word": "Carrie Bradshaw (Sex and the City)",
+      "hints": [
+        "Columnista neoyorquina sobre sexo, adicta a los zapatos Manolo Blahnik.",
+        "Su pareja intermitente es Mr. Big; la interpreta Sarah Jessica Parker.",
+        "Escribe frases que empiezan por 'Me pregunto...' mientras mira la pantalla de su portátil."
+      ]
+    },
+    {
+      "word": "Tony Soprano (Los Soprano)",
+      "hints": [
+        "Jefe de la mafia de Nueva Jersey que va al psiquiatra.",
+        "Tiene un negocio de basuras; lo interpreta James Gandolfini.",
+        "Sus ataques de pánico comenzaron cuando unos patos se fueron de su piscina."
+      ]
+    },
+    {
+      "word": "Carmela Soprano (Los Soprano)",
+      "hints": [
+        "Mujer católica, madre de Meadow y A.J., casada con un jefe mafioso.",
+        "Intenta separarse de su marido, pero su vida de lujos la retiene; Edie Falco la interpreta.",
+        "Siente atracción por Furio, un matón italiano al servicio de su marido."
+      ]
+    },
+    {
+      "word": "Sherlock Holmes (BBC Sherlock)",
+      "hints": [
+        "Detective consultor del 221B de Baker Street.",
+        "Lo interpreta Benedict Cumberbatch en una serie contemporánea de Londres.",
+        "Almacena datos en un palacio mental y su archienemigo es Moriarty."
+      ]
+    },
+    {
+      "word": "Dr. John Watson (BBC Sherlock)",
+      "hints": [
+        "Médico militar herido en Afganistán y compañero de piso del detective.",
+        "Interpretado por Martin Freeman; narra los casos en un blog.",
+        "Su cojera inicial es psicosomática; se casa con Mary Morstan, antigua asesina a sueldo."
+      ]
+    },
+    {
+      "word": "Eleven (Jane Hopper, Stranger Things)",
+      "hints": [
+        "Niña con poderes telequinéticos que sangra por la nariz al usarlos.",
+        "Escapó del laboratorio de Hawkins; adora los gofres Eggo.",
+        "Un número tatuado en la muñeca es su nombre; la encarna Millie Bobby Brown."
+      ]
+    },
+    {
+      "word": "Jim Hopper (Stranger Things)",
+      "hints": [
+        "Jefe de policía de Hawkins que adopta a una niña con poderes.",
+        "Veterano de Vietnam que perdió a su hija Sara; lo interpreta David Harbour.",
+        "Dado por muerto en una explosión, en realidad cumplía condena en una cárcel rusa."
+      ]
+    },
+    {
+      "word": "Michael Scott (The Office)",
+      "hints": [
+        "Gerente regional de Dunder Mifflin en Scranton.",
+        "Autor de la frase 'That's what she said'; fue interpretado por Steve Carell.",
+        "Se despide de la oficina en 2011 y se casa con Holly Flax."
+      ]
+    },
+    {
+      "word": "Dwight Schrute (The Office)",
+      "hints": [
+        "Vendedor de Dunder Mifflin que cultiva remolachas en una granja.",
+        "Asistente del gerente regional y blanco de las bromas de Jim.",
+        "Se cree sheriff voluntario y es conocido por sus remolachas y su primo Mose."
+      ]
+    },
+    {
+      "word": "Jim Halpert (The Office)",
+      "hints": [
+        "Vendedor bromista de Scranton enamorado de la recepcionista Pam.",
+        "Pone la grapadora de su compañero en gelatina; lo interpreta John Krasinski.",
+        "Se declara bajo la lluvia en una gasolinera; su boda fue en las cataratas del Niágara."
+      ]
+    },
+    {
+      "word": "Pam Beesly (The Office)",
+      "hints": [
+        "Recepcionista de Dunder Mifflin que dibuja y quiere ser artista.",
+        "Estudia diseño en Nueva York; la interpreta Jenna Fischer.",
+        "Pinta un mural en el vestíbulo de la oficina; su primer prometido era Roy."
+      ]
+    },
+    {
+      "word": "Homer Simpson (Los Simpson)",
+      "hints": [
+        "Inspector de seguridad de la central nuclear de Springfield con barriga.",
+        "Ama las rosquillas y la cerveza Duff; su mujer tiene el pelo azul.",
+        "Su grito de frustración figura en el diccionario inglés de Oxford."
+      ]
+    },
+    {
+      "word": "Marge Simpson (Los Simpson)",
+      "hints": [
+        "Ama de casa de Springfield con una colmena de pelo azul.",
+        "Madre de Bart, Lisa y Maggie; la dobla en inglés Julie Kavner.",
+        "Ronca y de pelo en torre, es la voz de la calma en una casa de caos."
+      ]
+    },
+    {
+      "word": "Bart Simpson (Los Simpson)",
+      "hints": [
+        "Niño gamberro de diez años, hijo mayor de Homer.",
+        "Dice '¡Cómete mis pantalones!' y hace llamadas de broma a Moe.",
+        "Escribe castigos en la pizarra del aula durante los créditos iniciales."
+      ]
+    },
+    {
+      "word": "Lisa Simpson (Los Simpson)",
+      "hints": [
+        "Niña de ocho años, la lista, que toca el saxofón.",
+        "Es vegetariana y budista; su gata se llama Bola de Nieve II.",
+        "Su mentor de jazz fue un músico ciego llamado Encías Sangrantes Murphy."
+      ]
+    },
+    {
+      "word": "Peter Griffin (Padre de familia)",
+      "hints": [
+        "Gordo cabeza de una familia de Quahog que trabaja en una fábrica de juguetes.",
+        "Casado con Lois; su perro Brian habla y bebe martinis.",
+        "Es capaz de pelear con un pollo gigante en una batalla de varios minutos."
+      ]
+    },
+    {
+      "word": "Stewie Griffin (Padre de familia)",
+      "hints": [
+        "Bebé genio con cabeza de balón y acento británico.",
+        "Su oso de peluche es Rupert; empezó queriendo matar a su madre Lois.",
+        "Habla como un aristócrata inglés y construye máquinas del tiempo en su cuarto."
+      ]
+    },
+    {
+      "word": "Rick Sanchez (Rick y Morty)",
+      "hints": [
+        "Científico loco de pelo azul y bata, abuelo de Morty.",
+        "Eructa mientras viaja por portales con su pistola de dimensiones.",
+        "Se convirtió en pepinillo para evitar ir a terapia."
+      ]
+    },
+    {
+      "word": "Morty Smith (Rick y Morty)",
+      "hints": [
+        "Adolescente nervioso, nieto de un científico loco.",
+        "Acompaña a su abuelo en aventuras por portales; lo dobló Justin Roiland en sus primeras temporadas.",
+        "Su hermana Summer y su madre, cirujana de caballos, forman su hogar."
+      ]
+    },
+    {
+      "word": "Philip J. Fry (Futurama)",
+      "hints": [
+        "Repartidor de pizza congelado en 1999 que despierta mil años después.",
+        "Trabaja en Planet Express; su mejor amigo es un robot que bebe y su amor es Leela.",
+        "Su perro Seymour lo esperó fielmente durante doce años."
+      ]
+    },
+    {
+      "word": "Bender (Futurama)",
+      "hints": [
+        "Robot doblador de acero que bebe y fuma puros.",
+        "Fue fabricado en Tijuana; dice 'Bite my shiny metal ass'.",
+        "Su número de serie, 1729, es el famoso número taxi de Ramanujan."
+      ]
+    },
+    {
+      "word": "Turanga Leela (Futurama)",
+      "hints": [
+        "Capitana de la nave de Planet Express, con un solo ojo y pelo morado.",
+        "Crecida en un orfanato, creyó ser extraterrestre; es una gran luchadora.",
+        "Su mascota Nibbler es mucho más inteligente de lo que parece."
+      ]
+    },
+    {
+      "word": "SpongeBob SquarePants (Bob Esponja)",
+      "hints": [
+        "Esponja amarilla cuadrada que vive en una piña en Fondo de Bikini.",
+        "Trabaja friendo hamburguesas de cangrejo; su vecino gruñón es Calamardo.",
+        "Su mascota es un caracol que maúlla y su pasión es cazar medusas."
+      ]
+    },
+    {
+      "word": "Patrick Star (Bob Esponja)",
+      "hints": [
+        "Estrella de mar rosa, mejor amigo del habitante de la piña.",
+        "Vive bajo una roca y es el amigo despistado del vecino de una piña.",
+        "Duerme bajo una piedra y tiene cinco puntas."
+      ]
+    },
+    {
+      "word": "Shrek (Shrek)",
+      "hints": [
+        "Ogro verde que vive en un pantano y se casa con Fiona.",
+        "Su amigo es un burro hablador; Mike Myers lo dobla en inglés.",
+        "Dice que los ogros son como las cebollas: tienen capas."
+      ]
+    },
+    {
+      "word": "El Joker (The Dark Knight)",
+      "hints": [
+        "Villano de Gotham con cara pintada y sonrisa cicatrizada.",
+        "Enfrenta a Batman en la película de 2008; Heath Ledger ganó un Óscar póstumo por él.",
+        "Cuenta dos versiones distintas sobre el origen de sus cicatrices."
+      ]
+    },
+    {
+      "word": "Bruce Wayne (Batman: The Dark Knight)",
+      "hints": [
+        "Multimillonario de Gotham que se viste de murciélago.",
+        "Su mayordomo Alfred lo cuida; Christian Bale lo encarna en la trilogía de Nolan.",
+        "Tras presenciar el asesinato de sus padres a la salida de un teatro, jura venganza."
+      ]
+    },
+    {
+      "word": "Jack Dawson (Titanic)",
+      "hints": [
+        "Joven artista pobre que gana un billete en una partida de cartas.",
+        "Dibuja a una mujer desnuda con un collar; lo interpreta Leonardo DiCaprio.",
+        "Se hunde congelado en el mar tras dejarla subir a una tabla; ella le promete no soltarse."
+      ]
+    }
+  ]
+}

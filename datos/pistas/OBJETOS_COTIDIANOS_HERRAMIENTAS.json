@@ -1,0 +1,814 @@
+{
+  "id": "OBJETOS_COTIDIANOS_HERRAMIENTAS",
+  "name": "OBJETOS COTIDIANOS HERRAMIENTAS",
+  "words": [
+    {
+      "word": "Taza",
+      "hints": [
+        "Recipiente con asa para beber líquidos calientes.",
+        "Se usa para tomar café, té o infusión.",
+        "En inglés se dice 'cup'; suele tener boca circular y asa lateral."
+      ]
+    },
+    {
+      "word": "Plato",
+      "hints": [
+        "Recipiente plano donde se sirve la comida.",
+        "Pieza de vajilla que se coloca bajo los alimentos.",
+        "Puede ser hondo o llano; en inglés se dice 'plate'."
+      ]
+    },
+    {
+      "word": "Vaso",
+      "hints": [
+        "Recipiente cilíndrico para beber.",
+        "Puede ser de vidrio o plástico; no tiene asa.",
+        "En inglés se dice 'glass'; sirve para agua, refrescos o leche."
+      ]
+    },
+    {
+      "word": "Cuchara",
+      "hints": [
+        "Utensilio con mango y parte cóncava para comer líquidos.",
+        "Se usa para sopas, postres y cereales.",
+        "En inglés se dice 'spoon'; suele ser de metal."
+      ]
+    },
+    {
+      "word": "Tenedor",
+      "hints": [
+        "Utensilio con púas para pinchar la comida.",
+        "Se usa para comer carne, pasta y ensaladas.",
+        "En inglés se dice 'fork'; suele tener cuatro dientes."
+      ]
+    },
+    {
+      "word": "Cuchillo de mesa",
+      "hints": [
+        "Utensilio con hoja para cortar alimentos en la mesa.",
+        "Se usa junto al tenedor y la cuchara.",
+        "Tiene hoja de poco filo, a veces con sierra, y se coloca a la derecha del plato."
+      ]
+    },
+    {
+      "word": "Cuchillo de cocina",
+      "hints": [
+        "Utensilio con hoja afilada para cortar alimentos al cocinar.",
+        "Suele tener hoja más grande y mango resistente.",
+        "En inglés se dice 'kitchen knife'; hay tipos como el chef o el panadero."
+      ]
+    },
+    {
+      "word": "Sartén",
+      "hints": [
+        "Recipiente plano con mango para freír alimentos.",
+        "Se usa en la cocina para hacer huevos, tortillas o salteados.",
+        "En inglés se dice 'frying pan'; suele ser antiadherente."
+      ]
+    },
+    {
+      "word": "Olla",
+      "hints": [
+        "Recipiente hondo con tapa para cocinar guisos y hervidos.",
+        "Se usa para sopas, legumbres y pasta.",
+        "En inglés se dice 'pot'; suele tener dos asas."
+      ]
+    },
+    {
+      "word": "Tetera",
+      "hints": [
+        "Recipiente con pico y asa para servir té.",
+        "Se usa para infusionar y verter el té.",
+        "En inglés se dice 'teapot'; suele tener tapa y filtro."
+      ]
+    },
+    {
+      "word": "Cafetera",
+      "hints": [
+        "Aparato o recipiente para preparar café.",
+        "Puede ser de filtro, italiana o expreso.",
+        "En inglés se dice 'coffee maker' o 'coffee pot'."
+      ]
+    },
+    {
+      "word": "Hervidor eléctrico",
+      "hints": [
+        "Aparato que calienta agua para infusiones.",
+        "Calienta agua en pocos minutos con una base o resistencia y se desconecta al llegar a ebullición.",
+        "Su base o su cuerpo lleva una resistencia que calienta agua hasta 100 °C y se desconecta sola."
+      ]
+    },
+    {
+      "word": "Microondas",
+      "hints": [
+        "Electrodoméstico que calienta la comida con ondas.",
+        "Se usa para calentar platos rápidamente.",
+        "Genera ondas de alta frecuencia que agitan las moléculas de agua del alimento."
+      ]
+    },
+    {
+      "word": "Nevera (refrigerador)",
+      "hints": [
+        "Electrodoméstico que mantiene fríos los alimentos.",
+        "Tiene congelador y compartimentos.",
+        "Mantiene los alimentos fríos gracias a un ciclo de compresión de gas; funciona día y noche."
+      ]
+    },
+    {
+      "word": "Lavadora",
+      "hints": [
+        "Electrodoméstico para lavar ropa.",
+        "Tiene tambor, programas y centrifugado.",
+        "Un tambor perforado gira con agua y detergente; al final centrifuga la ropa."
+      ]
+    },
+    {
+      "word": "Secadora",
+      "hints": [
+        "Electrodoméstico que seca la ropa después del lavado.",
+        "Usa calor y aire; suele tener filtro de pelusa.",
+        "En inglés se dice 'dryer'; puede ser de condensación o evacuación."
+      ]
+    },
+    {
+      "word": "Lavavajillas",
+      "hints": [
+        "Electrodoméstico que lava platos y cubiertos.",
+        "Tiene cestas, brazos giratorios y programas.",
+        "En inglés se dice 'dishwasher'; se usa con detergente específico."
+      ]
+    },
+    {
+      "word": "Aspiradora",
+      "hints": [
+        "Aparato que absorbe polvo y suciedad del suelo.",
+        "Tiene manguera, cepillo y depósito.",
+        "En inglés se dice 'vacuum cleaner'; puede ser de pie o de mano."
+      ]
+    },
+    {
+      "word": "Escoba",
+      "hints": [
+        "Utensilio con cerdas para barrer el suelo.",
+        "Se usa con recogedor para limpiar.",
+        "En inglés se dice 'broom'; suele tener mango largo."
+      ]
+    },
+    {
+      "word": "Recogedor",
+      "hints": [
+        "Utensilio con mango y pala para recoger la basura barrida.",
+        "Se usa junto a la escoba.",
+        "En inglés se dice 'dustpan'; puede tener mango largo o corto."
+      ]
+    },
+    {
+      "word": "Fregona (trapero)",
+      "hints": [
+        "Utensilio con mango y mechas para limpiar el suelo.",
+        "Se usa con cubo y agua jabonosa.",
+        "En inglés se dice 'mop'; suele tener cubo con escurridor."
+      ]
+    },
+    {
+      "word": "Cubo (balde)",
+      "hints": [
+        "Recipiente con asa para transportar agua.",
+        "Se usa para fregar o limpiar.",
+        "En inglés se dice 'bucket'; suele ser de plástico o metal."
+      ]
+    },
+    {
+      "word": "Bayeta",
+      "hints": [
+        "Trapo pequeño para limpiar superficies.",
+        "Se usa con agua o producto de limpieza.",
+        "En inglés se dice 'cloth'; suele ser de microfibra."
+      ]
+    },
+    {
+      "word": "Estropajo",
+      "hints": [
+        "Utensilio áspero para fregar platos y superficies.",
+        "Se usa con jabón y agua.",
+        "En inglés se dice 'scouring pad'; puede ser verde, amarillo o metálico."
+      ]
+    },
+    {
+      "word": "Jabón de manos",
+      "hints": [
+        "Producto para lavarse las manos.",
+        "Puede ser líquido o en pastilla.",
+        "En inglés se dice 'hand soap'; suele tener aroma y dosificador."
+      ]
+    },
+    {
+      "word": "Champú",
+      "hints": [
+        "Producto para lavar el pelo.",
+        "Se usa en la ducha con agua.",
+        "En inglés se dice 'shampoo'; suele tener aroma y espuma."
+      ]
+    },
+    {
+      "word": "Cepillo de dientes",
+      "hints": [
+        "Utensilio con cerdas para limpiar los dientes.",
+        "Se usa con pasta dental dos veces al día.",
+        "En inglés se dice 'toothbrush'; puede ser manual o eléctrico."
+      ]
+    },
+    {
+      "word": "Pasta dental",
+      "hints": [
+        "Producto que se usa con el cepillo para limpiar los dientes.",
+        "Suele contener flúor y menta.",
+        "En inglés se dice 'toothpaste'; viene en tubo."
+      ]
+    },
+    {
+      "word": "Peine",
+      "hints": [
+        "Utensilio con dientes para desenredar el pelo.",
+        "Suele ser de plástico o madera.",
+        "En inglés se dice 'comb'; tiene dientes finos o anchos."
+      ]
+    },
+    {
+      "word": "Cepillo del pelo",
+      "hints": [
+        "Utensilio con cerdas para peinar y desenredar el pelo.",
+        "Suele tener mango y base ancha.",
+        "En inglés se dice 'hairbrush'; puede ser de cerdas naturales o sintéticas."
+      ]
+    },
+    {
+      "word": "Secador de pelo",
+      "hints": [
+        "Aparato que sopla aire caliente para secar el pelo.",
+        "Tiene boquilla y potencias.",
+        "En inglés se dice 'hair dryer'; suele tener cable y enchufe."
+      ]
+    },
+    {
+      "word": "Maquinilla de afeitar",
+      "hints": [
+        "Utensilio para afeitar el vello facial o corporal.",
+        "Puede ser manual o eléctrica.",
+        "En inglés se dice 'razor'; tiene cuchillas desechables."
+      ]
+    },
+    {
+      "word": "Toalla",
+      "hints": [
+        "Pieza de tela absorbente para secarse después del baño.",
+        "Suele ser de algodón y colgarse en el baño.",
+        "En inglés se dice 'towel'; puede ser de baño o de manos."
+      ]
+    },
+    {
+      "word": "Sábana",
+      "hints": [
+        "Pieza de tela que cubre el colchón.",
+        "Se usa para dormir; puede ser bajera o encimera.",
+        "En inglés se dice 'sheet'; suele ser de algodón."
+      ]
+    },
+    {
+      "word": "Almohada",
+      "hints": [
+        "Objeto blando para apoyar la cabeza al dormir.",
+        "Suele tener funda y relleno de pluma o fibra.",
+        "En inglés se dice 'pillow'; va dentro de una funda."
+      ]
+    },
+    {
+      "word": "Colcha (edredón)",
+      "hints": [
+        "Pieza de tela que cubre la cama para abrigar.",
+        "Suele ser gruesa y rellena de plumas o fibra.",
+        "En inglés se dice 'duvet' o 'quilt'; puede tener funda."
+      ]
+    },
+    {
+      "word": "Percha",
+      "hints": [
+        "Objeto con forma de hombros para colgar ropa.",
+        "Suele ser de plástico, madera o metal.",
+        "En inglés se dice 'hanger'; tiene gancho para la barra."
+      ]
+    },
+    {
+      "word": "Armario",
+      "hints": [
+        "Mueble con puertas para guardar ropa.",
+        "Suele tener barras y estantes.",
+        "En inglés se dice 'wardrobe' o 'closet'; puede ser empotrado."
+      ]
+    },
+    {
+      "word": "Estantería",
+      "hints": [
+        "Mueble con baldas para colocar libros u objetos.",
+        "Suele ser de madera o metal.",
+        "En inglés se dice 'bookshelf' o 'shelf'; puede ser fija o modular."
+      ]
+    },
+    {
+      "word": "Mesa",
+      "hints": [
+        "Mueble con tablero y patas para comer o trabajar.",
+        "Suele tener sillas alrededor.",
+        "En inglés se dice 'table'; puede ser de comedor o de centro."
+      ]
+    },
+    {
+      "word": "Silla",
+      "hints": [
+        "Asiento con respaldo para una persona.",
+        "Suele tener cuatro patas y respaldo.",
+        "En inglés se dice 'chair'; puede ser de madera o plástico."
+      ]
+    },
+    {
+      "word": "Taburete",
+      "hints": [
+        "Asiento sin respaldo para una persona.",
+        "Suele ser alto y usado en bares o cocinas.",
+        "En inglés se dice 'stool'; puede tener tres o cuatro patas."
+      ]
+    },
+    {
+      "word": "Sofá",
+      "hints": [
+        "Asiento mullido para varias personas.",
+        "Suele estar en el salón y tener brazos y cojines.",
+        "Asiento tapizado con brazos y respaldo, pensado para varias personas a la vez."
+      ]
+    },
+    {
+      "word": "Lámpara de pie",
+      "hints": [
+        "Luminaria alta que se apoya en el suelo.",
+        "Suele tener base, fuste y pantalla.",
+        "En inglés se dice 'floor lamp'; se usa en salones y dormitorios."
+      ]
+    },
+    {
+      "word": "Lámpara de mesa",
+      "hints": [
+        "Luminaria pequeña que se coloca sobre una mesa.",
+        "Suele tener base, fuste y pantalla.",
+        "En inglés se dice 'table lamp'; se usa para leer o ambientar."
+      ]
+    },
+    {
+      "word": "Bombilla",
+      "hints": [
+        "Dispositivo que produce luz al recibir electricidad.",
+        "Se enrosca en un portalámparas.",
+        "En inglés se dice 'light bulb'; puede ser incandescente o LED."
+      ]
+    },
+    {
+      "word": "Interruptor (de luz)",
+      "hints": [
+        "Mecanismo para encender o apagar la luz.",
+        "Suele estar en la pared junto a la puerta.",
+        "En inglés se dice 'switch'; puede ser de palanca o de pulsador."
+      ]
+    },
+    {
+      "word": "Enchufe",
+      "hints": [
+        "Dispositivo donde se conectan aparatos eléctricos.",
+        "Suele estar en la pared y tener dos o tres clavijas.",
+        "En inglés se dice 'plug' o 'socket'; en España es de tipo Schuko."
+      ]
+    },
+    {
+      "word": "Alargador eléctrico",
+      "hints": [
+        "Cable con varias tomas para conectar aparatos.",
+        "Se usa cuando hay pocos enchufes.",
+        "En inglés se dice 'extension cord'; puede tener interruptor."
+      ]
+    },
+    {
+      "word": "Pila (batería)",
+      "hints": [
+        "Dispositivo pequeño que almacena energía.",
+        "Se usa en mandos, relojes y juguetes.",
+        "En inglés se dice 'battery'; puede ser AA, AAA o de botón."
+      ]
+    },
+    {
+      "word": "Teléfono móvil (smartphone)",
+      "hints": [
+        "Dispositivo portátil para llamar y navegar.",
+        "Tiene pantalla táctil, cámara y aplicaciones.",
+        "Se lleva en el bolsillo; combina llamadas, cámara, internet y apps en una pantalla táctil."
+      ]
+    },
+    {
+      "word": "Cargador de móvil",
+      "hints": [
+        "Dispositivo para recargar la batería del teléfono.",
+        "Suele tener cable y enchufe.",
+        "En inglés se dice 'charger'; puede ser USB-C o Lightning."
+      ]
+    },
+    {
+      "word": "Auriculares",
+      "hints": [
+        "Dispositivo para escuchar audio de forma privada.",
+        "Se conectan al móvil o al ordenador.",
+        "En inglés se dice 'headphones'; pueden ser de cable o Bluetooth."
+      ]
+    },
+    {
+      "word": "Altavoz Bluetooth",
+      "hints": [
+        "Dispositivo inalámbrico para reproducir sonido.",
+        "Se empareja de forma inalámbrica con el móvil para reproducir música.",
+        "Caja portátil y recargable que emite sonido sin cables."
+      ]
+    },
+    {
+      "word": "Ordenador portátil (laptop)",
+      "hints": [
+        "Computadora ligera que se puede llevar.",
+        "Tiene pantalla, teclado y batería integrada.",
+        "Equipo plegable que se abre como un libro y funciona con batería."
+      ]
+    },
+    {
+      "word": "Ratón de ordenador",
+      "hints": [
+        "Dispositivo para mover el cursor en la pantalla.",
+        "Tiene botones y rueda de desplazamiento.",
+        "En inglés se dice 'mouse'; puede ser de cable o inalámbrico."
+      ]
+    },
+    {
+      "word": "Teclado",
+      "hints": [
+        "Dispositivo con teclas para escribir en el ordenador.",
+        "Tiene filas de pulsadores con letras, números y símbolos para escribir.",
+        "Dispositivo de entrada con distribución QWERTY en España."
+      ]
+    },
+    {
+      "word": "Monitor de PC",
+      "hints": [
+        "Pantalla que muestra la imagen del ordenador.",
+        "Se conecta por HDMI o VGA.",
+        "Pantalla externa que muestra la imagen de la torre o del portátil conectado."
+      ]
+    },
+    {
+      "word": "Pendrive (memoria USB)",
+      "hints": [
+        "Dispositivo pequeño para guardar archivos.",
+        "Se conecta al puerto USB del ordenador.",
+        "En inglés se dice 'USB flash drive'; suele tener tapa o conector retráctil."
+      ]
+    },
+    {
+      "word": "Disco duro externo",
+      "hints": [
+        "Dispositivo para almacenar grandes cantidades de datos.",
+        "Se conecta por USB al ordenador.",
+        "Guarda copias de seguridad y archivos voluminosos fuera del ordenador; cabe en un bolsillo."
+      ]
+    },
+    {
+      "word": "Impresora",
+      "hints": [
+        "Dispositivo que imprime documentos en papel.",
+        "Puede ser de tinta o láser.",
+        "En inglés se dice 'printer'; suele tener bandeja de papel."
+      ]
+    },
+    {
+      "word": "Escáner",
+      "hints": [
+        "Dispositivo que digitaliza documentos o fotos.",
+        "Se conecta al ordenador.",
+        "En inglés se dice 'scanner'; puede ser de cama plana o de mano."
+      ]
+    },
+    {
+      "word": "Calculadora",
+      "hints": [
+        "Dispositivo para hacer operaciones matemáticas.",
+        "Tiene teclas numéricas y pantalla.",
+        "Hace sumas, restas, multiplicaciones y divisiones al pulsar teclas; se usa en exámenes de mates."
+      ]
+    },
+    {
+      "word": "Reloj de pulsera",
+      "hints": [
+        "Dispositivo que se lleva en la muñeca para ver la hora.",
+        "Puede ser analógico o digital.",
+        "En inglés se dice 'wristwatch'; suele tener correa."
+      ]
+    },
+    {
+      "word": "Despertador",
+      "hints": [
+        "Reloj que suena a una hora programada.",
+        "Suena a una hora programada para interrumpir el sueño.",
+        "Aparato de mesilla de noche que emite una alarma a la hora fijada."
+      ]
+    },
+    {
+      "word": "Calendario",
+      "hints": [
+        "Objeto que muestra los días, semanas y meses.",
+        "Se usa para organizar fechas.",
+        "Muestra los doce meses, sus semanas y días en una sola hoja o libreta."
+      ]
+    },
+    {
+      "word": "Agenda",
+      "hints": [
+        "Libreta para anotar citas y tareas.",
+        "Suele tener fechas y espacio para notas.",
+        "En inglés se dice 'planner' o 'diary'; puede ser física o digital."
+      ]
+    },
+    {
+      "word": "Bolígrafo (bolígrafo)",
+      "hints": [
+        "Instrumento de escritura con tinta y bola.",
+        "Se usa para escribir en papel.",
+        "En inglés se dice 'pen'; puede ser azul, negro o rojo."
+      ]
+    },
+    {
+      "word": "Lápiz",
+      "hints": [
+        "Instrumento de escritura con mina de grafito.",
+        "Se puede borrar con goma.",
+        "En inglés se dice 'pencil'; suele ser de madera."
+      ]
+    },
+    {
+      "word": "Sacapuntas",
+      "hints": [
+        "Utensilio para afilar la punta del lápiz.",
+        "Tiene cuchilla y orificio.",
+        "En inglés se dice 'pencil sharpener'; puede ser manual o eléctrico."
+      ]
+    },
+    {
+      "word": "Goma de borrar",
+      "hints": [
+        "Objeto para eliminar trazos de lápiz.",
+        "Suele ser de caucho o vinilo.",
+        "En inglés se dice 'eraser'; puede ser blanca o de colores."
+      ]
+    },
+    {
+      "word": "Regla",
+      "hints": [
+        "Instrumento para medir y trazar líneas rectas.",
+        "Suele tener marcas en centímetros y milímetros.",
+        "En inglés se dice 'ruler'; puede ser de plástico o metal."
+      ]
+    },
+    {
+      "word": "Tijeras",
+      "hints": [
+        "Herramienta con dos hojas para cortar papel.",
+        "Se usan con las manos.",
+        "En inglés se dice 'scissors'; tienen dos anillas para los dedos."
+      ]
+    },
+    {
+      "word": "Pegamento en barra (barra de pegamento)",
+      "hints": [
+        "Adhesivo sólido para pegar papel.",
+        "Se aplica girando la base.",
+        "En inglés se dice 'glue stick'; suele ser transparente o blanco."
+      ]
+    },
+    {
+      "word": "Cinta adhesiva (celo)",
+      "hints": [
+        "Tira adhesiva para pegar o reparar.",
+        "Suele ser transparente y venir en rollo.",
+        "Rollo fino y transparente con una cara pegajosa, para pegar papeles y envolver regalos."
+      ]
+    },
+    {
+      "word": "Grapadora",
+      "hints": [
+        "Herramienta para unir hojas con grapas.",
+        "Se usa en oficinas y colegios.",
+        "Une varias hojas con un pequeño clavo metálico doblado al presionar."
+      ]
+    },
+    {
+      "word": "Clips (sujetapapeles)",
+      "hints": [
+        "Objeto metálico para sujetar papeles.",
+        "Tiene forma de lazo.",
+        "En inglés se dice 'paper clip'; suele ser de metal."
+      ]
+    },
+    {
+      "word": "Post-it (notas adhesivas)",
+      "hints": [
+        "Papel pequeño con adhesivo para dejar notas.",
+        "Suele ser amarillo.",
+        "En inglés se dice 'sticky note'; se pega y se despega fácilmente."
+      ]
+    },
+    {
+      "word": "Carpeta de anillas (carpeta argollada)",
+      "hints": [
+        "Carpeta con anillas para archivar hojas.",
+        "Suele ser de plástico o cartón.",
+        "En inglés se dice 'ring binder'; tiene mecanismo para abrir y cerrar."
+      ]
+    },
+    {
+      "word": "Mochila",
+      "hints": [
+        "Bolsa con tirantes para llevar libros y objetos.",
+        "Se usa en el colegio o para viajar.",
+        "En inglés se dice 'backpack'; suele tener varios compartimentos."
+      ]
+    },
+    {
+      "word": "Bolso",
+      "hints": [
+        "Bolsa con asas para llevar objetos personales.",
+        "Se lleva colgado del hombro o de la mano para guardar objetos personales.",
+        "Accesorio con asas o correa, para cartera, móvil y llaves."
+      ]
+    },
+    {
+      "word": "Cartera (billetera)",
+      "hints": [
+        "Objeto pequeño para llevar dinero y tarjetas.",
+        "Suele ser de cuero o tela.",
+        "Se guarda en el bolsillo trasero y lleva el DNI, el dinero y las tarjetas."
+      ]
+    },
+    {
+      "word": "Llaves",
+      "hints": [
+        "Objetos metálicos para abrir cerraduras.",
+        "Se llevan en el bolsillo o bolso.",
+        "Piezas metálicas dentadas que abren cerraduras de casa o del coche."
+      ]
+    },
+    {
+      "word": "Llavero",
+      "hints": [
+        "Objeto para sujetar y organizar llaves.",
+        "Suele tener un anillo y un adorno.",
+        "En inglés se dice 'keychain'; puede ser de metal o plástico."
+      ]
+    },
+    {
+      "word": "Paraguas (sombrilla)",
+      "hints": [
+        "Objeto para protegerse de la lluvia.",
+        "Tiene varillas y tela impermeable.",
+        "En inglés se dice 'umbrella'; se abre y se cierra con un mecanismo."
+      ]
+    },
+    {
+      "word": "Gafas de sol",
+      "hints": [
+        "Objeto para proteger los ojos del sol.",
+        "Tiene lentes oscuras que protegen los ojos del sol.",
+        "Accesorio con cristales tintados que evita deslumbramientos en verano."
+      ]
+    },
+    {
+      "word": "Gafas graduadas",
+      "hints": [
+        "Objeto para corregir la vista.",
+        "Corrige la vista con cristales especiales sujetos por una montura.",
+        "Se apoyan en nariz y orejas; sirven para corregir miopía o hipermetropía."
+      ]
+    },
+    {
+      "word": "Mascarilla (quirúrgica o de tela)",
+      "hints": [
+        "Objeto para cubrir nariz y boca.",
+        "Se usa para protegerse o proteger a los demás.",
+        "Cubre nariz y boca; fue de uso masivo durante la pandemia de covid."
+      ]
+    },
+    {
+      "word": "Cantimplora",
+      "hints": [
+        "Recipiente para llevar agua o bebida.",
+        "Suele ser de plástico o metal.",
+        "En inglés se dice 'water bottle'; tiene tapón y a veces asa."
+      ]
+    },
+    {
+      "word": "Linterna",
+      "hints": [
+        "Dispositivo portátil que produce luz.",
+        "Funciona con pilas o batería.",
+        "En inglés se dice 'flashlight'; se usa en la oscuridad o emergencias."
+      ]
+    },
+    {
+      "word": "Martillo",
+      "hints": [
+        "Herramienta con mango y cabeza para clavar clavos.",
+        "Se usa en carpintería y bricolaje.",
+        "En inglés se dice 'hammer'; puede tener cabeza de acero."
+      ]
+    },
+    {
+      "word": "Destornillador de estrella (Phillips)",
+      "hints": [
+        "Herramienta para atornillar tornillos con cabeza en cruz.",
+        "Herramienta con mango y punta en forma de cruz.",
+        "Su punta de cuatro brazos encaja en tornillos con ranura cruzada."
+      ]
+    },
+    {
+      "word": "Destornillador plano",
+      "hints": [
+        "Herramienta para atornillar tornillos con ranura.",
+        "Tiene mango y punta plana.",
+        "En inglés se dice 'flathead screwdriver'; su punta es recta."
+      ]
+    },
+    {
+      "word": "Alicates universales (pinzas de presión)",
+      "hints": [
+        "Herramienta con dos brazos para sujetar o cortar.",
+        "Tiene mandíbulas y mangos aislantes.",
+        "En inglés se dice 'pliers'; puede tener función de corte."
+      ]
+    },
+    {
+      "word": "Llave inglesa (llave ajustable)",
+      "hints": [
+        "Herramienta ajustable para apretar tuercas y tornillos.",
+        "Tiene mandíbula móvil y mango.",
+        "Herramienta con una mordaza regulable por un tornillo sin fin para aflojar tuercas de distintos tamaños."
+      ]
+    },
+    {
+      "word": "Cinta métrica (flexómetro)",
+      "hints": [
+        "Herramienta para medir distancias.",
+        "Banda metálica enrollable con números para medir longitudes.",
+        "En inglés se dice 'measuring tape'; puede medir hasta varios metros."
+      ]
+    },
+    {
+      "word": "Nivel de burbuja",
+      "hints": [
+        "Herramienta para comprobar si una superficie está horizontal.",
+        "Tubo con líquido y una pompa de aire que indica si una superficie está horizontal.",
+        "Si la pompa queda entre dos marcas, la superficie es plana."
+      ]
+    },
+    {
+      "word": "Taladro eléctrico",
+      "hints": [
+        "Herramienta eléctrica para hacer agujeros.",
+        "Tiene broca y motor.",
+        "Gira una broca para hacer agujeros en paredes o madera."
+      ]
+    },
+    {
+      "word": "Sierra de mano (segueta)",
+      "hints": [
+        "Herramienta con hoja dentada para cortar madera.",
+        "Se usa manualmente.",
+        "En inglés se dice 'hand saw'; tiene mango y hoja metálica."
+      ]
+    },
+    {
+      "word": "Pegamento instantáneo (superglue o cianoacrilato)",
+      "hints": [
+        "Adhesivo líquido que pega muy rápido.",
+        "Se usa para reparar objetos pequeños.",
+        "Adhesivo que fragua en segundos al contacto con la humedad y pega también los dedos."
+      ]
+    },
+    {
+      "word": "Cutter (cúter o trincheta)",
+      "hints": [
+        "Herramienta con hoja retráctil para cortar papel o cartón.",
+        "Tiene mango y cuchilla afilada.",
+        "En inglés se dice 'utility knife'; la hoja se guarda dentro del mango."
+      ]
+    }
+  ]
+}
