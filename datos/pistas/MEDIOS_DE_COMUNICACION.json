@@ -1,0 +1,510 @@
+{
+  "id": "MEDIOS_DE_COMUNICACION",
+  "name": "MEDIOS_DE_COMUNICACION",
+  "words": [
+    {
+      "word": "El País (periódico generalista español de referencia)",
+      "hints": [
+        "Diario madrileño fundado en 1976, uno de los más influyentes de la prensa en lengua española.",
+        "Su línea editorial se considera de centro-izquierda y es de los más leídos del país.",
+        "Nació en plena transición democrática y ha seguido de cerca los grandes debates del siglo XXI."
+      ]
+    },
+    {
+      "word": "El Mundo (diario español de información general)",
+      "hints": [
+        "Diario madrileño fundado en 1989, con un nombre que apunta a toda la actualidad.",
+        "Ha publicado destapes sobre casos de corrupción que tuvieron gran repercusión.",
+        "Fue uno de los primeros grandes rotativos con una edición en internet muy visitada."
+      ]
+    },
+    {
+      "word": "ABC (periódico español conservador y monárquico)",
+      "hints": [
+        "Diario madrileño fundado en 1903, con un estilo de prensa tradicional.",
+        "Su cabecera es una de las más antiguas de la prensa de la capital.",
+        "Durante la II República y la posguerra vivió cambios profundos en su línea editorial."
+      ]
+    },
+    {
+      "word": "La Vanguardia (diario español con sede en Barcelona)",
+      "hints": [
+        "Diario de Barcelona fundado en 1881, uno de los más antiguos de Cataluña.",
+        "Su nombre hace referencia a un ideal de adelanto y pensamiento moderno.",
+        "Su cabecera está ligada a la historia de la prensa catalana desde el siglo XIX."
+      ]
+    },
+    {
+      "word": "El Periódico de Catalunya (diario generalista catalán en español)",
+      "hints": [
+        "Diario generalista que se edita en la comunidad catalana, con textos en castellano.",
+        "Surgió a finales de los años setenta y se distribuye en la capital de la región.",
+        "Su redacción en castellano contrasta con el idioma mayoritario de su región."
+      ]
+    },
+    {
+      "word": "20 Minutos (periódico gratuito español de distribución matutina)",
+      "hints": [
+        "Diario gratuito que se reparte en las estaciones y en las calles de las grandes ciudades.",
+        "Su formato compacto permite leerlo en el trayecto del transporte público.",
+        "Fue lanzado por un grupo editorial con la idea de llegar a los lectores de la mañana."
+      ]
+    },
+    {
+      "word": "Cinco Días (periódico español de información económica)",
+      "hints": [
+        "Diario de información financiera y empresarial, con cotizaciones y bolsa.",
+        "Sigue de cerca los mercados, las empresas y la actualidad de la bolsa.",
+        "Forma parte de un grupo de comunicación de la capital, con cabeceras de referencia."
+      ]
+    },
+    {
+      "word": "La Razón (diario español de tendencia conservadora)",
+      "hints": [
+        "Diario madrileño de corte conservador, fundado en 1998.",
+        "Tiene una edición digital y de papel con secciones de política y economía.",
+        "Su cabecera ha sido dirigida por periodistas de distintas corrientes ideológicas."
+      ]
+    },
+    {
+      "word": "El Correo (principal periódico del País Vasco en español)",
+      "hints": [
+        "Diario de Bilbao con una larga historia en el norte, muy vinculado a la región vasca.",
+        "Sus ediciones locales cubren numerosas comarcas de Bizkaia y Álava.",
+        "Ha tenido una larga trayectoria desde comienzos del siglo XX en la vida industrial de su provincia."
+      ]
+    },
+    {
+      "word": "La Voz de Galicia (periódico gallego de tirada regional)",
+      "hints": [
+        "Diario de A Coruña con mayor difusión de la comunidad gallega.",
+        "Se edita en A Coruña y su distribución se extiende por las provincias del noroeste.",
+        "Su cabecera se remonta al siglo XIX y ha tenido ediciones locales en muchas comarcas."
+      ]
+    },
+    {
+      "word": "Heraldo de Aragón (diario de referencia en Aragón)",
+      "hints": [
+        "Diario de Zaragoza que se considera de los más antiguos de la comunidad.",
+        "Ha informado sobre la vida política y cultural de su región desde el siglo XIX.",
+        "Su nombre alude a un mensajero de la antigüedad que anunciaba noticias importantes."
+      ]
+    },
+    {
+      "word": "El Diario Vasco (periódico de San Sebastián y Guipúzcoa)",
+      "hints": [
+        "Diario de Gipuzkoa con sede en la capital donostiarra.",
+        "Se edita en la costa cantábrica y cubre la actualidad de los pueblos de su provincia.",
+        "Su nombre se refiere a la región del norte donde se habla euskera."
+      ]
+    },
+    {
+      "word": "Ideal (diario granadino de información general)",
+      "hints": [
+        "Diario de Granada con gran seguimiento en Andalucía oriental.",
+        "Su nombre significa aspiración o modelo, como la palabra en castellano que designa lo perfecto.",
+        "Su redacción se encuentra en el centro histórico de una ciudad con la Alhambra."
+      ]
+    },
+    {
+      "word": "Levante-EMV (periódico valenciano de tirada regional)",
+      "hints": [
+        "Diario de la Comunidad Valenciana, con cabeceras en varias provincias del Mediterráneo.",
+        "Su nombre alude al viento del este que sopla desde el Mediterráneo.",
+        "Cubre noticias de la costa mediterránea y del interior de su comunidad, con ediciones locales."
+      ]
+    },
+    {
+      "word": "La Nueva España (diario asturiano de mayor difusión)",
+      "hints": [
+        "Diario de Oviedo, el de mayor tirada de la región asturiana.",
+        "Sus ediciones cubren los concejos del Principado y la vida política regional.",
+        "Fue fundado a mediados del siglo XX y ha seguido la evolución de la prensa de la región."
+      ]
+    },
+    {
+      "word": "Faro de Vigo (periódico gallego decano de la prensa española)",
+      "hints": [
+        "Diario de Vigo, uno de los más antiguos de Galicia en circulación.",
+        "Su nombre se refiere al farol que guía a los barcos.",
+        "Es uno de los diarios más veteranos de la historia del país."
+      ]
+    },
+    {
+      "word": "Diario de Navarra (periódico navarro de información general)",
+      "hints": [
+        "Diario de Pamplona, con más de un siglo de historia en la comunidad foral.",
+        "Su cabecera está muy ligada a la vida social y política de la capital regional.",
+        "Sus páginas recogen las fiestas de julio y la actividad de los pueblos del valle del Ebro."
+      ]
+    },
+    {
+      "word": "El Norte de Castilla (diario vallisoletano fundado en 1854)",
+      "hints": [
+        "Periódico de Valladolid, uno de los diarios históricos de la comunidad castellano-leonesa.",
+        "Su nombre alude al territorio del norte peninsular de los antiguos reinos cristianos.",
+        "Su cabecera nació en el siglo XIX y es una de las más antiguas de la meseta."
+      ]
+    },
+    {
+      "word": "La Verdad (periódico murciano de información general)",
+      "hints": [
+        "Diario de Murcia de larga trayectoria, muy popular en la región del sureste.",
+        "Su nombre se refiere a la búsqueda de lo cierto, y tiene ediciones en Alicante.",
+        "Su sede en el centro de la capital regional se ha convertido en un punto de referencia."
+      ]
+    },
+    {
+      "word": "Hoy (diario extremeño con sede en Badajoz)",
+      "hints": [
+        "Diario regional de Extremadura, de larga historia y tirada local.",
+        "Se edita en la capital regional y tiene corresponsales en varias comarcas.",
+        "Fue fundado en la posguerra, en plena reconstrucción de la prensa de provincias."
+      ]
+    },
+    {
+      "word": "eldiario.es (periódico digital español de tendencia progresista)",
+      "hints": [
+        "Medio nativo digital fundado en 2012, con sede en Madrid.",
+        "Su línea editorial se identifica con posiciones de izquierda y con la investigación de fondo.",
+        "Surgió como proyecto en internet, sin edición en papel, y se financia con socios lectores."
+      ]
+    },
+    {
+      "word": "El Español (periódico digital español fundado en 2015)",
+      "hints": [
+        "Medio digital de Madrid, nacido en 2015 con vocación de información general.",
+        "Surgió en un contexto de crecimiento de los medios en internet.",
+        "Su redacción se sostiene con publicidad y suscripciones, como casi todos los medios nativos de red."
+      ]
+    },
+    {
+      "word": "OKDIARIO (periódico digital español de tendencia conservadora)",
+      "hints": [
+        "Medio digital madrileño de línea editorial de derechas, fundado en 2012.",
+        "Ha publicado exclusivas sobre casos judiciales y figuras de la política nacional.",
+        "Su nombre combina un término de la era de internet con la tradición de la prensa."
+      ]
+    },
+    {
+      "word": "Cadena SER (principal cadena generalista española de radio)",
+      "hints": [
+        "Emisora de radio española de noticias que forma parte de un grupo mediático muy extenso.",
+        "Fundada en 1924, es una de las emisoras más antiguas del país.",
+        "Sus micrófonos han acompañado a la sociedad en sus días más graves y en sus celebraciones."
+      ]
+    },
+    {
+      "word": "COPE (cadena de radio española de tendencia católica y conservadora)",
+      "hints": [
+        "Emisora de radio de la Iglesia católica en España, muy escuchada en las mañanas.",
+        "Tiene programas de tertulias y una gran presencia en la programación de noticias.",
+        "Sus siglas aluden a unas ondas populares de la época, y nació a finales de los años cincuenta."
+      ]
+    },
+    {
+      "word": "Onda Cero (cadena de radio española de ámbito nacional)",
+      "hints": [
+        "Emisora de radio generalista con programas de tertulia y de información en todo el país.",
+        "Tiene una red de emisoras locales que se conectan con una programación común.",
+        "Su nombre alude a un tipo de ondas electromagnéticas que se transmiten sin cables."
+      ]
+    },
+    {
+      "word": "RNE (Radio Nacional de España, servicio público de radio)",
+      "hints": [
+        "Emisora pública que fue la primera de España y tiene varias cadenas temáticas.",
+        "Es financiada por el Estado y tiene una red de emisoras por todo el territorio.",
+        "Sus orígenes se remontan a la guerra civil, cuando se usó como herramienta de propaganda."
+      ]
+    },
+    {
+      "word": "esRadio (emisora de radio española de ideología liberal-conservadora)",
+      "hints": [
+        "Emisora de radio de tertulia fundada en 2006 por un periodista conocido.",
+        "Tiene una gran presencia en la noche y en los debates sobre la actualidad política.",
+        "Su estilo de tertulia y sus voces marcadas lo han convertido en referente de una parte del público."
+      ]
+    },
+    {
+      "word": "Cadena Dial (radio española especializada en música en español)",
+      "hints": [
+        "Emisora de radio musical del grupo de la SER, con canciones de todo tipo.",
+        "Su programación se centra en canciones de artistas de habla hispana, en diversos géneros.",
+        "Su nombre hace referencia al mando de sintonía de los aparatos antiguos."
+      ]
+    },
+    {
+      "word": "Los 40 (cadena de radio española de música juvenil y pop)",
+      "hints": [
+        "Emisora musical que marca las listas de éxitos del país desde hace décadas.",
+        "Su nombre procede de las listas de éxitos que recopila semanalmente.",
+        "Ha lanzado a numerosos artistas de habla hispana, que luego saltaron a los escenarios."
+      ]
+    },
+    {
+      "word": "Europa FM (emisora musical española de pop y dance)",
+      "hints": [
+        "Emisora musical nacional que forma parte de un grupo de comunicación con sede en Madrid.",
+        "Su programación se centra en éxitos internacionales y en ritmos bailables.",
+        "Lleva el nombre de un continente en una cadena de ritmos de baile y electrónica."
+      ]
+    },
+    {
+      "word": "Kiss FM (radio musical española de pop-rock de los 80-90)",
+      "hints": [
+        "Emisora de rock y pop de los ochenta y noventa, muy popular en las discotecas de los años noventa.",
+        "Su nombre en inglés alude a un beso, y su programación se centra en éxitos de dos décadas.",
+        "Su estilo se asocia a la movida y a la cultura juvenil de los años ochenta en el país."
+      ]
+    },
+    {
+      "word": "M80 Radio (cadena española de música de los 70-80-90)",
+      "hints": [
+        "Emisora musical de los años setenta, ochenta y noventa, con grandes éxitos de su tiempo.",
+        "Sus listas recuperan canciones de décadas pasadas, muy populares entre quienes las vivieron.",
+        "Su marca apela a la nostalgia de quienes crecieron con esas canciones."
+      ]
+    },
+    {
+      "word": "Rock FM (emisora española especializada en rock)",
+      "hints": [
+        "Emisora de radio dedicada por completo al rock y sus subgéneros.",
+        "Su programación incluye guitarras eléctricas, bandas clásicas y novedades independientes.",
+        "Muchas de sus sintonías son clásicos de bandas británicas y estadounidenses de los sesenta."
+      ]
+    },
+    {
+      "word": "Radiolé (cadena española de música copla y española)",
+      "hints": [
+        "Cadena de radio dedicada a la copla, el flamenco y la canción española de siempre.",
+        "Su programación recupera la canción popular, con voces clásicas y actuales.",
+        "Su nombre suena a un jolgorio de verbena, un ambiente que el género evoca."
+      ]
+    },
+    {
+      "word": "Radio Marca (emisora deportiva española del diario Marca)",
+      "hints": [
+        "Emisora de radio dedicada al fútbol y a la información deportiva en España.",
+        "Forma parte de un grupo editorial con un rotativo de gran tirada en su sector.",
+        "Sus retransmisiones de partidos se han convertido en referencia de muchas tardes de domingo."
+      ]
+    },
+    {
+      "word": "RAC 1 (radio generalista catalana en lengua catalana)",
+      "hints": [
+        "Emisora de Barcelona, parte de un grupo de comunicación de la comunidad catalana.",
+        "Su programación combina noticias, tertulias y música en una emisora de amplio alcance.",
+        "Forma parte de un grupo que reúne a varios medios de comunicación de la capital de su región."
+      ]
+    },
+    {
+      "word": "RNE Radio 3 (emisora cultural y musical de RNE)",
+      "hints": [
+        "Emisora pública española dedicada a la música alternativa y la cultura urbana.",
+        "Su programación incluye conciertos en directo y espacios de sonidos independientes.",
+        "Desde su nacimiento impulsa creadores jóvenes y propuestas de vanguardia sonora."
+      ]
+    },
+    {
+      "word": "La 1 (TVE, cadena generalista pública española)",
+      "hints": [
+        "Canal principal de la televisión pública de España, con informativos y series.",
+        "Es el canal de referencia de la televisión estatal y forma parte de RTVE.",
+        "Su logo y su sintonía de cabecera han acompañado a varias épocas de espectadores."
+      ]
+    },
+    {
+      "word": "La 2 (segunda cadena pública de RTVE, de programación cultural)",
+      "hints": [
+        "Canal público de la televisión española con documentales, cine y cultura.",
+        "Es hermano menor de otro canal y ofrece espacios más minoritarios.",
+        "Fue concebido como complemento a la oferta principal para audiencias más específicas."
+      ]
+    },
+    {
+      "word": "Antena 3 (cadena de televisión privada española del grupo Atresmedia)",
+      "hints": [
+        "Canal de televisión privado nacido en los años noventa con series y entretenimiento.",
+        "Forma parte de una compañía de comunicación que también gestiona otros canales.",
+        "Su logo ha estado presente en los hogares durante muchas noches de estreno."
+      ]
+    },
+    {
+      "word": "laSexta (cadena de televisión privada española, parte de Atresmedia)",
+      "hints": [
+        "Canal privado dedicado a la información y los debates, con mucha presencia de tertulias.",
+        "Tiene programas de análisis de la actualidad y de deportes en su parrilla.",
+        "Su nombre alude a un número ordinal y a una mirada distinta sobre la información."
+      ]
+    },
+    {
+      "word": "Telecinco (cadena de televisión privada española del grupo Mediaset España)",
+      "hints": [
+        "Canal privado nacido en 1990 con formatos de entretenimiento y series de sobremesa.",
+        "Fue uno de los primeros canales comerciales del país y tuvo gran peso en las tardes.",
+        "Sus programas de madrugada y los concursos de primera hora han sido parte de muchos hogares."
+      ]
+    },
+    {
+      "word": "Cuatro (cadena de televisión privada española, parte de Mediaset España)",
+      "hints": [
+        "Canal de televisión generalista privado, hermano de otro canal de mayor audiencia.",
+        "Emite series, documentales y programas de actualidad en su parrilla.",
+        "Su nombre numérico lo relaciona con la sucesión de canales de un mismo conglomerado."
+      ]
+    },
+    {
+      "word": "Canal 24 Horas (canal de noticias continuo de RTVE)",
+      "hints": [
+        "Canal público de noticias que emite de forma ininterrumpida todos los días.",
+        "Su parrilla es una ventana informativa con boletines y reportajes en todo momento.",
+        "Su nombre cuenta lo que emite: la jornada entera, sin pausas nocturnas."
+      ]
+    },
+    {
+      "word": "TV3 (televisión pública autonómica de Cataluña en catalán)",
+      "hints": [
+        "Canal público de la televisión catalana, con gran audiencia en su comunidad.",
+        "Su nombre alude al tercer canal, por su orden de lanzamiento en la región.",
+        "Su emisión comenzó en los ochenta y se convirtió en un altavoz de la lengua de su tierra."
+      ]
+    },
+    {
+      "word": "ETB (Euskal Telebista, televisión pública del País Vasco en euskera)",
+      "hints": [
+        "Red pública de televisión y radio del País Vasco con emisión en su lengua propia.",
+        "Emite programas en dos lenguas oficiales de su comunidad, con informativos propios.",
+        "Su nombre procede de una lengua local que forma parte de su identidad."
+      ]
+    },
+    {
+      "word": "TVG (Televisión de Galicia, canal autonómico gallego)",
+      "hints": [
+        "Canal público de televisión de la comunidad del noroeste peninsular.",
+        "Emite en lengua propia y tiene informativos, documentales y espacios familiares.",
+        "Sus siglas abrevian el nombre de la institución pública regional de medios."
+      ]
+    },
+    {
+      "word": "Canal Sur (televisión pública autonómica de Andalucía)",
+      "hints": [
+        "Canal público de la televisión andaluza, con programación regional y noticias locales.",
+        "Su sede principal está en Sevilla y emite programas sobre cultura y tradiciones del sur.",
+        "Su nombre señala la orientación geográfica de su cobertura, hacia el extremo meridional del territorio."
+      ]
+    },
+    {
+      "word": "Telemadrid (televisión pública de la Comunidad de Madrid)",
+      "hints": [
+        "Canal público de la región capitalina con informativos y programas de la comunidad.",
+        "Emite noticias y programas locales para los habitantes de su territorio.",
+        "Su nombre combina un prefijo técnico con el de la ciudad que lo acoge."
+      ]
+    },
+    {
+      "word": "Aragón TV (televisión autonómica pública aragonesa)",
+      "hints": [
+        "Canal público de la comunidad del noreste peninsular, con noticias y documentales.",
+        "Emite desde Zaragoza y cubre las provincias de la región con reportajes.",
+        "Su creación respondió a la necesidad de reflejar la vida de un territorio de montaña y valle."
+      ]
+    },
+    {
+      "word": "IB3 (televisión pública de las Islas Baleares)",
+      "hints": [
+        "Canal de televisión público de un archipiélago mediterráneo español, en catalán.",
+        "Emite en la lengua propia de la región, con noticias y espacios de tradiciones.",
+        "Su programación se emite en catalán, como en el resto de su región."
+      ]
+    },
+    {
+      "word": "BBC (British Broadcasting Corporation, servicio público de radio y televisión del Reino Unido)",
+      "hints": [
+        "Emisora pública británica de referencia mundial en noticias y entretenimiento.",
+        "Su canal de noticias es una de las fuentes más consultadas en el mundo de habla inglesa.",
+        "Fundada en 1922, sus emisiones en ondas fueron clave durante la Segunda Guerra Mundial."
+      ]
+    },
+    {
+      "word": "CNN (Cable News Network, canal de noticias estadounidense por cable)",
+      "hints": [
+        "Cadena de noticias las 24 horas fundada en Atlanta en 1980.",
+        "Fue pionera en la cobertura informativa continua y en la retransmisión en directo.",
+        "Durante la Guerra del Golfo, sus reportajes en directo desde Bagdad atrajeron audiencias masivas."
+      ]
+    },
+    {
+      "word": "Al Jazeera (cadena de noticias con sede en Catar, de alcance internacional)",
+      "hints": [
+        "Cadena de noticias árabe con sede en Doha, de gran alcance en Oriente Medio.",
+        "Ganó notoriedad con la cobertura de conflictos en Oriente Medio y el mundo árabe.",
+        "Su nombre procede de un término árabe que se traduce como isla o península."
+      ]
+    },
+    {
+      "word": "Sky News (canal de noticias británico de televisión por satélite y cable)",
+      "hints": [
+        "Canal de noticias de televisión británico, parte de un grupo de comunicación global.",
+        "Su emisión llega a muchos países por distintas redes de distribución.",
+        "Su nombre une dos palabras en inglés que aluden al cielo y a la información."
+      ]
+    },
+    {
+      "word": "Fox News (canal de noticias estadounidense de tendencia conservadora)",
+      "hints": [
+        "Canal de noticias estadounidense conocido por su línea editorial de derechas.",
+        "Es una de las emisoras de cable más vistas de Norteamérica y tiene programas de debate.",
+        "Fue creado en 1996 como alternativa a otras grandes cadenas informativas del país."
+      ]
+    },
+    {
+      "word": "Deutsche Welle (servicio público de radiodifusión internacional de Alemania)",
+      "hints": [
+        "Emisora pública de noticias de Alemania, con emisiones en decenas de idiomas.",
+        "Su programación se dirige a audiencias de otros países, con idiomas variados.",
+        "Su nombre significa onda en su idioma, y nació tras la Segunda Guerra Mundial."
+      ]
+    },
+    {
+      "word": "France 24 (canal de noticias internacional francés)",
+      "hints": [
+        "Canal de noticias en varias lenguas, con sede en París y emisión mundial.",
+        "Su programación se dirige a audiencias de todo el mundo en distintos idiomas.",
+        "Lleva en su nombre la cifra de horas diarias de emisión, un lema de cobertura continua."
+      ]
+    },
+    {
+      "word": "EuroNews (canal de noticias paneuropeo con sede en Francia)",
+      "hints": [
+        "Canal de noticias de ámbito continental, con sede en Lyon y en varias lenguas.",
+        "Emite informes sobre Europa en varios idiomas y se distribuye por satélite.",
+        "Su nombre une dos palabras de un continente con la palabra inglesa que designa la información reciente."
+      ]
+    },
+    {
+      "word": "The New York Times (periódico estadounidense de referencia internacional)",
+      "hints": [
+        "Periódico de Nueva York, uno de los más influyentes del mundo, de origen en 1851.",
+        "Su redacción principal está en Manhattan, en un rascacielos de vidrio y acero.",
+        "Gana premios de la profesión con frecuencia y tiene una edición en red de pago muy amplia."
+      ]
+    },
+    {
+      "word": "The Guardian (periódico británico de tendencia progresista)",
+      "hints": [
+        "Diario británico fundado en 1821, en la ciudad de Manchester al principio.",
+        "Ha publicado investigaciones sobre medioambiente y derechos humanos con gran repercusión.",
+        "Su nombre original alude a un vigilante o protector, según la palabra inglesa."
+      ]
+    },
+    {
+      "word": "Le Monde (periódico francés de tirada nacional)",
+      "hints": [
+        "Diario francés de referencia, fundado en París en 1944 tras la liberación.",
+        "Su redacción se caracteriza por análisis en profundidad y una tradición de rigor.",
+        "Su nombre significa el mundo en el idioma de su país, un título de gran ambición."
+      ]
+    }
+  ]
+}

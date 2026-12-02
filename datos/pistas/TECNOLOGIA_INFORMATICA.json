@@ -1,0 +1,798 @@
+{
+  "id": "TECNOLOGIA_INFORMATICA",
+  "name": "TECNOLOGIA_INFORMATICA",
+  "words": [
+    {
+      "word": "Windows (sistema operativo de Microsoft)",
+      "hints": [
+        "Sistema del escritorio con ventanas, muy usado en ordenadores personales.",
+        "Entorno gráfico con barra de tareas y menú de inicio, el más extendido en PC.",
+        "Lanzado en 1985 por una gran empresa de Redmond, con versiones que llegan a casi todos los equipos."
+      ]
+    },
+    {
+      "word": "macOS (sistema operativo de Apple)",
+      "hints": [
+        "Sistema de escritorio de los ordenadores de una marca con una manzana.",
+        "Entorno con dock inferior y barra de menús superior, presente en portátiles de aluminio.",
+        "Lleva nombres de felinos en versiones antiguas y se ejecuta en equipos de Cupertino."
+      ]
+    },
+    {
+      "word": "Linux (sistema operativo de código abierto)",
+      "hints": [
+        "Núcleo libre sobre el que se construyen muchas distribuciones, en servidores y móviles.",
+        "Creado por Linus Torvalds, es base de Android y de la mayoría de servidores del mundo.",
+        "Su núcleo fue publicado en 1991 por un estudiante finlandés y es libre y gratuito."
+      ]
+    },
+    {
+      "word": "Android (sistema operativo móvil de Google)",
+      "hints": [
+        "Sistema del verde robot que equipa a la mayoría de teléfonos inteligentes del mundo.",
+        "Plataforma de código libre que usan muchas marcas de teléfonos con su tienda de aplicaciones.",
+        "Basado en Linux, nació en un pequeño fabricante adquirido por el gigante de los buscadores."
+      ]
+    },
+    {
+      "word": "iOS (sistema operativo móvil de Apple)",
+      "hints": [
+        "Sistema exclusivo de los teléfonos de una marca de la manzana mordida.",
+        "Software del iPhone y del iPad con una interfaz cerrada y tienda de aplicaciones propia.",
+        "Presentado en 2007 junto a un primer teléfono de su marca con pantalla táctil."
+      ]
+    },
+    {
+      "word": "Chrome OS (sistema operativo de Google basado en navegador)",
+      "hints": [
+        "Sistema ligero de un portátil en el que casi todo funciona en la web.",
+        "Pensado para equipos sencillos, en los que todo se trabaja desde la red.",
+        "Lanzado para portátiles económicos y muy usado en colegios, con actualizaciones automáticas."
+      ]
+    },
+    {
+      "word": "Google Chrome (navegador web de Google)",
+      "hints": [
+        "Navegador rápido con una esfera de colores como logotipo, muy popular en el mundo.",
+        "Programa para surfear en internet, con una barra de direcciones que sirve también para buscar.",
+        "Lanzado en 2008, incluye un gestor de pestañas que se ha vuelto muy usado y se sincroniza con una cuenta."
+      ]
+    },
+    {
+      "word": "Mozilla Firefox (navegador web de la Fundación Mozilla)",
+      "hints": [
+        "Navegador de código libre con un zorro como icono, muy valorado por la privacidad.",
+        "Programa de internet con zorro rojo y naranja, de una organización sin ánimo de lucro.",
+        "Nacido en 2002 como una versión ligera de otro explorador, con extensiones muy populares."
+      ]
+    },
+    {
+      "word": "Safari (navegador web de Apple)",
+      "hints": [
+        "Explorador de internet de la marca de la manzana, presente en iPhone y Mac.",
+        "Explorador con brújula azul como icono, incluido por defecto en los equipos de una marca.",
+        "Su motor de renderizado WebKit lo hace ligero en dispositivos de la manzana."
+      ]
+    },
+    {
+      "word": "Microsoft Edge (navegador web de Microsoft)",
+      "hints": [
+        "Explorador que sustituyó a un antiguo navegador en Windows, con una e azul.",
+        "Programa de internet con un logotipo azul en forma de onda, basado en el motor de Chromium.",
+        "Lanzado en 2015 para reemplazar a un explorador antiguo de la ventana, basado en Chromium."
+      ]
+    },
+    {
+      "word": "Opera (navegador web noruego con VPN integrada)",
+      "hints": [
+        "Explorador de internet de una compañía de Oslo, con un botón de privacidad.",
+        "Programa de red con una red privada incorporada y una barra lateral para mensajería.",
+        "Explorador creado en 1995 que incluyó bloqueo de anuncios y un modo de ahorro de datos."
+      ]
+    },
+    {
+      "word": "Facebook (red social de Mark Zuckerberg)",
+      "hints": [
+        "Red social con muros, fotos y grupos, fundada por un estudiante de Harvard.",
+        "Plataforma en la que se comparte el perfil con amigos, con biografía, muro y eventos.",
+        "Lanzada en 2004 en una universidad de Massachusetts, cambió la forma de quedar con familiares."
+      ]
+    },
+    {
+      "word": "Instagram (red social de fotografía y vídeo, propiedad de Meta)",
+      "hints": [
+        "Red social de imágenes con filtros y carretes cuadrados, muy usada por jóvenes.",
+        "Aplicación para compartir fotos con filtros, historias y reels, de la misma empresa que otra red.",
+        "Fue comprada en 2012 por una gran compañía de redes y hoy es uno de sus productos."
+      ]
+    },
+    {
+      "word": "Twitter (red social de microblogging, ahora X)",
+      "hints": [
+        "Red de mensajes cortos con un pájaro azul como símbolo, hoy rebautizada.",
+        "Servicio de publicaciones breves en el que cada mensaje tenía un límite de caracteres.",
+        "Fundada en 2006, cambió de nombre en 2023 y su logotipo pasó de pájaro a letra."
+      ]
+    },
+    {
+      "word": "TikTok (red social de vídeos cortos de ByteDance)",
+      "hints": [
+        "Red social de clips verticales con música y bailes, muy popular entre adolescentes.",
+        "Aplicación china de bucles con efectos, en la que se descubren contenidos por algoritmo.",
+        "Lanzada internacionalmente en 2017, su algoritmo de recomendación es célebre."
+      ]
+    },
+    {
+      "word": "WhatsApp (aplicación de mensajería instantánea de Meta)",
+      "hints": [
+        "Programa de chat con dobles palomitas azules para saber si el mensaje se leyó.",
+        "Servicio de chats gratuitos con cifrado de extremo a extremo, para enviar audios y fotos.",
+        "Creada en 2009 por antiguos empleados de otra gran compañía de búsquedas, la compró una gran red social."
+      ]
+    },
+    {
+      "word": "Telegram (aplicación de mensajería encriptada)",
+      "hints": [
+        "Programa de mensajes con canales y bots, con una gran velocidad de envío.",
+        "Chat en la nube con grupos enormes y bots, fundado por dos hermanos rusos.",
+        "Creada en 2013 por un empresario ruso, sus canales públicos y bots la hicieron popular."
+      ]
+    },
+    {
+      "word": "Signal (aplicación de mensajería de código abierto y cifrada)",
+      "hints": [
+        "Chat sin anuncios que destaca por proteger las conversaciones de terceros.",
+        "Servicio de chats con privacidad muy estricta, creado por una fundación sin ánimo de lucro.",
+        "Usa un protocolo de seguridad de extremo a extremo que se ha copiado en otros servicios."
+      ]
+    },
+    {
+      "word": "YouTube (plataforma de vídeos de Google)",
+      "hints": [
+        "Web donde se suben clips de todo tipo y se ven millones de contenidos gratis.",
+        "Espacio con un logotipo de botón rojo donde los creadores publican canales y tutoriales.",
+        "Creada en 2005 por tres exempleados de otra compañía de pagos, la compró una gran firma."
+      ]
+    },
+    {
+      "word": "Netflix (servicio de streaming de series y películas)",
+      "hints": [
+        "Plataforma de cine y series con suscripción, que empezó enviando DVD por correo.",
+        "Catálogo en línea de filmes y ficción original, con una gran cantidad de estrenos.",
+        "Nacida en California en 1997 como alquiler por correo, hoy produce su propio contenido."
+      ]
+    },
+    {
+      "word": "Spotify (servicio de streaming de música y podcasts)",
+      "hints": [
+        "Aplicación para escuchar canciones y listas creadas por usuarios y artistas.",
+        "Plataforma sueca con playlists, recomendaciones y una versión gratuita con anuncios.",
+        "Fundada en Estocolmo en 2006, popularizó el modelo de suscripción en la industria discográfica."
+      ]
+    },
+    {
+      "word": "Amazon Prime Video (servicio de streaming de Amazon)",
+      "hints": [
+        "Plataforma de series y películas incluida en un programa de envíos rápidos.",
+        "Plataforma de cine en línea de una gran tienda virtual, con estrenos y documentales.",
+        "Su programa de suscripción incluye envíos rápidos y ofrece ficción propia con grandes presupuestos."
+      ]
+    },
+    {
+      "word": "Disney+ (plataforma de streaming de Disney, Marvel, Star Wars)",
+      "hints": [
+        "Servicio de series y películas de estudios de animación famosos, con héroes y princesas.",
+        "Catálogo con muchas sagas de ciencia ficción y superhéroes, de un estudio de Burbank.",
+        "Lanzado en 2019, reúne el catálogo de un estudio de dibujos y clásicos de la galaxia lejana."
+      ]
+    },
+    {
+      "word": "HBO Max (servicio de streaming de Warner Bros. Discovery)",
+      "hints": [
+        "Servicio de series de calidad con programas emblemáticos de una cadena de cable.",
+        "Plataforma de ficción premium de una cadena estadounidense, conocida por sus dramas.",
+        "Nació como sucesora de otra plataforma y reúne series como Juego de tronos."
+      ]
+    },
+    {
+      "word": "Twitch (plataforma de streaming de videojuegos en directo)",
+      "hints": [
+        "Web donde se emiten partidas en vivo y los espectadores escriben en un chat.",
+        "Servicio de transmisiones de jugadores, con chat, donaciones y suscripciones.",
+        "Adquirida por una gran compañía en 2014, es el lugar favorito de muchos gamers."
+      ]
+    },
+    {
+      "word": "Gmail (servicio de correo electrónico de Google)",
+      "hints": [
+        "Buzón gratuito de una gran compañía de búsqueda, con etiquetas y filtros de spam.",
+        "Cuenta de mensajes con carpeta de spam y conversaciones agrupadas por hilos.",
+        "Lanzado en 2004 con mucho espacio de almacenamiento, sirvió para ver anuncios en el texto."
+      ]
+    },
+    {
+      "word": "Outlook (servicio de correo y calendario de Microsoft)",
+      "hints": [
+        "Programa de correo de una gran empresa de software, que incluye agenda y contactos.",
+        "Cliente de mensajería con agenda integrada, pensado para la oficina y las empresas.",
+        "Su predecesor se llamaba Hotmail y fue uno de los primeros programas de email gratuitos."
+      ]
+    },
+    {
+      "word": "Google Drive (almacenamiento en la nube de Google)",
+      "hints": [
+        "Espacio en línea para guardar documentos y fotos y compartirlos con otros.",
+        "Carpeta virtual con hojas de cálculo y documentos, accesible desde cualquier ordenador.",
+        "Lanzado en 2012, integra documentos, hojas de cálculo y presentaciones en un solo servicio."
+      ]
+    },
+    {
+      "word": "Dropbox (servicio de almacenamiento en la nube)",
+      "hints": [
+        "Carpeta en la nube que sincroniza archivos entre el ordenador y el móvil.",
+        "Programa con una caja azul como logotipo, para compartir archivos sin ocupar espacio local.",
+        "Creado en 2007 por dos estudiantes del MIT, popularizó la sincronización automática de carpetas."
+      ]
+    },
+    {
+      "word": "iCloud (servicio de nube de Apple)",
+      "hints": [
+        "Espacio en línea de la marca de la manzana para copias de seguridad y fotos.",
+        "Sistema de sincronización para dispositivos de una gran marca de la fruta.",
+        "Permite compartir fotos, agendas y archivos entre todos los equipos de la misma cuenta."
+      ]
+    },
+    {
+      "word": "OneDrive (servicio de nube de Microsoft)",
+      "hints": [
+        "Almacenamiento en línea integrado en el sistema de ventanas de una gran empresa.",
+        "Carpeta de la nube que viene integrada en el paquete de oficina de una gran empresa de software.",
+        "Sucedió a otra herramienta de la misma empresa, y sincroniza con Windows."
+      ]
+    },
+    {
+      "word": "Google Maps (servicio de mapas y navegación de Google)",
+      "hints": [
+        "Aplicación con mapas, rutas y opiniones de lugares, con voz para guiar el coche.",
+        "Herramienta con vista de calle, tráfico en tiempo real y rutas a pie o en transporte.",
+        "Lanzada en 2005, permite ver los edificios desde el suelo mediante fotos de su equipo de cámaras."
+      ]
+    },
+    {
+      "word": "Google Fotos (servicio de almacenamiento y edición de fotos)",
+      "hints": [
+        "Galería en la nube para guardar imágenes y buscarlas por personas o lugares.",
+        "Galería con copias de seguridad de imágenes, reconocimiento de caras y álbumes compartidos.",
+        "Permite retocar instantáneas y crear collages automáticos desde una galería en línea."
+      ]
+    },
+    {
+      "word": "DeepL (traductor automático por redes neuronales)",
+      "hints": [
+        "Traductor en línea de una compañía alemana, muy valorado por la calidad de sus frases.",
+        "Servicio de idiomas con modelos de aprendizaje profundo, popular entre profesionales.",
+        "Fundado en Colonia, su motor aprende de textos y es muy preciso con lenguas europeas."
+      ]
+    },
+    {
+      "word": "Google Translate (servicio multilingüe de traducción automática)",
+      "hints": [
+        "Traductor gratuito de una gran compañía, que también lee frases en voz alta.",
+        "Herramienta de idiomas con cámara y voz, capaz de convertir textos en muchas lenguas.",
+        "Lanzado en 2006, ofrece versiones en cientos de lenguas y de imágenes con la cámara."
+      ]
+    },
+    {
+      "word": "ChatGPT (modelo de lenguaje de OpenAI para conversación)",
+      "hints": [
+        "Asistente de conversación con inteligencia artificial que responde en texto.",
+        "Chatbot de una empresa de San Francisco que genera textos a partir de instrucciones.",
+        "Lanzado a finales de 2022, popularizó los asistentes de texto basados en redes neuronales."
+      ]
+    },
+    {
+      "word": "Copilot (asistente de IA de Microsoft basado en GPT)",
+      "hints": [
+        "Asistente de inteligencia artificial integrado en programas de ofimática de una gran empresa.",
+        "Ayudante virtual que escribe, resume y programa, integrado en varios productos de software.",
+        "Lanzado en 2023, usa el mismo modelo que un chat famoso para responder dentro de tus documentos."
+      ]
+    },
+    {
+      "word": "Siri (asistente de voz de Apple)",
+      "hints": [
+        "Asistente con voz femenina que vive en los teléfonos de una marca de la manzana.",
+        "Compañera virtual que responde a preguntas, pone alarmas y controla el móvil con la voz.",
+        "Presentada en 2011 en un iPhone, fue de las primeras compañeras virtuales masivas."
+      ]
+    },
+    {
+      "word": "Alexa (asistente de voz de Amazon)",
+      "hints": [
+        "Asistente de un altavoz inteligente que responde a órdenes de voz en casa.",
+        "Compañera virtual de la gran tienda de comercio electrónico, que controla luces y música.",
+        "Lanzada en 2014 con un altavoz cilíndrico, se volvió popular para controlar dispositivos."
+      ]
+    },
+    {
+      "word": "Google Assistant (asistente de voz de Google)",
+      "hints": [
+        "Asistente de voz de un buscador famoso que está en la mayoría de móviles Android.",
+        "Ayudante virtual que contesta a preguntas, pone recordatorios y reproduce música, con comandos hablados.",
+        "Presentado en 2016, reemplazó a un antiguo servicio de respuestas y entiende varios idiomas."
+      ]
+    },
+    {
+      "word": "Cortana (asistente de voz de Microsoft, ya discontinuado)",
+      "hints": [
+        "Asistente de voz que vivía en un sistema de ventanas y hoy ya no se desarrolla.",
+        "Compañera digital con voz femenina, que dejó de recibir actualizaciones en años recientes.",
+        "Lanzada en 2014 y basada en un personaje de videojuego, fue retirada por su creadora."
+      ]
+    },
+    {
+      "word": "Python (lenguaje de programación interpretado de alto nivel)",
+      "hints": [
+        "Lenguaje de programación de sintaxis clara, muy usado en ciencia de datos.",
+        "Idioma para escribir código con nombre de serpiente, famoso por su legibilidad y sus bibliotecas.",
+        "Creado por Guido van Rossum a principios de los noventa, se distingue por su indentación."
+      ]
+    },
+    {
+      "word": "Java (lenguaje de programación orientado a objetos de Oracle)",
+      "hints": [
+        "Lenguaje muy usado en aplicaciones empresariales, que se ejecuta en una máquina virtual.",
+        "Idioma de máquina virtual, con el café como logotipo, muy empleado en empresas.",
+        "Lanzado en 1995, su lema es escribir una vez y ejecutar en cualquier sitio."
+      ]
+    },
+    {
+      "word": "JavaScript (lenguaje de programación para web)",
+      "hints": [
+        "Idioma que da vida a las páginas web, con interactividad en el navegador.",
+        "Código que corre en el navegador y permite animar botones, formularios y menús.",
+        "Creado en diez días en 1995, es hoy el idioma más extendido del desarrollo web."
+      ]
+    },
+    {
+      "word": "C++ (lenguaje de programación de sistemas y videojuegos)",
+      "hints": [
+        "Versión extendida de un idioma clásico, con clases y gran rendimiento.",
+        "Idioma de alto rendimiento con plantillas, usado en motores gráficos y aplicaciones exigentes.",
+        "Nacido en los años ochenta como extensión de un idioma clásico, con punteros y memoria manual."
+      ]
+    },
+    {
+      "word": "C# (lenguaje de Microsoft para .NET y Unity)",
+      "hints": [
+        "Idioma de la compañía de Redmond para aplicaciones y juegos, similar a Java.",
+        "Idioma orientado a objetos muy usado para crear juegos en un motor popular.",
+        "Creado a principios de los 2000 y con sintaxis parecida a C++, se usa en videojuegos."
+      ]
+    },
+    {
+      "word": "PHP (lenguaje de programación para desarrollo web del lado del servidor)",
+      "hints": [
+        "Idioma usado para crear webs dinámicas en servidores, muy extendido en la red.",
+        "Código que se ejecuta en el equipo remoto y que genera páginas que se envían al navegador.",
+        "Nacido en 1995 como conjunto de scripts personales, impulsa gran parte de los blogs."
+      ]
+    },
+    {
+      "word": "Swift (lenguaje de Apple para desarrollo en iOS y macOS)",
+      "hints": [
+        "Idioma moderno y rápido creado por una empresa de la manzana para sus aplicaciones.",
+        "Sustituto moderno de un antiguo idioma, pensado para programar los dispositivos de la manzana.",
+        "Presentado en 2014 en una conferencia de programadores, pretendía ser más seguro."
+      ]
+    },
+    {
+      "word": "Kotlin (lenguaje para Android, moderno y conciso)",
+      "hints": [
+        "Idioma de programación que se ejecuta en la máquina virtual y es compatible con Java.",
+        "Código breve y seguro que se usa para crear aplicaciones en el sistema verde del robot.",
+        "Su nombre procede de una isla rusa y se diseñó para ser compatible con el código de Java."
+      ]
+    },
+    {
+      "word": "HTML (lenguaje de marcado para páginas web)",
+      "hints": [
+        "Código con etiquetas que da la estructura a cualquier página de internet.",
+        "Código con etiquetas entre ángulos, base de cualquier sitio, junto con estilos y scripts.",
+        "Nacido en 1991 para enlazar documentos, su nombre hace referencia al hipertexto."
+      ]
+    },
+    {
+      "word": "CSS (lenguaje de hojas de estilo para diseño web)",
+      "hints": [
+        "Código que define colores, tamaños y posiciones de los elementos de una página.",
+        "Reglas de presentación que se aplican a las etiquetas para cambiar fuentes y márgenes.",
+        "Nacido en 1996, permitió separar el contenido de la apariencia en la web."
+      ]
+    },
+    {
+      "word": "SQL (lenguaje de consultas a bases de datos)",
+      "hints": [
+        "Código para pedir información a una tabla de una base y filtrar registros.",
+        "Idioma para buscar, insertar y actualizar registros en tablas relacionales.",
+        "Creado en los setenta en laboratorios de IBM, se usa en casi todas las aplicaciones."
+      ]
+    },
+    {
+      "word": "NoSQL (familia de bases de datos no relacionales)",
+      "hints": [
+        "Tipo de almacenamiento sin tablas fijas, pensado para grandes volúmenes de información.",
+        "Sistemas de almacenamiento de documentos o claves, flexibles y escalables.",
+        "Surgieron para atender a aplicaciones de gran escala que necesitaban rapidez en las escrituras."
+      ]
+    },
+    {
+      "word": "Blockchain (tecnología de cadena de bloques para transacciones descentralizadas)",
+      "hints": [
+        "Registro compartido e inmutable de operaciones, en el que cada bloque se encadena al anterior.",
+        "Libro contable distribuido entre muchos nodos, que sirve de base a las criptomonedas.",
+        "Concepto que alcanzó fama con las criptomonedas y que garantiza que los datos no se alteren."
+      ]
+    },
+    {
+      "word": "Bitcoin (criptomoneda descentralizada creada por Satoshi Nakamoto)",
+      "hints": [
+        "Dinero digital sin banco central, minado por ordenadores de todo el mundo.",
+        "Moneda virtual que se intercambia entre usuarios de una red, con un límite de unidades.",
+        "Su misterioso autor se firmó en 2008 con un seudónimo japonés y publicó un documento técnico."
+      ]
+    },
+    {
+      "word": "Ethereum (plataforma descentralizada de contratos inteligentes)",
+      "hints": [
+        "Red de programas que se ejecutan solos sobre una cadena de bloques, con su propia moneda.",
+        "Sistema que permite lanzar aplicaciones de código abierto, con su propia moneda digital.",
+        "Propuesta de 2013 de un programador ruso-canadiense, pensada para ir más allá del dinero."
+      ]
+    },
+    {
+      "word": "NFT (token no fungible asociado a activos digitales)",
+      "hints": [
+        "Certificado único de propiedad sobre un archivo digital, comprable en mercados en línea.",
+        "Registro en una cadena de bloques que prueba la autoría de una obra, como una imagen.",
+        "Auge en 2021 de piezas vendidas como irrepetibles, aunque el archivo pueda copiarse."
+      ]
+    },
+    {
+      "word": "Metaverso (entorno virtual compartido persistente)",
+      "hints": [
+        "Mundo digital en 3D donde la gente se reúne con avatares y hace vida social.",
+        "Espacio en línea con avatares, eventos y tiendas, pensado para vivir una realidad paralela.",
+        "Concepto que popularizó una empresa de redes sociales al cambiar de nombre en 2021."
+      ]
+    },
+    {
+      "word": "Realidad virtual (tecnología que sumerge al usuario en un entorno simulado)",
+      "hints": [
+        "Tecnología con gafas que aísla la vista y los oídos para vivir escenas inmersivas.",
+        "Dispositivo de cabeza con pantallas y mandos, que proyecta mundos generados por ordenador.",
+        "Su auge llegó con unos visores que crean escenas tridimensionales alrededor del espectador."
+      ]
+    },
+    {
+      "word": "Realidad aumentada (superposición de elementos virtuales en el mundo real)",
+      "hints": [
+        "Tecnología que añade gráficos sobre la cámara del móvil, como ciertos filtros.",
+        "Sobreponer imágenes generadas al paisaje que se ve por la cámara, sin aislar al usuario.",
+        "Juego de Pokémon GO la hizo famosa, mostrando criaturas en la calle a través del teléfono."
+      ]
+    },
+    {
+      "word": "Impresión 3D (fabricación de objetos por adición de capas)",
+      "hints": [
+        "Técnica que crea piezas sólidas depositando material en finas láminas superpuestas.",
+        "Máquina que dibuja en tres dimensiones usando plástico fundido, capa a capa.",
+        "Permite prototipos rápidos y piezas personalizadas, con filamentos de plástico o resina."
+      ]
+    },
+    {
+      "word": "Raspberry Pi (ordenador de placa reducida para educación y prototipado)",
+      "hints": [
+        "Placa pequeña de bajo coste con puertos, muy usada por estudiantes para aprender a programar.",
+        "Equipo de tamaño tarjeta con GPIO y Linux, ideal para proyectos de robótica.",
+        "Lanzado en 2012 por una fundación británica, costaba unos pocos euros y se usaba en aulas."
+      ]
+    },
+    {
+      "word": "Arduino (plataforma electrónica de código abierto para prototipos)",
+      "hints": [
+        "Placa de microcontrolador con pines, muy utilizada por aficionados a la electrónica.",
+        "Tarjeta con microcontrolador que se programa en un entorno sencillo, ideal para sensores y luces.",
+        "Nacida en Italia en 2005 para diseñadores, se hizo popular entre artistas y makers."
+      ]
+    },
+    {
+      "word": "Drone (vehículo aéreo no tripulado para fotografía o reparto)",
+      "hints": [
+        "Aparato volador con hélices, manejado a distancia y con cámara en muchos casos.",
+        "Pequeña aeronave sin piloto, usada para vuelos de filmación y entregas de paquetes.",
+        "Nacido en la industria militar, hoy se emplea en cine, agricultura y envíos a domicilio."
+      ]
+    },
+    {
+      "word": "Robot aspirador (dispositivo autónomo de limpieza doméstica)",
+      "hints": [
+        "Aparato redondo que recorre la casa limpiando el suelo y se recarga solo.",
+        "Máquina que barre el polvo por las habitaciones sin que haya que empujarla.",
+        "Equipo con sensores y batería que mapea la vivienda y vuelve a su base al terminar."
+      ]
+    },
+    {
+      "word": "Asistente de hogar (altavoz inteligente como Echo o Home)",
+      "hints": [
+        "Altavoz con voz que responde a órdenes y controla luces y termostatos de la casa.",
+        "Aparato de sobremesa con micrófonos que contesta preguntas y gestiona la vivienda.",
+        "Dispositivo que se conecta a la red del domicilio y responde a comandos hablados."
+      ]
+    },
+    {
+      "word": "Router (dispositivo de red que dirige el tráfico entre redes)",
+      "hints": [
+        "Aparato que reparte internet por casa a todos los ordenadores y móviles.",
+        "Equipo con antenas que encamina los paquetes de datos hacia sus destinos.",
+        "Su función es decidir por qué camino viajan los datos de varios equipos conectados."
+      ]
+    },
+    {
+      "word": "Módem (dispositivo que modula y demodula señales)",
+      "hints": [
+        "Aparato que conecta la línea de teléfono o fibra con la red local de la casa.",
+        "Equipo que convierte los impulsos de la línea en datos digitales y viceversa.",
+        "Su nombre es una contracción de dos términos técnicos ligados a la transmisión de datos."
+      ]
+    },
+    {
+      "word": "Switch (conmutador de red para conectar dispositivos en LAN)",
+      "hints": [
+        "Caja con muchas entradas que reparte la conexión entre equipos de una oficina.",
+        "Aparato de capa dos que enlaza ordenadores en una red local, a veces con cables.",
+        "Equipo con puertos que reenvía tramas solo al destinatario, mejorando el rendimiento."
+      ]
+    },
+    {
+      "word": "Firewall (sistema de seguridad que filtra el tráfico de red)",
+      "hints": [
+        "Barrera de software o hardware que bloquea conexiones no deseadas hacia un equipo.",
+        "Muro digital que decide qué paquetes entran o salen de una red según reglas.",
+        "Herramienta que aplica normas a los paquetes, como un guardia en la entrada de un edificio."
+      ]
+    },
+    {
+      "word": "VPN (red privada virtual que cifra la conexión)",
+      "hints": [
+        "Servicio que oculta tu ubicación en internet creando un túnel seguro.",
+        "Túnel codificado que protege la navegación en redes públicas, como las de un aeropuerto.",
+        "Muy usada para evitar bloqueos geográficos y proteger la identidad en redes ajenas."
+      ]
+    },
+    {
+      "word": "Wi-Fi (tecnología inalámbrica para redes locales)",
+      "hints": [
+        "Conexión sin cables que permite navegar por la casa desde el sofá.",
+        "Sistema de radio que conecta los dispositivos con el router sin necesidad de cables.",
+        "Su nombre es un juego de palabras que nunca tuvo un significado oficial."
+      ]
+    },
+    {
+      "word": "Bluetooth (protocolo de comunicación de corto alcance entre dispositivos)",
+      "hints": [
+        "Conexión inalámbrica para auriculares y altavoces a poca distancia.",
+        "Enlace de radio de unos metros que sincroniza el móvil con el coche o el reloj.",
+        "Su nombre recuerda a un rey vikingo que unió reinos de Escandinavia."
+      ]
+    },
+    {
+      "word": "USB (conector universal para periféricos y datos)",
+      "hints": [
+        "Puerto rectangular que sirve para cargar y conectar memorias a un ordenador.",
+        "Interfaz de conexión muy extendida, con varias versiones y dos sentidos de inserción.",
+        "Creado a mediados de los noventa por un consorcio de empresas, tiene enchufes reversibles hoy."
+      ]
+    },
+    {
+      "word": "HDMI (interfaz de transmisión de audio y vídeo sin comprimir)",
+      "hints": [
+        "Cable plano que lleva imagen y sonido de la consola a la televisión.",
+        "Conector de alta definición que envía sonido e imagen a un monitor sin pérdida.",
+        "Estándar que se impuso en el salón a comienzos del siglo XXI, sustituyendo al cable de componentes."
+      ]
+    },
+    {
+      "word": "SSD (unidad de almacenamiento de estado sólido sin partes móviles)",
+      "hints": [
+        "Disco de memoria sin piezas que giren, mucho más rápido que el tradicional.",
+        "Memoria con chips flash que hace arrancar el equipo en pocos segundos.",
+        "Su rapidez y su silencio lo han convertido en el sustituto habitual del antiguo disco mecánico."
+      ]
+    },
+    {
+      "word": "HDD (disco duro mecánico con platos giratorios)",
+      "hints": [
+        "Unidad de almacenamiento de grandes capacidades que hace ruido al girar.",
+        "Dispositivo con superficies magnéticas y un brazo lector, más lento pero más económico.",
+        "Lleva décadas en los equipos, con un motor que mantiene girando sus láminas metálicas."
+      ]
+    },
+    {
+      "word": "RAM (memoria de acceso aleatorio volátil)",
+      "hints": [
+        "Memoria de trabajo del ordenador que se borra al apagarlo.",
+        "Espacio temporal donde el equipo guarda lo que está usando; influye en la velocidad.",
+        "Chips que pierden su contenido sin energía, cuya cantidad determina cuántos programas caben a la vez."
+      ]
+    },
+    {
+      "word": "ROM (memoria de solo lectura)",
+      "hints": [
+        "Memoria no volátil con el firmware básico que arranca el equipo.",
+        "Chip que guarda instrucciones fijas que no se borran al apagar el aparato.",
+        "Almacenamiento permanente de datos, en el que el contenido se graba una vez de fábrica."
+      ]
+    },
+    {
+      "word": "GPU (unidad de procesamiento gráfico o tarjeta gráfica)",
+      "hints": [
+        "Chip especializado en dibujar imágenes y en cálculos de juegos y modelos de IA.",
+        "Chip que se encarga de renderizar escenas 3D, muy valioso para videojuegos.",
+        "Componente con miles de núcleos que resuelve cálculos en paralelo, muy útil en IA."
+      ]
+    },
+    {
+      "word": "CPU (unidad central de procesamiento)",
+      "hints": [
+        "Procesador principal de un equipo, que ejecuta las instrucciones de los programas.",
+        "Cerebro de la máquina, con varios núcleos que operan a gigahercios.",
+        "Chip que gestiona la lógica de cada aplicación, medido en núcleos y frecuencia."
+      ]
+    },
+    {
+      "word": "Big Data (conjuntos de datos masivos que requieren procesamiento especial)",
+      "hints": [
+        "Enorme volumen de información que se analiza con herramientas avanzadas.",
+        "Gran cantidad de registros de redes sociales y sensores, que se estudia para sacar patrones.",
+        "Término que se popularizó hacia 2010 para hablar de la analítica de cantidades enormes de información."
+      ]
+    },
+    {
+      "word": "Cloud computing (computación en la nube con recursos bajo demanda)",
+      "hints": [
+        "Uso de servidores remotos para guardar archivos o ejecutar programas por internet.",
+        "Modelo de alquiler de potencia informática en servidores lejanos, que se paga según el uso.",
+        "Esquema que sustituye el equipo propio por infraestructuras de terceros que se contratan según haga falta."
+      ]
+    },
+    {
+      "word": "Edge computing (procesamiento cerca de la fuente de datos, no en la nube central)",
+      "hints": [
+        "Procesar la información en el propio dispositivo o cerca de él, sin enviarla lejos.",
+        "Idea de llevar la potencia a los sensores y antenas en lugar de a un lugar remoto.",
+        "Reduce la latencia al analizar la información en la puerta de la red, lejos de los grandes servidores."
+      ]
+    },
+    {
+      "word": "5G (quinta generación de redes móviles de alta velocidad)",
+      "hints": [
+        "Tecnología de telefonía que alcanza descargas muy rápidas y baja latencia.",
+        "Estándar de los últimos avances de la telefonía celular, pensado para conexiones masivas.",
+        "Usa frecuencias altas y permite conectar miles de sensores en una misma zona."
+      ]
+    },
+    {
+      "word": "LTE (tecnología de cuarta generación 4G de telefonía móvil)",
+      "hints": [
+        "Estándar de datos móviles previo al 5G, con velocidades muy superiores al 3G.",
+        "Norma de comunicaciones inalámbricas de amplia cobertura, muy extendida en los dispositivos.",
+        "Mejoró la velocidad de la conexión en los dispositivos hacia 2010 y sigue siendo usada en muchos países."
+      ]
+    },
+    {
+      "word": "Fibra óptica (cable que transmite datos mediante pulsos de luz)",
+      "hints": [
+        "Cable de vidrio muy fino que lleva internet gracias a destellos de luz.",
+        "Filamento de cristal que usa destellos para llevar señales a gran velocidad.",
+        "Permite conexiones de alta velocidad con menos pérdidas que el cobre y es inmune a interferencias."
+      ]
+    },
+    {
+      "word": "Criptografía (técnica de cifrado para proteger información)",
+      "hints": [
+        "Ciencia de códigos secretos para que solo el destinatario pueda leer un mensaje.",
+        "Arte de ocultar mensajes con claves matemáticas, base de la seguridad digital.",
+        "Desde la antigüedad, esta ciencia usa claves para blindar comunicaciones frente a intrusos."
+      ]
+    },
+    {
+      "word": "Algoritmo (secuencia de pasos para resolver un problema)",
+      "hints": [
+        "Serie de instrucciones ordenadas que llevan a un resultado, como una receta.",
+        "Conjunto finito de reglas que un ordenador ejecuta para llegar a una solución concreta.",
+        "Concepto clave en la informática, que se mide por su coste en tiempo y memoria."
+      ]
+    },
+    {
+      "word": "Inteligencia artificial (simulación de inteligencia humana en máquinas)",
+      "hints": [
+        "Campo de la informática que busca que las máquinas piensen y aprendan como personas.",
+        "Disciplina que dota a los sistemas de capacidades que parecen de razonamiento.",
+        "Término acuñado en 1956 en una conferencia de Dartmouth para describir programas que razonan."
+      ]
+    },
+    {
+      "word": "Machine learning (aprendizaje automático, subcampo de la IA)",
+      "hints": [
+        "Técnica en la que los programas mejoran con los datos sin ser programados para cada caso.",
+        "Método que entrena modelos con ejemplos para que detecten patrones por sí mismos.",
+        "Rama de la inteligencia artificial que se basa en estadísticas y en grandes conjuntos de ejemplos."
+      ]
+    },
+    {
+      "word": "Red neuronal artificial (modelo computacional inspirado en el cerebro)",
+      "hints": [
+        "Conjunto de nodos conectados en capas, que aprende ajustando sus pesos.",
+        "Estructura de unidades enlazadas por conexiones con pesos, que imita al tejido nervioso biológico.",
+        "Arquitectura por capas que se entrena para reconocer imágenes, voz o texto."
+      ]
+    },
+    {
+      "word": "Procesamiento del lenguaje natural (subcampo de IA para entender lenguaje humano)",
+      "hints": [
+        "Rama de la inteligencia artificial que analiza textos y habla humana.",
+        "Área que permite a los sistemas interpretar y generar frases escritas o habladas.",
+        "Usada en traductores y chatbots, convierte el texto en representaciones numéricas."
+      ]
+    },
+    {
+      "word": "Visión por computadora (campo de IA para extraer información de imágenes)",
+      "hints": [
+        "Área que enseña a las máquinas a reconocer objetos y caras en fotografías.",
+        "Disciplina que interpreta fotos y vídeos para detectar formas, personas o señales.",
+        "Permite que un coche autónomo distinga peatones y señales de tráfico."
+      ]
+    },
+    {
+      "word": "Reconocimiento facial (identificación de personas mediante rasgos faciales)",
+      "hints": [
+        "Tecnología que compara el rostro de alguien con una base para reconocerlo.",
+        "Sistema que detecta el rostro de alguien en una cámara y lo compara con registros.",
+        "Usado en móviles y aeropuertos, su precisión depende de la iluminación y del ángulo."
+      ]
+    },
+    {
+      "word": "Asistente de escritura (software como Grammarly o correctores ortográficos)",
+      "hints": [
+        "Herramienta que corrige errores de ortografía y sugiere mejoras en un texto.",
+        "Aplicación que revisa tildes, comas y estilo para dejar un documento listo.",
+        "Pule el lenguaje y detecta frases confusas, a menudo como extensión del navegador."
+      ]
+    },
+    {
+      "word": "Gestor de contraseñas (aplicación que almacena credenciales cifradas, como LastPass)",
+      "hints": [
+        "Programa que guarda claves de acceso protegidas por una llave maestra.",
+        "Herramienta que genera y rellena claves en las webs, con una llave maestra.",
+        "Guarda cada usuario y clave en una bóveda protegida, accesible con una sola llave."
+      ]
+    },
+    {
+      "word": "Antivirus (software de protección contra malware)",
+      "hints": [
+        "Programa que detecta y elimina virus informáticos en el ordenador.",
+        "Defensa que escanea archivos en busca de amenazas y mantiene el equipo a salvo.",
+        "Vigila la actividad del sistema y pone en cuarentena los programas sospechosos."
+      ]
+    },
+    {
+      "word": "Firewall de software (cortafuegos integrado como Windows Defender)",
+      "hints": [
+        "Protección de la red que viene dentro del propio sistema operativo del equipo.",
+        "Filtro que bloquea conexiones entrantes en el ordenador, sin necesidad de hardware extra.",
+        "Su utilidad se limita a controlar el tráfico que entra y sale del equipo."
+      ]
+    }
+  ]
+}

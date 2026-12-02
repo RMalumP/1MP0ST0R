@@ -1,0 +1,862 @@
+{
+  "id": "EL_SEÑOR_DE_LOS_ANILLOS",
+  "name": "EL_SEÑOR_DE_LOS_ANILLOS",
+  "words": [
+    {
+      "word": "Frodo Bolsón (hobbit portador del Anillo Único)",
+      "hints": [
+        "Pequeño habitante de la Comarca que hereda un objeto de poder y emprende una larga misión.",
+        "Joven de la Comarca, valiente y humilde, que carga con una peligrosa joya hacia el fuego.",
+        "Protagonista de la trilogía de Tolkien, su viaje termina en Valinor tras el fin de la guerra."
+      ]
+    },
+    {
+      "word": "Samwise Gamgee (jardinero y compañero fiel de Frodo)",
+      "hints": [
+        "Amigo leal que cuida de un compañero y que es jardinero de su pueblo.",
+        "Fiel servidor de un portador valiente, con un gran sentido común y ganas de volver a casa.",
+        "Interpretado en la película por Sean Astin, recuerda que las pequeñas cosas merecen la pena."
+      ]
+    },
+    {
+      "word": "Meriadoc Brandigamo (Merry, hobbit primo de Frodo)",
+      "hints": [
+        "Compañero alegre y curioso, de aventuras y pariente cercano del protagonista.",
+        "Pequeño de la Comarca de gran valor, que se une a una batalla en el reino de Rohan.",
+        "Interpretado por Dominic Monaghan, participa en una batalla decisiva junto a una escudera."
+      ]
+    },
+    {
+      "word": "Peregrin Tuk (Pippin, hobbit amigo de Merry)",
+      "hints": [
+        "Juguetón y despreocupado, que se mete en problemas con frecuencia.",
+        "Joven de la Comarca de carácter alegre, que vigila una piedra peligrosa en Gondor.",
+        "Interpretado por Billy Boyd, canta una canción triste en el funeral de un hombre noble."
+      ]
+    },
+    {
+      "word": "Aragorn (heredero de Isildur, Trancos, rey Elessar)",
+      "hints": [
+        "Montaraz de capa gris que oculta su verdadero linaje y lucha por el trono.",
+        "Descendiente de un antiguo linaje real que es conocido como un rastreador en las tierras del norte.",
+        "Interpretado por Viggo Mortensen, se convierte en soberano tras la derrota de un señor oscuro."
+      ]
+    },
+    {
+      "word": "Legolas (elfo del Bosque Negro, arquero)",
+      "hints": [
+        "Elfo de vista aguda y gran destreza con el arco, que cabalga con un compañero.",
+        "Compañero de la Comunidad que dispara con gran precisión y que hace surf sobre escudos.",
+        "Interpretado por Orlando Bloom, es conocido por su vida muy larga y sus dotes atléticas."
+      ]
+    },
+    {
+      "word": "Gimli (enano de la Montaña Solitaria, hijo de Glóin)",
+      "hints": [
+        "Robusto guerrero de barba trenzada y hacha que se hace amigo de un elfo.",
+        "Combatiente de gran estatura en comparación con su raza, que estima mucho las minas.",
+        "Interpretado por John Rhys-Davies, es uno de los miembros más leales de la Comunidad."
+      ]
+    },
+    {
+      "word": "Gandalf el Gris (istari, mago, luego Gandalf el Blanco)",
+      "hints": [
+        "Mago de larga barba y sombrero puntiagudo que guía a la Comunidad con su bastón.",
+        "Hechicero errante con una vara de fuego, que regresa de la muerte con un nuevo color.",
+        "Interpretado por Ian McKellen, es un personaje que muere y vuelve a la vida con más poder."
+      ]
+    },
+    {
+      "word": "Saruman el Blanco (istari, jefe de la Orden, traidor)",
+      "hints": [
+        "Hechicero orgulloso que dirige una torre en el sur y se pasa al bando oscuro.",
+        "Consejero de un concilio que se convierte en enemigo tras una traición de ambición.",
+        "Interpretado por Christopher Lee, aparece en dos películas de la trilogía."
+      ]
+    },
+    {
+      "word": "Sauron (señor oscuro, creador del Anillo Único)",
+      "hints": [
+        "Ser oscuro que habita en Mordor y que busca recuperar un objeto de poder.",
+        "Entidad malvada de forma cambiante, que se dedica a dominar la Tierra Media con un artilugio.",
+        "Su espíritu se encarna en un ojo flamígero que observa desde una torre en Mordor."
+      ]
+    },
+    {
+      "word": "El Balrog (demonio de fuego y sombra de Moria)",
+      "hints": [
+        "Criatura de llamas y oscuridad que surge de las profundidades de unas minas.",
+        "Monstruo ardiente con látigo y espada, que emerge de un abismo cuando se rompe un puente.",
+        "Lo enfrenta Gandalf en un puente de piedra, y ambos caen al vacío."
+      ]
+    },
+    {
+      "word": "Gollum (Sméagol, criatura poseída por el Anillo)",
+      "hints": [
+        "Ser delgado y pálido que vive en una cueva y ama un objeto que le dio su nombre.",
+        "Antiguo pescador que se volvió retorcido por un objeto encantado y habla solo.",
+        "Interpretado por Andy Serkis con captura de movimiento, su dualidad interior es clave."
+      ]
+    },
+    {
+      "word": "Boromir (hijo del Senescal de Gondor, muere por los orcos)",
+      "hints": [
+        "Guerrero de Gondor de cabello rubio y espada, que defiende a los hobbits con valor.",
+        "Caballero orgulloso y fuerte que lucha por su pueblo y cae con flechas en un bosque.",
+        "Interpretado por Sean Bean, intenta quitar el Anillo a un hobbit y cae en un combate."
+      ]
+    },
+    {
+      "word": "Faramir (hermano de Boromir, capitán de Gondor)",
+      "hints": [
+        "Hombre de Gondor de carácter noble y sabio, que sirve con lealtad a su padre.",
+        "Guerrero justo que se niega a tomar el Anillo y lucha por la ciudad.",
+        "Interpretado por David Wenham, encuentra a un hobbit en el bosque y se muestra compasivo."
+      ]
+    },
+    {
+      "word": "Denethor (Senescal de Gondor, padre de Boromir y Faramir)",
+      "hints": [
+        "Gobernante de la ciudad blanca, orgulloso y atormentado, que observa la guerra desde una torre.",
+        "Líder viejo y triste que contempla una piedra vidente y se consume con la desesperación.",
+        "Interpretado por John Noble, muere en una pira tras perder la esperanza."
+      ]
+    },
+    {
+      "word": "Éomer (mariscal de Rohan, luego rey)",
+      "hints": [
+        "Caballero de larga melena rubia, hermano de una escudera, que lidera jinetes.",
+        "Jefe militar de una tierra de caballos, con mucha lealtad a su tío y al reino.",
+        "Interpretado por Karl Urban, se convierte en gobernante tras la guerra y cabalga con orgullo."
+      ]
+    },
+    {
+      "word": "Éowyn (escudera de Rohan, mata al Rey Brujo)",
+      "hints": [
+        "Guerrera de cabello dorado que se disfraza de hombre para luchar en la batalla.",
+        "Valiente mujer que se enfrenta a un ser terrible con la ayuda de un hobbit.",
+        "Interpretada por Miranda Otto, consigue vencer a un jinete espectral con una frase célebre."
+      ]
+    },
+    {
+      "word": "Théoden (rey de Rohan, liberado por Gandalf)",
+      "hints": [
+        "Monarca envejecido que estaba hechizado por un consejero traicionero.",
+        "Soberano de una tierra de jinetes que recupera la voluntad tras un tiempo de engaño.",
+        "Interpretado por Bernard Hill, muere en una batalla y su sobrina lo honra."
+      ]
+    },
+    {
+      "word": "Gríma Lengua de Serpiente (consejero traidor de Théoden)",
+      "hints": [
+        "Consejero astuto y servil que envenena los oídos de un monarca.",
+        "Hombre de voz susurrante que manipula al soberano y esconde su malicia.",
+        "Interpretado por Brad Dourif, es un personaje que espía y se vuelve enemigo tras una traición."
+      ]
+    },
+    {
+      "word": "El Rey Brujo de Angmar (jefe de los Nazgûl)",
+      "hints": [
+        "Señor de los espectros, el más temible de los jinetes negros.",
+        "Antiguo monarca de un reino del norte, que se transformó en un espíritu de anillo.",
+        "Vence a un hombre de la Tierra Media en un combate, pero su final lo causa una mujer."
+      ]
+    },
+    {
+      "word": "Los Nazgûl (espectros del anillo, jinetes negros)",
+      "hints": [
+        "Nueve sirvientes del Anillo, cubiertos de capas oscuras y montados en caballos.",
+        "Antiguos monarcas convertidos en criaturas fantasmales, que persiguen a los portadores.",
+        "Su grito aterroriza y su presencia hace caer la esperanza de quienes los ven."
+      ]
+    },
+    {
+      "word": "Tom Bombadil (ser misterioso del Bosque Viejo)",
+      "hints": [
+        "Ser alegre y extraño, que canta canciones tontas y vive con una mujer del río.",
+        "Habitante de un paraje apartado, con botas amarillas y una sonrisa eterna.",
+        "Interpretado por Rhys Ifans, es un personaje que no se ve afectado por el Anillo."
+      ]
+    },
+    {
+      "word": "Árbol Barba (ent, guardián del Bosque de Fangorn)",
+      "hints": [
+        "Ser con forma de árbol que habla lentamente y cuida los bosques antiguos.",
+        "Pastor de robles de tronco grueso, muy lento al hablar y de paciencia infinita.",
+        "Es uno de los personajes más antiguos de la Tierra Media y su lentitud es famosa."
+      ]
+    },
+    {
+      "word": "Galadriel (elfa de Lothlórien, dadora del frasco de luz)",
+      "hints": [
+        "Señora élfica de cabello claro y mirada penetrante, que habita un bosque dorado.",
+        "Reina de un bosque mágico que ofrece regalos y ve el futuro en un espejo.",
+        "Interpretada por Cate Blanchett, rechaza el Anillo y muestra una gran fortaleza."
+      ]
+    },
+    {
+      "word": "Elrond (elfo medio, señor de Rivendel)",
+      "hints": [
+        "Sabio líder élfico que cura y cuida de los viajeros en su casa del valle.",
+        "Mitad elfo y mitad hombre, dueño de una mansión oculta donde se decide el destino.",
+        "Interpretado por Hugo Weaving, es el padre de una princesa élfica."
+      ]
+    },
+    {
+      "word": "Arwen Undómiel (hija de Elrond, esposa de Aragorn)",
+      "hints": [
+        "Elfa de gran belleza que renuncia a la inmortalidad por amor a un hombre.",
+        "Princesa de una casa élfica que se une a un rey de los hombres con un sacrificio.",
+        "Interpretada por Liv Tyler, aparece en los flashbacks y en la boda final."
+      ]
+    },
+    {
+      "word": "Celeborn (esposo de Galadriel, señor de Lothlórien)",
+      "hints": [
+        "Elfo de larga vida que gobierna un bosque junto a su pareja, que tiene poder de luz.",
+        "Antiguo príncipe de la luz, con barba plateada y gran sabiduría.",
+        "Solo aparece brevemente en la película, y su bosque de hojas doradas es una imagen clave."
+      ]
+    },
+    {
+      "word": "Bilbo Bolsón (tío de Frodo, antiguo portador del Anillo)",
+      "hints": [
+        "Hobbit viajero que organiza una fiesta de cumpleaños y oculta un objeto extraño.",
+        "Excéntrico habitante de una casa con agujero, que encuentra un objeto en una cueva.",
+        "Interpretado por Ian Holm en la primera película y por Martin Freeman en la precuela."
+      ]
+    },
+    {
+      "word": "Beorn (cambiapieles, hombre oso)",
+      "hints": [
+        "Gigante de la montaña que se transforma en animal y vive en una casa de madera.",
+        "Varón de gran tamaño que adopta la forma de un animal salvaje y protege a los viajeros.",
+        "Habita cerca de un bosque oscuro y es un aliado valioso en la aventura de El Hobbit."
+      ]
+    },
+    {
+      "word": "Haldir (elfo de Lothlórien, guía de la Comunidad)",
+      "hints": [
+        "Elfo guardián del bosque de hojas doradas que guía a los viajeros.",
+        "Arquero élfico de cabellos largos que acompaña a los viajeros por un paso de montaña.",
+        "Interpretado por Craig Parker, muere en una batalla en el Abismo de Helm."
+      ]
+    },
+    {
+      "word": "Radagast el Pardo (istari, amigo de los animales y la naturaleza)",
+      "hints": [
+        "Hechicero de ropa marrón que cuida pájaros y que tiene trineos tirados por conejos.",
+        "Mago de los bosques que habla con los pájaros y tiene un cabello lleno de nidos.",
+        "Interpretado por Sylvester McCoy, es un personaje que aparece en la trilogía de El Hobbit."
+      ]
+    },
+    {
+      "word": "Barliman Butterbur (posadero de El Poney Pisador en Bree)",
+      "hints": [
+        "Dueño de una taberna que es olvidadizo y muy amable con los visitantes.",
+        "Hombre distraído que regenta una fonda en un pueblo y tiene mala memoria.",
+        "Interpretado por Roger Hammond, olvida una carta importante que causa retrasos."
+      ]
+    },
+    {
+      "word": "Bill el pony (pony de los hobbits, comprado en Bree)",
+      "hints": [
+        "Caballo pequeño y fiel que lleva equipaje por caminos peligrosos.",
+        "Animal de carga resistente que acompaña a un grupo de viajeros en su marcha.",
+        "Comparte el camino con los protagonistas y es clave en el transporte de carga."
+      ]
+    },
+    {
+      "word": "El Anillo Único (anillo de poder de Sauron)",
+      "hints": [
+        "Objeto de oro que da poder a quien lo porta y que fue forjado en el fuego.",
+        "Aro encantado que tiene una voluntad propia y corrompe a quien lo lleva.",
+        "Lo forjó un señor oscuro en un volcán, y su influencia se oculta a los ojos."
+      ]
+    },
+    {
+      "word": "La Comunidad del Anillo (grupo de 9 compañeros)",
+      "hints": [
+        "Grupo de nueve viajeros que parte de una casa élfica para destruir un objeto de poder.",
+        "Alianza de razas diversas que cruza montañas para llevar un objeto a un volcán.",
+        "Se disuelve en el río Anduin tras la pérdida de su líder y el reparto de sus miembros."
+      ]
+    },
+    {
+      "word": "La Comarca (región de los hobbits)",
+      "hints": [
+        "Tierra apacible del oeste donde viven pequeños habitantes con pies peludos.",
+        "Lugar de colinas y jardines en el que los habitantes viven sin preocupaciones.",
+        "Tiene el nombre de una zona rural y está situada al oeste del mundo conocido."
+      ]
+    },
+    {
+      "word": "Rivendel (casa de Elrond, valle élfico)",
+      "hints": [
+        "Refugio escondido en un valle, donde habitan sabios y se toman decisiones importantes.",
+        "Hogar de seres de otra raza en un paraje de cascadas, con música y biblioteca.",
+        "Lugar de paz en el norte donde se forma la Comunidad y se reúnen los pueblos del oeste."
+      ]
+    },
+    {
+      "word": "Lothlórien (bosque de Galadriel)",
+      "hints": [
+        "Bosque de árboles dorados donde viven elfos y se conserva una magia antigua.",
+        "Refugio de hojas plateadas y cuerdas en lo alto de los árboles, con luz constante.",
+        "En su frontera se despide la Comunidad de sus miembros y cruza un río."
+      ]
+    },
+    {
+      "word": "Moria (minas enanas, infestadas de orcos)",
+      "hints": [
+        "Antiguas galerías bajo montañas, donde habitaron herreros y ahora hay peligros.",
+        "Profundas cavernas de piedra, poblada de criaturas hostiles y con un lago helado.",
+        "Escenario del duelo de un mago con un monstruo de sombra en un puente de piedra."
+      ]
+    },
+    {
+      "word": "Rohan (tierra de los jinetes, marcados por caballos)",
+      "hints": [
+        "Reino de llanuras verdes y de caballeros que cabalgan en grandes corceles.",
+        "Pueblo de llanuras verdes que cría corceles y canta a los héroes del pasado.",
+        "Su capital tiene un salón dorado y su rey es un monarca que se ve afectado por un hechizo."
+      ]
+    },
+    {
+      "word": "Gondor (reino de los hombres, Minas Tirith)",
+      "hints": [
+        "Nación de hombres del sur con una capital en la ladera de una montaña.",
+        "Estado antiguo con una capital escalonada y una herencia de reyes y senescales.",
+        "Su ciudad blanca es la última defensa frente a un ejército oscuro."
+      ]
+    },
+    {
+      "word": "Mordor (tierra de Sauron, volcán Monte del Destino)",
+      "hints": [
+        "Tierra oscura y árida del este, cubierta de ceniza y vigilada por torres.",
+        "Región sombría donde se alza un señor de la oscuridad rodeado de cenizas.",
+        "Escenario final de la misión del Anillo, donde las llamas de una montaña abrasan el suelo."
+      ]
+    },
+    {
+      "word": "Isengard (torre de Saruman, luego destruida por ents)",
+      "hints": [
+        "Fortaleza de un mago caído que se encuentra en una llanura y está llena de anillos de piedra.",
+        "Círculo de piedra en una llanura, con un valle y una atalaya dominando la zona.",
+        "Su atalaya es asaltada por los árboles que el mago había despreciado, con gran daño para él."
+      ]
+    },
+    {
+      "word": "El Monte del Destino (volcán donde se forja y destruye el Anillo)",
+      "hints": [
+        "Montaña llena de fuego donde se creó el objeto de poder y donde se borra.",
+        "Cumbre humeante de la tierra oscura en la que nace y muere el objeto.",
+        "Es el sitio en que el portador lleva a cabo la misión final, sobre un río de lava."
+      ]
+    },
+    {
+      "word": "El Árbol Blanco (símbolo de Gondor)",
+      "hints": [
+        "Árbol sagrado y muy antiguo que representa a una ciudad de los hombres.",
+        "Planta de flores plateadas que sirve de emblema a un reino en la guerra.",
+        "Su semilla es una reliquia cuidada en la capital, y su emblema aparece en los estandartes."
+      ]
+    },
+    {
+      "word": "Las Palantíri (piedras videntes)",
+      "hints": [
+        "Esferas de cristal con las que se puede ver a larga distancia y comunicarse.",
+        "Objetos antiguos que permiten observar lugares lejanos, pero pueden corromper al que mira.",
+        "Creadas por una raza élfica del pasado, algunas terminan en manos de un señor oscuro."
+      ]
+    },
+    {
+      "word": "Los tres anillos de los elfos (Narya, Nenya, Vilya)",
+      "hints": [
+        "Joyas que los sabios élficos conservan para proteger sus reinos, sin someterse al mal.",
+        "Sortijas de poder que se mantienen ocultas y que protegen a los pueblos de luz.",
+        "Uno de ellos lo lleva un mago gris y otro una reina de un bosque dorado."
+      ]
+    },
+    {
+      "word": "Los siete anillos de los enanos (dados a las casas enanas)",
+      "hints": [
+        "Joyas de poder que se entregan a las estirpes de las minas, con sus portadores de barba.",
+        "Sortijas repartidas a las dinastías de la montaña, con una influencia menor que las de otras razas.",
+        "Su poder fue menor y sirvieron para acumular riquezas y sumir a sus portadores en la avaricia."
+      ]
+    },
+    {
+      "word": "Los nueve anillos de los hombres (dados a reyes que se convirtieron en Nazgûl)",
+      "hints": [
+        "Sortijas de poder entregadas a un grupo de mortales que terminaron como sombras.",
+        "Joyas que corrompieron a monarcas de la tierra y los transformaron en espectros.",
+        "Quienes las portan se vuelven servidores de un poder oscuro y pierden la vida."
+      ]
+    },
+    {
+      "word": "Espada Andúril (reforjada de Narsil, espada de Aragorn)",
+      "hints": [
+        "Arma brillante que vuelve a brillar tras haber sido rota en el pasado.",
+        "Hoja de acero antiguo, reconstruida por un linaje real, que brilla cuando hay enemigos.",
+        "Fue forjada de nuevo a partir de un fragmento de una antigua hoja de un rey."
+      ]
+    },
+    {
+      "word": "Frasco de Galadriel (luz de Eärendil, regalo a Frodo)",
+      "hints": [
+        "Recipiente con una luz que mantiene su brillo en la oscuridad y sirve de ayuda.",
+        "Pequeño objeto que contiene una claridad élfica, entregado como presente a un viajero.",
+        "Contiene una luz de origen celestial, con un poder que sirve en los momentos de mayor oscuridad."
+      ]
+    },
+    {
+      "word": "Capa élfica (capas de Lothlórien con broche de hoja)",
+      "hints": [
+        "Prenda de tela ligera y color gris que sirve para ocultarse en el bosque.",
+        "Manto de lana fina que se sujeta con una pieza en forma de hoja y se confunde con el paisaje.",
+        "Protege del clima y oculta a quien la lleva, y se fabrica con técnicas de los elfos."
+      ]
+    },
+    {
+      "word": "Lembas (pan élfico nutritivo, un bocado llena el estómago)",
+      "hints": [
+        "Alimento compacto de sabor dulce que da fuerza a quien lo come en el camino.",
+        "Galleta de hojas que sostiene al viajero durante días sin cansancio.",
+        "Lo prepara un pueblo que lo guarda envuelto en hojas, y un solo trozo basta para una jornada."
+      ]
+    },
+    {
+      "word": "Sima (hierba curativa de los reyes, usada por Aragorn)",
+      "hints": [
+        "Planta medicinal que se aplica sobre las heridas para cerrarlas.",
+        "Planta conocida por su aroma que alivia el dolor y que cura las lesiones más graves.",
+        "Se conserva en la corte de los monarcas como remedio, y se aplica con un ungüento."
+      ]
+    },
+    {
+      "word": "Caballo Sombragrís (corcel de Gandalf)",
+      "hints": [
+        "Montura blanca y veloz que pertenece a un mago y que entiende lo que se le dice.",
+        "Montura de pelaje muy claro, muy rápida y fiel, que cruza los campos de Rohan.",
+        "Es el animal más célebre de la saga, y su aparición marca el regreso de un personaje."
+      ]
+    },
+    {
+      "word": "Asfaloth (caballo de Arwen, de Rivendel)",
+      "hints": [
+        "Corcel blanco y noble que lleva a los viajeros desde el valle élfico.",
+        "Montura ligera y rápida que se usa para llevar a un viajero herido a la salvación.",
+        "Aparece en una escena de huida con un herido hacia un refugio en el bosque."
+      ]
+    },
+    {
+      "word": "Cebras (caballos de Rohan, colectivo, los mejores corceles)",
+      "hints": [
+        "Ejemplares de equinos de gran fuerza y velocidad, criados en las llanuras del reino.",
+        "Animales de carrera que montan los guerreros de la llanura, con gran nobleza.",
+        "Su cría está ligada a un reino de jinetes que los valora por encima de cualquier otro."
+      ]
+    },
+    {
+      "word": "Wargos (lobos gigantes montados por orcos)",
+      "hints": [
+        "Lobo feroz y de gran tamaño, usado como montura por criaturas malvadas.",
+        "Bestia de pelaje oscuro que sirve de transporte a los servidores de la oscuridad.",
+        "Su aullido se oye en las alturas, y su velocidad es temida por los viajeros."
+      ]
+    },
+    {
+      "word": "Ents (pastores de árboles)",
+      "hints": [
+        "Seres de madera que cuidan los bosques y se mueven con lentitud.",
+        "Criaturas de corteza y ramas que vigilan el bosque y se enfurecen con la tala.",
+        "Su lentitud les hace ser testigos de siglos y a veces se rebelan contra quienes destruyen."
+      ]
+    },
+    {
+      "word": "Orcos (criaturas deformes de Sauron)",
+      "hints": [
+        "Seres malvados de rostro feo y voz áspera que sirven a un señor oscuro.",
+        "Guerreros grotescos y hostiles, con armaduras burdas y gran rapidez en la lucha.",
+        "Forman los ejércitos de una torre oscura y son temidos en las batallas."
+      ]
+    },
+    {
+      "word": "Uruk-hai (orcos mejorados de Saruman, resistentes al sol)",
+      "hints": [
+        "Guerreros de gran tamaño y disciplina, que pueden luchar a la luz del día.",
+        "Soldados de raza malvada, reforzados y disciplinados, con gran poder de combate.",
+        "Su creador fue un mago de torre blanca, y estos guerreros se convierten en una gran amenaza."
+      ]
+    },
+    {
+      "word": "Trolls de piedra (se convierten en piedra con la luz del sol, aparecen en El Hobbit)",
+      "hints": [
+        "Gigantes de mal genio que se quedan petrificados al recibir los rayos del día.",
+        "Monstruos de roca que se congelan tras amanecer y que quedan petrificados para siempre.",
+        "Se encuentran en la primera parte de una aventura de un hombrecillo y tienen mal genio."
+      ]
+    },
+    {
+      "word": "Huargos (lobos grandes aliados de los orcos)",
+      "hints": [
+        "Lobos de gran tamaño y pelaje oscuro que sirven a las bestias del mal.",
+        "Animales salvajes y feroces que atacan en manada junto a los servidores de la oscuridad.",
+        "Su presencia en la batalla anuncia el peligro, y su aullido alerta a todo el bosque."
+      ]
+    },
+    {
+      "word": "Águilas (aves gigantes rescatadoras, lideradas por Gwaihir)",
+      "hints": [
+        "Rapaces enormes que aparecen para salvar a los viajeros en peligro en lo alto de las montañas.",
+        "Pájaros de gran envergadura que surcan los cielos y transportan a personajes heridos.",
+        "Su jefe es un ave de nombre célebre, y su llegada en el momento justo cambia el curso de la historia."
+      ]
+    },
+    {
+      "word": "El Hobbit (precuela, cuenta la aventura de Bilbo)",
+      "hints": [
+        "Libro anterior a la gran saga, con un viaje de un pequeño personaje a una montaña.",
+        "Relato de un viaje inesperado con enanos, un mago y un dragón, escrito antes que la saga.",
+        "Su autor lo escribió para niños y dio origen a una de las grandes sagas fantásticas."
+      ]
+    },
+    {
+      "word": "El Silmarillion (libro de leyendas de la Primera Edad)",
+      "hints": [
+        "Obra de historias antiguas sobre la creación del mundo y los primeros reyes.",
+        "Compendio de relatos mitológicos que narran el origen de la Tierra Media.",
+        "Publicado póstumamente por su hijo, reúne mitos que el autor pulió durante toda la vida."
+      ]
+    },
+    {
+      "word": "Los Apéndices (parte final de ESDLA con cronologías e idiomas)",
+      "hints": [
+        "Sección que cierra el libro con datos sobre historia y lenguas de la Tierra Media.",
+        "Anexos que recogen tablas de tiempos, genealogías y notas sobre los pueblos.",
+        "Su contenido aclara detalles de la historia de la saga, con reflexiones del autor."
+      ]
+    },
+    {
+      "word": "Bree (pueblo de hombres y hobbits cerca de La Comarca)",
+      "hints": [
+        "Localidad del este con una posada famosa, donde se cruzan viajeros de distintas razas.",
+        "Villa de caminantes y comerciantes al este de la región de los pequeños.",
+        "Lugar donde se reúne la Comunidad antes de la larga travesía hacia el sur."
+      ]
+    },
+    {
+      "word": "El Poney Pisador (posada de Bree donde se reúne la Comunidad)",
+      "hints": [
+        "Taberna de un pueblo cercano a la frontera, con un nombre de caballo.",
+        "Establecimiento con cerveza, camas y un gran fuego, en que se encuentran viajeros.",
+        "Lugar en el que un extraño encapuchado aparece y se une un grupo de viajeros."
+      ]
+    },
+    {
+      "word": "El Bosque Viejo (bosque al este de la Comarca, habitado por Tom Bombadil)",
+      "hints": [
+        "Zona de árboles densos cercana a la tierra de los hobbits, donde habita un ser alegre.",
+        "Territorio arbolado donde se encuentra una casa de madera y un ser que canta.",
+        "Zona donde los viajeros reciben la hospitalidad de un ser que no le teme al Anillo."
+      ]
+    },
+    {
+      "word": "Los Tumulos (túmulos donde los hobbits son atrapados por un espíritu)",
+      "hints": [
+        "Montículos de tierra donde los espíritus retienen a los que se acercan.",
+        "Lugar de sepulturas antiguas en el que un ser oculto captura a los viajeros.",
+        "Lugar de tumbas en el norte del Bosque Viejo, en que un espectro vigila el sueño de los muertos."
+      ]
+    },
+    {
+      "word": "El paso de Caradhras (montaña nevada que intenta cruzar la Comunidad)",
+      "hints": [
+        "Cumbre helada que la Comunidad intenta atravesar, pero que la nieve impide cruzar.",
+        "Pico de hielo y tormentas que se resiste a los viajeros, con nieve que cubre cada sendero.",
+        "En su cima la nieve bloquea el camino, y el grupo regresa para buscar otra ruta."
+      ]
+    },
+    {
+      "word": "Las Minas de Moria (entrada oeste, con el lago y el vigilante del agua)",
+      "hints": [
+        "Ruta oscura bajo la montaña, con un lago de aguas profundas que vigila un monstruo.",
+        "Galería de piedra que atraviesa la roca, con una gran cámara de agua y una criatura.",
+        "Escenario donde la Comunidad se enfrenta a una criatura tentacular en un lago subterráneo."
+      ]
+    },
+    {
+      "word": "El Puente de Khazad-dûm (donde Gandalf cae con el Balrog)",
+      "hints": [
+        "Paso de piedra sobre un abismo, en las minas enanas, donde ocurre una gran caída.",
+        "Estructura estrecha en la oscuridad, sobre un abismo sin fondo, en la que un mago cae.",
+        "Aquí el protagonista se enfrenta a un ser de llama y sombra, y el camino se rompe."
+      ]
+    },
+    {
+      "word": "El Bosque de Fangorn (bosque de los ents, donde encuentran a Árbol Barba)",
+      "hints": [
+        "Espesura antigua y oscura donde viven seres de madera que se mueven y hablan.",
+        "Zona boscosa densa en la que los troncos caminan y se mueven entre sombras.",
+        "Su espesura protege a un pueblo de troncos y es escenario de un debate de alianzas."
+      ]
+    },
+    {
+      "word": "Las Cascadas de Rauros (cataratas donde se despide la Comunidad)",
+      "hints": [
+        "Saltos de agua de gran altura donde se separan unos amigos tras un viaje.",
+        "Caídas de río de enorme volumen, con un rugido que impide oír cualquier palabra.",
+        "Lugar en el que el grupo se divide tras un ataque, y uno de ellos decide seguir solo."
+      ]
+    },
+    {
+      "word": "Amon Hen (colina de la visión, donde Boromir cae)",
+      "hints": [
+        "Elevación con vistas al río, donde un guerrero recibe un último golpe.",
+        "Montículo en el que se contempla un amplio paisaje y se produce una caída trágica.",
+        "Lugar en el que un héroe sucumbe tras intentar arrebatar el objeto a un hobbit."
+      ]
+    },
+    {
+      "word": "Las Marismas de los Muertos (pantanos con espíritus de guerreros caídos)",
+      "hints": [
+        "Zona de aguas estancadas donde los guerreros de una antigua promesa siguen vagando.",
+        "Ciénaga sombría en la que vagan los que incumplieron un juramento antiguo.",
+        "Ruta por tierras fangosas bajo la protección de sombras que vigilan las aguas."
+      ]
+    },
+    {
+      "word": "El camino de los muertos (sendero fantasma que recorre Aragorn con los muertos)",
+      "hints": [
+        "Ruta oscura de espíritus que sirve para cumplir un juramento antiguo.",
+        "Ruta secreta por la que pasan los que no tienen paz, guiados por un heredero.",
+        "Lo transita un monarca descendiente de un linaje y acompañado de espectros de un juramento."
+      ]
+    },
+    {
+      "word": "La Puerta Negra de Mordor (principal entrada a Mordor, vigilada)",
+      "hints": [
+        "Acceso fortificado y custodiado a la tierra de un señor oscuro, con torres de guardia.",
+        "Acceso de hierro y piedra al territorio de la oscuridad, siempre con centinelas.",
+        "Es la vía de acceso mayor a un reino maldito, y su guardia no suele dejar pasar a nadie."
+      ]
+    },
+    {
+      "word": "El antro de Ella-Laraña (madriguera de la gran araña en Cirith Ungol)",
+      "hints": [
+        "Cueva oscura donde habita una gigantesca criatura que teje telas peligrosas.",
+        "Guarida de un ser de ocho patas, en un paso de montaña junto a una torre.",
+        "Escondite de un monstruo que atrapa a sus presas, en la vertiente oriental de un paso."
+      ]
+    },
+    {
+      "word": "Cirith Ungol (paso montañoso hacia Mordor, vigía de la torre)",
+      "hints": [
+        "Puerto de roca por el que se llega a un territorio maldito, con una torre de vigilancia.",
+        "Garganta de piedra en la que se teje una emboscada, con un fortín que lo domina.",
+        "Es la vía oriental de la región oscura, con una cueva donde habita un monstruo."
+      ]
+    },
+    {
+      "word": "Minas Morgul (fortaleza del Rey Brujo, valle de la oscuridad)",
+      "hints": [
+        "Ciudad abandonada en un valle oscuro, donde habita un ser que domina a los espectros.",
+        "Antiguo enclave de piedra negra que se ilumina con una luz verde y espectral.",
+        "Su resplandor verdoso advierte de la presencia de un señor de espectros."
+      ]
+    },
+    {
+      "word": "Minas Tirith (ciudad de siete niveles, capital de Gondor)",
+      "hints": [
+        "Fortaleza blanca escalonada en varios pisos, que defiende a un reino de los hombres.",
+        "Urbe de torres y murallas que se alza en una montaña y vigila el valle.",
+        "Su alta torre y su jardín de un árbol blanco son escenarios de la batalla final."
+      ]
+    },
+    {
+      "word": "Osgiliath (antigua capital de Gondor, en ruinas)",
+      "hints": [
+        "Ciudad destruida a orillas de un río, que fue el centro de un reino.",
+        "Urbe derruida en la orilla del Anduin, ahora cubierta de escombros y piedra rota.",
+        "Escenario de la guerra en el que los soldados cruzan el río en barcas de noche."
+      ]
+    },
+    {
+      "word": "Edoras (capital de Rohan, con el meduseld (salón dorado))",
+      "hints": [
+        "Ciudad de los jinetes situada sobre una colina, con un gran salón de madera.",
+        "Asentamiento en lo alto de un cerro, con una casa real de tejado brillante.",
+        "Su rey se encuentra bajo el hechizo de un consejero hasta que una escena lo libera."
+      ]
+    },
+    {
+      "word": "Abismo de Helm (fortaleza de Rohan donde se libra la batalla)",
+      "hints": [
+        "Garganta fortificada en una montaña, donde se defiende una comunidad de hombres.",
+        "Desfiladero custodiado por muros y una torre, en el que se resiste a un ejército enemigo.",
+        "Escenario de un combate nocturno bajo la lluvia, que se gana por la resistencia del muro."
+      ]
+    },
+    {
+      "word": "Isengard (anillo de Orthanc, la torre de Saruman)",
+      "hints": [
+        "Fortaleza de un mago caído que se encuentra en una llanura y está llena de anillos de piedra.",
+        "Círculo de piedra en una llanura, con un valle y una atalaya dominando la zona.",
+        "Su atalaya es asaltada por los árboles que el mago había despreciado, con gran daño para él."
+      ]
+    },
+    {
+      "word": "Orthanc (torre negra de Isengard, resistente a los entes)",
+      "hints": [
+        "Torre oscura de piedra y metal, imposible de escalar, que se alza en la llanura.",
+        "Construcción de roca oscura, impenetrable y que aguanta el ataque de los árboles.",
+        "Fue el refugio de un hechicero, y su piedra no se puede romper con fuerza bruta."
+      ]
+    },
+    {
+      "word": "Valinor (tierra de los Valar, donde parten los elfos al final)",
+      "hints": [
+        "Tierra inmortal al oeste, morada de seres divinos, a donde viajan los elfos.",
+        "Reino de luz al otro lado del mar, al que solo llegan los que cumplen su destino.",
+        "Al cierre de la historia se navega hacia sus costas desde un puerto gris."
+      ]
+    },
+    {
+      "word": "Los Puertos Grises (lugar desde donde se navega a Valinor)",
+      "hints": [
+        "Puerto élfico de piedras claras, desde el que parten barcos hacia el oeste.",
+        "Muelle de agua neblinosa, en el que zarpan naves hacia tierras lejanas.",
+        "Punto de partida de los elfos que se marchan para siempre, entre la niebla del mar."
+      ]
+    },
+    {
+      "word": "La Tercera Edad (era donde ocurre El Señor de los Anillos)",
+      "hints": [
+        "Época final de la historia de la Tierra Media, cuando los antiguos reinos declinan.",
+        "Periodo en el que transcurre la acción principal de la saga, con reinos en decadencia.",
+        "Según el relato, es el tiempo de la guerra contra un tirano oscuro, con reinos de hombres y elfos."
+      ]
+    },
+    {
+      "word": "La Última Alianza (ejército de elfos y hombres que combatió a Sauron)",
+      "hints": [
+        "Coalición antigua de pueblos que enfrentó al enemigo supremo en una gran guerra.",
+        "Pacto de razas que unió sus armas contra un enemigo de la oscuridad.",
+        "Tuvo lugar en los primeros tiempos, y sus restos aún se recuerdan en los reinos."
+      ]
+    },
+    {
+      "word": "Isildur (hijo de Elendil, que cortó el Anillo a Sauron)",
+      "hints": [
+        "Heredero de un linaje antiguo que tomó un objeto de poder tras una gran batalla.",
+        "Hijo de un rey que amputó el dedo de un enemigo para arrebatarle un objeto.",
+        "Su fracaso al no destruir el objeto se convirtió en la causa de la historia."
+      ]
+    },
+    {
+      "word": "Elendil (alto rey de los dunedain, muerto por Sauron)",
+      "hints": [
+        "Monarca de un pueblo de montaraces, caído en una batalla contra un señor oscuro.",
+        "Rey de los hombres del oeste que combate al mal con una espada de linaje noble.",
+        "Su espada Narsil se rompe y se reforja en una nueva arma de su descendiente."
+      ]
+    },
+    {
+      "word": "Círdan el carpintero de barcos (elfo de los Puertos Grises, portador de Narya antes de Gandalf)",
+      "hints": [
+        "Constructor de embarcaciones élfico que vive en la costa y acoge a los viajeros.",
+        "Maestro de naves del oeste que custodia un anillo de fuego y cuida la costa.",
+        "Con su sabiduría ayuda a partir a los que se van, y su nombre es célebre en la costa."
+      ]
+    },
+    {
+      "word": "Glorfindel (elfo poderoso que rescata a Frodo hacia Rivendel)",
+      "hints": [
+        "Guerrero élfico de cabellos dorados que aparece para salvar a un viajero herido.",
+        "Noble de la raza de los elfos que lleva a un herido hasta un refugio en el valle.",
+        "Su caballo lo lleva en una huida a través del bosque, por caminos ocultos."
+      ]
+    },
+    {
+      "word": "Beregond (guardia de Minas Tirith, amigo de Pippin)",
+      "hints": [
+        "Soldado de la ciudad blanca que protege a un hobbit y que tiene un sentido del honor.",
+        "Defensor de una urbe fortificada, que se enfrenta a la pena de muerte por un gesto.",
+        "Protege a un compañero cuando el gobernador lo condena, por su lealtad y valentía."
+      ]
+    },
+    {
+      "word": "Ioreth (habladora curandera de Minas Tirith)",
+      "hints": [
+        "Mujer muy charlatana que atiende a los heridos en la ciudad blanca.",
+        "Sanadora parlanchina que comenta cada noticia con gran entusiasmo.",
+        "Repite un viejo dicho sobre la vuelta de los reyes, y es muy conocida por su verborrea."
+      ]
+    },
+    {
+      "word": "Halbarad (dúnadan, pariente de Aragorn, líder de los grises)",
+      "hints": [
+        "Guerrero de linaje antiguo que lidera a los montaraces del norte.",
+        "Familiar de un héroe que comanda a un grupo de rastreadores y muere por una flecha.",
+        "Lleva el estandarte de su pueblo y acompaña al heredero en la batalla final."
+      ]
+    },
+    {
+      "word": "Los montaraces del norte (dúnedain que protegen la Comarca)",
+      "hints": [
+        "Guardianes de lugares apartados, expertos en caminos, rastreo y en el arco.",
+        "Rastreadores de tierras salvajes que vigilan la frontera oriental sin ser vistos.",
+        "Vigilan los caminos y ayudan a los pueblos cercanos a evitar las amenazas."
+      ]
+    },
+    {
+      "word": "El Palantir de Orthanc (piedra que usa Saruman y luego Pippin)",
+      "hints": [
+        "Esfera vidente que se encuentra en una torre y que permite ver a larga distancia.",
+        "Objeto mágico que muestra imágenes lejanas y que puede corromper a quien la mira.",
+        "Su poder de visión corrompe a quienes la usan, y sirvió para engañar a un joven."
+      ]
+    },
+    {
+      "word": "El mithril (metal precioso de Moria, la cota de malla de Frodo)",
+      "hints": [
+        "Metal ligero y resistente que protege al portador de los golpes.",
+        "Aleación brillante y tan ligera como la plata, forjada por los enanos antiguos.",
+        "Una cota de este material salva al protagonista de una flecha en el momento clave."
+      ]
+    },
+    {
+      "word": "Sting (espada élfica de Frodo, brilla cuando hay orcos)",
+      "hints": [
+        "Hoja élfica que se ilumina cuando hay enemigos cercanos y que sirve al protagonista.",
+        "Arma corta y afilada que vibra en presencia de criaturas malvadas.",
+        "Es la hoja que usa un hobbit para defender a su compañero durante el viaje."
+      ]
+    },
+    {
+      "word": "Dardo (espada de Sam, también élfica)",
+      "hints": [
+        "Arma corta de un jardinero y su fiel escudero, forjada por antiguos artesanos.",
+        "Hoja ligera que lleva un hobbit en su cinturón durante la misión.",
+        "Pertenece a un compañero leal y es una de las hojas que se encuentran en la historia."
+      ]
+    },
+    {
+      "word": "Glamdring (espada de Gandalf, también llamada Martillo de los Orcos)",
+      "hints": [
+        "Espada élfica del mago gris que destroza a los enemigos con su brillo.",
+        "Hoja reluciente que se usa contra los servidores de la oscuridad, con brillo intenso.",
+        "Se forjó hace siglos y es célebre por su enfrentamiento con un monstruo de fuego."
+      ]
+    },
+    {
+      "word": "Orcrist (espada de Thorin en El Hobbit, yace sobre su tumba)",
+      "hints": [
+        "Espada élfica que se ilumina ante monstruos, y que se entierra con su dueño.",
+        "Hoja de un enano que se descubre en un libro previo y que aparece con su dueño.",
+        "Hoja que se ilumina ante monstruos y que aparece en una cripta tras la muerte de su dueño."
+      ]
+    }
+  ]
+}

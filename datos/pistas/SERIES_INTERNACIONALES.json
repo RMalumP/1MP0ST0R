@@ -1,0 +1,950 @@
+{
+  "id": "SERIES_INTERNACIONALES",
+  "name": "SERIES_INTERNACIONALES",
+  "words": [
+    {
+      "word": "Game of Thrones (HBO, fantasía medieval)",
+      "hints": [
+        "Fantasía épica basada en las novelas de George R. R. Martin, con tronos y dragones.",
+        "Sus tramas se reparten entre varias familias nobles que luchan por el poder en un continente ficticio.",
+        "Su lema habla del invierno que se acerca, y su final dividió a muchos aficionados."
+      ]
+    },
+    {
+      "word": "Breaking Bad (AMC, drama sobre drogas)",
+      "hints": [
+        "Drama sobre un profesor de química que se convierte en fabricante de droga.",
+        "Su protagonista pasa de una vida mediocre a un mundo criminal en Nuevo México.",
+        "Su título hace referencia a un hábito destructivo que se rompe con un cambio radical."
+      ]
+    },
+    {
+      "word": "The Sopranos (HBO, mafia italiana)",
+      "hints": [
+        "Drama sobre un jefe de un clan criminal de Nueva Jersey que acude a terapia.",
+        "Su protagonista equilibra la vida familiar con la de un clan criminal de la costa este.",
+        "Su tono es de drama psicológico con escenas de violencia y humor negro."
+      ]
+    },
+    {
+      "word": "Friends (sitcom de Nueva York)",
+      "hints": [
+        "Comedia sobre seis amigos treintañeros que comparten vida en un barrio de Manhattan.",
+        "Sus protagonistas se reúnen en una cafetería y comparten dramas cotidianos.",
+        "Su pareja protagonista pasa por años de romances cruzados, con un tono de humor ligero."
+      ]
+    },
+    {
+      "word": "The Office (versión estadounidense, comedia de oficina)",
+      "hints": [
+        "Mockumentary sobre una oficina de papel en Pensilvania con un jefe despistado.",
+        "Su jefe busca siempre la aprobación de su equipo, aunque sus chistes resulten incómodos.",
+        "Su original fue adaptado desde un formato británico que triunfó en el mundo."
+      ]
+    },
+    {
+      "word": "Stranger Things (Netflix, ciencia ficción ochentera)",
+      "hints": [
+        "Serie de ciencia ficción ambientada en los ochenta en un pueblo de Indiana.",
+        "Un grupo de niños investiga la desaparición de un amigo en un pueblo con fenómenos extraños.",
+        "Su banda sonora con sintetizadores evoca el cine de aquella década juvenil y su estética de aventura."
+      ]
+    },
+    {
+      "word": "The Crown (Netflix, biografía de la reina Isabel II)",
+      "hints": [
+        "Drama histórico sobre la vida de una monarca británica desde su juventud.",
+        "Recorre décadas del mandato con cambios de actores en cada temporada.",
+        "Narra crisis de la corona, matrimonios y decisiones políticas en la Inglaterra del siglo XX."
+      ]
+    },
+    {
+      "word": "The Mandalorian (Disney+, Star Wars)",
+      "hints": [
+        "Serie de un cazarrecompensas que protege a un pequeño ser en la galaxia.",
+        "Ambientada tras la caída de un imperio, sigue a un guerrero con armadura.",
+        "Su protagonista nunca muestra el rostro bajo su casco de metal."
+      ]
+    },
+    {
+      "word": "Better Call Saul (precuela de Breaking Bad)",
+      "hints": [
+        "Precuela de una serie sobre un abogado de Albuquerque con un pasado turbio.",
+        "Narra los orígenes de un abogado con un estilo de vida llamativo y muchos trucos.",
+        "Muestra cómo un letrado modesto va creando su segunda identidad con mucho ingenio."
+      ]
+    },
+    {
+      "word": "The Wire (HBO, crimen en Baltimore)",
+      "hints": [
+        "Serie que retrata el crimen y la policía de una ciudad portuaria de Maryland.",
+        "Explora la droga y la política local a través de varias instituciones de la ciudad.",
+        "Cada temporada se centra en un sector social distinto, como el puerto, la escuela o los medios."
+      ]
+    },
+    {
+      "word": "Lost (ABC, supervivencia en isla misteriosa)",
+      "hints": [
+        "Serie de supervivencia sobre los pasajeros de un avión que cae en una isla misteriosa.",
+        "Sus personajes descubren que el lugar esconde secretos sobrenaturales y saltos temporales.",
+        "Su enigma se alarga durante seis temporadas con flashbacks de cada protagonista."
+      ]
+    },
+    {
+      "word": "House of Cards (Netflix, política estadounidense)",
+      "hints": [
+        "Drama político sobre un congresista que manipula a su partido para ascender.",
+        "Su protagonista llega a la presidencia con conspiraciones y tramas de poder.",
+        "Rompe la cuarta pared para hablar con el espectador desde la Casa Blanca."
+      ]
+    },
+    {
+      "word": "The Walking Dead (AMC, zombies y supervivencia)",
+      "hints": [
+        "Serie de zombis sobre un sheriff que despierta en un mundo devastado.",
+        "Un grupo de sobrevivientes lucha por mantenerse con vida en un paisaje de ruinas.",
+        "Sus temporadas suelen cambiar de escenario, y cada líder tiene un estilo distinto."
+      ]
+    },
+    {
+      "word": "Black Mirror (Netflix, tecnología distópica)",
+      "hints": [
+        "Antología británica sobre los riesgos de la tecnología en episodios independientes.",
+        "Cada capítulo muestra cómo la pantalla de un aparato puede cambiar la vida de alguien.",
+        "El título alude al reflejo de un monitor apagado, en un mundo de consumo continuo."
+      ]
+    },
+    {
+      "word": "Sherlock (BBC, Holmes moderno)",
+      "hints": [
+        "Serie moderna sobre un detective de Londres inspirado en el personaje de Conan Doyle.",
+        "Un médico militar y un detective de mente aguda comparten piso en la capital inglesa.",
+        "Su protagonista usa un teléfono y un cerebro veloz para deducir hechos en pocos segundos."
+      ]
+    },
+    {
+      "word": "Downton Abbey (ITV, drama de época inglés)",
+      "hints": [
+        "Drama de época sobre una familia aristocrática inglesa y sus criados.",
+        "Sigue la vida de una mansión rural durante los primeros años del siglo XX.",
+        "La trama se mueve entre salones, herencias y el impacto de una guerra mundial."
+      ]
+    },
+    {
+      "word": "Peaky Blinders (BBC, gángsters de Birmingham)",
+      "hints": [
+        "Serie sobre una banda criminal de Birmingham en los años veinte.",
+        "Su estilo de vestuario, con gorras de paño y navajas, es uno de sus signos.",
+        "Su nombre procede de una costumbre de ocultar navajas en la visera de la gorra."
+      ]
+    },
+    {
+      "word": "Sex Education (Netflix, comedia adolescente)",
+      "hints": [
+        "Comedia sobre un adolescente que se convierte en consejero sexual de sus compañeros.",
+        "Ambientada en un instituto británico con personajes de lo más variados.",
+        "Su tono es desenfadado y sincero, y trata temas de identidad, deseo y relaciones."
+      ]
+    },
+    {
+      "word": "The Big Bang Theory (sitcom de científicos)",
+      "hints": [
+        "Sitcom sobre cuatro científicos y su vecina de Pasadena.",
+        "Sus protagonistas son jóvenes con poco trato social y muchos conocimientos técnicos.",
+        "Su ritmo se basa en diálogos rápidos y en referencias a cómics, cine y videojuegos."
+      ]
+    },
+    {
+      "word": "How I Met Your Mother (sitcom)",
+      "hints": [
+        "Sitcom narrada por un hombre que recuerda cómo conoció a la madre de sus hijos.",
+        "Su relato se cuenta en flashbacks a sus hijos desde un futuro lejano.",
+        "Su título cierra un enigma con una frase que el protagonista repite a lo largo de la serie."
+      ]
+    },
+    {
+      "word": "Modern Family (mockumentary familiar)",
+      "hints": [
+        "Mockumentary sobre tres familias emparentadas que viven en California.",
+        "Sus personajes son muy distintos entre sí, pero se unen cuando surge un problema.",
+        "Cada episodio se cuenta con entrevistas a cámara que rompen la cuarta pared."
+      ]
+    },
+    {
+      "word": "Grey's Anatomy (drama médico)",
+      "hints": [
+        "Drama médico de un hospital de Seattle con cirujanos en prácticas.",
+        "Su protagonista es una cirujana que se enfrenta a dilemas personales en cada guardia.",
+        "Las guardias nocturnas y las relaciones entre residentes son el eje de cada temporada."
+      ]
+    },
+    {
+      "word": "House (médico excéntrico)",
+      "hints": [
+        "Drama médico protagonizado por un diagnosticador brillante y antipático.",
+        "Su protagonista rechaza el trato con los pacientes, pero resuelve casos imposibles.",
+        "Cada caso comienza con un síntoma raro, y el equipo busca una explicación entre sospechas."
+      ]
+    },
+    {
+      "word": "The X-Files (expedientes secretos, ciencia ficción)",
+      "hints": [
+        "Serie de misterio sobre dos agentes federales que investigan fenómenos paranormales.",
+        "Su tono mezcla la investigación criminal con conspiraciones y ovnis.",
+        "Su lema pedía creer en lo que no se ve, y se convirtió en un icono de los noventa."
+      ]
+    },
+    {
+      "word": "Prison Break (escape de prisión)",
+      "hints": [
+        "Serie de acción sobre un ingeniero que planea la fuga de su hermano de una cárcel.",
+        "Su protagonista dibuja los planos de un edificio tatuados en su cuerpo.",
+        "Cada temporada cambia de escenario, y la acción se apoya en un plan muy elaborado."
+      ]
+    },
+    {
+      "word": "24 (acción tiempo real)",
+      "hints": [
+        "Serie de acción en la que cada temporada cubre un día entero en tiempo real.",
+        "Su protagonista es un agente antiterrorista que tiene solo unas horas para evitar un atentado.",
+        "Cada episodio equivale a una hora del reloj, con pantallas divididas y cronómetros."
+      ]
+    },
+    {
+      "word": "Dexter (forense asesino serial)",
+      "hints": [
+        "Serie sobre un forense que, de noche, elimina a criminales sin escapar a la justicia.",
+        "Trabaja en la policía y conoce bien el procedimiento de investigación de los hechos.",
+        "Su código moral se basa en un padre que le enseñó a canalizar sus impulsos."
+      ]
+    },
+    {
+      "word": "Twin Peaks (David Lynch, misterio)",
+      "hints": [
+        "Serie de misterio de David Lynch ambientada en un pueblo de Washington tras un asesinato.",
+        "Su trama gira alrededor de la muerte de una joven en un pueblo de la costa norteamericana.",
+        "Su música de guitarra y su cafetería de cerezas son elementos muy conocidos."
+      ]
+    },
+    {
+      "word": "The Simpsons (animación familiar)",
+      "hints": [
+        "Serie de animación sobre una familia de Springfield con un padre despistado.",
+        "Sus personajes viven en una ciudad ficticia con una central nuclear y una escuela.",
+        "Sus gags se basan en referencias que cambian cada temporada y en parodias de todo el mundo."
+      ]
+    },
+    {
+      "word": "South Park (animación satírica)",
+      "hints": [
+        "Animación satírica con cuatro niños de un pueblo de Colorado.",
+        "Sus episodios se hacen en pocas semanas y tratan de actualidad con mucha crudeza.",
+        "Se ha convertido en un referente de humor atrevido gracias a su estilo de recortes."
+      ]
+    },
+    {
+      "word": "Family Guy (animación)",
+      "hints": [
+        "Animación de una familia de Quahog con un padre torpe y un perro que habla.",
+        "Sus episodios saltan a menudo a escenas paralelas que parecen no tener relación.",
+        "Su humor se apoya en las digresiones y en chistes que cambian de tema de repente."
+      ]
+    },
+    {
+      "word": "Futurama (animación futurista)",
+      "hints": [
+        "Animación futurista sobre un repartidor de pizza que despierta mil años en el futuro.",
+        "Su protagonista trabaja en una compañía de entregas en una ciudad de Nueva York del año 3000.",
+        "La serie se basa en un humor de ciencia especulativa y en personajes de gran variedad."
+      ]
+    },
+    {
+      "word": "Rick and Morty (animación adulta, ciencia ficción)",
+      "hints": [
+        "Animación adulta sobre un científico alcohólico y su nieto que viajan por dimensiones.",
+        "Sus episodios combinan humor absurdo con dilemas existenciales.",
+        "Su guion se apoya en parodias de películas de viajes espaciales y en sátira social."
+      ]
+    },
+    {
+      "word": "Band of Brothers (miniserie bélica)",
+      "hints": [
+        "Miniserie bélica sobre una compañía de paracaidistas de Estados Unidos en la Segunda Guerra Mundial.",
+        "Sigue a un grupo de soldados desde el entrenamiento hasta el final de la contienda europea.",
+        "Su título procede de un discurso de un rey inglés sobre la camaradería en la batalla."
+      ]
+    },
+    {
+      "word": "Chernobyl (HBO, desastre nuclear)",
+      "hints": [
+        "Miniserie sobre el desastre nuclear de 1986 en la antigua Unión Soviética.",
+        "Sigue las consecuencias de una explosión en una central y el intento de contenerla.",
+        "Su dramatización muestra cómo las mentiras oficiales complicaron las respuestas de los responsables."
+      ]
+    },
+    {
+      "word": "The Last of Us (HBO, adaptación del videojuego)",
+      "hints": [
+        "Serie postapocalíptica sobre un contrabandista que escolta a una joven por Estados Unidos.",
+        "Está basada en un título de un juego con una infección que transforma a las personas.",
+        "Su relación padre-hija se desarrolla en un mundo con una plaga de hongos."
+      ]
+    },
+    {
+      "word": "Succession (drama familiar, medios de comunicación)",
+      "hints": [
+        "Drama sobre una familia multimillonaria que controla un imperio de medios de comunicación.",
+        "Sus miembros se enfrentan por el control de la empresa tras la salud del patriarca.",
+        "Sus diálogos cortantes y su ritmo de intriga muestran la lucha por el poder."
+      ]
+    },
+    {
+      "word": "Big Little Lies (drama de un asesinato en la alta sociedad)",
+      "hints": [
+        "Serie sobre un asesinato en una urbanización de lujo de California.",
+        "Un grupo de madres de una escuela privada oculta secretos y rivalidades.",
+        "Su guion explora la violencia doméstica y las apariencias en la vida de una comunidad."
+      ]
+    },
+    {
+      "word": "Killing Eve (espionaje y obsesión)",
+      "hints": [
+        "Serie de espionaje sobre una agente británica que persigue a una asesina.",
+        "Su tensión se basa en la fijación mutua entre dos mujeres de perfiles opuestos.",
+        "La trama se mueve por distintas ciudades europeas, con crímenes muy creativos."
+      ]
+    },
+    {
+      "word": "Fleabag (comedia dramática británica)",
+      "hints": [
+        "Comedia dramática británica sobre una mujer de Londres que rompe la cuarta pared.",
+        "Su protagonista habla directamente al público con ironía y dolor escondido.",
+        "Su título alude a una mujer que oculta sus pérdidas con un humor cortante."
+      ]
+    },
+    {
+      "word": "The Handmaid's Tale (distopía feminista)",
+      "hints": [
+        "Distopía sobre una sociedad en la que las mujeres fértiles son esclavas de la élite.",
+        "Su protagonista vive bajo un régimen teocrático que controla sus cuerpos.",
+        "Su vestuario rojo y blanco se ha convertido en un símbolo de protesta en las calles."
+      ]
+    },
+    {
+      "word": "Westworld (parque de robots del oeste)",
+      "hints": [
+        "Serie de ciencia ficción sobre un parque temático con androides que se rebelan.",
+        "Sus anfitriones artificiales repiten historias de un territorio de frontera para los visitantes.",
+        "Su argumento usa bucles temporales y mundos de realidades múltiples para cuestionar la conciencia."
+      ]
+    },
+    {
+      "word": "Vikings (History Channel, vikingos)",
+      "hints": [
+        "Serie histórica sobre un granjero nórdico que llega a ser rey y líder de expediciones.",
+        "Sus tramas siguen las incursiones del norte de Europa, con pillajes y lealtades.",
+        "El relato combina personajes reales y ficción en la expansión de un pueblo marino."
+      ]
+    },
+    {
+      "word": "Outlander (viajes en el tiempo y romance)",
+      "hints": [
+        "Serie sobre una enfermera del siglo XX que viaja a las Tierras Altas escocesas del siglo XVIII.",
+        "Su protagonista se enamora de un guerrero escocés en medio de una rebelión.",
+        "Su pasado y su presente se entrecruzan en un relato de piedras antiguas y sueños."
+      ]
+    },
+    {
+      "word": "Bridgerton (Netflix, romance de época)",
+      "hints": [
+        "Serie de época ambientada en la Londres de la alta sociedad regencia.",
+        "Sigue las temporadas de bailes y matrimonios de una familia aristocrática.",
+        "Su narrador anónimo cuenta chismes de la alta sociedad con un tono irónico."
+      ]
+    },
+    {
+      "word": "Squid Game (Netflix, juego de supervivencia coreano)",
+      "hints": [
+        "Serie coreana sobre concursantes endeudados que compiten en juegos infantiles mortales.",
+        "Los participantes reciben una gran cantidad por cada prueba aprobada, pero con consecuencias fatales.",
+        "Sus escenarios se inspiran en pasatiempos de la infancia y en un sistema de premios cruel."
+      ]
+    },
+    {
+      "word": "Money Heist (La Casa de Papel, Netflix, aunque española, internacional)",
+      "hints": [
+        "Serie española de atracos con máscaras de un artista.",
+        "Su grupo de ladrones toma una fábrica de moneda y se enfrenta a la policía.",
+        "Su banda sonora de rebelión adopta un himno que se vuelve símbolo de protesta."
+      ]
+    },
+    {
+      "word": "Elite (también española, pero internacionalizada)",
+      "hints": [
+        "Serie de Netflix sobre estudiantes de un colegio privado de lujo en Madrid.",
+        "Un crimen en un centro de alto nivel obliga a investigar a los alumnos.",
+        "Cada episodio alterna versiones del pasado y del presente para descubrir a los culpables."
+      ]
+    },
+    {
+      "word": "Lupin (Netflix, francesa, inspirada en Lupin)",
+      "hints": [
+        "Serie francesa de un ladrón que imita al personaje de la literatura de Maurice Leblanc.",
+        "Su protagonista usa disfraces y trucos para vengar la injusticia de su padre.",
+        "Su héroe admira un libro de su infancia y firma sus acciones con un enigma."
+      ]
+    },
+    {
+      "word": "Dark (Netflix, alemana, viajes en el tiempo)",
+      "hints": [
+        "Serie alemana de viajes en el tiempo en un pueblo donde desaparecen niños.",
+        "Sus tramas se entrelazan entre generaciones y su mapa de familias es complejo.",
+        "La historia se repite en ciclos y cada personaje está ligado a un destino."
+      ]
+    },
+    {
+      "word": "The Bridge (Bron, danesa-sueca)",
+      "hints": [
+        "Serie de policía danesa-sueca sobre un cadáver hallado en el puente de Øresund.",
+        "Dos investigadores de países vecinos deben colaborar en un caso compartido.",
+        "Su protagonista sufre una condición que le hace percibir las emociones de forma distinta."
+      ]
+    },
+    {
+      "word": "Narcos (Netflix, Pablo Escobar)",
+      "hints": [
+        "Serie sobre el ascenso y la caída de un famoso narcotraficante colombiano.",
+        "La serie narra el negocio de la cocaína y la guerra entre cárteles con enfoque histórico.",
+        "Sus narradores cambian entre episodios y dan contexto político al auge del crimen organizado."
+      ]
+    },
+    {
+      "word": "The Boys (Amazon prime, superhéroes corruptos)",
+      "hints": [
+        "Serie de superhéroes corruptos que se enfrentan a una grupo de justicieros.",
+        "Un grupo de vigilantes se enfrenta a famosos héroes que abusan de sus poderes.",
+        "Su tono ácido usa la sátira para hablar del poder y de la fama."
+      ]
+    },
+    {
+      "word": "Invincible (Amazon prime, superhéroes animación)",
+      "hints": [
+        "Serie animada de un adolescente que hereda los poderes de un superhéroe.",
+        "Su protagonista descubre que su padre es el héroe más poderoso del planeta.",
+        "Su violencia gráfica contrasta con una historia familiar de responsabilidad y amistad."
+      ]
+    },
+    {
+      "word": "The Marvelous Mrs. Maisel (Amazon, comedia ambientada en los 50)",
+      "hints": [
+        "Comedia de una ama de casa neoyorquina que se convierte en humorista en los años cincuenta.",
+        "Su protagonista debe enfrentarse a prejuicios de su época para triunfar en un escenario.",
+        "Su vestuario elegante y su ritmo de diálogo rápido recuerdan al cine de la época."
+      ]
+    },
+    {
+      "word": "The Americans (espías soviéticos en EE.UU.)",
+      "hints": [
+        "Drama de espías soviéticos que viven como una familia normal en Virginia.",
+        "Sus protagonistas tienen hijos adolescentes que no saben nada de su doble vida.",
+        "Su tensión se basa en la vida dual de un matrimonio que oculta su verdadera identidad."
+      ]
+    },
+    {
+      "word": "Homeland (agente bipolar)",
+      "hints": [
+        "Drama de una agente de la CIA que sospecha de un soldado recién liberado.",
+        "Su protagonista sufre un trastorno que le permite ver conexiones que otros no perciben.",
+        "Las investigaciones se centran en la lucha contra el terrorismo y en los dilemas morales."
+      ]
+    },
+    {
+      "word": "The West Wing (política blanca)",
+      "hints": [
+        "Drama sobre la Casa Blanca y el equipo que asesora a un presidente demócrata.",
+        "Sus diálogos rápidos recorren los asuntos de un gobierno durante varias legislaturas.",
+        "Su estilo de guion rápido y su tono idealista lo convirtieron en una referencia del género."
+      ]
+    },
+    {
+      "word": "Mad Men (publicidad años 60)",
+      "hints": [
+        "Drama sobre una agencia de publicidad de Nueva York en los años sesenta.",
+        "Su protagonista es un director creativo con un pasado oculto y mucho carisma.",
+        "Su estética de trajes, humo y oficinas refleja las tensiones sociales de la época."
+      ]
+    },
+    {
+      "word": "Deadwood (western HBO)",
+      "hints": [
+        "Western de HBO sobre un campamento minero de Dakota del Sur con un lenguaje muy vulgar.",
+        "Su trama gira en torno a la ley del más fuerte en un pueblo de fiebre del oro.",
+        "Sus diálogos llenos de improperios fueron tan celebrados como su retrato de la frontera americana."
+      ]
+    },
+    {
+      "word": "Rome (HBO, historia romana)",
+      "hints": [
+        "Serie histórica sobre la república romana y el ascenso de dos legionarios.",
+        "Sus tramas se centran en los combates políticos y militares en la capital del imperio.",
+        "Su vestuario, sus termas y sus calzadas recrean con detalle la vida cotidiana del siglo I."
+      ]
+    },
+    {
+      "word": "Spartacus (sangre y gladiadores)",
+      "hints": [
+        "Serie de gladiadores sobre un esclavo tracio que lidera una revuelta.",
+        "Sus escenas de combate en la arena son célebres por su violencia y su estética.",
+        "Su protagonista se gana la libertad a golpes y en una rebelión que sacude la capital."
+      ]
+    },
+    {
+      "word": "True Detective (antología crimen)",
+      "hints": [
+        "Antología de crimen cuyas temporadas cambian de reparto y de época.",
+        "Cada temporada investiga un homicidio con dos agentes de carácter opuesto.",
+        "Su episodio inicial con un plano largo y un monólogo sobre la oscuridad es célebre."
+      ]
+    },
+    {
+      "word": "Fargo (antología crimen, estilo Coen)",
+      "hints": [
+        "Antología de crimen con un tono de humor negro, basada en una película de los Coen.",
+        "Sus historias se desarrollan en el norte del medio oeste y están llenas de humor seco.",
+        "Su nieve, sus acentos y su violencia cotidiana crean una atmósfera inquietante."
+      ]
+    },
+    {
+      "word": "Mindhunter (perfiles criminales del FBI)",
+      "hints": [
+        "Serie de David Fincher sobre agentes del FBI que estudian a asesinos en serie.",
+        "Los investigadores entrevistan a presos para entender sus motivos y su psicología.",
+        "Su guion explora el origen del análisis de conducta en la investigación de casos."
+      ]
+    },
+    {
+      "word": "The Queen's Gambit (ajedrez, miniserie)",
+      "hints": [
+        "Miniserie de ajedrez sobre una huérfana prodigio que alcanza la élite del juego.",
+        "Su protagonista desarrolla su talento en una institución que la forma desde niña.",
+        "Su título hace referencia a una apertura en la que se sacrifica un peón por el centro."
+      ]
+    },
+    {
+      "word": "Unbelievable (drama real, violación)",
+      "hints": [
+        "Miniserie basada en hechos reales sobre una joven que denuncia una violación.",
+        "Está inspirada en una investigación periodística que destapó errores de la policía.",
+        "Su relato sigue a dos detectives de ciudades distintas que cruzan sus casos."
+      ]
+    },
+    {
+      "word": "Watchmen (superhéroes complejos, continuación del cómic)",
+      "hints": [
+        "Serie basada en un cómic clásico sobre héroes en crisis en un Estados Unidos alternativo.",
+        "Su trama retoma a un grupo de justicieros retirados que vuelven a actuar en otra época.",
+        "Su tono denso y su mirada política la convierten en una revisión del género."
+      ]
+    },
+    {
+      "word": "The Leftovers (drama postapocalíptico)",
+      "hints": [
+        "Drama de una comunidad que vive tras la desaparición repentina de un porcentaje de la población.",
+        "Sus personajes intentan rehacer su vida y su fe en un mundo sin explicación.",
+        "Su argumento se centra en el duelo colectivo y en los rituales para seguir adelante."
+      ]
+    },
+    {
+      "word": "Six Feet Under (funeraria, drama familiar)",
+      "hints": [
+        "Drama sobre una familia que gestiona una funeraria en California.",
+        "Cada episodio empieza con la muerte de alguien ajeno al clan protagonista.",
+        "Su título alude a la distancia reglamentaria de una tumba, y su tono es de humor oscuro."
+      ]
+    },
+    {
+      "word": "Curb Your Enthusiasm (Larry David, humor)",
+      "hints": [
+        "Comedia improvisada de Larry David que parodia su vida privada en Los Ángeles.",
+        "Sus situaciones incómodas nacen de pequeños malentendidos y normas sociales.",
+        "Su guion parte de un actor que se enreda en problemas diarios por su franqueza."
+      ]
+    },
+    {
+      "word": "The Good Place (comedia filosófica)",
+      "hints": [
+        "Comedia sobre un grupo de personas en el más allá que intenta mejorar su conducta.",
+        "Sus protagonistas creen que están en un paraíso, aunque algo no encaja.",
+        "El relato plantea preguntas sobre la ética y la moral con una ironía constante."
+      ]
+    },
+    {
+      "word": "Parks and Recreation (comedia política local)",
+      "hints": [
+        "Comedia sobre un departamento municipal de un pueblo de Indiana con una funcionaria entusiasta.",
+        "Su protagonista sueña con mejorar el parque de su comunidad y con reformar la ciudad.",
+        "Su humor combina la burocracia de una oficina municipal con la fe ciega en la vida pública."
+      ]
+    },
+    {
+      "word": "Brooklyn Nine-Nine (comedia policial)",
+      "hints": [
+        "Comedia sobre un equipo de detectives de una comisaría de Nueva York.",
+        "Su jefe tiene un sentido del humor peculiar y sus agentes son muy distintos.",
+        "Sus chistes combinan parodias de películas de acción con golpes de ritmo perfecto."
+      ]
+    },
+    {
+      "word": "New Girl (comedia de compañeros de piso)",
+      "hints": [
+        "Comedia sobre una mujer que se muda con tres hombres a un piso compartido.",
+        "Sus protagonistas viven tramas amorosas y de convivencia en un apartamento de Los Ángeles.",
+        "Su estilo es excéntrico y lleno de frases repetitivas que se vuelven virales."
+      ]
+    },
+    {
+      "word": "Community (comedia de estudio)",
+      "hints": [
+        "Comedia sobre un grupo de estudiantes de un centro universitario de Colorado.",
+        "Su trama combina humor y parodias de géneros, con un profesor carismático.",
+        "Sus episodios temáticos homenajean películas y series, con un toque de sátira."
+      ]
+    },
+    {
+      "word": "Scrubs (comedia médica)",
+      "hints": [
+        "Comedia sobre médicos jóvenes de un hospital, narrada desde la mente del protagonista.",
+        "Su protagonista imagina escenas de fantasía para describir el día a día del trabajo.",
+        "Su título hace referencia a la limpieza de las manos antes de una operación."
+      ]
+    },
+    {
+      "word": "That '70s Show (comedia de los 70)",
+      "hints": [
+        "Comedia sobre un grupo de adolescentes en un pueblo de Wisconsin en los setenta.",
+        "Sus personajes pasan el tiempo en un sótano, con música de rock y mucha improvisación.",
+        "Su música de la época y su vestuario recrean un estilo de vida muy reconocible."
+      ]
+    },
+    {
+      "word": "The Fresh Prince of Bel-Air (Will Smith)",
+      "hints": [
+        "Serie que empieza con un joven de Filadelfia que se muda a una mansión de California.",
+        "Su protagonista llega a casa de unos tíos ricos y adopta un estilo de vida nuevo.",
+        "Su canción de apertura con rap se ha convertido en uno de los temas más recordados de la televisión."
+      ]
+    },
+    {
+      "word": "Malcolm in the Middle (familia disfuncional)",
+      "hints": [
+        "Comedia sobre una familia disfuncional con un niño prodigio y sus hermanos.",
+        "Su protagonista es el hermano mediano de un hogar con mucha tensión y caos.",
+        "Su narrador rompe la cuarta pared y expone pensamientos con un ritmo de montaje ágil."
+      ]
+    },
+    {
+      "word": "My Wife and Kids (familia cómica)",
+      "hints": [
+        "Sitcom sobre un padre de familia de Filadelfia y sus problemas cotidianos.",
+        "Su protagonista es un hombre de negocios que comparte techo con una esposa y sus hijos.",
+        "Su guion combina el humor de situaciones con un tono de convivencia cálido."
+      ]
+    },
+    {
+      "word": "Everybody Hates Chris (comedia autobiográfica)",
+      "hints": [
+        "Comedia autobiográfica de un adolescente de Brooklyn en los años ochenta.",
+        "Su protagonista narra su infancia en un barrio con un padre estricto y una madre severa.",
+        "Su estilo visual y su voz en off se parecen a un diario íntimo de la infancia."
+      ]
+    },
+    {
+      "word": "Bob's Burgers (animación familiar)",
+      "hints": [
+        "Animación sobre una familia que regenta un restaurante de hamburguesas.",
+        "Sus clientes son personajes excéntricos y el negocio siempre va justo.",
+        "Cada episodio se construye en torno a un menú del día y a la rutina de la cocina."
+      ]
+    },
+    {
+      "word": "American Dad (animación)",
+      "hints": [
+        "Animación de un agente de la CIA que vive con su familia en un suburbio.",
+        "Su protagonista es un espía conservador con una familia peculiar.",
+        "Su humor político y su estilo satírico reflejan las contradicciones de la clase media."
+      ]
+    },
+    {
+      "word": "King of the Hill (animación de Texas)",
+      "hints": [
+        "Animación sobre un vendedor de muebles de una ciudad de Texas y su familia.",
+        "Sus personajes viven en un barrio de clase trabajadora con normas muy tradicionales.",
+        "Su protagonista defiende sus valores con firmeza, aunque el mundo cambie a su alrededor."
+      ]
+    },
+    {
+      "word": "Archer (animación de espías)",
+      "hints": [
+        "Animación sobre un espía torpe y engreído que trabaja para una agencia.",
+        "Su protagonista tiene un ego enorme y una vida amorosa caótica.",
+        "Su ritmo de diálogo ácido y sus referencias a películas de acción lo hacen muy particular."
+      ]
+    },
+    {
+      "word": "BoJack Horseman (animación adulta, depresión y Hollywood)",
+      "hints": [
+        "Serie animada sobre un actor retirado con cabeza de caballo que intenta recuperar su fama.",
+        "Sus episodios tratan la adicción y el fracaso con un humor incómodo.",
+        "Los personajes de este mundo de fantasía reflejan la vanidad de la industria del espectáculo."
+      ]
+    },
+    {
+      "word": "Love",
+      "hints": [
+        "Antología de Netflix sobre relaciones de pareja con historias para adultos.",
+        "Esta palabra inglesa se usa como primer término de una serie de episodios cortos.",
+        "Su significado en el título sugiere el lado romántico de una antología de cortos."
+      ]
+    },
+    {
+      "word": "Death & Robots (antología animada)",
+      "hints": [
+        "Antología animada de ciencia ficción con episodios cortos de varios estudios.",
+        "Sus relatos cortos ofrecen mundos de máquinas, monstruos y tecnología extrema.",
+        "Sus historias varían de tono, desde la ironía hasta el horror, en un formato breve."
+      ]
+    },
+    {
+      "word": "Arcane (animación de League of Legends)",
+      "hints": [
+        "Serie animada basada en un videojuego de combate, con dos hermanas de la ciudad de Piltover.",
+        "Su estilo visual de pintura al óleo sorprendió a espectadores de todo el mundo.",
+        "Su trama muestra el origen de un conflicto entre dos ciudades con contrastes sociales."
+      ]
+    },
+    {
+      "word": "Cyberpunk: Edgerunners (animación, basada en videojuego)",
+      "hints": [
+        "Animación futurista basada en un juego de rol con mucha acción en una ciudad de neón.",
+        "Su protagonista es un joven que se mete en el crimen para sobrevivir en una metrópolis.",
+        "Su estética de neón y sus implantes mecánicos reflejan una sociedad sin escrúpulos."
+      ]
+    },
+    {
+      "word": "Castlevania (animación de videojuego)",
+      "hints": [
+        "Animación de vampiros y cazadores en la Europa medieval, con mucha sangre.",
+        "Sigue a un linaje de guerreros que enfrenta a un señor de la noche.",
+        "Su estética gótica de castillos y criaturas recuerda a la tradición de los relatos de terror."
+      ]
+    },
+    {
+      "word": "The Witcher (Netflix, fantasía, basado en libros y juegos)",
+      "hints": [
+        "Serie de fantasía sobre un cazador de monstruos con pelo blanco y una espada.",
+        "Su protagonista es un mutante entrenado para eliminar a criaturas que amenazan a los pueblos.",
+        "Su narración salta en el tiempo y une destinos de personajes con una profecía."
+      ]
+    },
+    {
+      "word": "His Dark Materials (BBC/HBO, trilogía de Pullman)",
+      "hints": [
+        "Serie de fantasía basada en una trilogía de Philip Pullman sobre mundos paralelos.",
+        "Su protagonista es una niña que viaja entre universos con un compañero inseparable.",
+        "Cada personaje tiene un daimonio que refleja su alma, y todo se conecta con la teología."
+      ]
+    },
+    {
+      "word": "A Series of Unfortunate Events (Netflix, infantil oscura)",
+      "hints": [
+        "Serie infantil oscura sobre tres hermanos huérfanos y un villano que quiere su fortuna.",
+        "Sus desgracias se suceden en distintos lugares, con un narrador que avisa de los peligros.",
+        "Su narrador irónico adelanta las desgracias y ofrece definiciones de palabras poco comunes."
+      ]
+    },
+    {
+      "word": "Wednesday (Netflix, familia Addams)",
+      "hints": [
+        "Serie sobre la hija mayor de la familia Addams que estudia en una escuela de monstruos.",
+        "Su protagonista es una adolescente seria y sarcástica con poderes extrasensoriales.",
+        "Su estilo de vestuario y su gusto por la oscuridad la hacen una antagonista muy querida."
+      ]
+    },
+    {
+      "word": "The Sandman (Netflix, Neil Gaiman)",
+      "hints": [
+        "Adaptación de un cómic de fantasía oscura sobre un ser que controla los sueños.",
+        "Su protagonista es un señor de los sueños que debe recuperar su poder.",
+        "Su historia recorre el infierno, el mundo de los sueños y la vida después de la muerte."
+      ]
+    },
+    {
+      "word": "Good Omens (Amazon, Gaiman y Pratchett)",
+      "hints": [
+        "Comedia de fantasía sobre un ángel y un demonio que intentan impedir el fin del mundo.",
+        "Sus protagonistas llevan milenios en la Tierra y se han acostumbrado a los humanos.",
+        "Su humor británico se apoya en un tono irónico con referencias a la profecía del apocalipsis."
+      ]
+    },
+    {
+      "word": "American Gods (Starz, dioses modernos)",
+      "hints": [
+        "Serie de fantasía sobre dioses antiguos que viven en Estados Unidos y compiten con los modernos.",
+        "Su protagonista es un exconvicto que acepta trabajar para un misterioso viajero.",
+        "Su relato mezcla mitología de distintos pueblos con la vida en carreteras y moteles."
+      ]
+    },
+    {
+      "word": "The Expanse (ciencia ficción espacial)",
+      "hints": [
+        "Serie de ciencia ficción sobre la humanidad que coloniza el sistema solar.",
+        "Sus tensiones políticas entre la Tierra, Marte y los cinturones se disputan recursos.",
+        "Un detective de un barco minero y una tripulación en apuros se unen en un misterio."
+      ]
+    },
+    {
+      "word": "Battlestar Galactica (reimaginar, 2004)",
+      "hints": [
+        "Reimaginación de una serie de los setenta sobre una flota de naves en fuga.",
+        "Un grupo de humanos huye de un enemigo robótico buscando un planeta mítico.",
+        "Su historia se desarrolla en una flota cargada de civiles, con conflictos morales."
+      ]
+    },
+    {
+      "word": "Doctor Who (BBC, viajero del tiempo)",
+      "hints": [
+        "Serie británica de ciencia ficción sobre un viajero del tiempo que recorre el espacio en una cabina azul.",
+        "Su protagonista es un extraterrestre de Gallifrey que cambia de rostro al regenerarse.",
+        "Su cabina exterior azul es mayor por dentro y se mueve con un antiguo sistema de desplazamiento."
+      ]
+    },
+    {
+      "word": "Star Trek: The Next Generation (ciencia ficción)",
+      "hints": [
+        "Serie de ciencia ficción de una nave y su tripulación explorando el espacio en el siglo XXIV.",
+        "Su capitán es un líder con gusto por el ajedrez y la diplomacia.",
+        "Su estilo optimista imagina una humanidad sin pobreza que se dedica a explorar."
+      ]
+    },
+    {
+      "word": "Star Trek: Deep Space Nine",
+      "hints": [
+        "Serie de ciencia ficción ambientada en una estación espacial junto a un agujero de gusano.",
+        "Su escenario es una estación que gestiona una zona de frontera con un imperio enemigo.",
+        "Sus historias profundizan en la política y la guerra entre cuatro pueblos vecinos."
+      ]
+    },
+    {
+      "word": "Star Trek: Voyager",
+      "hints": [
+        "Serie de ciencia ficción sobre una nave perdida en el otro extremo de la galaxia.",
+        "Su capitana debe llevar a su tripulación a casa, a miles de años luz de distancia.",
+        "La trama se apoya en una alianza forzada entre humanos y una raza de alienígenas."
+      ]
+    },
+    {
+      "word": "Star Trek: Strange New Worlds",
+      "hints": [
+        "Serie ambientada en una nave que explora mundos desconocidos con un capitán de confianza.",
+        "Su tono recupera el espíritu de los primeros episodios de la franquicia clásica.",
+        "Incluye a una oficial de ciencias que aparece en una serie anterior y en la historia del programa."
+      ]
+    },
+    {
+      "word": "Star Trek: Picard",
+      "hints": [
+        "Serie de ciencia ficción en la que vuelve un antiguo capitán retirado a la vida política.",
+        "Su protagonista se enfrenta a una amenaza que se oculta en su pasado y su familia.",
+        "Su relato reflexiona sobre la vejez, la memoria y la responsabilidad de los héroes."
+      ]
+    },
+    {
+      "word": "The Orville (parodia de Star Trek)",
+      "hints": [
+        "Serie de ciencia ficción con humor sobre una nave de exploración y su tripulación.",
+        "Su capitán es un oficial algo torpe que combina humor y dilemas morales.",
+        "Sus episodios ironizan sobre las convenciones del género, pero también tratan temas serios."
+      ]
+    },
+    {
+      "word": "Firefly (space western)",
+      "hints": [
+        "Serie de vaquero espacial sobre una tripulación de contrabandistas que huye del imperio.",
+        "Su capitán lucha por sobrevivir con un grupo de fugitivos en naves del espacio.",
+        "Su duración fue breve, pero su fandom la convirtió en una serie de culto de la televisión."
+      ]
+    },
+    {
+      "word": "Freaks and Geeks (colegial, culto)",
+      "hints": [
+        "Serie sobre estudiantes de instituto de los ochenta, divididos entre dos grupos sociales.",
+        "Sus protagonistas se enfrentan a la adolescencia con torpeza, amor y amistad.",
+        "Su breve vida en televisión la convirtió en un referente de la nostalgia adolescente."
+      ]
+    },
+    {
+      "word": "The Twilight Zone (antología terror original)",
+      "hints": [
+        "Antología de terror y fantasía que explora historias con giros inesperados.",
+        "Cada episodio presenta un relato independiente y un final sorpresa.",
+        "Su presentador aparece al principio y al final con un monólogo sobre lo desconocido."
+      ]
+    },
+    {
+      "word": "Alfred Hitchcock Presents (antología thriller)",
+      "hints": [
+        "Antología televisiva de suspense con episodios presentados por un famoso director.",
+        "Cada historia se cierra con una broma del anfitrión, con tono de misterio.",
+        "Su anfitrión tenía una silueta inconfundible, con un perfil que se hizo famoso."
+      ]
+    },
+    {
+      "word": "Columbo (detective de arrugado gabán)",
+      "hints": [
+        "Serie de misterio con un detective despeinado que parece despistado pero resuelve todo.",
+        "Su protagonista interroga con preguntas aparentemente triviales hasta que el culpable se delata.",
+        "Su abrigo deslucido y su puro son parte de un personaje muy estudiado."
+      ]
+    },
+    {
+      "word": "Perry Mason (abogado detective)",
+      "hints": [
+        "Serie de misterio sobre un abogado que investiga los crímenes de sus propios clientes.",
+        "Sus casos se resuelven en el tribunal con un ritmo de juicio y sorpresas de última hora.",
+        "Su estilo procesal y su oficina de Los Ángeles lo convirtieron en un referente de la época."
+      ]
+    },
+    {
+      "word": "Mister Rogers' Neighborhood (infantil)",
+      "hints": [
+        "Programa infantil de una casa con un presentador amable que canta y cambia de zapatos.",
+        "Su presentador enseñaba a los pequeños con paciencia y música sencilla en un espacio de barrio.",
+        "Su programa de televisión pública de los años sesenta en Estados Unidos fue muy querido."
+      ]
+    },
+    {
+      "word": "Sesame Street (Barrio Sésamo, infantil educativo)",
+      "hints": [
+        "Programa infantil educativo con muñecos de colores y un barrio en Nueva York.",
+        "Sus personajes de peluche enseñan letras, números y valores a los niños.",
+        "Lleva décadas en pantalla y sus marionetas se han convertido en iconos para los pequeños."
+      ]
+    },
+    {
+      "word": "The Muppet Show (marionetas)",
+      "hints": [
+        "Programa de variedades con marionetas musicales de una rana, un cerdo y un oso.",
+        "Sus invitados famosos actúan junto a personajes de fieltro con mucho humor.",
+        "Su espectáculo se hizo célebre por la mezcla de cómicos con criaturas de tela y espuma."
+      ]
+    },
+    {
+      "word": "Tales from the Crypt (terror)",
+      "hints": [
+        "Antología de terror basada en relatos de cómic, con un narrador macabro.",
+        "Cada capítulo cuenta una historia macabra con final sorprendente y moraleja cínica.",
+        "Su presentador es un esqueleto que se ríe de sus propios cuentos con ironía."
+      ]
+    }
+  ]
+}

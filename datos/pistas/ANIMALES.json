@@ -1,0 +1,806 @@
+{
+  "id": "ANIMALES",
+  "name": "ANIMALES",
+  "words": [
+    {
+      "word": "León (mamífero felino africano)",
+      "hints": [
+        "Felino de melena que vive en manadas y es llamado el rey de la selva.",
+        "Los machos tienen una melena espesa, y las hembras cazan en grupo.",
+        "Su grupo familiar se llama orgullo y puede tener decenas de miembros en la sabana."
+      ]
+    },
+    {
+      "word": "Tigre (mamífero felino asiático)",
+      "hints": [
+        "Felino de rayas oscuras sobre pelaje anaranjado, el mayor de su familia.",
+        "Cada individuo tiene un diseño de rayas único, como una huella digital.",
+        "Nada con soltura y se baña con frecuencia en los ríos y pantanos de su hábitat."
+      ]
+    },
+    {
+      "word": "Elefante africano (mamífero proboscídeo africano)",
+      "hints": [
+        "Es el mayor animal terrestre, con una trompa muy larga y grandes orejas.",
+        "Sus colmillos son incisivos gigantes y su piel es gruesa y arrugada.",
+        "Las hembras viven en manadas emparentadas y se comunican con sonidos de muy baja frecuencia."
+      ]
+    },
+    {
+      "word": "Jirafa (mamífero rumiante africano de cuello largo)",
+      "hints": [
+        "El animal terrestre más alto, con un cuello larguísimo y manchas.",
+        "Su lengua oscura es capaz de alcanzar hojas entre espinas, en las copas de los árboles.",
+        "Puede dormir de pie y descansa pocas horas al día."
+      ]
+    },
+    {
+      "word": "Cebra (mamífero équido africano rayado)",
+      "hints": [
+        "Équido salvaje de rayas blancas y negras que vive en las llanuras.",
+        "Sus franjas son únicas en cada animal y hasta su piel tiene ese diseño.",
+        "Según algunas teorías, sus franjas confunden a los depredadores cuando el grupo corre."
+      ]
+    },
+    {
+      "word": "Rinoceronte blanco (mamífero perisodáctilo africano)",
+      "hints": [
+        "Enorme herbívoro africano de dos cuernos y piel gris, de labio ancho.",
+        "Tiene un labio superior cuadrado y apto para pastar hierba corta.",
+        "Su cuerno está hecho de queratina, igual que las uñas humanas."
+      ]
+    },
+    {
+      "word": "Hipopótamo (mamífero artiodáctilo semiacuático africano)",
+      "hints": [
+        "Gran mamífero acuático de África, de piel gruesa y boca enorme.",
+        "Pasa la mayor parte del día en el agua y solo sale de noche a pastar.",
+        "Su nombre griego significa caballo de río, y su piel segrega un fluido rojizo."
+      ]
+    },
+    {
+      "word": "Gorila (mamífero primate africano)",
+      "hints": [
+        "Primate africano muy grande, el mayor de los simios, de pelaje oscuro.",
+        "Los machos adultos tienen una cresta en la cabeza y son muy corpulentos.",
+        "Su espalda con pelo plateado marca la madurez del líder del grupo."
+      ]
+    },
+    {
+      "word": "Chimpancé (mamífero primate africano)",
+      "hints": [
+        "Primate africano, pariente cercano del ser humano, que usa herramientas.",
+        "Vive en comunidades complejas, donde se acicala y cuida las relaciones sociales.",
+        "Comparte gran parte de su ADN con nuestra especie y se comunica con gestos y sonidos."
+      ]
+    },
+    {
+      "word": "Orangután (mamífero primate asiático de Borneo y Sumatra)",
+      "hints": [
+        "Primate de pelaje rojizo que pasa casi toda su vida en los árboles.",
+        "Los machos adultos tienen mejillas grandes y su nombre significa persona del bosque.",
+        "Son los simios más solitarios; sus crías permanecen con la madre varios años."
+      ]
+    },
+    {
+      "word": "Lobo gris (mamífero cánido del hemisferio norte)",
+      "hints": [
+        "Cánido salvaje de pelaje grisáceo, antepasado del perro doméstico.",
+        "Vive en manadas organizadas y se comunica con aullidos que se escuchan a lejos.",
+        "Sus cacerías en grupo han inspirado tantas historias que aparece en cuentos infantiles."
+      ]
+    },
+    {
+      "word": "Zorro rojo (mamífero cánido omnívoro de Eurasia y América)",
+      "hints": [
+        "Pequeño cánido de pelaje rojizo y cola blanca en la punta.",
+        "Sus orejas son grandes y su dieta es variada, con roedores, frutas y pájaros.",
+        "Tiene una gran agudeza para oír presas bajo la nieve, y salta sobre ellas."
+      ]
+    },
+    {
+      "word": "Oso pardo (mamífero úrsido del hemisferio norte)",
+      "hints": [
+        "Gran oso de pelaje marrón con una joroba muscular sobre los hombros.",
+        "Puede caminar erguido y a veces se alimenta de salmón en los ríos.",
+        "Durante el invierno entra en un letargo prolongado, sin comer, en su guarida."
+      ]
+    },
+    {
+      "word": "Oso polar (mamífero úrsido del Ártico)",
+      "hints": [
+        "Gran oso blanco de las regiones árticas, que caza focas en el hielo.",
+        "Tiene piel negra bajo un pelo translúcido que aísla del frío.",
+        "Sus patas anchas con pelo le permiten caminar sobre el hielo marino sin hundirse."
+      ]
+    },
+    {
+      "word": "Panda gigante (mamífero úrsido herbívoro de China)",
+      "hints": [
+        "Oso de blanco y negro que se alimenta casi solo de bambú.",
+        "Su pulgar falso es un hueso alargado que le sirve para sujetar los tallos.",
+        "Su estómago es de carnívoro, pero come vegetales casi a diario."
+      ]
+    },
+    {
+      "word": "Canguro (mamífero marsupial australiano)",
+      "hints": [
+        "Marsupial saltador de patas traseras fuertes, símbolo de Australia.",
+        "Las hembras llevan a sus crías en una bolsa en el vientre.",
+        "Sus crías nacen diminutas y terminan su desarrollo en una bolsa, como un feto externo."
+      ]
+    },
+    {
+      "word": "Koala (mamífero marsupial arborícola australiano)",
+      "hints": [
+        "Marsupial de orejas redondas que pasa casi todo el día en los árboles.",
+        "Se alimenta casi solo de hojas de eucalipto, de las que obtiene poca energía.",
+        "Duerme hasta veinte horas al día, lo que ahorra energía para digerir sus hojas."
+      ]
+    },
+    {
+      "word": "Perezoso (mamífero xenartro centro y sudamericano de movimientos lentos)",
+      "hints": [
+        "Mamífero arborícola de movimientos lentísimos, que cuelga de las ramas.",
+        "Sus garras largas le permiten colgarse boca abajo durante horas.",
+        "Su pelaje alberga algas que le dan un tono verdoso, y se mueve muy poco."
+      ]
+    },
+    {
+      "word": "Camello (mamífero artiodáctilo del desierto de Asia y África)",
+      "hints": [
+        "Animal del desierto con una o dos jorobas donde guarda grasa.",
+        "Puede pasar días sin beber y sus pelos gruesos le protegen del calor.",
+        "Sus pisadas anchas y almohadilladas le permiten caminar sobre la arena blanda."
+      ]
+    },
+    {
+      "word": "Dromedario (mamífero artiodáctilo de una joroba, del norte de África y Oriente Medio)",
+      "hints": [
+        "Camélido de una sola joroba, típico del norte de África y Oriente Medio.",
+        "Está más adaptado a climas áridos que su pariente de dos bultos.",
+        "Sus párpados dobles y sus fosas nasales cerrables le protegen de la arena en tormentas."
+      ]
+    },
+    {
+      "word": "Alpaca (mamífero camélido sudamericano domesticado)",
+      "hints": [
+        "Camélido andino de lana muy fina, domesticado hace miles de años.",
+        "Pequeño y sin joroba, es apreciado por su vellón suave en colores variados.",
+        "Su pariente silvestre es la vicuña, de la que se obtuvo su lana fina."
+      ]
+    },
+    {
+      "word": "Llama (mamífero camélido sudamericano domesticado)",
+      "hints": [
+        "Camélido de cuello largo que se usa como animal de carga en los Andes.",
+        "Carga pesos sobre su espalda y puede escupir cuando se siente molesta.",
+        "Se usó como animal de carga en caminos antiguos de la sierra."
+      ]
+    },
+    {
+      "word": "Bisonte (mamífero bóvido de Norteamérica y Europa)",
+      "hints": [
+        "Bóvido salvaje de gran joroba en el lomo y cabeza muy pesada.",
+        "Los machos tienen una cabeza grande y cubierta de pelo espeso en la parte delantera.",
+        "Casi desapareció a finales del siglo XIX, y hoy se recupera en reservas de varios países."
+      ]
+    },
+    {
+      "word": "Ñu (mamífero antílope africano)",
+      "hints": [
+        "Antílope africano de cuernos curvos y barba, que migra en manadas enormes.",
+        "Recorre grandes distancias en la temporada de lluvias en busca de pastos verdes.",
+        "Sus miles de animales cruzan ríos llenos de cocodrilos durante la migración."
+      ]
+    },
+    {
+      "word": "Gacela (mamífero antílope africano y asiático de pequeño tamaño)",
+      "hints": [
+        "Antílope esbelto y ágil, de cuernos finos, que corre a gran velocidad.",
+        "Sus ojos grandes y su pelaje claro le ayudan a vigilar el horizonte.",
+        "En la huida da saltos verticales con las cuatro patas juntas, para mostrar su fuerza."
+      ]
+    },
+    {
+      "word": "Antílope (mamífero bóvido de África y Asia)",
+      "hints": [
+        "Rumiante de cuernos huecos y ágil, presente en las llanuras de África.",
+        "Muchas especies tienen cuernos con forma de espiral o lira, y se mueven en manada.",
+        "Sus parientes se distinguen por cuernos cubiertos de estuche óseo, a diferencia del ciervo."
+      ]
+    },
+    {
+      "word": "Okapi (mamífero jiráfido de la selva del Congo)",
+      "hints": [
+        "Pariente de la jirafa que vive en las selvas de la República Democrática del Congo.",
+        "Tiene rayas blancas en las patas, parecidas a las de una cebra, y una lengua muy larga.",
+        "Hasta el siglo XX fue un animal casi desconocido para la ciencia occidental."
+      ]
+    },
+    {
+      "word": "Suricata (mamífero herpéstido africano, de la familia de las mangostas)",
+      "hints": [
+        "Pequeño mamífero del desierto del sur de África que se yergue para vigilar.",
+        "Vive en grupos con turnos de vigilancia, y se pone de pie sobre las patas traseras.",
+        "Sus madrigueras se organizan en galerías con varias salidas para huir de depredadores."
+      ]
+    },
+    {
+      "word": "Hiena (mamífero carnívoro africano y asiático de hábitos carroñeros)",
+      "hints": [
+        "Carnívoro de mandíbulas potentes, que se alimenta de carroña y presas.",
+        "Tiene un ataque de risa característico, y sus clanes están dominados por hembras.",
+        "Sus mandíbulas trituran huesos con tanta fuerza que aprovechan hasta la médula."
+      ]
+    },
+    {
+      "word": "Guepardo (mamífero felino africano de gran velocidad)",
+      "hints": [
+        "Felino de cuerpo esbelto con lágrimas negras en el rostro, el más rápido del mundo.",
+        "Sus garras semirretráctiles le dan agarre al correr.",
+        "Su cola larga y pesada le sirve de timón para girar en pleno sprint."
+      ]
+    },
+    {
+      "word": "Leopardo (mamífero felino africano y asiático manchado)",
+      "hints": [
+        "Felino de manchas en forma de rosetas, muy hábil para trepar a los árboles.",
+        "Arrastra sus presas a las ramas para protegerlas de otros carnívoros.",
+        "Su pelaje moteado funciona como camuflaje bajo la luz filtrada entre las hojas."
+      ]
+    },
+    {
+      "word": "Jaguar (mamífero felino americano, el más grande de América)",
+      "hints": [
+        "Felino sudamericano de manchas en forma de rosetas, el mayor de su continente.",
+        "Es un gran nadador y caza en la selva y junto a ríos y pantanos.",
+        "Tiene una mordida tan potente que perfora el cráneo de sus presas."
+      ]
+    },
+    {
+      "word": "Puma (mamífero felino americano, también llamado león de montaña)",
+      "hints": [
+        "Felino de color leonado uniforme, que vive desde Canadá hasta la Patagonia.",
+        "Puede saltar grandes distancias y trepar con gran agilidad a los árboles.",
+        "Su pelaje liso no tiene manchas, pero sus cachorros sí las tienen al nacer."
+      ]
+    },
+    {
+      "word": "Lince (mamífero felino de orejas puntiagudas, de Eurasia y América)",
+      "hints": [
+        "Felino de pelaje moteado con mechones de pelo en las orejas.",
+        "Su vista y su oído son muy agudos, y caza sobre todo liebres y conejos.",
+        "Antiguamente se creía que tenía una vista capaz de ver a través de la pared."
+      ]
+    },
+    {
+      "word": "Águila real (ave rapaz accipítrida de Eurasia y América)",
+      "hints": [
+        "Gran ave rapaz de plumaje oscuro y dorado en la nuca, con envergadura de hasta dos metros.",
+        "Anida en riscos de montaña y puede cazar liebres, conejos y otras aves.",
+        "Su vuelo en círculos ascendentes aprovecha las corrientes de aire caliente."
+      ]
+    },
+    {
+      "word": "Halcón peregrino (ave rapaz falcónida, la más rápida en picado)",
+      "hints": [
+        "Rapaz de alas puntiagudas, el animal más veloz del mundo en picado.",
+        "Al lanzarse en vertical puede superar los cientos de kilómetros por hora.",
+        "Usa rocas altas y edificios de ciudades enteras como lugares de nidificación."
+      ]
+    },
+    {
+      "word": "Búho real (ave estrigiforme de gran tamaño, de Eurasia)",
+      "hints": [
+        "Gran búho de penachos en forma de orejas y ojos naranjas.",
+        "Caza de noche con oídos muy sensibles, y puede capturar presas más grandes que él.",
+        "Sus penachos de plumas parecen cuernos, y su vuelo es silencioso."
+      ]
+    },
+    {
+      "word": "Lechuza (ave estrigiforme de cara en forma de corazón, cosmopolita)",
+      "hints": [
+        "Ave nocturna de rostro blanco en forma de corazón que caza ratones.",
+        "Su vuelo es silencioso gracias a plumas de borde suave, y caza en campos y graneros.",
+        "En la Edad Media se la consideraba anuncio de mala suerte, aunque ayuda a los agricultores."
+      ]
+    },
+    {
+      "word": "Cóndor andino (ave rapaz catártida de los Andes sudamericanos)",
+      "hints": [
+        "Ave carroñera de gran tamaño que vuela en los Andes sobre las cumbres.",
+        "Su envergadura puede superar los tres metros, y sus plumas son negras con un collar blanco.",
+        "Su cabeza desnuda sirve para no ensuciarse al comer, y apenas bate las alas en el vuelo."
+      ]
+    },
+    {
+      "word": "Flamenco (ave fenicoptériforme de patas largas y pico curvado)",
+      "hints": [
+        "Ave de color rosado y patas muy largas, que se alimenta en lagunas salinas.",
+        "Su color depende de los crustáceos que come, y pasa mucho tiempo en una pata.",
+        "Sus pichones nacen grises y empiezan a teñirse de rosa al alimentarse de una secreción de sus padres."
+      ]
+    },
+    {
+      "word": "Pingüino emperador (ave esfenisciforme antártica, la más grande de los pingüinos)",
+      "hints": [
+        "Ave que no vuela y vive en el hielo antártico, el mayor de su familia.",
+        "Los machos incuban el huevo sobre sus patas, protegido por un pliegue de piel.",
+        "Durante el invierno austral forman corros enormes para resguardarse del viento."
+      ]
+    },
+    {
+      "word": "Avestruz (ave estrutioniforme africana, la más grande del mundo)",
+      "hints": [
+        "La mayor ave del mundo, con cuello largo y que no puede volar.",
+        "Puede correr a más de sesenta kilómetros por hora gracias a sus patas fuertes.",
+        "Su huevo es el mayor entre las aves actuales y su cascarón es muy resistente."
+      ]
+    },
+    {
+      "word": "Tucán (ave piciforme americana de pico grande y colorido)",
+      "hints": [
+        "Ave tropical de pico enorme y multicolor, típica de las selvas de América.",
+        "Su pico es ligero gracias a una estructura interna de espuma ósea.",
+        "Pasa la noche en huecos de árboles y se alimenta sobre todo de frutos."
+      ]
+    },
+    {
+      "word": "Loro gris africano (ave psitaciforme africana, muy inteligente)",
+      "hints": [
+        "Ave de plumaje gris con cola roja, famosa por imitar la voz humana.",
+        "Se le considera uno de los loros con mayor capacidad para aprender palabras.",
+        "Es capaz de asociar sonidos con objetos y de entender conceptos abstractos."
+      ]
+    },
+    {
+      "word": "Colibrí (ave apodiforme americana de pequeño tamaño y vuelo rápido)",
+      "hints": [
+        "Pequeño pájaro americano capaz de volar hacia atrás y quedarse suspendido.",
+        "Bate las alas decenas de veces por segundo y se alimenta de néctar.",
+        "Su corazón late cientos de veces por minuto, por la energía que necesita para volar."
+      ]
+    },
+    {
+      "word": "Pelícano (ave pelecaniforme de gran pico con bolsa, cosmopolita)",
+      "hints": [
+        "Ave acuática de pico enorme con una bolsa colgante que usa para pescar.",
+        "Pesca en grupo, y se lanza al agua desde el aire con un golpe de pico.",
+        "Su papo puede contener más agua que su estómago."
+      ]
+    },
+    {
+      "word": "Cisne (ave anseriforme de cuello largo, de regiones templadas)",
+      "hints": [
+        "Ave acuática elegante de cuello muy largo y plumaje blanco en la mayoría de especies.",
+        "Forma pareja de por vida en muchas especies y defiende su nido con fuerza.",
+        "En la mitología se asocia con un canto final antes de morir."
+      ]
+    },
+    {
+      "word": "Pavo real (ave galliforme asiática de cola vistosa)",
+      "hints": [
+        "Ave de cola con plumas en forma de ojos, típicamente de la India.",
+        "Solo el macho despliega su cola en abanico, con ocelos de colores iridiscentes.",
+        "Las hembras, de tonos apagados, prefieren a machos con mayor número de ocelos."
+      ]
+    },
+    {
+      "word": "Delfín nariz de botella (mamífero cetáceo oceánico y de delfinarios)",
+      "hints": [
+        "Cetáceo sociable de hocico corto y redondo, muy conocido por los espectáculos en acuarios.",
+        "Tiene una inteligencia alta, se comunica con silbidos y chasquidos y vive en grupos.",
+        "Se orienta con un sonar natural: emite clics y capta los ecos del entorno."
+      ]
+    },
+    {
+      "word": "Orca (mamífero cetáceo oceánico, delfín de gran tamaño)",
+      "hints": [
+        "Cetáceo de manchas blanco y negro, el mayor de los delfines, con aleta dorsal alta.",
+        "Caza en grupo con estrategias sofisticadas, y algunos grupos tienen dialectos propios.",
+        "La aleta dorsal de los machos puede superar el metro y medio de altura."
+      ]
+    },
+    {
+      "word": "Ballena azul (mamífero cetáceo oceánico, el animal más grande del planeta)",
+      "hints": [
+        "Gigante de color azul grisáceo, el ser vivo más grande que ha existido.",
+        "Su alimento principal son pequeños crustáceos, que traga en enormes cantidades.",
+        "Sus cantos de baja frecuencia pueden viajar miles de kilómetros bajo el mar."
+      ]
+    },
+    {
+      "word": "Cachalote (mamífero cetáceo oceánico de cabeza grande)",
+      "hints": [
+        "Cetáceo de cabeza enorme y cuadrada, con dientes solo en la mandíbula inferior.",
+        "Puede bucear a más de mil metros de profundidad para cazar calamares gigantes.",
+        "Produce un aceite llamado espermaceti en su testa, que se usaba en lámparas y velas."
+      ]
+    },
+    {
+      "word": "Tiburón blanco (pez selacimorfo oceánico, gran depredador)",
+      "hints": [
+        "Gran pez de aleta dorsal triangular y dientes serrados, temido por los bañistas.",
+        "Su olfato detecta cantidades diminutas de sangre a gran distancia.",
+        "Sus dientes se reemplazan a lo largo de la vida, en filas que se van renovando."
+      ]
+    },
+    {
+      "word": "Tiburón martillo (pez selacimorfo oceánico de cabeza en forma de martillo)",
+      "hints": [
+        "Tiburón de cabeza aplanada y lateral, con ojos separados a los lados.",
+        "Sus ojos a los lados le dan un campo de visión muy amplio.",
+        "Algunos viven en bancos muy grandes en aguas tropicales durante el día."
+      ]
+    },
+    {
+      "word": "Mantarraya (pez batoideo oceánico de gran envergadura)",
+      "hints": [
+        "Raya gigante de cuerpo aplanado, con aletas en forma de alas que nada en el océano.",
+        "Se desliza por el agua batiendo sus aletas pectorales como si volara.",
+        "Se alimenta de plancton que filtra con sus branquias abiertas."
+      ]
+    },
+    {
+      "word": "Pulpo común (molusco cefalópodo de ocho brazos, marino)",
+      "hints": [
+        "Molusco de cuerpo blando con ocho tentáculos y gran capacidad para cambiar de color.",
+        "Tiene tres corazones y su sangre es de color azul por el cobre que contiene.",
+        "Algunos individuos resuelven acertijos sencillos y distinguen a las personas."
+      ]
+    },
+    {
+      "word": "Calamar gigante (molusco cefalópodo de gran tamaño, de aguas profundas)",
+      "hints": [
+        "Molusco de gran tamaño con diez tentáculos y ojos enormes, habitante de las profundidades.",
+        "Tiene dos tentáculos largos que usa para atrapar a sus presas.",
+        "Su pico de quitina es tan duro como el de un ave, y lo emplea para desgarrar."
+      ]
+    },
+    {
+      "word": "Medusa (cnidario marino de cuerpo gelatinoso y tentáculos urticantes)",
+      "hints": [
+        "Animal marino transparente de cuerpo gelatinoso, sin cerebro ni huesos.",
+        "Sus apéndices tienen células que inyectan toxinas para paralizar a las presas.",
+        "Algunas especies pueden volver a su estado juvenil y repetir su ciclo de vida."
+      ]
+    },
+    {
+      "word": "Caballito de mar (pez singnátido marino de forma peculiar)",
+      "hints": [
+        "Pequeño pez con cabeza de caballo y cola prensil, que nada en vertical.",
+        "Es el macho quien incuba los huevos en una bolsa ventral.",
+        "Su cola enrollada le sirve para agarrarse a algas y corales."
+      ]
+    },
+    {
+      "word": "Tortuga laúd (reptil quelonio marino, la tortuga más grande)",
+      "hints": [
+        "Quelonio marino sin caparazón óseo, con un dorso cubierto de piel dura.",
+        "Puede bucear a más de mil metros, y su nombre viene de su caparazón coriáceo.",
+        "Se alimenta sobre todo de medusas, a las que su boca sin dientes puede tragar."
+      ]
+    },
+    {
+      "word": "Tortuga de Galápagos (reptil quelonio terrestre gigante de las islas Galápagos)",
+      "hints": [
+        "Enorme tortuga terrestre de caparazón abombado, endémica de un archipiélago del Pacífico.",
+        "Puede vivir más de un siglo y pesa cientos de kilos en algunas especies.",
+        "Los marineros del siglo XVIII las llevaban vivas en los barcos como provisión de carne fresca."
+      ]
+    },
+    {
+      "word": "Cocodrilo del Nilo (reptil cocodrílido africano de gran tamaño)",
+      "hints": [
+        "Gran reptil de hocico ancho y dientes visibles, capaz de vivir en ríos africanos.",
+        "Puede permanecer sumergido largo tiempo, y solo asoma los ojos y la nariz.",
+        "Tiene un corazón de cuatro cámaras, algo inusual entre los animales de sangre fría."
+      ]
+    },
+    {
+      "word": "Caimán (reptil aligatórido americano de hocico ancho)",
+      "hints": [
+        "Reptil de Sudamérica y Centroamérica, pariente del cocodrilo, con hocico más ancho.",
+        "Sus ojos y su nariz quedan en lo alto de la cabeza, para asomar sin hundirse.",
+        "Algunas especies fueron cazadas por su piel hasta casi desaparecer."
+      ]
+    },
+    {
+      "word": "Aligátor (reptil aligatórido de China y sureste de EE.UU., similar al caimán)",
+      "hints": [
+        "Reptil de hocico ancho y dientes ocultos, muy parecido al caimán.",
+        "Su hocico es más redondeado y, al cerrar la boca, sus dientes superiores quedan ocultos.",
+        "Puede vivir en pantanos de agua dulce y resistir largos periodos de sequía en su madriguera."
+      ]
+    },
+    {
+      "word": "Iguana verde (reptil iguanido arbóreo de América tropical)",
+      "hints": [
+        "Lagarto herbívoro de color verde brillante, con una cresta en el lomo.",
+        "Pasa casi todo el tiempo en los árboles y se deja caer al agua para huir.",
+        "Se orienta al sol para calentar el cuerpo y regula su temperatura con la postura."
+      ]
+    },
+    {
+      "word": "Camaleón (reptil iguanido de África y Madagascar, capaz de cambiar de color)",
+      "hints": [
+        "Reptil de ojos que giran de forma independiente y lengua muy larga y pegajosa.",
+        "Sus lenguas se disparan para atrapar insectos con una rapidez enorme.",
+        "Su piel contiene cristales que reflejan la luz y modifican su tono."
+      ]
+    },
+    {
+      "word": "Gecko (reptil gecónido de hábitos nocturnos, cosmopolita)",
+      "hints": [
+        "Pequeño lagarto nocturno que se pega a las paredes y camina por el techo.",
+        "Sus dedos tienen laminillas adhesivas con miles de pelitos microscópicos.",
+        "Algunos tipos de su especie pueden perder la cola y regenerarla."
+      ]
+    },
+    {
+      "word": "Serpiente pitón (reptil pitónido constrictor de África, Asia y Australia)",
+      "hints": [
+        "Serpiente grande que mata a sus presas por constricción, sin veneno.",
+        "Tiene fosas térmicas en la cabeza que le sirven para detectar el calor de sus presas.",
+        "Dispone de dos hileras de dientes curvados hacia atrás, que impiden que la presa escape."
+      ]
+    },
+    {
+      "word": "Anaconda (reptil bóido sudamericano de gran tamaño, semiacuático)",
+      "hints": [
+        "Serpiente acuática de la selva sudamericana, de las más pesadas del mundo.",
+        "Se enrolla sobre sus presas y las asfixia antes de tragarlas enteras.",
+        "Sus crías nacen vivas, algo habitual en las serpientes de su familia."
+      ]
+    },
+    {
+      "word": "Cobra real (reptil elápido asiático, la serpiente venenosa más larga)",
+      "hints": [
+        "Serpiente de Asia con capucha desplegable, que se alza al amenazar.",
+        "Puede alzar gran parte de su cuerpo y pelea erguida frente a su enemigo.",
+        "Se alimenta casi exclusivamente de otros ofidios."
+      ]
+    },
+    {
+      "word": "Víbora (reptil vipérido de cabeza triangular, venenoso, de Eurasia y América)",
+      "hints": [
+        "Serpiente de cabeza en forma de triángulo y colmillos plegables.",
+        "Tiene colmillos plegables que se retraen y le permiten inyectar su toxina.",
+        "Su piel escamosa se camufla sobre las hojas secas del suelo del bosque."
+      ]
+    },
+    {
+      "word": "Rana venenosa dorada (anfibio dendrobátido colombiano, muy tóxico)",
+      "hints": [
+        "Pequeña rana de color amarillo intenso, una de las más tóxicas del mundo.",
+        "Su piel secreta toxinas muy potentes, y tiene colores de advertencia.",
+        "Sus colores brillantes son una advertencia y su potencia depende de la dieta."
+      ]
+    },
+    {
+      "word": "Sapo común (anfibio bufónido de piel verrugosa, de Eurasia)",
+      "hints": [
+        "Anfibio de piel áspera y cubierta de verrugas, con glándulas que segregan una toxina.",
+        "Pasa el día escondido y sale por la noche, sobre todo tras la lluvia.",
+        "Sus huevos forman largos cordones gelatinosos en el agua, y las larvas son negras."
+      ]
+    },
+    {
+      "word": "Axolote (anfibio ambistomátido mexicano, de neotenia larval)",
+      "hints": [
+        "Anfibio acuático con branquias externas de plumas, que nunca se transforma del todo.",
+        "Puede regenerar extremidades y órganos completos, un fenómeno que estudian los científicos.",
+        "Conserva la forma juvenil durante toda su vida, como si fuera un girino adulto."
+      ]
+    },
+    {
+      "word": "Hormiga bala (insecto himenóptero de América Central, con picadura muy dolorosa)",
+      "hints": [
+        "Hormiga grande de Centroamérica cuya picadura se considera de las más dolorosas.",
+        "Su aguijón es largo y provoca un malestar intenso que dura varias horas.",
+        "Su nombre alude a lo que sienten quienes son mordidos, como un disparo."
+      ]
+    },
+    {
+      "word": "Abeja melífera (insecto himenóptero productor de miel, cosmopolita)",
+      "hints": [
+        "Insecto que vive en colonias organizadas y produce la miel.",
+        "Las obreras danzan para indicar la dirección de las flores a sus compañeras.",
+        "Una colonia puede tener decenas de miles de individuos, con una reina que pone los huevos."
+      ]
+    },
+    {
+      "word": "Mariposa monarca (insecto lepidóptero americano, conocido por su migración)",
+      "hints": [
+        "Mariposa anaranjada con venas negras y bordes marcados, de las más conocidas de América del Norte.",
+        "Recorre miles de kilómetros cada año, y muchas generaciones participan en el viaje.",
+        "Sus larvas se alimentan de plantas tóxicas, y esa toxicidad protege al adulto."
+      ]
+    },
+    {
+      "word": "Libélula (insecto odonato de alas largas y vuelo ágil, cerca del agua)",
+      "hints": [
+        "Insecto de cuerpo alargado y alas transparentes que vuela sobre estanques.",
+        "Sus ojos compuestos le dan casi visión de 360 grados.",
+        "Sus larvas son acuáticas y cazan a otros bichos bajo el agua antes de emerger."
+      ]
+    },
+    {
+      "word": "Escorpión (arácnido escorpiónido de cola con aguijón venenoso, zonas cálidas)",
+      "hints": [
+        "Arácnido de cola curvada con aguijón venenoso en la punta.",
+        "Tiene pinzas grandes y se desplaza de noche, escondiéndose durante el día.",
+        "Brilla con luz ultravioleta debido a una sustancia de su exoesqueleto."
+      ]
+    },
+    {
+      "word": "Tarántula (arácnido terafósido de gran tamaño, de América)",
+      "hints": [
+        "Araña peluda y robusta de gran tamaño, muy asociada a los mitos.",
+        "Tiene pelos urticantes en el abdomen que lanza para defenderse.",
+        "Puede vivir muchos años, y las hembras pueden superar las dos décadas."
+      ]
+    },
+    {
+      "word": "Caracol manzana (molusco gasterópodo de agua dulce, de América tropical)",
+      "hints": [
+        "Caracol de agua dulce, de concha redonda y gran apetito por las plantas acuáticas.",
+        "Pone sus huevos rosados fuera del agua, sobre tallos y piedras.",
+        "En muchas regiones de Asia y Europa fue introducido y se considera una plaga."
+      ]
+    },
+    {
+      "word": "Nautilus (molusco cefalópodo de concha espiralada, del Pacífico)",
+      "hints": [
+        "Molusco marino de concha en espiral con cámaras, pariente lejano del pulpo.",
+        "Sus cámaras se llenan de gas y le permiten subir y bajar en el agua.",
+        "Su trazado sigue una proporción matemática que se conoce como áurea."
+      ]
+    },
+    {
+      "word": "Estrella de mar (equinodermo asteroideo marino de brazos)",
+      "hints": [
+        "Animal marino de cinco brazos, muy común en las costas rocosas.",
+        "Puede regenerar un miembro perdido, y se mueve con cientos de pies ambulacrales.",
+        "Digiere su alimento fuera de su cuerpo, extendiendo el estómago sobre la presa."
+      ]
+    },
+    {
+      "word": "Erizo de mar (equinodermo equinoideo marino de espinas)",
+      "hints": [
+        "Animal marino redondo cubierto de púas que se pueden clavar.",
+        "Sus púas sirven para protegerlo de depredadores.",
+        "Su boca está en la parte inferior, con cinco dientes en forma de pirámide."
+      ]
+    },
+    {
+      "word": "Cabra (mamífero bóvido doméstico)",
+      "hints": [
+        "Rumiante doméstico con cuernos y barba, muy ágil en terrenos escarpados.",
+        "Puede trepar por rocas empinadas y se alimenta de hojas, arbustos y hierba.",
+        "Su nombre procede del latín capra, y su leche se consume desde hace milenios."
+      ]
+    },
+    {
+      "word": "Oveja (mamífero bóvido doméstico de lana)",
+      "hints": [
+        "Rumiante doméstico cubierto de vellón, criado sobre todo por su lana.",
+        "Su vellón se esquila cada año y se teje para obtener prendas abrigadas.",
+        "Es uno de los seres más antiguos que el ser humano crió para alimentarse."
+      ]
+    },
+    {
+      "word": "Vaca (mamífero bóvido doméstico, hembra del toro)",
+      "hints": [
+        "Rumiante doméstico de grandes ubres, criado por su leche y su carne.",
+        "Tiene cuatro estómagos y rumia el alimento que ha tragado antes.",
+        "Su cuerpo se mantiene con pastos gracias a los microbios que digieren la celulosa."
+      ]
+    },
+    {
+      "word": "Cerdo (mamífero suido doméstico)",
+      "hints": [
+        "Animal de hocico redondeado, criado para su carne.",
+        "Es omnívoro y tiene un olfato muy desarrollado, usado para buscar trufas.",
+        "Algunos de sus órganos se estudian para posibles trasplantes en personas."
+      ]
+    },
+    {
+      "word": "Gallina (ave galliforme doméstica, hembra del gallo)",
+      "hints": [
+        "Ave de corral que pone huevos casi a diario, y es la hembra de la especie.",
+        "Picotea el suelo buscando semillas, insectos y pequeños granos en el corral.",
+        "Cuando incuba, su cuerpo eleva la temperatura y se vuelve muy protectora con sus crías."
+      ]
+    },
+    {
+      "word": "Caballo (mamífero équido doméstico)",
+      "hints": [
+        "Mamífero de gran tamaño, utilizado para montar y tirar de carros.",
+        "Puede dormir de pie gracias a un mecanismo en las patas que bloquea las articulaciones.",
+        "Su comunicación incluye expresiones faciales y orejas que señalan sus emociones."
+      ]
+    },
+    {
+      "word": "Burro (mamífero équido doméstico de menor tamaño)",
+      "hints": [
+        "Équido de orejas largas, usado como animal de carga.",
+        "Es muy resistente y se adapta a terrenos áridos con poca agua.",
+        "Su voz ronca se llama rebuzno y se oye a gran distancia."
+      ]
+    },
+    {
+      "word": "Perro (mamífero cánido doméstico, subespecie del lobo)",
+      "hints": [
+        "Compañero del ser humano desde hace milenios, con enorme variedad de razas.",
+        "Su olfato es mucho más sensible que el nuestro y puede detectar olores muy tenues.",
+        "Hay razas de todos los tamaños, pero todas descienden de un mismo antepasado salvaje."
+      ]
+    },
+    {
+      "word": "Gato doméstico (mamífero félido doméstico)",
+      "hints": [
+        "Felino pequeño de compañía, con ronroneo característico y gran agilidad.",
+        "Su visión nocturna es superior a la humana y sus bigotes detectan cambios de aire.",
+        "Su cola sirve para equilibrarse al saltar y se mueve según su estado de ánimo."
+      ]
+    },
+    {
+      "word": "Conejo (mamífero lepórido doméstico)",
+      "hints": [
+        "Mamífero de orejas largas y cola corta, con patas traseras potentes para saltar.",
+        "Sus ojos están en los laterales de la cabeza y tienen casi visión panorámica.",
+        "Sus dientes crecen sin parar, por lo que roe constantemente para desgastarlos."
+      ]
+    },
+    {
+      "word": "Hámster (mamífero cricétido roedor de pequeño tamaño, mascota)",
+      "hints": [
+        "Pequeño roedor de bolsas en las mejillas, que suele vivir solo como mascota.",
+        "Almacena comida en sus carrillos y la lleva a su nido en las noches.",
+        "Tiene un ciclo de sueño breve y sale a correr en ruedas durante horas por la noche."
+      ]
+    },
+    {
+      "word": "Cobaya (mamífero cávido sudamericano, mascota o cobayo)",
+      "hints": [
+        "Roedor sociable de cuerpo rechoncho, sin cola y con sonidos característicos.",
+        "Emite chillidos y silbidos para comunicarse, y muestra alegría con saltitos.",
+        "Sus crías nacen con los ojos abiertos y pelo, listas para moverse poco después."
+      ]
+    },
+    {
+      "word": "Canario (ave paseriforme doméstica de canto)",
+      "hints": [
+        "Pájaro pequeño de color amarillo, famoso por su canto y criado en jaulas.",
+        "Solo el macho canta con intensidad, sobre todo en primavera.",
+        "Su nombre alude a un archipiélago del Atlántico, donde se originó."
+      ]
+    },
+    {
+      "word": "Pez dorado (pez ciprínido de acuario, variedad doméstica del carpín)",
+      "hints": [
+        "Pez de agua dulce de color anaranjado, muy popular en peceras.",
+        "Tiene buena memoria, más de lo que se creía, y reconoce a quien le alimenta.",
+        "Desciende de peces salvajes de Asia oriental y se seleccionó en China hace siglos."
+      ]
+    },
+    {
+      "word": "Ratón doméstico (mamífero múrido roedor pequeño, cosmopolita)",
+      "hints": [
+        "Pequeño roedor de cola larga y oídos redondos, que vive cerca de las personas.",
+        "Tiene un sentido del olfato muy agudo y se comunica con ultrasonidos.",
+        "Comparte gran parte de su genoma con el ser humano, por eso se usa en laboratorios."
+      ]
+    },
+    {
+      "word": "Rata (mamífero múrido roedor de mayor tamaño, cosmopolita)",
+      "hints": [
+        "Roedor de cola larga y desnuda, habitual en ciudades y alcantarillas.",
+        "Puede nadar bien, trepar y pasar por huecos muy estrechos.",
+        "Su dentadura crece sin cesar y por eso roe materiales muy duros."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "id": "VEGETALES_ARBOLES_NATURALEZA",
+  "name": "VEGETALES_ARBOLES_NATURALEZA",
+  "words": [
+    {
+      "word": "Tomate (fruto hortaliza rojo usado en ensaladas)",
+      "hints": [
+        "Fruto rojo muy usado en ensaladas, aunque botánicamente sea una fruta.",
+        "Originario de América, llegó a Europa tras la conquista y hoy se consume en todo el mundo.",
+        "Durante siglos los europeos lo llamaron manzana de amor, por su aspecto y su fama."
+      ]
+    },
+    {
+      "word": "Lechuga (verdura de hoja verde base de ensaladas)",
+      "hints": [
+        "Hortaliza de hojas crujientes que se toma cruda en ensalada.",
+        "Tiene muy alto contenido de agua y se ha cultivado desde la antigüedad en Egipto.",
+        "Su látex amargo en los tallos maduros le dio fama de planta somnífera en la antigua Roma."
+      ]
+    },
+    {
+      "word": "Zanahoria (raíz anaranjada comestible rica en betacaroteno)",
+      "hints": [
+        "Raíz alargada de color naranja, muy rica en vitamina A.",
+        "Las variedades originales eran moradas o blancas, y el naranja se popularizó después.",
+        "Su color intenso se debe a un pigmento que el cuerpo convierte en vitamina."
+      ]
+    },
+    {
+      "word": "Cebolla (bulbo picante usado como condimento base)",
+      "hints": [
+        "Bulbo de capas que hace llorar al cortarlo y aparece en casi todas las recetas.",
+        "Se consume cruda, frita o caramelizada, y sus capas tienen compuestos azufrados.",
+        "Sus lágrimas al cortarla vienen de una enzima que libera un gas irritante."
+      ]
+    },
+    {
+      "word": "Ajo (bulbo pequeño de sabor fuerte y aroma característico)",
+      "hints": [
+        "Bulbo con dientes, de olor intenso, que se usa para sazonar casi todos los platos mediterráneos.",
+        "Sus dientes se separan de la cabeza y se pican, machacan o asan.",
+        "Contiene compuestos de azufre que dan su olor penetrante, y en algunas culturas se considera un remedio."
+      ]
+    },
+    {
+      "word": "Pimiento (fruto hueco de colores verde, rojo o amarillo)",
+      "hints": [
+        "Fruto hueco de piel brillante, de sabor dulce o picante según la variedad.",
+        "Tiene semillas en su interior y se consume asado, frito o relleno.",
+        "Su picor procede de la capsaicina, un compuesto que el cuerpo percibe como calor."
+      ]
+    },
+    {
+      "word": "Calabacín (verdura alargada de piel verde y pulpa blanca)",
+      "hints": [
+        "Hortaliza alargada de piel verde, parecida al pepino pero más tierna.",
+        "Se puede cocinar a la plancha o rellenar, y su flor también es comestible.",
+        "Es una cucurbitácea de verano, recogida antes de que madure."
+      ]
+    },
+    {
+      "word": "Berenjena (fruto morado alargado de carne esponjosa)",
+      "hints": [
+        "Fruto morado y alargado de carne blanca que se usa en guisos y asados.",
+        "Absorbe mucho aceite al freírla, por lo que suele asarse o gratinarse.",
+        "Su color proviene de antocianinas, pigmentos que también dan tonos a la col lombarda."
+      ]
+    },
+    {
+      "word": "Pepino (fruto verde cilíndrico de piel rugosa)",
+      "hints": [
+        "Fruto verde y alargado que se consume crudo en ensaladas, muy refrescante.",
+        "Está formado en gran parte por agua y se usa en encurtidos.",
+        "Pertenece a la misma familia que el melón y la sandía, con flores amarillas."
+      ]
+    },
+    {
+      "word": "Espinaca (verdura de hoja verde oscuro rica en hierro)",
+      "hints": [
+        "Verdura de hoja oscura que se toma cocida o en ensalada, rica en hierro.",
+        "Sus hojas tienen mucho ácido oxálico y conviene cocinarlas antes de comer.",
+        "En una famosa caricatura, un marino gana fuerza al comerla."
+      ]
+    },
+    {
+      "word": "Brócoli (inflorescencia verde en forma de árbol pequeño)",
+      "hints": [
+        "Inflorescencia verde con forma de pequeño árbol, de sabor suave.",
+        "Pertenece a la familia de las crucíferas, igual que la col y la coliflor.",
+        "Sus yemas florales se agrupan en copas compactas que deben cocerse sin pasarse."
+      ]
+    },
+    {
+      "word": "Coliflor (inflorescencia blanca compacta)",
+      "hints": [
+        "Hortaliza blanca compuesta por una inflorescencia compacta, muy versátil en cocina.",
+        "Se puede cocinar gratinada, en puré o como sustituto del arroz.",
+        "Existen variedades moradas, verdes y naranjas, que deben su color a pigmentos vegetales."
+      ]
+    },
+    {
+      "word": "Col (repollo, hojas verdes o moradas enrolladas)",
+      "hints": [
+        "Hortaliza de hojas enrolladas que forma un cogollo compacto.",
+        "Pertenece a la familia de las crucíferas, y sus capas se usan en el chucrut.",
+        "En Alemania se fermenta con sal para preparar un plato tradicional y ácido."
+      ]
+    },
+    {
+      "word": "Apio (tallo verde acanalado y crujiente)",
+      "hints": [
+        "Tallo verde y crujiente, muy aromático, usado para sopas y caldos.",
+        "Sus pencas y su follaje contienen aceites esenciales que le dan un aroma intenso.",
+        "Fue apreciado por los antiguos griegos, que lo usaban en coronas funerarias."
+      ]
+    },
+    {
+      "word": "Puerro (variedad de cebolla de tallo largo y blanco)",
+      "hints": [
+        "Variedad de cebolla de tallo largo y blanco, muy usada en sopas y caldos.",
+        "Sus capas se separan en anillos al cortarlo, y tiene una parte verde para el aroma.",
+        "Es de la misma familia botánica que el ajo, con fuste que se blanquea al crecer."
+      ]
+    },
+    {
+      "word": "Patata (tubérculo feculento básico en la cocina)",
+      "hints": [
+        "Tubérculo subterráneo que se cocina en mil formas, base de la cocina de muchos países.",
+        "Procede de la cordillera de los Andes y se cultiva desde hace miles de años.",
+        "Llegó a Europa en el siglo XVI, y al principio se consideró una planta de jardín."
+      ]
+    },
+    {
+      "word": "Batata (boniato, tubérculo dulce anaranjado o morado)",
+      "hints": [
+        "Tubérculo dulce de piel oscura y carne anaranjada, muy nutritivo.",
+        "Procede de América, y se cocina asada o frita, en guisos y postres.",
+        "No es pariente cercano de la patata, aunque ambas llegaron de América."
+      ]
+    },
+    {
+      "word": "Remolacha (raíz roja y dulce usada en ensaladas o guisos)",
+      "hints": [
+        "Raíz roja y dulce, muy usada en ensaladas y para teñir alimentos.",
+        "Contiene un pigmento intenso y es parte de muchas sopas del este de Europa.",
+        "Una variedad de la misma especie se usa para obtener azúcar."
+      ]
+    },
+    {
+      "word": "Espárrago (tallo verde o blanco de textura tierna)",
+      "hints": [
+        "Tallo tierno y verde que se cosecha en primavera y se sirve en ensaladas.",
+        "Se cultiva bajo tierra para obtener un tono pálido, muy apreciado en gastronomía.",
+        "Los antiguos romanos lo tenían por un manjar caro y lo cultivaban con esmero."
+      ]
+    },
+    {
+      "word": "Alcachofa (cabeza floral de hojas duras con corazón comestible)",
+      "hints": [
+        "Flor comestible de brácteas duras, que se corta antes de que florezca.",
+        "Sus pétalos carnosos se rebañan con los dientes, y su base es la parte más apreciada.",
+        "Su nombre procede del árabe, según la etimología más extendida."
+      ]
+    },
+    {
+      "word": "Rábano (raíz pequeña de color rojo y sabor picante)",
+      "hints": [
+        "Raíz pequeña de color rojo intenso y sabor picante que se come cruda.",
+        "Crece rápido, en unas pocas semanas, y es una de las hortalizas más sencillas.",
+        "Su hoja y su raíz se usaban en la antigua Grecia como remedio digestivo."
+      ]
+    },
+    {
+      "word": "Acelga (verdura de hoja grande y nervio blanco o rojo)",
+      "hints": [
+        "Hoja verde de nervio ancho que se cocina en guisos y tortillas.",
+        "Puede tener tallos amarillos, rojos o plateados según la variedad.",
+        "Pertenece a la misma especie que la remolacha, con cultivos muy antiguos."
+      ]
+    },
+    {
+      "word": "Haba (legumbre verde en vaina ancha)",
+      "hints": [
+        "Legumbre grande de vaina gruesa que se consume fresca o seca.",
+        "Se consume en primavera y tiene un hollejo que se pela tras cocerla.",
+        "Era conocida en la Antigüedad, y hay pruebas de su consumo desde hace milenios."
+      ]
+    },
+    {
+      "word": "Guisante (legumbre redonda y verde dentro de vaina)",
+      "hints": [
+        "Legumbre pequeña y redonda de color verde que se encuentra dentro de vainas.",
+        "Se consume fresco, congelado o seco, y las variedades secas son proteicas.",
+        "Su estudio por un monje austriaco sentó las bases de la genética moderna."
+      ]
+    },
+    {
+      "word": "Judía verde (vaina larga y delgada sin el interior granulado)",
+      "hints": [
+        "Vaina larga y verde que se cocina entera, muy típica de las ensaladas.",
+        "Se cuece o saltea, y se puede comer entera al ser tierna.",
+        "Es de la misma familia que el frijol, pero se cosecha antes de que las semillas maduren."
+      ]
+    },
+    {
+      "word": "Soja (legumbre amarilla base del tofu y la salsa de soja)",
+      "hints": [
+        "Legumbre amarilla de la que se extraen leche, aceite y tofu.",
+        "Es rica en proteínas y se usa para elaborar productos vegetales en todo el mundo.",
+        "Originaria de Asia oriental, fue muy valorada en China por miles de años."
+      ]
+    },
+    {
+      "word": "Lenteja (legumbre pequeña y plana de color marrón o naranja)",
+      "hints": [
+        "Legumbre pequeña y plana, de colores marrón, verde o rojo, muy usada en sopas.",
+        "Se cocina sin remojo previo y aporta mucho hierro y fibra.",
+        "En la Biblia se cuenta que un hombre cambió su primogenitura por un plato de estas."
+      ]
+    },
+    {
+      "word": "Garbanzo (legumbre redonda y beige, base del hummus o cocido)",
+      "hints": [
+        "Legumbre redonda de color beige y superficie arrugada, base de muchos cocidos.",
+        "Se usa en purés, en potajes y en ensaladas; hay variedades kabuli y desi.",
+        "Tiene un nombre que procede del latín cicer, y los romanos lo llamaban así."
+      ]
+    },
+    {
+      "word": "Fríjol (alubia, judía seca de varios colores)",
+      "hints": [
+        "Legumbre de semillas alargadas y variadas en color, muy común en América.",
+        "Su cultivo es muy antiguo en América, donde se cultivan decenas de variedades.",
+        "En Latinoamérica es la base de muchos platos tradicionales, como el gallo pinto."
+      ]
+    },
+    {
+      "word": "Maíz (cereal de granos amarillos en mazorca)",
+      "hints": [
+        "Cereal de granos amarillos que crecen en mazorca, nativo de América.",
+        "Fue domesticado en Mesoamérica hace miles de años a partir de una hierba silvestre.",
+        "Es la base de tortillas, arepas y palomitas, y su nombre viene del taíno."
+      ]
+    },
+    {
+      "word": "Arroz (cereal de grano blanco básico en la alimentación mundial)",
+      "hints": [
+        "Cereal de granos pequeños que sirve de base alimenticia a gran parte del mundo.",
+        "Crece en campos inundados y necesita mucha agua durante su cultivo.",
+        "Hay miles de variedades, y en Asia se cultiva desde hace más de diez mil años."
+      ]
+    },
+    {
+      "word": "Trigo (cereal para hacer pan, pasta y harina)",
+      "hints": [
+        "Cereal con el que se fabrican pan, pasta y harina en gran parte del mundo.",
+        "Tiene granos dorados y en su cultivo se usan variedades de invierno y de primavera.",
+        "Su origen está en el Creciente Fértil, donde se domesticó hace casi diez mil años."
+      ]
+    },
+    {
+      "word": "Avena (cereal en copos usado en gachas o granola)",
+      "hints": [
+        "Cereal de granos alargados que se toma en copos, sobre todo en el desayuno.",
+        "Es rica en fibra soluble y se usa en bebidas y barritas energéticas.",
+        "En algunas regiones se usó primero como forraje para animales de carga."
+      ]
+    },
+    {
+      "word": "Cebada (cereal para cerveza y sopas)",
+      "hints": [
+        "Cereal de espiga con granos largos, usado para cervezas y caldos.",
+        "Se usó en la antigüedad como alimento básico, incluso antes que el trigo en algunas zonas.",
+        "Su malteado permite obtener azúcares que la levadura convierte en alcohol."
+      ]
+    },
+    {
+      "word": "Centeno (cereal de pan oscuro y denso)",
+      "hints": [
+        "Cereal de granos oscuros usado en panes densos y tradicionales del norte de Europa.",
+        "Resiste mejor el frío que el trigo, por eso se cultiva en climas duros.",
+        "Su harina tiene menos gluten y se usa en panes con sabor ácido de masa madre."
+      ]
+    },
+    {
+      "word": "Almendra (fruto seco del almendro)",
+      "hints": [
+        "Fruto seco de cáscara dura y pepita de sabor dulce, muy usado en repostería.",
+        "Es muy rica en grasas saludables y vitamina E.",
+        "Su árbol florece antes que otros frutales, y sus flores anuncian el fin del invierno."
+      ]
+    },
+    {
+      "word": "Avellana (fruto seco del avellano)",
+      "hints": [
+        "Fruto seco redondo de cáscara leñosa, usado en chocolates y pralinés.",
+        "Se consume tostada y es uno de los ingredientes del chocolate con leche de muchas marcas.",
+        "En muchas regiones se cultiva en huertos de arbustos de hojas dentadas."
+      ]
+    },
+    {
+      "word": "Nuez (fruto seco del nogal, de cáscara dura)",
+      "hints": [
+        "Fruto seco de cáscara arrugada, con forma de cerebro en su interior.",
+        "Es muy rica en ácidos grasos omega 3 y se consume tanto cruda como tostada.",
+        "Su corteza y sus hojas contienen un compuesto que tiñe la piel de color marrón."
+      ]
+    },
+    {
+      "word": "Pistacho (fruto seco verde del pistachero)",
+      "hints": [
+        "Fruto seco de cáscara entreabierta y semilla verde, muy apreciado en pastelería.",
+        "Se cosecha cuando la cáscara se abre por sí sola al madurar.",
+        "Es un árbol de clima seco, originario de Asia central y de Oriente Próximo."
+      ]
+    },
+    {
+      "word": "Castaña (fruto seco del castaño, asada en otoño)",
+      "hints": [
+        "Fruto seco de cáscara espinosa y pulpa dulce, asado en otoño.",
+        "Se cocina cocida, en puré o en dulces, y es muy típica del invierno.",
+        "Los bosques de montaña la producían en abundancia y fue un alimento básico en zonas pobres."
+      ]
+    },
+    {
+      "word": "Manzano (árbol frutal de la manzana)",
+      "hints": [
+        "Árbol frutal de flor blanca y rosada, de hojas dentadas y fruto redondo.",
+        "Existen miles de variedades y su fruto se conserva bien durante meses en frío.",
+        "En una antigua historia de tentación, su fruto aparece como el prohibido."
+      ]
+    },
+    {
+      "word": "Peral (árbol de la pera)",
+      "hints": [
+        "Árbol frutal de madera apreciada, cuyo fruto tiene forma de gota.",
+        "Sus flores blancas aparecen antes que las hojas, y su madera sirve para ebanistería.",
+        "Su fruto cambia de sabor según el tiempo de cosecha, y madura después de recogerlo."
+      ]
+    },
+    {
+      "word": "Melocotonero (árbol del melocotón)",
+      "hints": [
+        "Árbol de flores rosadas que da un fruto de piel aterciopelada y pulpa jugosa.",
+        "Es originario de China, donde se cultiva desde hace miles de años.",
+        "Su fruto tiene un hueso central muy duro, que contiene una semilla amarga."
+      ]
+    },
+    {
+      "word": "Naranjo (árbol de la naranja dulce)",
+      "hints": [
+        "Árbol cítrico de hojas brillantes y flores blancas muy perfumadas.",
+        "Originario del sur de Asia, se extendió por el Mediterráneo con el comercio.",
+        "Sus flores, el azahar, se usan para aromatizar bebidas y pasteles."
+      ]
+    },
+    {
+      "word": "Limonero (árbol del limón)",
+      "hints": [
+        "Árbol cítrico pequeño de hojas perennes, cuyo fruto es amarillo y ácido.",
+        "Su fruto es rico en vitamina C y se usa en refrescos y aderezos.",
+        "Los navegantes europeos lo llevaban a bordo para prevenir el escorbuto."
+      ]
+    },
+    {
+      "word": "Ciruelo (árbol de la ciruela)",
+      "hints": [
+        "Árbol frutal de flores blancas que florece temprano, de fruto morado o amarillo.",
+        "Su fruto se puede secar y se conserva durante meses como fruta seca.",
+        "Hay cientos de variedades de sus frutos, y muchas se usan para hacer mermeladas."
+      ]
+    },
+    {
+      "word": "Cerezo (árbol de la cereza)",
+      "hints": [
+        "Árbol frutal de flores blancas que se llena de frutos rojos en primavera.",
+        "Sus frutos se consumen frescos o en conserva, y los pájaros también los buscan.",
+        "En Japón sus flores son símbolo de la primavera, y las celebraciones se hacen bajo sus ramas."
+      ]
+    },
+    {
+      "word": "Higuera (árbol del higo)",
+      "hints": [
+        "Árbol de hojas grandes y lobuladas, cuyo fruto es dulce y de piel fina.",
+        "Su fruto es en realidad una infrutescencia con muchísimas flores en su interior.",
+        "Esta planta fue una de las primeras que el ser humano cultivó, según los arqueólogos."
+      ]
+    },
+    {
+      "word": "Olivo (árbol de la aceituna y el aceite)",
+      "hints": [
+        "Árbol de hoja perenne plateada, símbolo de la paz y la sabiduría.",
+        "Vive varios siglos y resiste la sequía gracias a sus raíces profundas.",
+        "Según la mitología griega, Atenea lo regaló a la ciudad que lleva su nombre."
+      ]
+    },
+    {
+      "word": "Almendro (árbol de la almendra)",
+      "hints": [
+        "Árbol de flores rosadas que florece muy pronto, anunciando la primavera.",
+        "Es originario de Asia Central y se cultiva en zonas secas del Mediterráneo.",
+        "Sus flores blancas o rosadas son las primeras que aparecen en el invierno."
+      ]
+    },
+    {
+      "word": "Avellano (arbusto o árbol pequeño de la avellana)",
+      "hints": [
+        "Arbusto de hojas dentadas cuyos frutos quedan dentro de una cúpula.",
+        "Se cultiva por sus frutos y su madera de ramas flexibles.",
+        "Sus ramas se usaban antiguamente para hacer varas de zahorí."
+      ]
+    },
+    {
+      "word": "Nogal (árbol de la nuez)",
+      "hints": [
+        "Árbol de gran tamaño de madera muy apreciada, cuyo fruto es comestible.",
+        "Su madera oscura se usa para muebles finos y ebanistería.",
+        "Libera una sustancia en sus raíces que inhibe el crecimiento de otras plantas cercanas."
+      ]
+    },
+    {
+      "word": "Pistachero (árbol del pistacho)",
+      "hints": [
+        "Árbol de clima seco cuyos frutos son semillas verdes con cáscara abierta.",
+        "Su cosecha es cada dos años en algunas variedades, por la alternancia de producción.",
+        "Es pariente de otros resinosos del Mediterráneo y de Asia central."
+      ]
+    },
+    {
+      "word": "Castaño (árbol de la castaña)",
+      "hints": [
+        "Árbol de gran porte cuyo fruto está dentro de una cáscara espinosa.",
+        "Sus frutos maduran en otoño y su madera es resistente al agua.",
+        "Es muy antiguo en Europa, y sus bosques se usaban para dar sombra y frutos."
+      ]
+    },
+    {
+      "word": "Encina (árbol mediterráneo de hoja perenne, bellota)",
+      "hints": [
+        "Árbol de copa redondeada y hojas siempre verdes, típico de dehesas.",
+        "Su fruto alimenta al ganado en las dehesas y a los cerdos ibéricos.",
+        "Es el emblema de muchos bosques del centro peninsular y uno de los más longevos."
+      ]
+    },
+    {
+      "word": "Roble (árbol de gran porte, madera dura y bellota)",
+      "hints": [
+        "Árbol de gran tamaño de hoja caduca, símbolo de fortaleza y longevidad.",
+        "Su leño es muy resistente y se usa para barricas de vino y muebles.",
+        "En la mitología nórdica y celta se le atribuía un valor sagrado."
+      ]
+    },
+    {
+      "word": "Pino (árbol resinífero de hoja acicular en forma de aguja)",
+      "hints": [
+        "Árbol de copa alta y de hojas en forma de hebras, muy común en montañas.",
+        "Produce una sustancia pegajosa y sus piñas guardan semillas comestibles en algunas especies.",
+        "Se planta en repoblaciones forestales para frenar la erosión del suelo."
+      ]
+    },
+    {
+      "word": "Abeto (árbol de hoja perenne, típico de Navidad)",
+      "hints": [
+        "Árbol de forma cónica muy usado como adorno en diciembre.",
+        "Sus agujas son planas y se disponen en espiral en las ramas.",
+        "Su resina se usa para barnices, y su madera es muy ligera."
+      ]
+    },
+    {
+      "word": "Ciprés (árbol alto y delgado de hoja escamosa)",
+      "hints": [
+        "Árbol de silueta estrecha y oscura, presente en cementerios de la cuenca mediterránea.",
+        "Su madera es muy duradera y se usó en puertas y tallas de la antigüedad.",
+        "En la tradición mediterránea se asocia a la muerte y a la eternidad."
+      ]
+    },
+    {
+      "word": "Alcornoque (árbol del que se extrae el corcho)",
+      "hints": [
+        "Árbol de corteza gruesa, típico del oeste de la península y del Mediterráneo.",
+        "Su corteza se recolecta cada nueve años para producir tapones y aislantes.",
+        "Es típico de los bosques de Portugal y España, con hojas perennes y bellotas dulces."
+      ]
+    },
+    {
+      "word": "Olmo (árbol de hoja caduca, afectado por grafiosis)",
+      "hints": [
+        "Árbol de tronco robusto y copa redondeada, muy presente en los parques antiguos.",
+        "Fue devastado por una enfermedad fúngica que se transmite por insectos.",
+        "Su madera es muy elástica y se usó en carros y ruedas de la antigüedad."
+      ]
+    },
+    {
+      "word": "Fresno (árbol de madera elástica para mangos de herramientas)",
+      "hints": [
+        "Árbol de copa amplia y hojas compuestas, muy común en las riberas.",
+        "Sus ramas son flexibles y su leño se usa en la fabricación de arcos.",
+        "Su leño ha servido durante siglos para hacer lanzas y empuñaduras."
+      ]
+    },
+    {
+      "word": "Sauce (árbol de ramas flexibles cerca del agua)",
+      "hints": [
+        "Árbol de ramas colgantes que crece junto a ríos y lagos.",
+        "Sus varas se usan en cestería y su corteza contiene ácido salicílico.",
+        "Su corteza dio origen a la aspirina, pues contiene un compuesto parecido."
+      ]
+    },
+    {
+      "word": "Abedul (árbol de corteza blanca y manchas negras)",
+      "hints": [
+        "Árbol de tronco pálido y ramas finas, común en bosques del norte de Europa.",
+        "Su piel de tronco se separa en láminas y se ha usado para hacer barcas y papel.",
+        "Es de los primeros en colonizar terrenos quemados por incendios."
+      ]
+    },
+    {
+      "word": "Arce (árbol de hoja palmeada, símbolo de Canadá)",
+      "hints": [
+        "Árbol de hojas palmeadas que cambian a rojo en otoño.",
+        "Produce una savia dulce de la que se extrae un sirope muy apreciado.",
+        "Su hoja aparece en la bandera de un país norteamericano."
+      ]
+    },
+    {
+      "word": "Eucalipto (árbol de hoja aromática, originario de Australia)",
+      "hints": [
+        "Árbol de hojas que desprenden un olor fuerte, muy usado para resfriados.",
+        "Crece muy rápido y se usa en la fabricación de papel y en repoblaciones.",
+        "Sus aceites se extraen de las hojas y se emplean en inhaladores para la congestión."
+      ]
+    },
+    {
+      "word": "Palmera (árbol tropical de tronco liso y hojas en abanico o plumosas)",
+      "hints": [
+        "Árbol tropical de tronco sin ramas y copa de hojas grandes en forma de abanico.",
+        "Algunas especies dan frutos comestibles, como el dátil de cierto ejemplar del desierto.",
+        "En muchas ciudades mediterráneas se planta como símbolo de paseo y fiesta."
+      ]
+    },
+    {
+      "word": "Sequoia (árbol gigante de California, uno de los más grandes del mundo)",
+      "hints": [
+        "Árbol gigantesco de madera rojiza que vive en la costa oeste de Norteamérica.",
+        "Algunos ejemplares superan los cien metros de altura, y viven miles de años.",
+        "Su corteza es muy gruesa y resistente al fuego, lo que le permite sobrevivir a incendios."
+      ]
+    },
+    {
+      "word": "Baobab (árbol africano de tronco gigante y grueso)",
+      "hints": [
+        "Árbol de tronco enormemente ancho y copa sin hojas en la estación seca.",
+        "Puede almacenar grandes cantidades de agua en su panza y vivir milenios.",
+        "Una leyenda del continente asegura que fue plantado al revés por el mismo dios."
+      ]
+    },
+    {
+      "word": "Ficus (árbol de hoja perenne, común en parques como el ficus benjamina)",
+      "hints": [
+        "Árbol de hoja brillante y raíces aéreas, muy usado como planta de interior.",
+        "Sus raíces aéreas pueden envolver a otros ejemplares, en especies tropicales.",
+        "Pertenece a una familia de cientos de especies, y algunas producen higos comestibles."
+      ]
+    },
+    {
+      "word": "Magnolia (árbol de flor blanca grande y perfumada)",
+      "hints": [
+        "Árbol de flores grandes y fragantes que aparecen antes que las hojas.",
+        "Sus flores tienen pétalos gruesos y un aroma dulce y muy intenso.",
+        "Su nombre rinde homenaje a un botánico francés del siglo XVII."
+      ]
+    },
+    {
+      "word": "Jacarandá (árbol de flor violeta en primavera, común en ciudades)",
+      "hints": [
+        "Árbol de copa amplia que se tiñe de azul-violáceo en primavera.",
+        "Sus flores caen formando alfombras en las aceras, y es típico de Sudamérica.",
+        "Es originario de América del Sur, y en la urbe de Pretoria se celebra su floración."
+      ]
+    },
+    {
+      "word": "Cerezo en flor (sakura, árbol ornamental japonés de flor rosa pálido)",
+      "hints": [
+        "Árbol que se cubre de flores rosadas durante unos pocos días de primavera.",
+        "En muchas ciudades se celebran fiestas para verlo, con picnic bajo sus ramas.",
+        "Sus pétalos caen como nieve, y su efímera floración simboliza la fugacidad de la vida."
+      ]
+    },
+    {
+      "word": "Caoba (árbol tropical de madera preciosa de color rojizo)",
+      "hints": [
+        "Árbol de madera muy valorada, de tono rojizo y muy usada en mueblería.",
+        "Crece en selvas de América y fue muy explotada durante la época colonial.",
+        "Sus troncos se trasladaron en enormes cantidades a Europa para hacer muebles de lujo."
+      ]
+    },
+    {
+      "word": "Ébano (árbol africano de madera negra muy densa)",
+      "hints": [
+        "Árbol tropical de madera casi negra y muy pesada, usado en instrumentos musicales.",
+        "Su leño es tan compacto que no flota en el agua, y se pule hasta un brillo intenso.",
+        "Desde la antigüedad fue un material de lujo y se usó en tallas y piezas de mobiliario."
+      ]
+    },
+    {
+      "word": "Bambú (planta gramínea de tallo leñoso y hueco, de crecimiento rápido)",
+      "hints": [
+        "Planta gigante de la familia de las gramíneas, de tallos huecos y muy resistentes.",
+        "Algunas especies crecen más de un metro al día, y su caña es muy resistente.",
+        "En Asia se usa para construir andamios, muebles y hasta casas enteras."
+      ]
+    },
+    {
+      "word": "Laurel (arbusto de hoja aromática usada en cocina)",
+      "hints": [
+        "Arbusto de hojas brillantes y perfumadas, presente en muchos guisos.",
+        "Sus hojas secas se añaden a sopas y caldos y se retiran antes de servir.",
+        "En la antigua Grecia se coronaba a los vencedores con sus ramas."
+      ]
+    },
+    {
+      "word": "Romero (arbusto perenne de hojas lineales y aroma fuerte)",
+      "hints": [
+        "Arbusto aromático de flores azules típico del Mediterráneo, usado en carnes.",
+        "Sus agujas finas y resinosas se usan frescas o secas en asados.",
+        "Su nombre latino significa rocío del mar, por crecer cerca de la costa."
+      ]
+    },
+    {
+      "word": "Tomillo (arbustillo bajo de hojas pequeñas y sabor a pino)",
+      "hints": [
+        "Planta aromática baja de hojas diminutas, muy usada en guisos y en la cocina mediterránea.",
+        "Crece sobre suelos pedregosos y se aprovecha su aroma en aceites y miel.",
+        "Las abejas lo visitan con frecuencia, y su miel tiene un perfil muy característico."
+      ]
+    },
+    {
+      "word": "Orégano (hierba aromática de hoja oval, típica de la pizza)",
+      "hints": [
+        "Hierba aromática de sabor intenso, esencial en la cocina mediterránea.",
+        "Se seca para conservar su fragancia, y sus hojas se usan en salsas y carnes.",
+        "Su nombre griego significa montaña de alegría, y crece en laderas soleadas."
+      ]
+    },
+    {
+      "word": "Albahaca (planta aromática de hoja verde y sabor anisado, esencial en pesto)",
+      "hints": [
+        "Planta aromática de hojas brillantes, muy usada en la cocina italiana.",
+        "Sus hojas se machacan con ajo y piñones para hacer una salsa verde.",
+        "En algunas culturas asiáticas se considera sagrada, con variedades muy distintas."
+      ]
+    },
+    {
+      "word": "Perejil (hierba de hoja rizada o lisa, usada como condimento)",
+      "hints": [
+        "Hierba aromática verde que casi siempre acompaña a los platos como decoración.",
+        "Se encuentra en versión de hoja crespa o lisa, y tiene mucha vitamina C.",
+        "Los antiguos griegos la ofrecían en coronas a los muertos."
+      ]
+    },
+    {
+      "word": "Cilantro (hierba de hoja parecida al perejil pero de sabor cítrico)",
+      "hints": [
+        "Hierba aromática muy usada en la cocina mexicana y asiática, de olor intenso.",
+        "Sus semillas, llamadas coriandro, tienen un gusto muy distinto a las hojas.",
+        "Hay personas que lo perciben con un gusto jabonoso, por una variante genética."
+      ]
+    },
+    {
+      "word": "Menta (planta aromática de hoja verde y frescor característico)",
+      "hints": [
+        "Planta aromática de hojas dentadas, muy usada en infusiones y postres.",
+        "Contiene mentol, un compuesto que produce sensación de frío en la boca.",
+        "Es un híbrido natural de dos especies, y sus variedades difieren en olor y color."
+      ]
+    },
+    {
+      "word": "Hierbabuena (variedad de menta más suave, para mojitos o té)",
+      "hints": [
+        "Variedad aromática de hojas suaves, muy usada para infusiones y bebidas frescas.",
+        "Su olor es más dulce que el de otras especies de la familia de las labiadas.",
+        "Tiene un nombre tradicional en la cocina española y se usa en bebidas de verano."
+      ]
+    },
+    {
+      "word": "Salvia (arbustillo de hoja aterciopelada y sabor amargo, para carnes)",
+      "hints": [
+        "Arbusto de hojas grisáceas y suaves, con una fama medicinal muy antigua.",
+        "Se usa para dar aroma a asados y guisos de cerdo.",
+        "Su nombre latino proviene del verbo salvar, por sus supuestas propiedades curativas."
+      ]
+    },
+    {
+      "word": "Ruda (planta de olor fuerte, usada en ensaladas con moderación)",
+      "hints": [
+        "Planta de hojas azuladas con un aroma muy penetrante y amargo.",
+        "Tiene propiedades irritantes para la piel, por lo que se manipula con cuidado.",
+        "En la Edad Media se usaba como remedio y se ponía en las puertas contra el mal de ojo."
+      ]
+    },
+    {
+      "word": "Girasol (planta de flor amarilla que sigue al sol, produce pipas)",
+      "hints": [
+        "Planta de gran flor amarilla que da semillas para aceite y pasatiempos.",
+        "Sus cabezas giran hacia el sol durante el día, aunque de adultas se fijan hacia el este.",
+        "Su aceite es uno de los más usados en la cocina mundial, extraído de sus semillas."
+      ]
+    },
+    {
+      "word": "Amapola (flor roja de pétalos frágiles que crece en campos de cereal)",
+      "hints": [
+        "Flor silvestre de color rojo intenso que aparece en los campos de trigo.",
+        "Sus semillas son negras y pequeñas, y se usan en repostería.",
+        "De algunas especies se extraen sustancias medicinales, y otras son ilícitas."
+      ]
+    },
+    {
+      "word": "Margarita (flor blanca con centro amarillo, típica de prados)",
+      "hints": [
+        "Flor de pétalos blancos y disco central amarillo, muy común en el campo.",
+        "Sus pétalos se deshojan al decir sí o no en un juego popular.",
+        "Su nombre griego significa perla, por el brillo de sus pétalos."
+      ]
+    },
+    {
+      "word": "Rosa (flor de tallo espinoso y pétalos aterciopelados de varios colores)",
+      "hints": [
+        "Flor clásica de jardín, símbolo del amor y de muchas culturas.",
+        "Existen miles de cultivares, y su aroma varía mucho según la especie.",
+        "En la Antigua Roma se usaban sus hojas para perfumar baños y banquetes."
+      ]
+    },
+    {
+      "word": "Tulipán (flor bulbosa de colores vivos, símbolo de los Países Bajos)",
+      "hints": [
+        "Flor de forma de copa, muy asociada a los campos de Holanda en primavera.",
+        "Algunos ejemplares llegaron a costar más que una casa en el siglo XVII.",
+        "Su fiebre comercial en Ámsterdam del siglo XVII se conoce como una de las primeras burbujas económicas."
+      ]
+    },
+    {
+      "word": "Orquídea (flor exótica de formas y colores diversos, muy decorativa)",
+      "hints": [
+        "Flor tropical de gran belleza y formas muy variadas, muy apreciada como planta de interior.",
+        "Existen más de veinte mil especies, y muchas son epífitas que viven sobre árboles.",
+        "Su fruto produce la vainilla, un condimento obtenido de una especie de este grupo."
+      ]
+    },
+    {
+      "word": "Lirio (flor de seis pétalos, blanca o naranja, asociada a la pureza)",
+      "hints": [
+        "Flor de tallo alto y pétalos llamativos, símbolo de la realeza en Francia.",
+        "Sus tépalos tienen seis piezas, y el polen de algunas especies mancha la ropa.",
+        "Aparece en el escudo heráldico de una casa real europea desde el siglo XII."
+      ]
+    },
+    {
+      "word": "Clavel (flor de pétalos rizados muy popular en España)",
+      "hints": [
+        "Flor de tallo recto y muchos pétalos, muy usada en ramos y ofrendas.",
+        "Sus bordes se ondulan y existen variedades de muchos colores.",
+        "Su nombre procede de la palabra clavo, por la forma de sus hojas en punta."
+      ]
+    },
+    {
+      "word": "Buganvilla (planta trepadora de brácteas color magenta, típica de clima cálido)",
+      "hints": [
+        "Planta trepadora de flores vistosas, muy común en jardines de climas cálidos.",
+        "Lo que parecen pétalos son en realidad hojas modificadas que rodean la flor.",
+        "Su nombre rinde homenaje a Louis de Bougainville, navegante francés del siglo XVIII."
+      ]
+    }
+  ]
+}

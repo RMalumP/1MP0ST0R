@@ -1,0 +1,838 @@
+{
+  "id": "HARRY_POTTER",
+  "name": "HARRY_POTTER",
+  "words": [
+    {
+      "word": "Harry Potter (protagonista, el niño que sobrevivió)",
+      "hints": [
+        "Joven mago de gafas redondas y cicatriz en forma de rayo, héroe de la saga.",
+        "Muchacho huérfano criado por unos parientes, que descubre que es un mago famoso.",
+        "Creado por J. K. Rowling, su historia comienza en el número cuatro de Privet Drive."
+      ]
+    },
+    {
+      "word": "Hermione Granger (amiga inteligente hija de muggles)",
+      "hints": [
+        "Bruja aplicada y estudiosa, siempre con los libros bajo el brazo, y compañera de aventuras.",
+        "Alumna de Gryffindor que destaca por sus notas, nacida de padres no magos.",
+        "Brillante y decidida, es célebre por su pasión por los libros y la defensa de los elfos."
+      ]
+    },
+    {
+      "word": "Ron Weasley (mejor amigo pelirrojo de la familia Weasley)",
+      "hints": [
+        "Amigo de cabello rojo y fiel compañero, con una rata llamada Scabbers.",
+        "Miembro de una gran prole de magos con muchos hermanos y una varita rota en el segundo libro.",
+        "Su varita se rompió en un viaje en coche y su padre trabajaba en el Ministerio."
+      ]
+    },
+    {
+      "word": "Albus Dumbledore (director de Hogwarts, líder de la Orden del Fénix)",
+      "hints": [
+        "Mago de larga barba y gafas de media luna, máximo responsable de un famoso castillo.",
+        "Anciano mago que dirige el colegio de magia más famoso de Escocia y encabeza una resistencia.",
+        "Su apellido es un término inglés antiguo para el abejorro, y es famoso por su sabiduría."
+      ]
+    },
+    {
+      "word": "Severus Snape (profesor de Pociones, doble agente)",
+      "hints": [
+        "Profesor severo de pociones, de mirada fría y capa negra, con un pasado misterioso.",
+        "Docente de una asignatura de elixires en el castillo, que parece antipático y oculta algo.",
+        "Su lealtad es uno de los grandes enigmas de la saga, y su mirada revela un amor no correspondido."
+      ]
+    },
+    {
+      "word": "Lord Voldemort (Tom Riddle, villano principal)",
+      "hints": [
+        "Mago tenebroso que quiere dominar el mundo mágico y cuyo nombre muchos temen pronunciar.",
+        "Antiguo alumno de Slytherin que se dio a conocer con un nombre anagrama de su apellido.",
+        "Quiso fragmentar su alma en varios objetos para alcanzar la inmortalidad."
+      ]
+    },
+    {
+      "word": "Draco Malfoy (rival de Harry, casa Slytherin)",
+      "hints": [
+        "Joven de cabello muy rubio y actitud altiva, enemigo del protagonista en el colegio.",
+        "Estudiante de la casa de la astucia que se mofa de los de origen humilde.",
+        "Su padre pertenece a un grupo de partidarios de un lord tenebroso, y él tiene un papel importante."
+      ]
+    },
+    {
+      "word": "Rubeus Hagrid (guardabosques de Hogwarts, medio gigante)",
+      "hints": [
+        "Guardián de un bosque cercano a un castillo, de gran tamaño y gran corazón.",
+        "Cuidador de criaturas mágicas con una cabaña cerca del lago y un perro llamado Fang.",
+        "Su mezcla de ascendencia da cuenta de su estatura, y fue expulsado del colegio en su juventud."
+      ]
+    },
+    {
+      "word": "Sirius Black (padrino de Harry, animago canino)",
+      "hints": [
+        "Padrino del protagonista, que fue encarcelado injustamente y puede transformarse en un perro.",
+        "Antiguo prisionero de una cárcel de dementores, que se transforma en un gran perro negro.",
+        "Miembro de una familia de sangre pura que se rebeló contra su casa y se fugó de Azkaban."
+      ]
+    },
+    {
+      "word": "Remus Lupin (profesor de Defensa, hombre lobo)",
+      "hints": [
+        "Profesor amable y discreto que oculta un secreto que cambia con la luna llena.",
+        "Maestro de un curso de magia contra las artes oscuras, cuya enfermedad aparece con la luna.",
+        "Mago de ascendencia licántropa, perseguido por su condición, y amigo de los merodeadores."
+      ]
+    },
+    {
+      "word": "Neville Longbottom (amigo valiente, mata a Nagini)",
+      "hints": [
+        "Compañero torpe al principio que se vuelve muy valiente en la batalla final.",
+        "Alumno de la casa del valor, de pocas dotes al inicio, que acaba enfrentándose a una serpiente.",
+        "Su nombre aparece en la profecía y, al final, corta la cabeza de una criatura con una espada."
+      ]
+    },
+    {
+      "word": "Luna Lovegood (estudiante excéntrica de Ravenclaw)",
+      "hints": [
+        "Joven de gafas que parecen de corcho y que cree en criaturas que nadie ve.",
+        "Alumna de la casa del águila, muy soñadora, que publica una revista de cotilleos.",
+        "Su padre dirige una publicación curiosa, y ella cree en animales extraños como los nargles."
+      ]
+    },
+    {
+      "word": "Ginny Weasley (hermana de Ron, futura esposa de Harry)",
+      "hints": [
+        "Pelirroja de la familia y amiga del protagonista, que acaba casándose con él.",
+        "Menor de los hijos de una familia de magos, que tuvo un diario con sorpresas.",
+        "Protagonizó una trama con un diario encantado en el segundo libro, que escondía un antiguo espíritu."
+      ]
+    },
+    {
+      "word": "Fred Weasley (gemelo bromista, muere en la batalla)",
+      "hints": [
+        "Uno de los gemelos más divertidos, con tiendas de bromas y un humor inagotable.",
+        "Hermano de un dúo de comediantes que abrió una tienda de artículos cómicos, y cuyo final es triste.",
+        "En la última gran lucha, sufrió una pérdida que marcó a toda su familia de magos."
+      ]
+    },
+    {
+      "word": "George Weasley (gemelo bromista, pierde una oreja)",
+      "hints": [
+        "Gemelo de carácter alegre que perdió una parte de su rostro en una explosión.",
+        "Hermano de una pareja de inventores, con una tienda y un humor incansable.",
+        "Su tienda de artículos de broma en Londres, creada con su hermano, es un referente del mundo mágico."
+      ]
+    },
+    {
+      "word": "Molly Weasley (madre de los Weasley, mata a Bellatrix)",
+      "hints": [
+        "Madre de una numerosa familia de magos, con un carácter fuerte y muy protector.",
+        "Mujer que defiende a sus hijos con firmeza y que en una batalla se enfrentó a una rival.",
+        "Vence en un duelo final a una mortífaga, cuando alguien amenaza a su familia."
+      ]
+    },
+    {
+      "word": "Arthur Weasley (padre obsesionado con los muggles)",
+      "hints": [
+        "Padre de familia que trabaja en el Ministerio y colecciona objetos de la vida cotidiana.",
+        "Empleado del Ministerio que siente una fascinación enorme por los aparatos de los no magos.",
+        "Funcionario con una colección de enchufes y radios, que se interesa por la tecnología de los humanos."
+      ]
+    },
+    {
+      "word": "Bellatrix Lestrange (mortífaga, asesina de Sirius)",
+      "hints": [
+        "Mortífaga leal a Voldemort, de mirada enloquecida y cabello oscuro y rizado.",
+        "Bruja de la familia Black, muy fanática, que cometió un crimen contra un pariente.",
+        "Antigua alumna de Slytherin, es conocida por su risa y por su duelo final con una madre."
+      ]
+    },
+    {
+      "word": "Peter Pettigrew (Colagusano, traidor)",
+      "hints": [
+        "Antiguo amigo de los merodeadores que traicionó a sus compañeros y se disfrazó de rata.",
+        "Compañero de escuela que se convirtió en roedor para ocultarse durante años.",
+        "Tiene una mano de metal tras su acto final y su nombre se asocia al fracaso de la amistad."
+      ]
+    },
+    {
+      "word": "Minerva McGonagall (profesora de Transfiguración)",
+      "hints": [
+        "Profesora estricta de transformaciones, que dirige una casa del castillo con gran autoridad.",
+        "Docente severa que se convierte en gato, y jefa de una casa del colegio.",
+        "Escocesa de carácter firme, que lidera la casa del valor y se convierte en directora."
+      ]
+    },
+    {
+      "word": "Dolores Umbridge (subsecretaria del Ministerio, profesora tiránica)",
+      "hints": [
+        "Funcionaria de rosa chillón, con gatos de porcelana, que impone normas muy estrictas.",
+        "Funcionaria de carácter dulce y cruel, con una voz empalagosa, que domina el colegio.",
+        "Lleva un vestido de color rosa y una voz empalagosa, y sus castigos son demasiado severos."
+      ]
+    },
+    {
+      "word": "Cedric Diggory (estudiante de Hufflepuff, muere en el torneo)",
+      "hints": [
+        "Joven campeón de una casa leal y amable, cuya muerte impacta al protagonista.",
+        "Alumno de la casa del tejón, querido por todos, que alcanza la gloria y cae en la competencia.",
+        "Su final se produce en un cementerio, tras tocar un traslador que lo arrastra a una trampa."
+      ]
+    },
+    {
+      "word": "Fleur Delacour (campeona de Beauxbatons)",
+      "hints": [
+        "Joven de cabello plateado y gran elegancia, representante de una escuela francesa.",
+        "Tiene sangre de veela por parte de su abuela, y compite en un certamen de magia.",
+        "Destaca por su encanto, y su ascendencia de criatura mágica salió a la luz en el torneo."
+      ]
+    },
+    {
+      "word": "Viktor Krum (campeón de Durmstrang, buscador)",
+      "hints": [
+        "Jugador búlgaro de quidditch, famoso por atrapar la snitch con gran rapidez.",
+        "Atleta de una escuela del norte de Europa, con gran destreza en el vuelo y pocas palabras.",
+        "Es un jugador internacional que aparece en el Mundial de quidditch y a quien Hermione quiso bien."
+      ]
+    },
+    {
+      "word": "Horace Slughorn (profesor de Pociones, coleccionista)",
+      "hints": [
+        "Antiguo profesor de pociones que colecciona personas famosas y les pide recuerdos.",
+        "Docente gordito y de bigote poblado, que reúne amigos ilustres en su despacho.",
+        "Guarda en su memoria un recuerdo importante, y busca recuperar el talento de sus antiguos alumnos."
+      ]
+    },
+    {
+      "word": "Narcisa Malfoy (madre de Draco, salva a Harry)",
+      "hints": [
+        "Mujer elegante y de carácter reservado, que oculta una valiente lealtad.",
+        "Esposa de un poderoso mago, que miente para proteger a su hijo y ayuda al protagonista.",
+        "Su mentira al señor tenebroso sirve para proteger a su hijo, en la última parte de la saga."
+      ]
+    },
+    {
+      "word": "Lucius Malfoy (padre de Draco, mortífago)",
+      "hints": [
+        "Padre de un joven rubio, adinerado y muy arrogante, que sirve a un poderoso villano.",
+        "Hombre de negocios elegante que tiene un bastón con serpiente y se codea con el poder.",
+        "Tuvo un papel importante en el ministerio y su bastón con cabeza de serpiente es famoso."
+      ]
+    },
+    {
+      "word": "Kingsley Shacklebolt (auror, Ministro de Magia)",
+      "hints": [
+        "Auror de piel oscura y voz profunda, que llega a dirigir el gobierno mágico.",
+        "Oficial de la policía de magos, de gran corpulencia y lealtad, que termina al frente del gobierno.",
+        "Miembro de la orden que lucha contra el villano, y luego se convierte en líder del gobierno."
+      ]
+    },
+    {
+      "word": "Gilderoy Lockhart (profesor engreído, pierde la memoria)",
+      "hints": [
+        "Autor de libros de autoayuda mágica y profesor de Defensa muy presumido, con una sonrisa perfecta.",
+        "Escritor famoso por sus aventuras inventadas, que olvida sus hazañas tras un accidente.",
+        "Su sonrisa perfecta y sus libros de presunta valentía le dieron fama, hasta que se descubrió su farsa."
+      ]
+    },
+    {
+      "word": "Quirinus Quirrell (profesor de Defensa, poseído por Voldemort)",
+      "hints": [
+        "Profesor nervioso con turbante, que oculta en su cuerpo a un villano tenebroso.",
+        "Docente tartamudo que lleva un turbante y en su interior alberga un espíritu maligno.",
+        "Su nerviosismo tenía un motivo oculto, pues compartía su cabeza con una sombra tenebrosa."
+      ]
+    },
+    {
+      "word": "Oliver Wood (capitán de Quidditch de Gryffindor)",
+      "hints": [
+        "Capitán obsesivo del equipo de un deporte aéreo, con un gran sentido de la estrategia.",
+        "Jugador que dirige a su equipo en la escoba con tácticas de precisión y disciplina.",
+        "Su obsesión con la victoria le lleva a diseñar entrenamientos estrictos, con la copa como meta."
+      ]
+    },
+    {
+      "word": "Cho Chang (buscadora de Ravenclaw, primer amor de Harry)",
+      "hints": [
+        "Joven asiática de la casa del águila, muy hábil en el quidditch y con un primer amor.",
+        "Compañera de vuelo que se siente atraída por el protagonista, tras un torneo.",
+        "Estudiante asiática de gran talento en la escoba, que tuvo un romance con el jugador más famoso."
+      ]
+    },
+    {
+      "word": "Cornelius Fudge (Ministro de Magia incompetente)",
+      "hints": [
+        "Político del gobierno mágico que niega el regreso del villano y pierde el cargo.",
+        "Responsable del gobierno que prefiere ignorar las amenazas y mantener su puesto.",
+        "Su cargo lo llevó a comprar la lealtad de la prensa y a ocultar la verdad."
+      ]
+    },
+    {
+      "word": "Rufus Scrimgeour (Ministro después de Fudge, asesinado)",
+      "hints": [
+        "Líder del gobierno mágico tras otro ministro, que muere a manos de los mortífagos.",
+        "Titular de la cartera de magia, de carácter firme, que cae en una emboscada.",
+        "Fue el sucesor de un político incompetente y murió poco tiempo tras asumir el cargo."
+      ]
+    },
+    {
+      "word": "Pomona Sprout (profesora de Herbología, directora de Hufflepuff)",
+      "hints": [
+        "Profesora de plantas mágicas, de carácter afable y regordete, que cuida invernaderos.",
+        "Docente de cultivos del castillo que dirige una casa de tejones con cariño.",
+        "Tiene un fuerte vínculo con las plantas y es una de las líderes de la casa de la lealtad."
+      ]
+    },
+    {
+      "word": "Filius Flitwick (profesor de Encantamientos, director de Ravenclaw)",
+      "hints": [
+        "Profesor muy bajito que enseña hechizos y dirige una casa de águilas.",
+        "Docente de pequeña estatura y de voz aguda, que enseña conjuros y da clases de duelo.",
+        "Experto en conjuros, su pequeño tamaño es una broma recurrente entre los alumnos."
+      ]
+    },
+    {
+      "word": "Argus Filch (conservador de Hogwarts, escupe)",
+      "hints": [
+        "Conserje gruñón que vigila a los alumnos y tiene una gata llamada Señora Norris.",
+        "Vigilante cascarrabias del castillo, con debilidad por los castigos y los sermones.",
+        "Persigue a los alumnos con su gata y está obsesionado con las normas y las sanciones."
+      ]
+    },
+    {
+      "word": "Madame Hooch (profesora de vuelo en escoba)",
+      "hints": [
+        "Árbitra y profesora de escoba, de carácter estricto, en el colegio de magia.",
+        "Instructora de un deporte aéreo del colegio, con silbato y mucha disciplina.",
+        "Es la encargada de enseñar a volar a los estudiantes de primer año en el colegio."
+      ]
+    },
+    {
+      "word": "Madame Pomfrey (enfermera de Hogwarts)",
+      "hints": [
+        "Sanadora del castillo que atiende las heridas de los alumnos con eficacia.",
+        "Encargada de la sala de cuidados, con remedios para magullones y huesos rotos.",
+        "Su especialidad es curar las lesiones de los escolares, y tiene pociones para cualquier cosa."
+      ]
+    },
+    {
+      "word": "Winky (elfo doméstico de los Crouch)",
+      "hints": [
+        "Elfa que sirve a una familia noble y que se entristece cuando pierde a sus amos.",
+        "Criatura servil que pierde el sentido tras un error grave y ama con fidelidad a sus dueños.",
+        "Sirvienta de un ministro que sufre por la liberación de su amo, en el cuarto libro."
+      ]
+    },
+    {
+      "word": "Kreacher (elfo de los Black, luego de Harry)",
+      "hints": [
+        "Elfo doméstico gruñón y de orejas enormes, que sirve a una familia antigua.",
+        "Criatura servil de carácter agrio, que sufre por sus amos y termina cambiando de lealtad.",
+        "Su lealtad oscila entre dos familias, y termina ayudando a sus amos en la última batalla."
+      ]
+    },
+    {
+      "word": "Hedwig (lechuza de Harry, blanca)",
+      "hints": [
+        "Ave nocturna de plumaje claro que entrega las cartas de su amo.",
+        "Ave de plumas níveas y fiel mensajera, que siempre vuelve a su dueño.",
+        "Mensajera que murió en la séptima entrega, dejando un vacío enorme en el protagonista."
+      ]
+    },
+    {
+      "word": "Buckbeak (hipogrifo, mascota de Hagrid)",
+      "hints": [
+        "Criatura mitad águila y mitad caballo, de plumas grises y gran orgullo.",
+        "Animal alado con garras y pico, que exige una reverencia antes de acercarse.",
+        "Tras atacar a un alumno, es juzgado y condenado, aunque después logra escapar."
+      ]
+    },
+    {
+      "word": "Norberto (dragón noruego, luego Norberta)",
+      "hints": [
+        "Dragón pequeño que se incuba en una cabaña y que termina en una reserva en Rumanía.",
+        "Criatura de fuego que nace en una cabaña y que más tarde viaja a un santuario lejano.",
+        "Hagrid lo cría a escondidas en su cabaña, en una trama que se resuelve con un viaje."
+      ]
+    },
+    {
+      "word": "Nagini (serpiente de Voldemort, horrocrux)",
+      "hints": [
+        "Serpiente grande y leal que acompaña a un villano y que tiene un papel oscuro.",
+        "Reptil gigante que sirve de guardiana a un ser maligno, y cuyo final es trágico.",
+        "Ser que mantiene con vida un fragmento del alma de su amo, y cuyo fin llega en la batalla final."
+      ]
+    },
+    {
+      "word": "El Sombrero Seleccionador (sombrero que asigna casas)",
+      "hints": [
+        "Gorro mágico que decide a qué casa pertenece cada alumno al llegar al colegio.",
+        "Prenda parlante que reparte a los nuevos estudiantes entre los cuatro grupos del castillo.",
+        "Hablando en voz alta, puede leer la mente y decidir en pocos segundos el destino de cada niño."
+      ]
+    },
+    {
+      "word": "Capa de invisibilidad (reliquia de los tres hermanos)",
+      "hints": [
+        "Prenda mágica que vuelve invisible a quien la lleva, con un brillo plateado.",
+        "Manto que oculta al portador de la vista ajena, según un cuento sobre tres figuras.",
+        "Uno de los objetos de la leyenda de la muerte, que se transmite entre generaciones."
+      ]
+    },
+    {
+      "word": "Varita de saúco (varita más poderosa, reliquia)",
+      "hints": [
+        "Varita legendaria que, según el cuento, nunca es derrotada por otra.",
+        "Arma de madera de árbol que sólo obedece a su dueño verdadero, con gran potencia.",
+        "Un objeto de la leyenda que pasa de un mago a otro, y quien la posee es invencible."
+      ]
+    },
+    {
+      "word": "Piedra de la resurrección (reliquia, trae sombras de muertos)",
+      "hints": [
+        "Gema que permite ver a personas fallecidas durante un instante, con forma de guijarro.",
+        "Objeto legendario que hace aparecer las almas de los difuntos, aunque no son reales.",
+        "Uno de los tres objetos de un cuento, que permite llamar a los que ya no están."
+      ]
+    },
+    {
+      "word": "Mapa del Merodeador (mapa mágico de Hogwarts)",
+      "hints": [
+        "Pergamino que muestra a todos los que se mueven por el colegio, con nombres en tinta.",
+        "Plano encantado que muestra en tiempo real dónde están las personas en el castillo.",
+        "Lo crearon cuatro jóvenes de la escuela, y se activa al decir una frase con varita."
+      ]
+    },
+    {
+      "word": "Hogwarts (escuela de magia y hechicería)",
+      "hints": [
+        "Colegio de magia ubicado en un castillo de Escocia, con torres y escaleras móviles.",
+        "Internado al que acuden jóvenes con varita, en lo alto de un castillo escocés, rodeado de lagos.",
+        "Su edificio principal tiene un techo encantado y pasillos que cambian de lugar."
+      ]
+    },
+    {
+      "word": "Gringotts (banco de magos)",
+      "hints": [
+        "Entidad financiera del mundo mágico, custodiada por criaturas de orejas puntiagudas.",
+        "Edificio blanco de Londres donde se guardan tesoros en bóvedas protegidas.",
+        "Lo custodian seres de rostros afilados que cuidan la fortuna de las familias."
+      ]
+    },
+    {
+      "word": "El Callejón Diagon (calle comercial mágica)",
+      "hints": [
+        "Zona comercial del mundo mágico, con tiendas de varitas y escobas en Londres.",
+        "Lugar de compras para magos, lleno de tiendas de chucherías y de ingredientes raros.",
+        "Se accede desde un pub a través de un muro de ladrillos que se abre con una varita."
+      ]
+    },
+    {
+      "word": "El Ministerio de Magia (gobierno mágico británico)",
+      "hints": [
+        "Institución que controla a los magos del Reino Unido, con sede en Londres.",
+        "Órganos de la administración del mundo de los magos donde trabajan los aurores y funcionarios.",
+        "Organismo que regula la vida de los magos y tiene departamentos de justicia y de transporte."
+      ]
+    },
+    {
+      "word": "Azkaban (prisión mágica custodiada por dementores)",
+      "hints": [
+        "Penal situado en el mar, en el que los presos sufren con criaturas que chupan la alegría.",
+        "Cárcel sobre una isla rodeada de agua, con guardias de capucha y aspecto frío.",
+        "Su nombre se ha vuelto sinónimo de encierro, pues en sus celdas se mantienen a los condenados."
+      ]
+    },
+    {
+      "word": "El Expreso de Hogwarts (tren con andén 9¾)",
+      "hints": [
+        "Tren de color rojo que lleva a los alumnos al colegio desde Londres cada septiembre.",
+        "Locomotora que sale de una estación oculta y lleva a los estudiantes a su escuela.",
+        "Parte cada año desde un punto de una gran terminal londinense que pocos pueden ver."
+      ]
+    },
+    {
+      "word": "Andén 9¾ (andén oculto en la estación King's Cross)",
+      "hints": [
+        "Plataforma secreta que solo se ve atravesando una pared de cierto lugar de Londres.",
+        "Punto de acceso a un tren mágico, al que se entra cruzando un muro de ladrillos.",
+        "Se halla en una gran terminal londinense, y para llegar hay que empujar una pared con el carro."
+      ]
+    },
+    {
+      "word": "Quidditch (deporte mágico con cuatro pelotas)",
+      "hints": [
+        "Deporte de escobas con siete jugadores por equipo y varias bolas en juego.",
+        "Juego de vuelo con un balón que se lanza entre aros y una pequeña bola dorada.",
+        "Lo juegan los alumnos en el aire sobre el campo, con golpeadores que intentan derribar al rival."
+      ]
+    },
+    {
+      "word": "Torneo de los Tres Magos (competición entre escuelas)",
+      "hints": [
+        "Certamen en el que tres escuelas compiten con pruebas peligrosas, con un trofeo de oro.",
+        "Certamen internacional con tres pruebas mortales y un cáliz final que puede terminar en tragedia.",
+        "Certamen internacional en el que se enfrentan colegios de magia, con un premio muy codiciado."
+      ]
+    },
+    {
+      "word": "La Cámara de los Secretos (lugar oculto de Salazar Slytherin)",
+      "hints": [
+        "Sala escondida bajo el colegio, creada por un fundador y que contiene un monstruo.",
+        "Recinto reservado del castillo que solo abre un heredero con habilidad de hablar con serpientes.",
+        "Se abrió dos veces en el colegio, y en su interior vive una gran serpiente."
+      ]
+    },
+    {
+      "word": "El cáliz de fuego (objeto que elige campeones)",
+      "hints": [
+        "Copa que escoge a los participantes de un torneo, situada en una sala oscura.",
+        "Recipiente encantado al que se lanzan papeles para elegir a los contendientes de la competición.",
+        "Su magia se activa tras una línea de edad, y decide quién participará en el certamen."
+      ]
+    },
+    {
+      "word": "El Pensadero (receptáculo de recuerdos)",
+      "hints": [
+        "Recipiente de piedra con un líquido plateado en el que se guardan recuerdos.",
+        "Cuenco donde se almacenan memorias que luego se pueden revisar.",
+        "Sirve para revivir escenas del pasado, y el protagonista lo usa para ver las memorias de otros."
+      ]
+    },
+    {
+      "word": "Horrocrux (objeto con fragmento de alma)",
+      "hints": [
+        "Objeto en el que alguien esconde una parte de su alma para vivir para siempre.",
+        "Pieza mágica que guarda un trozo del espíritu de un villano, protegida con un hechizo.",
+        "Creado por un mago oscuro para alcanzar la inmortalidad, pero que se puede destruir con armas especiales."
+      ]
+    },
+    {
+      "word": "Mortífagos (seguidores de Voldemort)",
+      "hints": [
+        "Partidarios de un mago tenebroso que se marcan con un tatuaje en el brazo.",
+        "Fieles de un villano que llevan máscaras y participan en ataques contra enemigos del mundo mágico.",
+        "Grupo de magos fanáticos, con un símbolo de calavera y serpiente en el cielo."
+      ]
+    },
+    {
+      "word": "La Orden del Fénix (organización contra Voldemort)",
+      "hints": [
+        "Grupo secreto de magos que lucha contra un villano y que combate desde las sombras.",
+        "Sociedad de resistencia reunida por un director, con reuniones en secreto en un cuartel.",
+        "Cuartel general de luchadores que se reunieron para frenar el ascenso de un mago oscuro."
+      ]
+    },
+    {
+      "word": "Poción multijugos (cambia la apariencia)",
+      "hints": [
+        "Brebaje que permite adoptar el aspecto de otra persona durante un rato.",
+        "Bebida que transforma a quien la toma, con un ingrediente que procede de la persona copiada.",
+        "Requiere un ingrediente de la persona que se quiere imitar, y su efecto tiene un límite de tiempo."
+      ]
+    },
+    {
+      "word": "Sortilegio Expecto Patronum (protege de los dementores)",
+      "hints": [
+        "Hechizo que invoca un animal luminoso capaz de ahuyentar criaturas oscuras.",
+        "Encantamiento de luz que toma forma de animal y repele a los seres que dan miedo.",
+        "Es un conjuro de nivel avanzado, cuyo animal guardián depende de la personalidad del lanzador."
+      ]
+    },
+    {
+      "word": "Hechizo Avada Kedavra (maldición asesina)",
+      "hints": [
+        "Maldición mortal que produce un destello verde y que no tiene contra.",
+        "Conjuro que provoca la muerte instantánea, usado por los seguidores del villano.",
+        "Conjuro prohibido que dejó huella en la saga y cuyo efecto es irreversible."
+      ]
+    },
+    {
+      "word": "Hechizo Crucio (maldición del dolor)",
+      "hints": [
+        "Maldición que provoca un dolor insoportable a quien la recibe.",
+        "Conjuro que tortura a la víctima con un sufrimiento intenso, usado por los mortífagos.",
+        "Una de las tres artes imperdonables, que se castiga severamente en el mundo mágico."
+      ]
+    },
+    {
+      "word": "Hechizo Imperio (control mental)",
+      "hints": [
+        "Maldición que domina la voluntad de otra persona y la obliga a obedecer.",
+        "Encantamiento que somete la mente del afectado, de modo que actúa sin querer.",
+        "Una de las tres artes prohibidas, capaz de convertir a alguien en un títere."
+      ]
+    },
+    {
+      "word": "Hechizo Lumos (luz en la varita)",
+      "hints": [
+        "Conjuro sencillo que enciende la punta de la varita para iluminar la oscuridad.",
+        "Conjuro básico que produce un resplandor en el extremo del palo mágico.",
+        "Lo aprenden los alumnos de primer curso, y su resplandor es útil en pasillos oscuros."
+      ]
+    },
+    {
+      "word": "Hechizo Alohomora (abre cerraduras)",
+      "hints": [
+        "Conjuro que abre puertas cerradas sin necesidad de llaves.",
+        "Encantamiento que libera un cerrojo con una palabra, muy útil para escapar.",
+        "Se usa con la varita apuntando al cerrojo, y es muy popular entre los estudiantes."
+      ]
+    },
+    {
+      "word": "Hechizo Wingardium Leviosa (hace flotar objetos)",
+      "hints": [
+        "Conjuro que eleva y mueve cosas en el aire con un movimiento de varita.",
+        "Encantamiento que hace levitar una pluma o un libro con un gesto suave.",
+        "Se pronuncia con un movimiento preciso, y los alumnos lo practican con plumas en clase."
+      ]
+    },
+    {
+      "word": "Hechizo Expelliarmus (desarma al oponente)",
+      "hints": [
+        "Conjuro que hace volar la varita del rival y lo deja sin arma.",
+        "Encantamiento que aparta la varita del adversario con un destello.",
+        "Es uno de los primeros conjuros de defensa que aprenden los alumnos del colegio."
+      ]
+    },
+    {
+      "word": "Boggart (criatura que toma la forma del miedo)",
+      "hints": [
+        "Ser que cambia de aspecto según lo que más temes, y que se vence con la risa.",
+        "Monstruo escondido en armarios y baúles, que adopta la figura de lo que más asusta.",
+        "Se enfrenta con el encantamiento Riddikulus, que lo hace reír con una imagen cómica."
+      ]
+    },
+    {
+      "word": "Dementor (criatura que chupa la felicidad)",
+      "hints": [
+        "Ser oscuro con capucha que custodia la cárcel de magos y absorbe las emociones.",
+        "Ser encapuchado que provoca frío y desesperanza, y se alimenta de la alegría de la gente.",
+        "Su presencia hace revivir recuerdos dolorosos, y solo un hechizo de luz los aleja."
+      ]
+    },
+    {
+      "word": "Elfo doméstico (especie mágica servil, como Dobby)",
+      "hints": [
+        "Criatura de orejas grandes que sirve a una familia mágica, a cambio de ropa.",
+        "Ser pequeño que obedece órdenes de sus amos y solo es liberado al recibir una prenda.",
+        "Su libertad requiere recibir ropa, lo que los vuelve prisioneros de un sistema desigual."
+      ]
+    },
+    {
+      "word": "Fénix (ave de Dumbledore, Fawkes, que revive)",
+      "hints": [
+        "Ave de fuego que renace de sus cenizas y cuyas lágrimas curan heridas.",
+        "Pájaro dorado que se incendia y vuelve a la vida, con plumas de gran poder curativo.",
+        "Su pluma también forma parte de varitas, y su canto se oye en el momento de la muerte."
+      ]
+    },
+    {
+      "word": "Trol (criatura grande y torpe)",
+      "hints": [
+        "Ser enorme de piel gruesa que aparece en los pasillos de un colegio de magia.",
+        "Monstruo de gran tamaño y poca inteligencia que causa destrozos en los lavabos.",
+        "Monstruo que irrumpe en el colegio durante una fiesta y lleva un garrote."
+      ]
+    },
+    {
+      "word": "Sierpe cornuda (dragón usado en el Torneo)",
+      "hints": [
+        "Dragón de cuernos gruesos que aparece en la primera prueba del certamen.",
+        "Reptil volador de escamas oscuras, enfrentado a un joven en una prueba de fuego.",
+        "Es el primero de los desafíos de un certamen de magos, en el que hay que vencer a una bestia."
+      ]
+    },
+    {
+      "word": "Basilisco (serpiente gigante de la Cámara Secreta)",
+      "hints": [
+        "Serpiente monumental que tiene la mirada mortal y que ataca desde las tuberías.",
+        "Reptil legendario que mata con la vista y que se oculta en las cañerías del castillo.",
+        "Su mirada es letal, por lo que quien la mira directamente muere."
+      ]
+    },
+    {
+      "word": "Acromántula (araña gigante, Aragog)",
+      "hints": [
+        "Araña enorme que habita en el Bosque Prohibido y que habla y teje telas gigantes.",
+        "Arácnido de gran tamaño, criado en un bosque sombrío, con una colonia de su propia especie.",
+        "Vive en colonias y su líder es un ejemplar muy longevo que habla con Hagrid."
+      ]
+    },
+    {
+      "word": "Thestral (caballo alado visible solo tras ver la muerte)",
+      "hints": [
+        "Criatura de aspecto esquelético que tira de los carruajes del colegio y solo se ve con cierta experiencia.",
+        "Ser de alas oscuras que puede verse solo tras presenciar un fallecimiento.",
+        "Quien ha visto morir a alguien puede percibirlo; su aspecto es el de una criatura con alas de murciélago."
+      ]
+    },
+    {
+      "word": "Pufinho (criatura peluda y dócil)",
+      "hints": [
+        "Animal esférico con mucho pelo y muy cariñoso, que suele tenerse como mascota.",
+        "Ser de pelo abundante y suave, que ronronea y se deja acariciar por los niños.",
+        "Mascota mágica de pelo abundante, ligada a los alumnos que buscan un animal de compañía."
+      ]
+    },
+    {
+      "word": "Unicornio (criatura de sangre plateada)",
+      "hints": [
+        "Animal blanco con un cuerno en la frente, símbolo de pureza y de la magia.",
+        "Ser de color blanco y cuerno retorcido, cuyo líquido sostiene la vida de quien lo bebe.",
+        "Su líquido es de brillo metálico y quien lo prueba queda ligado a una vida prolongada."
+      ]
+    },
+    {
+      "word": "Hipogrifo (criatura mitad águila mitad caballo)",
+      "hints": [
+        "Animal con cabeza de ave y cuerpo de equino, muy orgulloso y noble.",
+        "Ser alado con garras y pico, que exige una reverencia antes de acercarse.",
+        "Exige que el visitante haga una reverencia, y reacciona mal ante los insultos."
+      ]
+    },
+    {
+      "word": "Slytherin (casa de la astucia, serpiente)",
+      "hints": [
+        "Casa del colegio de magos que distingue a los ambiciosos, con colores verde y plata.",
+        "Grupo de alumnos ambiciosos y astutos, con un emblema de un animal reptil.",
+        "Su fundador quiso limitar el acceso de los hijos de muggles, según la leyenda."
+      ]
+    },
+    {
+      "word": "Gryffindor (casa del valor, león)",
+      "hints": [
+        "Casa del colegio de magia que premia el coraje, con colores rojo y oro.",
+        "Grupo de alumnos valientes y audaces, con emblema de un animal de melena.",
+        "Casa de la que proceden el protagonista y su mejor amigo, con un espíritu aventurero."
+      ]
+    },
+    {
+      "word": "Ravenclaw (casa de la sabiduría, águila)",
+      "hints": [
+        "Casa del colegio de magia que premia el ingenio y el estudio, con colores azul y bronce.",
+        "Grupo de alumnos estudiosos y creativos, con un emblema de ave rapaz.",
+        "Su fundadora, según la leyenda, prefería el talento intelectual a la fuerza física."
+      ]
+    },
+    {
+      "word": "Hufflepuff (casa de la lealtad, tejón)",
+      "hints": [
+        "Casa del colegio que acoge con paciencia y trabajo, con colores amarillo y negro.",
+        "Grupo de alumnos leales y trabajadores, con emblema de un animal que cava.",
+        "Su fundadora valoraba la honestidad y el esfuerzo por encima del talento."
+      ]
+    },
+    {
+      "word": "Sala común de Gryffindor (torre de Gryffindor)",
+      "hints": [
+        "Espacio donde los alumnos de una casa se reúnen, con retrato de una dama.",
+        "Lugar de encuentro de los estudiantes valientes, tras un retrato que pide una contraseña.",
+        "Se accede con una contraseña que cambia y se ubica en una planta alta del castillo."
+      ]
+    },
+    {
+      "word": "Gran Salón de Hogwarts (comedor con techo encantado)",
+      "hints": [
+        "Comedor principal del colegio, con velas flotantes y un techo que refleja el cielo.",
+        "Sala de banquetes donde los alumnos cenan bajo un firmamento artificial.",
+        "Las mesas de cada casa se ordenan a lo largo de este espacio, con grandes banquetes."
+      ]
+    },
+    {
+      "word": "Torre de Astronomía (lugar importante en el sexto libro)",
+      "hints": [
+        "Torre alta del castillo donde se observa el cielo y ocurre un hecho dramático.",
+        "Edificio con vistas a las estrellas, escenario de un suceso trágico en la saga.",
+        "Escenario de la muerte de un director en la saga, desde su parte más alta."
+      ]
+    },
+    {
+      "word": "Bosque Prohibido (bosque peligroso junto a Hogwarts)",
+      "hints": [
+        "Zona de árboles densos y criaturas peligrosas que se extiende cerca del castillo.",
+        "Espesura oscura al borde del colegio, donde viven seres como centauros y arañas gigantes.",
+        "Lugar donde el guardabosques lleva a los estudiantes para ver criaturas, aunque está vedado."
+      ]
+    },
+    {
+      "word": "Casa de los gritos (casa encantada de Hogsmeade)",
+      "hints": [
+        "Edificio abandonado de aspecto tétrico, en un pueblo cercano al colegio.",
+        "Vivienda derruida donde se oyen aullidos, y que se considera la más embrujada del pueblo.",
+        "Residencia embrujada en la que habita un licántropo y los alumnos la temen."
+      ]
+    },
+    {
+      "word": "Hogsmeade (pueblo mágico cerca de Hogwarts, única tienda muggle)",
+      "hints": [
+        "Aldea cercana al castillo, con comercios de bromas y una parada de carruajes.",
+        "Localidad de compras y ocio, con un local de dulces y una taberna para estudiantes.",
+        "Villa junto al castillo con un bar de bromas y una parada de carruajes."
+      ]
+    },
+    {
+      "word": "El Caldero Chorreante (pub y posada en Londres)",
+      "hints": [
+        "Taberna de Londres que sirve como puerta de entrada al mundo de los magos.",
+        "Local con fama de sucio y de frecuentadores extraños, situado junto a un callejón.",
+        "Se accede a través de un muro de ladrillos del callejón y es muy frecuentado por magos."
+      ]
+    },
+    {
+      "word": "Tienda de varitas de Ollivanders (en el Callejón Diagon)",
+      "hints": [
+        "Comercio donde un anciano elige la varita perfecta para cada mago.",
+        "Establecimiento de un artesano antiguo que mide la muñeca para encontrar el palo ideal.",
+        "Su propietario vende palos mágicos desde hace siglos y recuerda cada uno que fabricó."
+      ]
+    },
+    {
+      "word": "Burbujeante (bebida de butterbeer)",
+      "hints": [
+        "Bebida dulce y espumosa que se sirve templada en el mundo mágico, con sabor a mantequilla.",
+        "Brebaje caliente y espumoso, con sabor a caramelo y crema, que se sirve en tabernas.",
+        "Se sirve en la taberna de Hogsmeade, muy popular entre los alumnos."
+      ]
+    },
+    {
+      "word": "Acidez Puking (caramelo vomitivo)",
+      "hints": [
+        "Caramelo de sabores extraños que puede provocar náuseas, de la tienda de bromas.",
+        "Dulce con sabor desagradable que provoca reacciones inesperadas, muy popular entre los gemelos.",
+        "Golosina de fábrica de bromas que se vende en pequeñas cajas de colores vivos."
+      ]
+    },
+    {
+      "word": "Sorbert (golosina mágica)",
+      "hints": [
+        "Golosina de color variado que se vende en la tienda de dulces del pueblo mágico.",
+        "Dulce helado que cambia de sabor según la fantasía de quien lo come.",
+        "Caramelo con sabores sorpresa que aparece en el mundo de los magos."
+      ]
+    },
+    {
+      "word": "Escoba Nimbus 2000 (primera escoba de Harry)",
+      "hints": [
+        "Modelo de escoba de carrera que se regala a un jugador de quidditch durante un curso.",
+        "Vehículo volador de gran velocidad, fabricado por una marca de palos voladores famosa.",
+        "Regalo de un profesor al inicio del curso, que se vuelve célebre en el deporte aéreo."
+      ]
+    },
+    {
+      "word": "Escoba Firebolt (escoba de competición de Harry)",
+      "hints": [
+        "Escoba de alta gama que el protagonista recibe en su tercer curso, de procedencia misteriosa.",
+        "Vehículo de carrera de último modelo, con un diseño elegante y una cola muy recta.",
+        "Regalo anónimo que cambia las reglas del juego del deporte aéreo en el colegio."
+      ]
+    },
+    {
+      "word": "Espejo de Oesed (espejo que muestra los deseos más profundos)",
+      "hints": [
+        "Objeto que refleja lo que más deseamos, aunque no sea real.",
+        "Superficie que presenta al que se mira un anhelo íntimo, a veces con apariencia de familia.",
+        "Lo descubre el protagonista y solo puede verse en él lo que más anhela, sin ser real."
+      ]
+    }
+  ]
+}

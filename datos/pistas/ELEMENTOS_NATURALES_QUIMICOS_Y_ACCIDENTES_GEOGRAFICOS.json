@@ -1,0 +1,1382 @@
+{
+  "id": "ELEMENTOS_NATURALES_QUIMICOS_Y_ACCIDENTES_GEOGRAFICOS",
+  "name": "ELEMENTOS_NATURALES_QUIMICOS_Y_ACCIDENTES_GEOGRAFICOS",
+  "words": [
+    {
+      "word": "Hidrógeno (gas ligero, H)",
+      "hints": [
+        "Elemento más ligero y abundante del universo, presente en el agua.",
+        "Su átomo tiene un único protón, y en condiciones normales es un gas incoloro e inodoro.",
+        "Algunos de sus isótopos pesados se estudian como combustibles de fusión nuclear."
+      ]
+    },
+    {
+      "word": "Helio (gas noble, He)",
+      "hints": [
+        "Gas que infla globos y hace la voz aguda al inhalarlo.",
+        "Es el segundo elemento más abundante del universo y apenas reacciona con otras sustancias.",
+        "Fue identificado en el Sol antes que en la Tierra, gracias al análisis de su luz."
+      ]
+    },
+    {
+      "word": "Litio (metal de baterías, Li)",
+      "hints": [
+        "Metal ligero y blando, muy usado en las baterías de los móviles.",
+        "Es el sólido más liviano de todos y reacciona con el agua desprendiendo hidrógeno.",
+        "Su nombre deriva de la palabra griega para piedra, porque se descubrió en minerales."
+      ]
+    },
+    {
+      "word": "Berilio (metal raro, Be)",
+      "hints": [
+        "Metal ligero y tóxico usado en ventanas de rayos X y aleaciones aeroespaciales.",
+        "Su mineral más famoso es la esmeralda, de color verde intenso.",
+        "Fue aislado a finales del siglo XVIII y es muy tóxico para los pulmones."
+      ]
+    },
+    {
+      "word": "Boro (metaloide, B)",
+      "hints": [
+        "Metaloide usado en el vidrio resistente al calor y en productos de limpieza.",
+        "Es un elemento escaso en la corteza terrestre y forma compuestos como el bórax.",
+        "Lo usan las plantas en pequeñas cantidades y su exceso puede resultar tóxico."
+      ]
+    },
+    {
+      "word": "Carbono (base de la vida, C)",
+      "hints": [
+        "Elemento base de todas las moléculas orgánicas y de la vida tal como la conocemos.",
+        "Forma el diamante y el grafito, dos materiales con propiedades muy distintas.",
+        "Sus átomos pueden unirse en cadenas, anillos y estructuras de gran variedad."
+      ]
+    },
+    {
+      "word": "Nitrógeno (gas atmosférico, N)",
+      "hints": [
+        "Gas que constituye casi el ochenta por ciento del aire que respiramos.",
+        "Su molécula es muy estable, por lo que hace falta mucha energía para romperla.",
+        "Las bacterias de ciertas plantas lo fijan del aire y lo convierten en nutrientes."
+      ]
+    },
+    {
+      "word": "Oxígeno (esencial para respirar, O)",
+      "hints": [
+        "Gas indispensable para que la mayoría de seres vivos obtengan energía.",
+        "Sin él no ardería el fuego, y es el tercer elemento más abundante del universo.",
+        "En los océanos primitivos se acumuló gracias a los seres vivos fotosintéticos."
+      ]
+    },
+    {
+      "word": "Flúor (halógeno dental, F)",
+      "hints": [
+        "Halógeno pálido y muy reactivo, presente en pastas dentales para proteger los dientes.",
+        "Es el elemento más electronegativo y reacciona con casi todo.",
+        "Su nombre viene de un mineral que se usaba para fundir metales, por su capacidad de fluir."
+      ]
+    },
+    {
+      "word": "Neón (gas de luces, Ne)",
+      "hints": [
+        "Gas noble que brilla con color rojo-anaranjado en los carteles luminosos.",
+        "Forma parte del aire en una proporción pequeña, y no reacciona prácticamente con nada.",
+        "Su nombre procede de una palabra griega que significa nuevo, descubierto junto a otros gases."
+      ]
+    },
+    {
+      "word": "Sodio (sal común, Na)",
+      "hints": [
+        "Metal blando que reacciona violentamente con el agua y forma parte de la sal.",
+        "Su compuesto más conocido se usa para sazonar y conservar alimentos.",
+        "Su símbolo químico procede de un nombre latino vinculado a una sustancia de los antiguos egipcios."
+      ]
+    },
+    {
+      "word": "Magnesio (metal ligero, Mg)",
+      "hints": [
+        "Metal ligero que arde con una llama muy blanca y brillante.",
+        "Está en el centro de la molécula de la clorofila, que da color verde a las plantas.",
+        "Los fotógrafos antiguos lo usaban como flash, con una llama intensa y breve."
+      ]
+    },
+    {
+      "word": "Aluminio (metal de papel, Al)",
+      "hints": [
+        "Metal ligero y plateado, usado en latas, papel de cocina y estructuras.",
+        "Es el más abundante de la corteza terrestre, aunque no se encuentra libre.",
+        "Hasta el siglo XIX fue tan caro que se usaba en joyas y cubiertos de gala."
+      ]
+    },
+    {
+      "word": "Silicio (arena y chips, Si)",
+      "hints": [
+        "Elemento base de la arena y de los chips de los ordenadores.",
+        "Es un semiconductor, y forma gran parte de las rocas de la corteza terrestre.",
+        "Sus cristales puros son los que se cortan en obleas para fabricar circuitos."
+      ]
+    },
+    {
+      "word": "Fósforo (fósforo blanco/rojo, P)",
+      "hints": [
+        "Elemento de cerillas y de los huesos, que arde al contacto con el aire en su forma blanca.",
+        "Es esencial para el ADN y para el transporte de energía en las células.",
+        "Su nombre significa portador de luz en griego, por su brillo en la oscuridad."
+      ]
+    },
+    {
+      "word": "Azufre (olor a huevos, S)",
+      "hints": [
+        "Elemento amarillo que se encuentra en volcanes y que huele a huevo podrido.",
+        "Es el responsable de la vulcanización del caucho, que lo hace resistente.",
+        "Se usaba en la antigüedad en rituales y en la pólvora junto al carbón."
+      ]
+    },
+    {
+      "word": "Cloro (desinfectante, Cl)",
+      "hints": [
+        "Gas verde-amarillento con olor penetrante, usado para desinfectar piscinas.",
+        "Se disuelve en agua y forma ácidos que se usan en la limpieza de superficies.",
+        "Su nombre viene de un color que los antiguos griegos llamaban verde pálido."
+      ]
+    },
+    {
+      "word": "Argón (gas soldadura, Ar)",
+      "hints": [
+        "Gas noble del aire que se usa en el interior de muchas bombillas.",
+        "Es el tercer gas más abundante de la atmósfera, tras el nitrógeno y el oxígeno.",
+        "Su nombre viene del griego inactivo, porque casi no reacciona con otras sustancias."
+      ]
+    },
+    {
+      "word": "Potasio (fertilizante, K)",
+      "hints": [
+        "Metal blando que reacciona violentamente con el agua, presente en los plátanos.",
+        "Es esencial para los impulsos nerviosos y el funcionamiento de las células.",
+        "Su nombre proviene de la ceniza de las plantas, de donde se extraía antiguamente."
+      ]
+    },
+    {
+      "word": "Calcio (huesos y cal, Ca)",
+      "hints": [
+        "Metal de los huesos y dientes, presente en la leche y el queso.",
+        "Forma piedras como la caliza y el mármol, y está en las conchas de los moluscos.",
+        "Su nombre viene del latín para la piedra cal, de la que se extraía la cal viva."
+      ]
+    },
+    {
+      "word": "Escandio (metal poco común, Sc)",
+      "hints": [
+        "Metal poco común de la familia de las tierras raras, ligero y de color plateado.",
+        "Fue predicho por Mendeléyev antes de descubrirse, con el nombre de eka-boro.",
+        "Lo aisló por primera vez un químico sueco a partir de minerales de tierras raras."
+      ]
+    },
+    {
+      "word": "Titanio (metal resistente, Ti)",
+      "hints": [
+        "Metal resistente y ligero, usado en prótesis y aviones.",
+        "Su óxido es un pigmento blanco muy usado en pinturas y en cremas solares.",
+        "Lleva el nombre de los gigantes de la mitología griega, por su fuerza."
+      ]
+    },
+    {
+      "word": "Vanadio (metal de aleaciones, V)",
+      "hints": [
+        "Metal grisáceo que se añade al acero para hacerlo más duro.",
+        "Su sal es un catalizador usado en la fabricación del ácido sulfúrico.",
+        "Su nombre procede de una diosa nórdica de la fertilidad, asociada a la belleza."
+      ]
+    },
+    {
+      "word": "Cromo (acero inoxidable, Cr)",
+      "hints": [
+        "Metal brillante que da al acero su resistencia a la oxidación.",
+        "Sus sales pueden ser amarillas, verdes o rojas según el compuesto.",
+        "Fue descubierto en el siglo XVIII en un mineral rojo de los Urales."
+      ]
+    },
+    {
+      "word": "Manganeso (metal de pilas, Mn)",
+      "hints": [
+        "Metal duro y frágil que se usa en aceros y en las pilas alcalinas.",
+        "Es esencial en la fotosíntesis porque interviene en el desprendimiento de oxígeno.",
+        "Durante siglos se confundió con otros minerales de hierro y de magnesio."
+      ]
+    },
+    {
+      "word": "Hierro (acero, Fe)",
+      "hints": [
+        "Metal magnético que forma gran parte del núcleo de la Tierra y de la sangre.",
+        "Es el principal componente de las aleaciones de construcción y se oxida con el agua.",
+        "Su símbolo procede del latín ferrum, y gracias a él la sangre transporta oxígeno."
+      ]
+    },
+    {
+      "word": "Cobalto (color azul, Co)",
+      "hints": [
+        "Metal magnético con un característico tono azul profundo en sus compuestos.",
+        "Sus sales se usaban en la cerámica y el vidrio para dar ese tono intenso.",
+        "Se empleó en el arte de la antigüedad mucho antes de que se conociera como elemento."
+      ]
+    },
+    {
+      "word": "Níquel (monedas, Ni)",
+      "hints": [
+        "Metal plateado que se usa en monedas y en el acero inoxidable.",
+        "Es un metal que causa alergias frecuentes al contacto con la piel.",
+        "Su nombre procede de un mineral que los mineros creían embrujado por un duende."
+      ]
+    },
+    {
+      "word": "Cobre (cables eléctricos, Cu)",
+      "hints": [
+        "Metal rojizo, excelente conductor de la electricidad y usado en cableado.",
+        "Es uno de los primeros metales que el ser humano aprendió a trabajar.",
+        "Con él y el estaño se fabricó el bronce, aleación que dio nombre a una era."
+      ]
+    },
+    {
+      "word": "Zinc (galvanizado, Zn)",
+      "hints": [
+        "Metal azulado que se usa para proteger el hierro de la oxidación.",
+        "Se aplica como capa protectora sobre el hierro en las tuberías y los tejados.",
+        "El óxido de este elemento aparece en cremas para la piel y protectores solares."
+      ]
+    },
+    {
+      "word": "Galio (funde en la mano, Ga)",
+      "hints": [
+        "Metal blando que se funde casi con el calor de la mano.",
+        "Su punto de fusión es muy bajo, cerca de la temperatura corporal.",
+        "Fue predicho por Mendeléyev, que lo llamó eka-aluminio."
+      ]
+    },
+    {
+      "word": "Germanio (semiconductor, Ge)",
+      "hints": [
+        "Semiconductor de aspecto metálico que fue clave en los primeros transistores.",
+        "Es un elemento raro y frágil, usado en fibras ópticas y en detectores de radiación.",
+        "Mendeléyev lo predijo como eka-silicio, y después se encontró en un mineral de plata."
+      ]
+    },
+    {
+      "word": "Arsénico (veneno, As)",
+      "hints": [
+        "Metaloide conocido como veneno, usado históricamente en venenos de uso doméstico.",
+        "Sus compuestos son muy tóxicos, y en la Edad Media se usaba para envenenar.",
+        "Su nombre viene del griego, y la sustancia aparecía en pigmentos amarillos."
+      ]
+    },
+    {
+      "word": "Selenio (células fotoeléctricas, Se)",
+      "hints": [
+        "Elemento no metálico que se usa en células fotoeléctricas y en el vidrio.",
+        "Es un nutriente traza necesario para la salud, aunque en exceso resulta tóxico.",
+        "Su descubridor lo nombró por la Luna, con un nombre que significa así."
+      ]
+    },
+    {
+      "word": "Bromo (halógeno líquido, Br)",
+      "hints": [
+        "Líquido rojizo de olor fuerte y muy volátil, uno de los dos elementos líquidos a temperatura ambiente.",
+        "Se usaba en fotografía y en retardantes de llama, en forma de compuestos.",
+        "Su nombre viene del griego para mal olor, por el aroma intenso de sus vapores."
+      ]
+    },
+    {
+      "word": "Criptón (gas noble, Kr)",
+      "hints": [
+        "Gas noble que se usa en algunas lámparas y en ciertas iluminaciones especiales.",
+        "Forma parte de la atmósfera en cantidades ínfimas, y casi no reacciona.",
+        "Su nombre viene de una palabra griega que significa oculto, por su escasez."
+      ]
+    },
+    {
+      "word": "Rubidio (metal reactivo, Rb)",
+      "hints": [
+        "Metal blando que se inflama al contacto con el agua y es muy reactivo.",
+        "Se usa en relojes atómicos y en investigaciones de condensados cuánticos.",
+        "Lleva el nombre del color rojo oscuro de sus espectros, por ese tono intenso."
+      ]
+    },
+    {
+      "word": "Estroncio (fuegos rojos, Sr)",
+      "hints": [
+        "Metal que da color rojo intenso a las llamas de los fuegos artificiales.",
+        "Su nombre procede de un pueblo escocés donde se encontró el mineral.",
+        "Durante décadas se usó en tubos de imagen de televisores para bloquear radiación."
+      ]
+    },
+    {
+      "word": "Itrio (pantallas LED, Y)",
+      "hints": [
+        "Metal de tierras raras que aporta color a los fósforos de las pantallas de color.",
+        "Su nombre procede de una localidad sueca de la que se extrajo el mineral.",
+        "Se combina con europio para producir el rojo de las antiguas televisiones de tubo."
+      ]
+    },
+    {
+      "word": "Circonio (diamantes de imitación, Zr)",
+      "hints": [
+        "Metal grisáceo muy resistente a la corrosión, usado en reactores nucleares.",
+        "Su óxido se usa como sustituto de bajo precio de la piedra preciosa, en joyería.",
+        "Su nombre viene de un mineral que los árabes llamaban zircón, de color dorado."
+      ]
+    },
+    {
+      "word": "Niobio (superaleaciones, Nb)",
+      "hints": [
+        "Metal raro que se usa en aleaciones de acero para hacerlas más resistentes.",
+        "Se usa en imanes de alta corriente y en algunas joyas, al darles colores por oxidación.",
+        "Su nombre viene de Níobe, hija de Tántalo en la mitología griega."
+      ]
+    },
+    {
+      "word": "Molibdeno (acero, Mo)",
+      "hints": [
+        "Metal duro que se añade al acero para aumentar su resistencia al calor.",
+        "Es un elemento necesario en pequeñas cantidades para algunas enzimas de las bacterias.",
+        "Su nombre viene del griego plomo, pues se confundía con el mineral de plomo."
+      ]
+    },
+    {
+      "word": "Tecnecio (radiactivo artificial, Tc)",
+      "hints": [
+        "Primer elemento que se fabricó artificialmente, radiactivo y de uso médico.",
+        "Se usa en diagnósticos de medicina nuclear por su corta vida en el cuerpo.",
+        "Su nombre viene del griego techne, que significa técnica, y se logró en un laboratorio."
+      ]
+    },
+    {
+      "word": "Rutenio (aleaciones duras, Ru)",
+      "hints": [
+        "Metal del grupo del platino, muy duro, usado en aleaciones y contactos eléctricos.",
+        "Es muy resistente a la corrosión y aparece junto a otros metales del platino.",
+        "Su nombre se inspira en un antiguo nombre latino para una región de Europa del Este."
+      ]
+    },
+    {
+      "word": "Rodio (espejos y joyas, Rh)",
+      "hints": [
+        "Metal muy raro y brillante que recubre espejos de alta calidad y joyas.",
+        "Es uno de los metales más caros del mundo, y se usa en convertidores catalíticos de coches.",
+        "Su nombre procede de una palabra griega que significa rosa, por el color de sus sales."
+      ]
+    },
+    {
+      "word": "Paladio (catalizador, Pd)",
+      "hints": [
+        "Metal blanco del grupo del platino, usado en catalizadores de coches.",
+        "Tiene la capacidad de absorber mucho hidrógeno en su estructura.",
+        "Se bautizó con el nombre de un asteroide descubierto poco antes, Palas."
+      ]
+    },
+    {
+      "word": "Plata (joyería, Ag)",
+      "hints": [
+        "Metal precioso de brillo blanco, muy usado para monedas y adornos.",
+        "Es el mejor conductor de la electricidad entre los metales.",
+        "Se oscurece al contacto con el azufre del aire, formando un sulfuro negruzco."
+      ]
+    },
+    {
+      "word": "Cadmio (pilas recargables, Cd)",
+      "hints": [
+        "Metal tóxico usado en pilas recargables y en pigmentos amarillos brillantes.",
+        "Su toxicidad es alta y se acumula en los riñones, por lo que se reduce su uso.",
+        "Recibe su nombre de un antiguo término latino para un mineral que acompañaba al zinc."
+      ]
+    },
+    {
+      "word": "Indio (pantallas táctiles, In)",
+      "hints": [
+        "Metal blando que se usa en pantallas táctiles y que puede doblarse con la mano.",
+        "Se utiliza en forma de óxido transparente y conductor de la electricidad.",
+        "Su nombre viene del color índigo de una línea en el espectro que lo descubrió."
+      ]
+    },
+    {
+      "word": "Estaño (bronce, Sn)",
+      "hints": [
+        "Metal blando y brillante que se usa en latas de conserva y en soldaduras.",
+        "Se mezcla con cobre para formar una aleación de la antigüedad.",
+        "Los fenicios comerciaban con él desde las islas británicas."
+      ]
+    },
+    {
+      "word": "Antimonio (aleaciones, Sb)",
+      "hints": [
+        "Metaloide frágil usado en aleaciones para baterías y en tratamientos antiguos.",
+        "Su nombre se usó en medicina antigua, con compuestos tóxicos.",
+        "Según una leyenda, su nombre se asocia a un monje que murió tras probarlo."
+      ]
+    },
+    {
+      "word": "Telurio (paneles solares, Te)",
+      "hints": [
+        "Metaloide raro que se usa en aleaciones y en células de capa fina.",
+        "Se parece al azufre y al selenio en sus propiedades y se obtiene como subproducto del cobre.",
+        "Su nombre viene de la Tierra, en latín, y lo descubrieron en un mineral de oro."
+      ]
+    },
+    {
+      "word": "Yodo (antiséptico, I)",
+      "hints": [
+        "Halógeno oscuro que, disuelto en alcohol, se usa como desinfectante de heridas.",
+        "La glándula tiroides lo necesita para producir sus hormonas.",
+        "Lo descubrió un químico francés al tratar cenizas de algas con un ácido."
+      ]
+    },
+    {
+      "word": "Xenón (faros de coche, Xe)",
+      "hints": [
+        "Gas noble pesado que se usa en lámparas de faros de coche de gran intensidad.",
+        "Se ilumina con un color azul-violeta cuando se excita con electricidad.",
+        "Su nombre significa extraño en griego, porque fue descubierto en cantidades ínfimas."
+      ]
+    },
+    {
+      "word": "Ceso (relojes atómicos, Cs)",
+      "hints": [
+        "Metal alcalino muy blando y reactivo, base de los relojes más precisos del mundo.",
+        "Su transición de frecuencia define la unidad de tiempo del Sistema Internacional.",
+        "Su nombre viene del latín caesius, que significa azul celeste, por sus líneas espectrales."
+      ]
+    },
+    {
+      "word": "Bario (fuegos verdes, Ba)",
+      "hints": [
+        "Metal que produce un color verde intenso en las llamas y es tóxico en exceso.",
+        "Sus sales se usan para radiografías del tubo digestivo, porque absorben rayos X.",
+        "Su nombre procede del griego barys, pesado, por la densidad de sus minerales."
+      ]
+    },
+    {
+      "word": "Lantano (lentes de cámara, La)",
+      "hints": [
+        "Metal de tierras raras, base de un tipo de lente de cámara de alta calidad.",
+        "Su óxido aumenta el índice de refracción del vidrio para ópticas de precisión.",
+        "Su nombre viene del griego lanthanein, que significa estar oculto, porque tardó en encontrarse."
+      ]
+    },
+    {
+      "word": "Cerio (encendedores, Ce)",
+      "hints": [
+        "Metal de tierras raras, usado en piedras de encendedores de chispa.",
+        "Es el más abundante de las tierras raras y se usa en pulidores de cristal.",
+        "Lleva el nombre del asteroide Ceres, descubierto poco antes del elemento."
+      ]
+    },
+    {
+      "word": "Neodimio (imanes potentes, Nd)",
+      "hints": [
+        "Metal de tierras raras que forma imanes muy potentes en motores y altavoces.",
+        "Su color es violeta-rojizo y se usa en láseres de vidrio o cristal.",
+        "Su nombre viene del griego, nuevo gemelo, porque fue hallado junto al praseodimio."
+      ]
+    },
+    {
+      "word": "Samario (imanes, Sm)",
+      "hints": [
+        "Metal de tierras raras que forma materiales resistentes a altas temperaturas.",
+        "Se combina con cobalto para obtener materiales magnéticos estables a altas temperaturas.",
+        "Su nombre procede de un mineral hallado en Rusia, que lleva el apellido de un ingeniero de minas."
+      ]
+    },
+    {
+      "word": "Europio (pantallas, Eu)",
+      "hints": [
+        "Metal de tierras raras que da el color rojo a las antiguas pantallas de televisión.",
+        "Se descubrió en París y su nombre homenajea a un continente.",
+        "Ilumina en color rojo bajo luz ultravioleta, y sirve como marca en billetes."
+      ]
+    },
+    {
+      "word": "Gadolinio (resonancia magnética, Gd)",
+      "hints": [
+        "Metal de tierras raras que se usa en contrastes para pruebas médicas.",
+        "Sus compuestos mejoran la imagen de tejidos blandos en pruebas médicas.",
+        "Su nombre rinde homenaje a un químico finlandés que estudió los minerales de Ytterby."
+      ]
+    },
+    {
+      "word": "Terbio (láseres, Tb)",
+      "hints": [
+        "Metal de tierras raras que se usa en dispositivos de estado sólido y en láseres.",
+        "Es un elemento de la familia de las tierras raras, con propiedades magnéticas.",
+        "Lleva el nombre de Ytterby, la misma aldea sueca que dio nombre a otros elementos."
+      ]
+    },
+    {
+      "word": "Disprosio (imanes, Dy)",
+      "hints": [
+        "Metal de tierras raras, muy magnético, usado en imanes de alto rendimiento.",
+        "Se añade a aleaciones magnéticas para mantenerlas potentes a altas temperaturas.",
+        "Su nombre viene del griego difícil de alcanzar, porque cuesta mucho aislarlo."
+      ]
+    },
+    {
+      "word": "Holmio (láseres médicos, Ho)",
+      "hints": [
+        "Metal de tierras raras con el mayor magnetismo de todos los elementos.",
+        "Se usa en tratamientos de tejido blando y en calibración espectroscópica.",
+        "Su nombre viene de Estocolmo, la capital sueca donde se halló en un mineral."
+      ]
+    },
+    {
+      "word": "Erbio (fibras ópticas, Er)",
+      "hints": [
+        "Metal de tierras raras de color rosado, usado en fibras de telecomunicaciones.",
+        "Sus sales dan un tono rosado a los vidrios, y sirve para dar color a las gafas.",
+        "Su nombre viene de la aldea sueca de Ytterby, como otros tres elementos de esta familia."
+      ]
+    },
+    {
+      "word": "Tulio (máquinas de rayos X portátiles, Tm)",
+      "hints": [
+        "Metal de tierras raras, el menos abundante entre los elementos de su familia.",
+        "Se usa en fuentes compactas de radiación para equipos de diagnóstico.",
+        "Lleva el nombre de Thule, un nombre mítico de tierras del norte de Europa."
+      ]
+    },
+    {
+      "word": "Iterbio (láseres, Yb)",
+      "hints": [
+        "Metal de tierras raras, plateado y blando, usado en láseres de estado sólido.",
+        "Se utiliza en relojes de alta precisión y en algunos sensores de tensión.",
+        "Comparte su origen en la aldea sueca de Ytterby con otros elementos de su familia."
+      ]
+    },
+    {
+      "word": "Lutecio (catalizador, Lu)",
+      "hints": [
+        "Metal de tierras raras, el más denso y duro de su grupo, usado en catalizadores.",
+        "Se extrae de minerales de tierras raras y su nombre procede de París.",
+        "Fue descubierto casi a la vez por dos químicos europeos, y los dos reclamaron la prioridad."
+      ]
+    },
+    {
+      "word": "Hafnio (barras de control nuclear, Hf)",
+      "hints": [
+        "Metal brillante que se usa en barras de control de reactores nucleares.",
+        "Absorbe bien los neutrones y tiene una resistencia excelente al calor.",
+        "Su nombre procede del nombre latino de una capital escandinava, donde se descubrió."
+      ]
+    },
+    {
+      "word": "Tantalio (condensadores, Ta)",
+      "hints": [
+        "Metal gris azulado muy resistente a la corrosión, empleado en implantes médicos.",
+        "Su gran resistencia química lo hace adecuado para instrumentos quirúrgicos.",
+        "Lleva el nombre de un rey de la mitología griega, castigado en el Hades a no alcanzar lo que desea."
+      ]
+    },
+    {
+      "word": "Wolframio (Tungsteno, bombillas, W)",
+      "hints": [
+        "Metal con el punto de fusión más alto de todos los metales, usado en filamentos.",
+        "Se usa en herramientas de corte y en filamentos de lámparas incandescentes.",
+        "Su nombre alemán significa algo como espuma de lobo, por estorbar en la fundición del estaño."
+      ]
+    },
+    {
+      "word": "Renio (superaleaciones, Re)",
+      "hints": [
+        "Metal raro de muy alto punto de fusión, usado en motores de aviones.",
+        "Se encuentra en pequeñas cantidades en minerales de molibdeno.",
+        "Fue descubierto a comienzos del siglo XX y su nombre viene del río Rin."
+      ]
+    },
+    {
+      "word": "Osmio (metal denso, Os)",
+      "hints": [
+        "Metal denso y azulado, el elemento de mayor densidad de la tabla periódica.",
+        "Es muy duro y raramente se oxida, y se usa en puntas de plumas estilográficas.",
+        "Su nombre viene del griego para olor, por el aroma fuerte de su óxido."
+      ]
+    },
+    {
+      "word": "Iridio (aleaciones de plumas, Ir)",
+      "hints": [
+        "Metal raro muy resistente a la corrosión, usado en puntas de plumas y en aleaciones.",
+        "Se halló en el rastro de un impacto de meteorito en la Tierra hace millones de años.",
+        "Su nombre viene del arcoíris, por los colores vivos de sus sales."
+      ]
+    },
+    {
+      "word": "Platino (joyería y catalizador, Pt)",
+      "hints": [
+        "Metal precioso gris y muy resistente, base de la joyería de alto valor.",
+        "Se usa en convertidores de gases de coches y en contactos eléctricos resistentes.",
+        "Su nombre viene de un diminutivo español de la plata, por parecerse a ese metal."
+      ]
+    },
+    {
+      "word": "Oro (Au, metal precioso)",
+      "hints": [
+        "Metal amarillo brillante, símbolo de riqueza y muy valorado desde la antigüedad.",
+        "No se oxida ni se corroe con facilidad, por lo que se conserva durante siglos.",
+        "Se encuentra en pepitas arrastradas por los ríos, algo que el ser humano aprovechó desde muy antiguo."
+      ]
+    },
+    {
+      "word": "Mercurio (termómetros, Hg)",
+      "hints": [
+        "Metal líquido a temperatura ambiente y muy tóxico, antiguamente usado en termómetros.",
+        "Es el único metal que está líquido en condiciones normales de presión y temperatura.",
+        "Su nombre viene del dios mensajero de los romanos, por su movilidad."
+      ]
+    },
+    {
+      "word": "Talio (veneno, Tl)",
+      "hints": [
+        "Metal blando y muy tóxico, que se ha usado históricamente como veneno.",
+        "Sus sales se empleaban en raticidas y en detectores de radiación infrarroja.",
+        "Su nombre procede de un color verde brillante que mostró en su espectro al ser descubierto."
+      ]
+    },
+    {
+      "word": "Plomo (Pb, cañerías, baterías)",
+      "hints": [
+        "Metal pesado y blando, de color gris azulado, que se usó durante siglos en tuberías.",
+        "Es muy denso y tóxico, y se usa en la protección frente a radiación.",
+        "Los romanos lo usaban en sus vasijas, y su sabor dulce causó intoxicaciones antiguas."
+      ]
+    },
+    {
+      "word": "Bismuto (antiácido, Bi)",
+      "hints": [
+        "Metal pesado que tiene la peculiaridad de expandirse al enfriarse.",
+        "Forma parte de un medicamento que se usa contra molestias digestivas, como el subsalicilato.",
+        "Forma cristales escalonados de colores iridiscentes, de aspecto casi arquitectónico."
+      ]
+    },
+    {
+      "word": "Polonio (elemento radiactivo, Po)",
+      "hints": [
+        "Elemento radiactivo muy raro que fue descubierto por un matrimonio de científicos.",
+        "Su nombre rinde homenaje a un país de Europa del Este, patria de su descubridora.",
+        "Se halló en un mineral de uranio y fue el primero en ser nombrado en honor a un país."
+      ]
+    },
+    {
+      "word": "Radón (gas radiactivo de sótanos, Rn)",
+      "hints": [
+        "Gas incoloro que puede acumularse en sótanos de las casas.",
+        "Se forma en la desintegración del radio y es el gas noble más denso.",
+        "Fue detectado por primera vez a comienzos del siglo XX en estudios sobre la emisión de partículas."
+      ]
+    },
+    {
+      "word": "Radio (radiactivo para terapia, Ra)",
+      "hints": [
+        "Metal alcalinotérreo muy radiactivo, descubierto por el matrimonio Curie.",
+        "Su brillo tenue en la oscuridad se usó en pinturas de relojes y esferas.",
+        "Su nombre procede del latín radius, rayo, por la energía que irradia."
+      ]
+    },
+    {
+      "word": "Actinio (radiactivo, Ac)",
+      "hints": [
+        "Metal de color plateado que brilla en la oscuridad.",
+        "Se encuentra en minerales de uranio en cantidades muy pequeñas.",
+        "Su nombre deriva del griego aktinos, que significa rayo."
+      ]
+    },
+    {
+      "word": "Torio (combustible nuclear alternativo, Th)",
+      "hints": [
+        "Elemento que se propone como combustible para reactores nucleares de nueva generación.",
+        "Es más abundante que el uranio en la corteza y se usa en reactores de nueva generación.",
+        "Lleva el nombre de Thor, el dios nórdico del trueno."
+      ]
+    },
+    {
+      "word": "Protactinio (radiactivo, Pa)",
+      "hints": [
+        "Elemento raro, intermedio entre el torio y el uranio.",
+        "Su nombre significa antes del actinio, porque se produce antes de él en la desintegración.",
+        "Su aislamiento completo llegó años después de su primera identificación."
+      ]
+    },
+    {
+      "word": "Uranio (combustible nuclear, U)",
+      "hints": [
+        "Metal pesado y radiactivo que se usa como combustible nuclear.",
+        "Su isótopo más fisible es escaso y se separa en procesos complejos.",
+        "Lleva el nombre del planeta Urano, descubierto pocos años antes."
+      ]
+    },
+    {
+      "word": "Neptunio (transuránico, Np)",
+      "hints": [
+        "Primer elemento transuránico que se sintetizó en laboratorio.",
+        "Recibe su nombre del planeta más lejano del sistema solar.",
+        "Se descubrió en 1940 al bombardear uranio con neutrones en Berkeley."
+      ]
+    },
+    {
+      "word": "Plutonio (armas nucleares, Pu)",
+      "hints": [
+        "Elemento radiactivo artificial, usado en reactores y en armas nucleares.",
+        "Su nombre sigue a neptunio en la tabla, inspirado en el planeta enano.",
+        "Fue producido por primera vez a comienzos de la década de 1940."
+      ]
+    },
+    {
+      "word": "Monte Teide (volcán, Tenerife, España)",
+      "hints": [
+        "Volcán más alto de España, en la isla más grande del archipiélago atlántico.",
+        "Su cono nevado sobre una caldera gigante se ve desde muy lejos con cielos despejados.",
+        "Los guanches lo asociaban con un lugar sagrado, y su nombre se ha relacionado con el infierno."
+      ]
+    },
+    {
+      "word": "Pico Aneto (Pirineos, España)",
+      "hints": [
+        "Cumbre más alta de los Pirineos, en el Pirineo aragonés.",
+        "Supera los 3.400 metros y su glaciar es uno de los mayores de la cordillera.",
+        "Se alza sobre un circo glaciar de paredes rocosas y hielo."
+      ]
+    },
+    {
+      "word": "Mulhacén (Sierra Nevada, España)",
+      "hints": [
+        "Pico más alto de la España peninsular, en la cordillera andaluza.",
+        "Desde su cumbre se ve gran parte de la costa mediterránea andaluza en días despejados.",
+        "Su nombre procede de un rey nazarí, según la leyenda que cuenta que murió en su cima."
+      ]
+    },
+    {
+      "word": "Sierra Nevada (Andalucía, España)",
+      "hints": [
+        "Cordillera de las cumbres más altas de la península, con nieve durante buena parte del año.",
+        "Alberga el pico más alto de la península y tiene una estación de esquí cercana a Granada.",
+        "Su nombre alude a la nieve que cubre sus cumbres casi todo el año."
+      ]
+    },
+    {
+      "word": "Picos de Europa (Cordillera Cantábrica, España)",
+      "hints": [
+        "Macizo calcáreo de cumbres escarpadas en el norte de España, primer parque nacional del país.",
+        "Tiene profundos desfiladeros y lagos de origen glaciar, como los Lagos de Covadonga.",
+        "Sus cumbres calizas se ven desde el mar, y eran referencia para los navegantes."
+      ]
+    },
+    {
+      "word": "Sistema Central (Ávila, Madrid, España)",
+      "hints": [
+        "Cordillera que atraviesa el centro de la península y separa dos mesetas.",
+        "Sus sierras de granito separan la meseta norte de la meseta sur.",
+        "Incluye la Sierra de Gredos y la de Guadarrama, cuyas cumbres superan los 2.000 metros."
+      ]
+    },
+    {
+      "word": "Sistema Ibérico (Teruel, Cuenca, España)",
+      "hints": [
+        "Cordillera del este peninsular que se extiende entre el Sistema Central y el Mediterráneo.",
+        "Sus sierras calizas forman un arco que separa la meseta del valle del Ebro.",
+        "Algunas de sus cumbres superan los dos mil metros, como el Moncayo."
+      ]
+    },
+    {
+      "word": "Cordillera Cantábrica (norte de España)",
+      "hints": [
+        "Cadena montañosa que recorre el norte de la península a lo largo del mar.",
+        "Separa la costa de la meseta y tiene valles profundos y bosques de hayas.",
+        "Sus cumbres marcan la divisoria de aguas entre los ríos del norte y los de la meseta."
+      ]
+    },
+    {
+      "word": "Sierra Morena (norte de Andalucía, España)",
+      "hints": [
+        "Cordillera de baja altitud que separa Andalucía de la Meseta Sur.",
+        "Tiene minas históricas y bosques de encinas, y es la frontera natural de la meseta sur.",
+        "Los romanos explotaron sus minas de plata y cobre."
+      ]
+    },
+    {
+      "word": "Río Tajo (el más largo, pasa por Toledo)",
+      "hints": [
+        "El río más largo de la península ibérica, que cruza Castilla hasta Portugal.",
+        "Nace en la sierra de Albarracín, en el sistema Ibérico.",
+        "En su tramo final atraviesa el país hacia el oeste antes de llegar a la costa."
+      ]
+    },
+    {
+      "word": "Río Ebro (el más caudaloso, desemboca en Tarragona)",
+      "hints": [
+        "El río de mayor caudal de España, que cruza Aragón y desemboca en el Mediterráneo.",
+        "Nace en Cantabria y su delta se extiende cerca de la costa catalana.",
+        "En sus riberas se cultivan arroces y frutales, y tiene huertas extensas en su tramo final."
+      ]
+    },
+    {
+      "word": "Río Duero (pasa por Zamora y Oporto)",
+      "hints": [
+        "Río que nace en Soria y cruza la meseta hacia Portugal.",
+        "Sus aguas recorren la meseta norte y forman el cauce de numerosas presas y embalses.",
+        "En su último tramo cruza Portugal y llega al Atlántico junto a una ciudad vinícola."
+      ]
+    },
+    {
+      "word": "Río Guadalquivir (pasa por Sevilla)",
+      "hints": [
+        "Río navegable más largo de Andalucía, que desemboca en el golfo de Cádiz.",
+        "Atraviesa Andalucía de noreste a suroeste y sus marismas se extienden junto a su desembocadura.",
+        "Su nombre viene del árabe río grande, y su vega es una de las más fértiles del país."
+      ]
+    },
+    {
+      "word": "Río Guadiana (Badajoz, frontera con Portugal)",
+      "hints": [
+        "Río que forma parte de la frontera entre España y Portugal y tiene un tramo subterráneo.",
+        "Desaparece bajo tierra en su curso alto y reaparece tras varios kilómetros.",
+        "Sus humedales dan nombre a un parque nacional que atrae a numerosas aves."
+      ]
+    },
+    {
+      "word": "Río Júcar (Comunidad Valenciana)",
+      "hints": [
+        "Río de Castilla-La Mancha que desemboca cerca de Valencia.",
+        "Sus hoces y cañones son muy profundos, como el de la Hoz de Cuenca.",
+        "Tiene presas y embalses que regulan su caudal antes de llegar a la costa del Mediterráneo."
+      ]
+    },
+    {
+      "word": "Río Segura (Murcia y Alicante)",
+      "hints": [
+        "Río del sureste peninsular que atraviesa Murcia y termina en el Mediterráneo.",
+        "Recorre una región muy árida y su huerta se riega con un complejo sistema de canales.",
+        "Sus aguas abastecen a una huerta histórica que se cultiva desde la época islámica."
+      ]
+    },
+    {
+      "word": "Río Miño (frontera con Portugal, Galicia)",
+      "hints": [
+        "Río gallego que nace en Lugo y forma frontera con Portugal.",
+        "Su curso marca el límite natural con el país vecino del oeste.",
+        "Su nombre latino era Minius, y es uno de los ríos más largos de la fachada atlántica."
+      ]
+    },
+    {
+      "word": "Río Turia (Valencia, famoso por su cauce)",
+      "hints": [
+        "Río valenciano famoso porque su antiguo cauce se convirtió en un gran parque urbano.",
+        "Fue desviado tras una gran riada y ahora atraviesa solo las afueras de la ciudad.",
+        "Sus jardines y puentes modernos forman un recorrido verde a lo largo de la ciudad."
+      ]
+    },
+    {
+      "word": "Río Manzanares (Madrid)",
+      "hints": [
+        "Río pequeño que atraviesa la capital de España y desemboca en el Jarama.",
+        "Discurre por un valle poco profundo y se seca en verano en varios tramos.",
+        "Corre por el sur de la ciudad y su cauce está muy canalizado."
+      ]
+    },
+    {
+      "word": "Cabo de Finisterre (Galicia, el \"fin del mundo\")",
+      "hints": [
+        "Promontorio de Galicia que los antiguos consideraban el fin del mundo conocido.",
+        "Su nombre latino significa tierra acabada.",
+        "Tiene un faro antiguo sobre acantilados y muchos barcos de pesca en su costa."
+      ]
+    },
+    {
+      "word": "Cabo de Gata (Almería, parque natural)",
+      "hints": [
+        "Cabo volcánico de Almería con playas de arena, desiertos y calas.",
+        "Tiene un paisaje árido con volcanes extinguidos y una gran reserva marina.",
+        "Sus salinas y su clima seco hacen que muchos rodajes de películas del oeste se hayan hecho aquí."
+      ]
+    },
+    {
+      "word": "Cabo de Palos (Murcia)",
+      "hints": [
+        "Cabo en la costa murciana, junto al Mediterráneo y famoso por su faro.",
+        "Tiene fondos marinos muy ricos y es un destino de buceo.",
+        "Aguas poco profundas y claras en las que se pesca desde antiguo."
+      ]
+    },
+    {
+      "word": "Golfo de Vizcaya (Cantábrico)",
+      "hints": [
+        "Gran entrante del Atlántico al norte de España y oeste de Francia.",
+        "Sus aguas son famosas por temporales y oleaje intenso en otoño e invierno.",
+        "Lleva el nombre de una provincia del norte, aunque el mar se extiende hacia el oeste."
+      ]
+    },
+    {
+      "word": "Golfo de Cádiz (Huelva-Cádiz)",
+      "hints": [
+        "Entrante del Atlántico frente a la costa andaluza y el sur de Portugal.",
+        "Recibe las aguas de algunos ríos del sur, como el Guadalquivir.",
+        "En sus fondos se hunden restos de galeones que cargaron tesoros de América."
+      ]
+    },
+    {
+      "word": "Estrecho de Gibraltar (entre España y África)",
+      "hints": [
+        "Paso marítimo que une el Atlántico con el mar Mediterráneo.",
+        "Tiene apenas catorce kilómetros en su punto más angosto.",
+        "Desde la antigüedad se le llamó columnas de Hércules, según la mitología."
+      ]
+    },
+    {
+      "word": "Islas Baleares (Mallorca, Menorca, Ibiza, Formentera)",
+      "hints": [
+        "Archipiélago español del Mediterráneo, con playas de aguas cristalinas.",
+        "Tiene cuatro enclaves habitados y un clima mediterráneo muy suave.",
+        "Su nombre procede de una palabra griega que alude a lanzar, por la habilidad con la honda."
+      ]
+    },
+    {
+      "word": "Islas Canarias (Tenerife, Gran Canaria, Lanzarote, etc.)",
+      "hints": [
+        "Archipiélago atlántico español cerca de la costa africana, de origen volcánico.",
+        "Tiene clima subtropical y siete enclaves habitados de origen volcánico.",
+        "Desde la antigüedad se les llamó Afortunadas, por su clima templado y su abundancia."
+      ]
+    },
+    {
+      "word": "Valle de Arán (Lleida, Pirineo)",
+      "hints": [
+        "Valle pirenaico catalán de clima húmedo, por donde nace el río Garona.",
+        "Es la única zona española cuyas aguas van al Atlántico a través de Francia.",
+        "Tiene un dialecto propio, el aranés, que se habla junto al castellano y el catalán."
+      ]
+    },
+    {
+      "word": "Desierto de Tabernas (Almería, único desierto de Europa)",
+      "hints": [
+        "Paisaje árido de Almería, el único desierto de Europa.",
+        "Recibe muy poca lluvia al año, y sus cauces permanecen secos casi siempre.",
+        "Sus cárcavas y barrancos han sido escenario de muchas películas del oeste."
+      ]
+    },
+    {
+      "word": "Lagunas de Ruidera (Ciudad Real, Albacete)",
+      "hints": [
+        "Serie de lagunas encadenadas en el sur de la meseta, con un parque natural.",
+        "Se forman por el agua que surge del subsuelo y forman un paisaje de cascadas y lagos.",
+        "Sus lagos están unidos por pequeños saltos de agua y bosques de ribera."
+      ]
+    },
+    {
+      "word": "Cañón del Río Lobos (Soria-Burgos)",
+      "hints": [
+        "Cañón calizo del norte de Castilla, con un río que forma paredes verticales.",
+        "Sus paredes albergan buitres leonados y otras aves en sus nidos.",
+        "Su río serpentea entre roca blanca, como si hubiese tallado un laberinto."
+      ]
+    },
+    {
+      "word": "Hoces del Duratón (Segovia)",
+      "hints": [
+        "Cañón fluvial de paredes altas en Segovia, con río y bosques de pino.",
+        "Un río serpentea entre paredes de roca caliza, y en los alrededores hay ermitas románicas.",
+        "El río ha tallado meandros en la roca durante miles de años, hasta formar un cañón."
+      ]
+    },
+    {
+      "word": "Pirineos (cordillera fronteriza)",
+      "hints": [
+        "Cordillera que separa la península Ibérica de Francia.",
+        "Sus cumbres superan los tres mil metros en varios puntos y tienen glaciares.",
+        "En sus valles se hablan lenguas diferentes, como el aranés o el euskera."
+      ]
+    },
+    {
+      "word": "Meseta Central (altiplano de España)",
+      "hints": [
+        "Gran altiplano de España que ocupa buena parte del centro de la península.",
+        "Tiene un clima de inviernos fríos y veranos secos, con ríos que la cruzan.",
+        "Se formó tras la elevación de la tierra durante millones de años, y sus ríos la cruzan en dirección oeste."
+      ]
+    },
+    {
+      "word": "Río Amazonas (Sudamérica, el más caudaloso)",
+      "hints": [
+        "El río más caudaloso del mundo, que atraviesa la selva sudamericana.",
+        "Su cuenca es la mayor del planeta y reúne miles de afluentes.",
+        "Sus aguas dulces llegan al Atlántico con tanta fuerza que se notan a cientos de kilómetros en el mar."
+      ]
+    },
+    {
+      "word": "Río Nilo (África, el más largo)",
+      "hints": [
+        "El río más largo de África, que fluye hacia el norte hasta el Mediterráneo.",
+        "En su valle se desarrolló una de las civilizaciones más antiguas de la historia.",
+        "Sus crecidas anuales fertilizaban los campos, y los antiguos egipcios las medían con escalas."
+      ]
+    },
+    {
+      "word": "Río Yangtsé (China)",
+      "hints": [
+        "El río más largo de Asia, que cruza el centro de China hasta el mar.",
+        "Tiene presas enormes, como la de las Tres Gargantas, y una cuenca muy poblada.",
+        "Es un corredor económico clave, con gran tráfico de barcos de carga."
+      ]
+    },
+    {
+      "word": "Río Misisipi (EE.UU.)",
+      "hints": [
+        "Gran río de Norteamérica que atraviesa el país de norte a sur hasta el golfo de México.",
+        "Sus crecidas fueron famosas en el blues y el jazz de la región.",
+        "Su nombre significa en lengua algonquina gran río, o río de las grandes aguas."
+      ]
+    },
+    {
+      "word": "Río Danubio (Europa, pasa por 10 países)",
+      "hints": [
+        "Río europeo que nace en la Selva Negra y desemboca en el mar Negro.",
+        "Atraviesa varias capitales del centro del continente, como Viena y Budapest.",
+        "Es el río más internacional del mundo, y atraviesa diez naciones en su curso."
+      ]
+    },
+    {
+      "word": "Río Rin (Suiza, Alemania, Países Bajos)",
+      "hints": [
+        "Río de Europa central que nace en Suiza y desemboca en los Países Bajos.",
+        "Atraviesa valles con viñedos y castillos medievales, y en su curso hay cataratas.",
+        "Su delta forma un mosaico de canales y lagos que los holandeses han domesticado."
+      ]
+    },
+    {
+      "word": "Monte Everest (Himalaya, más alto del mundo)",
+      "hints": [
+        "La cima más alta del planeta sobre el nivel del mar, en la cordillera del Himalaya.",
+        "Su altura supera los 8.800 metros, por encima de cualquier otra cumbre de la Tierra.",
+        "Los primeros en pisar su cima llegaron en 1953, tras años de intentos."
+      ]
+    },
+    {
+      "word": "Monte Kilimanjaro (África, Tanzania)",
+      "hints": [
+        "Volcán dormido cubierto de nieve en el este de África, el más alto del continente.",
+        "Su cumbre sobresale por encima de la sabana y tiene glaciares que se van reduciendo.",
+        "Tiene tres conos volcánicos, y su cumbre más alta se llama Uhuru."
+      ]
+    },
+    {
+      "word": "Monte Aconcagua (América, Argentina)",
+      "hints": [
+        "La cumbre más alta de América, en los Andes del oeste argentino.",
+        "Supera los 6.900 metros y se encuentra en la cordillera de los Andes.",
+        "Su nombre proviene de una palabra quechua de origen discutido."
+      ]
+    },
+    {
+      "word": "Monte Denali (Alaska, Norteamérica)",
+      "hints": [
+        "La cumbre más alta de Norteamérica, en el estado más septentrional de EE.UU.",
+        "Tiene más de seis mil metros y está cubierta de nieve y hielo todo el año.",
+        "Su nombre en lengua athabasca significa algo como el alto."
+      ]
+    },
+    {
+      "word": "Monte Elbrús (Europa, Cáucaso, Rusia)",
+      "hints": [
+        "La montaña más alta de Europa, en el Cáucaso, con dos cumbres volcánicas.",
+        "Es un volcán apagado con dos picos nevados, separados por una silla de montaña.",
+        "Su nombre se relaciona con una montaña mitológica de la tradición persa."
+      ]
+    },
+    {
+      "word": "Monte Fuji (Japón)",
+      "hints": [
+        "Volcán sagrado, símbolo de Japón, de cumbre nevada y cono perfecto.",
+        "Tiene una forma cónica casi simétrica y se ve a lo lejos desde Tokio.",
+        "Su última erupción fue en el siglo XVIII, y su cráter es visible desde las laderas."
+      ]
+    },
+    {
+      "word": "Monte Vesubio (Italia, volcán famoso)",
+      "hints": [
+        "Volcán famoso de Italia, cerca de Nápoles, que destruyó Pompeya.",
+        "Su erupción del año 79 sepultó ciudades enteras bajo ceniza.",
+        "Sus cenizas preservaron los cuerpos de los habitantes de una ciudad romana durante siglos."
+      ]
+    },
+    {
+      "word": "Monte Etna (Sicilia, volcán activo)",
+      "hints": [
+        "Volcán activo de Sicilia, uno de los más altos de Europa.",
+        "Sus laderas son fértiles, con viñedos, huertos y un paisaje de lava reciente.",
+        "Sus erupciones han modificado repetidamente las costas y la fisonomía de la isla."
+      ]
+    },
+    {
+      "word": "Cabo de Hornos (Chile)",
+      "hints": [
+        "Extremo sur del continente americano, azotado por fuertes vientos y temporales.",
+        "Fue un paso temido por los navegantes que cruzaban el sur del continente.",
+        "Lleva el nombre de un político holandés, y su isla tiene un faro famoso."
+      ]
+    },
+    {
+      "word": "Cabo de Buena Esperanza (Sudáfrica)",
+      "hints": [
+        "Cabo del sur de África, conocido como punto de encuentro de océanos.",
+        "Antes de que se conociera la ruta, los marineros lo temían por sus temporales.",
+        "Su nombre fue dado por un rey portugués tras la travesía que buscaba la ruta de la India."
+      ]
+    },
+    {
+      "word": "Golfo de México",
+      "hints": [
+        "Gran golfo del Atlántico occidental, rodeado por varios países de América.",
+        "Tiene aguas cálidas y recibe el aporte del río que atraviesa Norteamérica.",
+        "Sus costas fueron escenario de huracanes frecuentes que cambian cada temporada."
+      ]
+    },
+    {
+      "word": "Mar Mediterráneo",
+      "hints": [
+        "Mar casi cerrado rodeado por Europa, África y Asia, cuna de civilizaciones antiguas.",
+        "Sus aguas son saladas pero con poca marea, y sus costas tienen islas numerosas.",
+        "Por él se transportaban antaño el aceite, el vino y el trigo del mundo clásico."
+      ]
+    },
+    {
+      "word": "Mar Caribe",
+      "hints": [
+        "Mar tropical entre América Central y las Antillas, con aguas turquesas.",
+        "Es famoso por sus arrecifes, playas blancas y la temporada de huracanes.",
+        "Lleva el nombre de un pueblo indígena que habitaba sus islas antes de la llegada europea."
+      ]
+    },
+    {
+      "word": "Mar del Norte",
+      "hints": [
+        "Mar poco profundo entre Gran Bretaña y el norte de Europa, con mucho tráfico.",
+        "Tiene importantes yacimientos de petróleo y gas bajo su fondo.",
+        "Sus olas son frecuentes y violentas en invierno, y por sus aguas pasan muchos buques."
+      ]
+    },
+    {
+      "word": "Mar Rojo",
+      "hints": [
+        "Mar cálido entre África y Asia, que se conecta con el océano Índico.",
+        "Su nombre se atribuye a algas rojizas o a la arena de sus costas.",
+        "Según el relato bíblico, fue cruzado por el pueblo de Israel."
+      ]
+    },
+    {
+      "word": "Océano Atlántico",
+      "hints": [
+        "El segundo océano más grande del mundo, que separa América de Europa y África.",
+        "Su fondo es una cordillera submarina que se extiende de norte a sur.",
+        "Lleva ese nombre según la mitología griega, por un titán que sostiene el cielo."
+      ]
+    },
+    {
+      "word": "Océano Pacífico (el más grande)",
+      "hints": [
+        "El océano más grande y profundo de la Tierra, que cubre casi la tercera parte del planeta.",
+        "Tiene la fosa más profunda conocida, la de las Marianas, con casi 11.000 metros.",
+        "Su nombre recuerda la calma que encontró un navegante tras una travesía difícil."
+      ]
+    },
+    {
+      "word": "Océano Índico",
+      "hints": [
+        "Océano situado entre África, Asia, Australia y la Antártida, cálido en sus aguas.",
+        "Es el más cálido de los grandes mares abiertos y en él se forman los monzones.",
+        "Sus corrientes cambian con las estaciones, y sus marineros dependen de ellas desde hace siglos."
+      ]
+    },
+    {
+      "word": "Océano Ártico (Glacial Ártico)",
+      "hints": [
+        "El océano más pequeño y más frío del planeta, situado alrededor del polo norte.",
+        "Está cubierto por hielo marino que se reduce cada verano.",
+        "Sus costas pertenecen a varios países, y en su fondo se buscan recursos minerales."
+      ]
+    },
+    {
+      "word": "Estrecho de Magallanes (Chile)",
+      "hints": [
+        "Paso marítimo al sur de América que une el Atlántico con el Pacífico.",
+        "Está lleno de canales, islas e intrincadas costas, y su navegación exige mucha pericia.",
+        "Fue atravesado en 1520 por una expedición dirigida por un navegante portugués."
+      ]
+    },
+    {
+      "word": "Estrecho de Bering (entre Rusia y Alaska)",
+      "hints": [
+        "Estrecho gélido entre Asia y América, separa dos continentes muy cercanos.",
+        "En invierno se congela parcialmente y en él hay islas pequeñas que pertenecen a países distintos.",
+        "Lleva el nombre de un explorador danés que sirvió a un imperio del norte en el siglo XVIII."
+      ]
+    },
+    {
+      "word": "Canal de Panamá (vía interoceánica artificial)",
+      "hints": [
+        "Vía artificial de navegación que atraviesa el istmo centroamericano.",
+        "Tiene esclusas que elevan y bajan los barcos con el nivel de un lago cercano.",
+        "Se terminó en 1914 tras décadas de trabajos, y ahorra miles de kilómetros de travesía."
+      ]
+    },
+    {
+      "word": "Canal de Suez (Egipto, une Mediterráneo con Mar Rojo)",
+      "hints": [
+        "Canal egipcio que comunica el Mediterráneo con el mar Rojo sin rodear África.",
+        "Inaugurado en 1869, acorta mucho el viaje marítimo entre Europa y Asia.",
+        "Lo impulsó un diplomático francés con la ayuda de capitales europeos."
+      ]
+    },
+    {
+      "word": "Gran Cañón del Colorado (EE.UU.)",
+      "hints": [
+        "Garganta enorme de Arizona tallada por un río a lo largo de millones de años.",
+        "Sus capas de roca dejan ver más de mil millones de años de historia geológica.",
+        "Desde su borde se ven capas con fósiles de mares antiguos que cubrieron la región."
+      ]
+    },
+    {
+      "word": "Desierto del Sáhara (Norte de África)",
+      "hints": [
+        "Mayor desierto cálido del mundo, que se extiende por casi todo el norte del continente.",
+        "Sus dunas se mueven con el viento, y puede alcanzar temperaturas superiores a 50 grados.",
+        "Hace miles de años era una región verde con lagos y sabanas, según los hallazgos arqueológicos."
+      ]
+    },
+    {
+      "word": "Desierto de Atacama (Chile, el más árido)",
+      "hints": [
+        "Desierto del norte de Chile, considerado el lugar más árido del planeta.",
+        "Hay zonas donde no se registran lluvias durante décadas, y es muy usado por astrónomos.",
+        "Su suelo salino y sus paisajes lunares se usan para probar sondas de exploración espacial."
+      ]
+    },
+    {
+      "word": "Desierto de Gobi (Asia central)",
+      "hints": [
+        "Gran desierto frío del norte de Asia, cruzado por caravanas históricas.",
+        "Se extiende entre Mongolia y China, con dunas, estepas y montañas rocosas.",
+        "Es famoso por sus fósiles de dinosaurio, descubiertos en expediciones del siglo XX."
+      ]
+    },
+    {
+      "word": "Fiordos noruegos (Noruega)",
+      "hints": [
+        "Brazos de mar entre montañas altas en la costa de un país escandinavo.",
+        "Muchos son estrechos y profundos, con paredes casi verticales de roca.",
+        "Los glaciares los excavaron durante la última glaciación, y hoy atraen a cruceros."
+      ]
+    },
+    {
+      "word": "Gran Barrera de Coral (Australia)",
+      "hints": [
+        "Mayor arrecife del mundo, formado por miles de pequeños organismos marinos, frente a Queensland.",
+        "Se extiende a lo largo de más de dos mil kilómetros en la costa nordeste de su país.",
+        "Su blanqueamiento por el aumento de temperatura del mar amenaza su supervivencia."
+      ]
+    },
+    {
+      "word": "Lago Titicaca (Perú-Bolivia)",
+      "hints": [
+        "Lago alto de los Andes, uno de los más altos del mundo navegables.",
+        "Se encuentra a más de tres mil metros y tiene islas de juncos flotantes.",
+        "Sus habitantes originarios construían islas con juncos para vivir sobre el agua."
+      ]
+    },
+    {
+      "word": "Lago Superior (EE.UU.-Canadá)",
+      "hints": [
+        "Lago más grande de América del Norte por superficie.",
+        "Es uno de los Grandes Lagos, con costas frías y muchos naufragios.",
+        "Su nombre hace referencia a su posición más alta respecto a los otros lagos del grupo."
+      ]
+    },
+    {
+      "word": "Lago Victoria (África)",
+      "hints": [
+        "Mayor lago de África, compartido por varios países del este.",
+        "Es el segundo lago de agua dulce más grande del mundo por superficie.",
+        "Lo descubrió un explorador británico y le puso el nombre de una reina."
+      ]
+    },
+    {
+      "word": "Lago Baikal (Rusia, más profundo)",
+      "hints": [
+        "Lago de Siberia, el más antiguo y profundo, con mucha agua dulce.",
+        "Su hondura supera los mil quinientos metros y es uno de los lagos más antiguos.",
+        "Alberga una fauna única, con especies que solo existen en su cuenca, como la foca de agua dulce."
+      ]
+    },
+    {
+      "word": "Mar Caspio (lago salado más grande)",
+      "hints": [
+        "Mar interior entre Europa y Asia, rodeado por varios países.",
+        "Su nivel de agua ha bajado en las últimas décadas y tiene petróleo bajo su fondo.",
+        "Tiene un fondo de sal y su agua es menos rica en minerales que la del océano."
+      ]
+    },
+    {
+      "word": "Mar Muerto (punto más bajo de la Tierra)",
+      "hints": [
+        "Lago salado entre Jordania e Israel, tan salado que se flota sin esfuerzo.",
+        "Su superficie está a cientos de metros bajo el nivel del mar.",
+        "Sus orillas son el lugar más bajo de la superficie emergida, con paisajes de sal."
+      ]
+    },
+    {
+      "word": "Cataratas del Niágara (EE.UU.-Canadá)",
+      "hints": [
+        "Conjunto de saltos de agua en la frontera entre dos países norteamericanos, muy visitados.",
+        "Son famosas por su volumen de agua y por los barcos que se acercan a su base.",
+        "Su caída se ha usado para generar electricidad y como escenario de hazañas arriesgadas."
+      ]
+    },
+    {
+      "word": "Cataratas Victoria (Zambia-Zimbabue)",
+      "hints": [
+        "Espectacular conjunto de saltos del río Zambeze, en el sur de África.",
+        "Su nombre local, humo que truena, describe la nube de vapor que se eleva.",
+        "Fue bautizada por un explorador británico en honor a la reina de su época."
+      ]
+    },
+    {
+      "word": "Cataratas del Iguazú (Argentina-Brasil)",
+      "hints": [
+        "Conjunto de saltos en la selva, en la frontera entre dos países sudamericanos.",
+        "Una caída en forma de herradura, la Garganta del Diablo, es su punto más espectacular.",
+        "Hay pasarelas que se acercan a los saltos y se mojan con la bruma permanente."
+      ]
+    },
+    {
+      "word": "Parque Nacional de Yellowstone (EE.UU., géiseres)",
+      "hints": [
+        "Primer parque nacional del mundo, en el noroeste de Estados Unidos, famoso por sus fuentes termales.",
+        "Tiene el mayor conjunto de fuentes termales del mundo y un volcán bajo su superficie.",
+        "Los bisontes y los lobos grises viven en su interior, de forma libre."
+      ]
+    },
+    {
+      "word": "Isla de Pascua (Chile)",
+      "hints": [
+        "Isla polinesia famosa por sus moáis, gigantescas estatuas de piedra.",
+        "Sus enormes esculturas se tallaron en roca volcánica y muchas siguen en la cantera.",
+        "Su nombre local es Rapa Nui, y su escritura rongorongo aún no se ha descifrado del todo."
+      ]
+    },
+    {
+      "word": "Islas Galápagos (Ecuador)",
+      "hints": [
+        "Archipiélago del Pacífico famoso por la biodiversidad y la teoría de la evolución.",
+        "Sus animales no temían a los humanos, y por eso muchas especies son tan singulares.",
+        "Charles Darwin visitó sus costas en 1835, y sus pinzones inspiraron sus ideas."
+      ]
+    },
+    {
+      "word": "Islas Maldivas (océano Índico)",
+      "hints": [
+        "Archipiélago de atolones de coral en el sur de Asia, con aguas turquesas.",
+        "Es uno de los países más bajos del planeta, con la mayor parte de su territorio a poca altura.",
+        "Muchos de sus atolones forman lagunas interiores rodeadas de arrecifes."
+      ]
+    }
+  ]
+}

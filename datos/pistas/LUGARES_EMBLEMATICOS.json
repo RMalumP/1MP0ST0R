@@ -1,0 +1,1022 @@
+{
+  "id": "LUGARES_EMBLEMATICOS",
+  "name": "LUGARES_EMBLEMATICOS",
+  "words": [
+    {
+      "word": "Torre Eiffel (París, Francia)",
+      "hints": [
+        "Símbolo de París, levantada para la Exposición Universal de 1889.",
+        "Mide unos 330 metros y es de hierro forjado unido con remaches.",
+        "Su ingeniero dio nombre a este coloso metálico que se alzó para una feria de 1889."
+      ]
+    },
+    {
+      "word": "Gran Muralla China (China)",
+      "hints": [
+        "Muro defensivo de miles de kilómetros que recorre el norte de un país asiático.",
+        "Se levantó en distintas dinastías para frenar incursiones de pueblos nómadas.",
+        "Un mito popular dice que se ve desde la Luna, aunque a simple vista es casi imposible."
+      ]
+    },
+    {
+      "word": "Machu Picchu (Perú)",
+      "hints": [
+        "Ciudadela inca encaramada en los Andes, a más de 2.400 metros de altitud.",
+        "Fue un centro religioso y residencial con muros de piedra tallada y andenes.",
+        "Un explorador estadounidense la dio a conocer al mundo en 1911 tras años de búsqueda."
+      ]
+    },
+    {
+      "word": "Coliseo Romano (Roma, Italia)",
+      "hints": [
+        "Anfiteatro de la antigua Roma, donde se celebraban combates de gladiadores.",
+        "Construido en tiempos de la dinastía Flavia, con capacidad para decenas de miles de espectadores.",
+        "Sus arcos y vomitorios permitían desalojar a multitudes enteras en pocos minutos."
+      ]
+    },
+    {
+      "word": "Taj Mahal (Agra, India)",
+      "hints": [
+        "Mausoleo de mármol blanco que un emperador mogol mandó levantar a su esposa.",
+        "Sus cúpulas y minaretes se reflejan en un estanque alargado de jardines simétricos.",
+        "Una leyenda sostiene que su creador planeó otra copia negra en la orilla opuesta del río."
+      ]
+    },
+    {
+      "word": "Estatua de la Libertad (Nueva York, EE.UU.)",
+      "hints": [
+        "Gigante de cobre que da la bienvenida al puerto de Nueva York desde 1886.",
+        "Es un regalo de Francia a Estados Unidos y lleva una antorcha en la mano derecha.",
+        "Las siete puntas de su corona aluden a los siete mares y continentes del mundo."
+      ]
+    },
+    {
+      "word": "Ópera de Sídney (Sídney, Australia)",
+      "hints": [
+        "Edificio de conchas blancas que se asoma a una bahía australiana.",
+        "Sus techos curvos de hormigón recuerdan a velas de barco o a conchas marinas.",
+        "Su diseñador danés ganó el concurso, pero abandonó el proyecto antes de verlo terminado."
+      ]
+    },
+    {
+      "word": "Petra (Jordania)",
+      "hints": [
+        "Ciudad excavada en roca rojiza, antigua capital de un pueblo comerciante en Jordania.",
+        "Sus fachadas labradas en piedra arenisca se asoman tras un desfiladero estrecho.",
+        "Sus constructores controlaban las caravanas de incienso y especias que cruzaban el desierto."
+      ]
+    },
+    {
+      "word": "Chichén Itzá (México)",
+      "hints": [
+        "Ciudad maya con una gran pirámide escalonada dedicada a la serpiente emplumada.",
+        "Su pirámide principal tiene cerca de 365 peldaños, uno por cada día del año.",
+        "En los equinoccios, la luz y la sombra dibujan una serpiente que baja por la escalinata."
+      ]
+    },
+    {
+      "word": "Acrópolis de Atenas (Atenas, Grecia)",
+      "hints": [
+        "Colina sagrada coronada por templos de mármol de la antigua Grecia.",
+        "El templo más famoso, de orden dórico, fue dedicado a la diosa protectora de la ciudad.",
+        "Sus columnas no son rectas del todo: se curvan levemente para corregir la ilusión óptica."
+      ]
+    },
+    {
+      "word": "Alhambra (Granada, España)",
+      "hints": [
+        "Palacio nazarí con jardines y fuentes, sobre una colina que domina una ciudad andaluza.",
+        "Sus salones lucen estucos y yeserías con geometrías infinitas y versos en las paredes.",
+        "Su nombre significa algo parecido a 'la roja' en árabe, por el tono de sus muros."
+      ]
+    },
+    {
+      "word": "Sagrada Familia (Barcelona, España)",
+      "hints": [
+        "Templo inacabado de Barcelona con torres de formas orgánicas, obra de Gaudí.",
+        "Lleva más de un siglo en obras, y sus fachadas narran escenas de la vida de Jesús.",
+        "Su arquitecto dedicó sus últimos años a esta obra y murió atropellado por un tranvía."
+      ]
+    },
+    {
+      "word": "Monte Everest (Nepal/Tíbet)",
+      "hints": [
+        "La montaña más alta del mundo, en la cordillera del Himalaya.",
+        "Supera los 8.800 metros sobre el nivel del mar y su cima está en una frontera montañosa.",
+        "Su nombre local, Chomolungma, significa algo así como 'diosa madre del mundo'."
+      ]
+    },
+    {
+      "word": "Gran Cañón (Arizona, EE.UU.)",
+      "hints": [
+        "Garganta enorme excavada por un río en el oeste de Estados Unidos.",
+        "Mide cientos de kilómetros de largo y sus capas de roca muestran millones de años de historia.",
+        "Lo esculpió el río Colorado a lo largo de millones de años, cortando estratos de roca."
+      ]
+    },
+    {
+      "word": "Cataratas del Iguazú (Argentina/Brasil)",
+      "hints": [
+        "Conjunto de saltos de agua en la frontera entre dos países sudamericanos.",
+        "Un salto con forma de herradura, llamado Garganta del Diablo, recibe la mayor caída.",
+        "En guaraní su nombre significa algo como 'agua grande', y su bruma se ve desde lejos."
+      ]
+    },
+    {
+      "word": "Ciudad Prohibida (Pekín, China)",
+      "hints": [
+        "Complejo imperial de Pekín formado por cientos de edificios de madera y tejados dorados.",
+        "Durante siglos solo podían entrar la familia imperial, sus sirvientes y los funcionarios.",
+        "Cuenta con cerca de 980 edificios y un foso que rodea sus murallas de color rojo."
+      ]
+    },
+    {
+      "word": "Angkor Wat (Camboya)",
+      "hints": [
+        "Templo de piedra de enormes dimensiones en un país del sudeste asiático.",
+        "Lo mandó construir un rey jemer en el siglo XII, con torres en forma de flor de loto.",
+        "Su orientación y los relieves de sus muros narran episodios de epopeyas hindúes."
+      ]
+    },
+    {
+      "word": "Isla de Pascua (Rapa Nui, Chile)",
+      "hints": [
+        "Isla chilena de la Polinesia famosa por sus enormes estatuas de piedra.",
+        "Sus moáis se tallaron en roca volcánica y muchos siguen en la cantera del volcán Rano Raraku.",
+        "Los europeos la descubrieron un domingo de Resurrección; sus habitantes la llaman 'ombligo del mundo'."
+      ]
+    },
+    {
+      "word": "Stonehenge (Inglaterra, Reino Unido)",
+      "hints": [
+        "Monumento prehistórico de grandes piedras en círculo, en el sur de Inglaterra.",
+        "Algunas piedras llegaron desde lugares muy alejados, como las colinas de Preseli, en Gales.",
+        "Se alinea con la salida del sol en el solsticio de verano y pudo servir de calendario."
+      ]
+    },
+    {
+      "word": "Santuario de Fátima (Portugal)",
+      "hints": [
+        "Lugar de peregrinación mariana en Portugal, donde se apareció la Virgen en 1917.",
+        "Acoge cada año a millones de peregrinos, sobre todo el 13 de mayo y el 13 de octubre.",
+        "Tres pastorcitos fueron testigos de sus apariciones en un campo de la aldea de Cova da Iria."
+      ]
+    },
+    {
+      "word": "Basílica de San Pedro (Ciudad del Vaticano)",
+      "hints": [
+        "Gran iglesia del Vaticano, sede de la mayor autoridad del catolicismo.",
+        "Su cúpula, diseñada en parte por Miguel Ángel, domina el skyline de Roma.",
+        "Bajo su altar, según la tradición, reposan los restos de un apóstol crucificado boca abajo."
+      ]
+    },
+    {
+      "word": "Torre de Pisa (Pisa, Italia)",
+      "hints": [
+        "Campanario de mármol que se inclina visiblemente, en una ciudad toscana.",
+        "Su inclinación se debe al terreno blando y tiene columnas en varias plantas.",
+        "Entre 1990 y 2001 se estabilizó con extracciones de tierra y contrapesos de plomo."
+      ]
+    },
+    {
+      "word": "Puente Golden Gate (San Francisco, EE.UU.)",
+      "hints": [
+        "Puente colgante de color anaranjado sobre una bahía californiana.",
+        "Sus torres de 227 metros se alzan sobre el estrecho que conecta una bahía con el océano.",
+        "Su color se eligió para resaltar entre la niebla y ser visible para los barcos."
+      ]
+    },
+    {
+      "word": "Burj Khalifa (Dubái, Emiratos Árabes Unidos)",
+      "hints": [
+        "El edificio más alto del mundo, en una ciudad de los Emiratos Árabes.",
+        "Supera los 800 metros y su aguja está hecha de acero y hormigón, con más de 160 plantas.",
+        "Su nombre rinde homenaje al gobernante de Abu Dabi, máxima autoridad de la federación."
+      ]
+    },
+    {
+      "word": "Mezquita Sheikh Zayed (Abu Dabi, EAU)",
+      "hints": [
+        "Gran mezquita blanca de Abu Dabi con cúpulas y columnas decoradas con incrustaciones.",
+        "Su alfombra tejida a mano, con miles de motivos florales, es una de las más grandes del mundo.",
+        "Puede acoger a decenas de miles de fieles a la vez en su interior y patios."
+      ]
+    },
+    {
+      "word": "Templo del Loto (Nueva Delhi, India)",
+      "hints": [
+        "Edificio con forma de flor blanca, sede de una comunidad religiosa en la India.",
+        "Sus 27 pétalos de mármol blanco se abren hacia el cielo en forma de flor.",
+        "Nueve puertas dan acceso a su espacio, que no tiene imágenes ni altares."
+      ]
+    },
+    {
+      "word": "Qutub Minar (Delhi, India)",
+      "hints": [
+        "Torre de piedra roja de unos 72 metros, con inscripciones y balcones estrechos.",
+        "Su construcción comenzó en el siglo XII con ladrillos y piedra, y sus pisos se estrechan hacia arriba.",
+        "En su recinto hay un pilar de hierro que, según la tradición, concede deseos a quien lo abrace."
+      ]
+    },
+    {
+      "word": "Palacio de Versalles (Versalles, Francia)",
+      "hints": [
+        "Gigantesco palacio real francés a las afueras de París, con jardines de fuentes.",
+        "Luis XIV lo amplió para mostrar el poder de la monarquía, con su famosa galería de espejos.",
+        "Allí se firmó un tratado en 1919 que puso fin a la Gran Guerra."
+      ]
+    },
+    {
+      "word": "Museo del Louvre (París, Francia)",
+      "hints": [
+        "Antiguo palacio parisino convertido en uno de los museos más visitados del mundo.",
+        "Acoge la Mona Lisa de Leonardo da Vinci y la Victoria de Samotracia.",
+        "Una pirámide de cristal en su patio central fue añadida a finales del siglo XX."
+      ]
+    },
+    {
+      "word": "Museo Británico (Londres, Reino Unido)",
+      "hints": [
+        "Museo londinense con colecciones de todo el mundo y entrada gratuita.",
+        "Guarda la Piedra de Rosetta y obras de culturas de Asia, África y América.",
+        "Su patio central está cubierto por un techo de cristal que deja pasar la luz."
+      ]
+    },
+    {
+      "word": "Metropolitan Museum of Art (Nueva York, EE.UU.)",
+      "hints": [
+        "Gran museo neoyorquino, uno de los más visitados del país, junto a un parque.",
+        "Reúne cerca de dos millones de obras de arte de todas las épocas, desde la antigüedad hasta hoy.",
+        "Dentro se alza un templo egipcio que fue trasladado piedra a piedra desde su lugar original."
+      ]
+    },
+    {
+      "word": "Cristo Redentor (Río de Janeiro, Brasil)",
+      "hints": [
+        "Estatua de Cristo con los brazos abiertos sobre un monte carioca.",
+        "Mide unos 30 metros sin contar su pedestal y está hecha de hormigón y piedra jabón.",
+        "Desde 1931 vigila la bahía desde lo alto del Corcovado, una colina de granito."
+      ]
+    },
+    {
+      "word": "Pan de Azúcar (Río de Janeiro, Brasil)",
+      "hints": [
+        "Montaña de cima redondeada que se alza junto a la entrada de una gran bahía.",
+        "Se accede por un teleférico que sale desde una península y sube hasta la cima.",
+        "Su nombre alude a una forma antigua de presentar el dulce refinado en conos."
+      ]
+    },
+    {
+      "word": "Monte Rushmore (Dakota del Sur, EE.UU.)",
+      "hints": [
+        "Montaña de Dakota del Sur con cuatro enormes rostros de presidentes tallados en granito.",
+        "Se trabajó con dinamita y martillos neumáticos durante más de una década.",
+        "Cada rostro mide casi veinte metros, y la obra se interrumpió antes de tallar el cuerpo."
+      ]
+    },
+    {
+      "word": "Parque Nacional de Yellowstone (EE.UU.)",
+      "hints": [
+        "Primer parque nacional del mundo, famoso por sus géiseres y fuentes termales.",
+        "Concentra casi la mitad de los géiseres del planeta y tiene un bosque de fumarolas.",
+        "Bajo su superficie hay un gran depósito de magma de una caldera volcánica aún activa."
+      ]
+    },
+    {
+      "word": "Aurora Boreal (Laponia, Noruega/Finlandia/Suecia)",
+      "hints": [
+        "Espectáculo de luces verdes y rosas en el cielo polar nocturno.",
+        "Se produce cuando partículas del sol chocan con gases de la atmósfera cerca de los polos.",
+        "Para varios pueblos del norte se trataba de un zorro que corría sobre la nieve y levantaba chispas."
+      ]
+    },
+    {
+      "word": "Desierto del Sahara (África del Norte)",
+      "hints": [
+        "El desierto cálido más grande del planeta, en el norte de África.",
+        "Ocupa casi todo el norte del continente y tiene dunas que superan los cien metros.",
+        "Su nombre árabe alude a un paisaje vacío, y allí han aparecido restos de lagos y ríos antiguos."
+      ]
+    },
+    {
+      "word": "Amazonas (selva, Sudamérica)",
+      "hints": [
+        "Gran selva tropical y río de Sudamérica, el de mayor caudal del planeta.",
+        "Atraviesa nueve países y su cuenca alberga una fracción enorme de la biodiversidad.",
+        "Recibe a decenas de afluentes y cambia de nombre según el tramo, como si fueran varios ríos."
+      ]
+    },
+    {
+      "word": "Fiordos noruegos (Noruega)",
+      "hints": [
+        "Brazos de mar profundos entre montañas empinadas en la costa de un país nórdico.",
+        "Fueron excavados por antiguos glaciares y sus paredes caen casi a pico hasta el agua.",
+        "Los vikingos recorrieron estas aguas en sus barcos largos, entre montañas de cumbres nevadas."
+      ]
+    },
+    {
+      "word": "Isla de Santorini (Grecia)",
+      "hints": [
+        "Isla griega de las Cícladas, famosa por sus casas blancas y cúpulas azules.",
+        "Es el resto de un volcán que explotó hace miles de años y dejó una caldera de agua.",
+        "Sus playas de arena negra y roja contrastan con los acantilados que caen sobre el mar Egeo."
+      ]
+    },
+    {
+      "word": "Venecia (Italia)",
+      "hints": [
+        "Ciudad construida sobre una laguna, con canales en lugar de calles.",
+        "Sus palacios se levantan sobre cientos de pilotes de madera clavados en el agua.",
+        "Durante siglos fue una potencia marítima que controló rutas comerciales hacia Oriente."
+      ]
+    },
+    {
+      "word": "Florencia (Italia)",
+      "hints": [
+        "Cuna del Renacimiento, con una catedral coronada por una gran cúpula roja.",
+        "Sus museos guardan el David de Miguel Ángel y numerosas obras de Botticelli.",
+        "Una familia de banqueros la gobernó durante buena parte del siglo XV y financió a grandes artistas."
+      ]
+    },
+    {
+      "word": "Roma (Italia)",
+      "hints": [
+        "Capital con más de dos mil años de historia y el Vaticano dentro de sus fronteras.",
+        "Sus calles conservan restos de un imperio que dominó el Mediterráneo.",
+        "Dicen que todos los caminos conducían a su centro político, el foro, rodeado de arcos."
+      ]
+    },
+    {
+      "word": "París (Francia)",
+      "hints": [
+        "Capital francesa conocida como la Ciudad de la Luz.",
+        "Sus avenidas amplias y puentes sobre el Sena dan forma a un paisaje muy reconocible.",
+        "Un prefecto encargó su reforma con grandes bulevares a mediados del siglo XIX."
+      ]
+    },
+    {
+      "word": "Londres (Reino Unido)",
+      "hints": [
+        "Capital británica por la que el Támesis atraviesa la ciudad.",
+        "Su río la divide en dos orillas, unidas por puentes muy famosos y un gran parque central.",
+        "Acogió los Juegos Olímpicos en tres ocasiones modernas, y su metro es el más antiguo del mundo."
+      ]
+    },
+    {
+      "word": "Nueva York (EE.UU.)",
+      "hints": [
+        "Ciudad estadounidense de rascacielos, con el Central Park en su corazón.",
+        "Está formada por cinco distritos y se la conoce como la Gran Manzana.",
+        "Su bahía recibió a millones de inmigrantes que pasaban por una isla con un gran faro."
+      ]
+    },
+    {
+      "word": "Tokio (Japón)",
+      "hints": [
+        "Capital japonesa, una de las áreas urbanas más pobladas del mundo.",
+        "Su barrio de Shibuya tiene un cruce peatonal famoso por la multitud que lo cruza.",
+        "Antes se llamaba Edo y fue sede de un shogunato durante siglos."
+      ]
+    },
+    {
+      "word": "Kioto (Japón)",
+      "hints": [
+        "Antigua capital imperial de Japón con cientos de templos y jardines de piedra.",
+        "Durante más de mil años fue la residencia del emperador, y sus casas conservan madera.",
+        "Sus geishas aprenden danza y ceremonia del té en calles de adoquines, especialmente en Gion."
+      ]
+    },
+    {
+      "word": "Pekín (China)",
+      "hints": [
+        "Capital de China y antigua sede de emperadores durante siglos.",
+        "Tiene un gran eje norte-sur y varias murallas antiguas que la rodeaban por completo.",
+        "Su nombre en mandarín significa 'capital del norte', y sus callejuelas antiguas se llaman hutong."
+      ]
+    },
+    {
+      "word": "Shanghái (China)",
+      "hints": [
+        "Gran metrópolis china junto al río Huangpu, con un skyline futurista.",
+        "Su distrito financiero de Pudong tiene rascacielos de diseños muy llamativos.",
+        "Antes fue un puerto que las potencias extranjeras dividieron en zonas de concesión."
+      ]
+    },
+    {
+      "word": "Estambul (Turquía)",
+      "hints": [
+        "Ciudad que une Europa y Asia a través del estrecho del Bósforo.",
+        "Su gran basílica bizantina fue convertida en mezquita en el siglo XV.",
+        "Su nombre antiguo honraba a un emperador romano que la convirtió en nueva capital."
+      ]
+    },
+    {
+      "word": "Jerusalén (Israel)",
+      "hints": [
+        "Ciudad sagrada para judíos, cristianos y musulmanes, con murallas antiguas.",
+        "Alberga el Muro de las Lamentaciones y la basílica del Sepulcro.",
+        "Tres religiones la reclaman como cuna de sus creencias y sus piedras son un tesoro arqueológico."
+      ]
+    },
+    {
+      "word": "El Cairo (Egipto)",
+      "hints": [
+        "Capital egipcia a orillas del Nilo, la ciudad más poblada del mundo árabe.",
+        "Está junto a las pirámides de Guiza y su nombre significa algo como 'la victoriosa'.",
+        "Su nombre árabe alude al planeta Marte, que se veía brillar en el cielo al fundarse."
+      ]
+    },
+    {
+      "word": "Marrakech (Marruecos)",
+      "hints": [
+        "Ciudad marroquí con una enorme plaza llena de vendedores y cuentacuentos.",
+        "Sus murallas rojizas y sus zocos laberínticos son famosos en todo el mundo.",
+        "Cuenta con un minarete del siglo XII que se ve desde casi cualquier punto de la ciudad."
+      ]
+    },
+    {
+      "word": "La Habana (Cuba)",
+      "hints": [
+        "Capital cubana con edificios coloniales de colores y coches antiguos.",
+        "Su casco antiguo tiene plazas empedradas y fortalezas que vigilaban la entrada del puerto.",
+        "Desde sus fortalezas se vigilaba el paso de galeones cargados de oro y plata."
+      ]
+    },
+    {
+      "word": "Cuzco (Perú)",
+      "hints": [
+        "Antigua capital del imperio inca, hoy ciudad peruana a más de 3.000 metros.",
+        "Sus muros de piedra perfectamente encajada sostienen edificios coloniales que se apoyan en ellos.",
+        "Su nombre quechua se asocia con el ombligo del universo andino."
+      ]
+    },
+    {
+      "word": "Cartagena de Indias (Colombia)",
+      "hints": [
+        "Ciudad colombiana amurallada, con casas coloniales de balcones de colores.",
+        "Fue un puerto clave de la corona española para el comercio con el Caribe.",
+        "Sus murallas defendieron el puerto frente a corsarios y piratas que asolaban el mar."
+      ]
+    },
+    {
+      "word": "Ciudad de México (México)",
+      "hints": [
+        "Capital mexicana, construida sobre antiguos lagos y dueña de una enorme plaza histórica.",
+        "Se levantó sobre la antigua Tenochtitlan, y sus edificios se hunden poco a poco.",
+        "Su plaza principal debe su nombre a un pedestal de un monumento que nunca se levantó."
+      ]
+    },
+    {
+      "word": "Buenos Aires (Argentina)",
+      "hints": [
+        "Capital argentina a orillas del Río de la Plata, famosa por su tango.",
+        "Sus barrios tienen fachadas de estilo europeo y balcones de hierro, con casas muy coloridas.",
+        "Su nombre se refiere a los vientos favorables de un puerto del siglo XVI."
+      ]
+    },
+    {
+      "word": "Santiago de Compostela (España)",
+      "hints": [
+        "Ciudad gallega, meta de un famoso camino de peregrinación hacia su catedral.",
+        "Las peregrinaciones llegan a su catedral tras caminar cientos de kilómetros desde Francia.",
+        "Según la tradición, allí reposan los restos de un apóstol trasladados en barca desde Jerusalén."
+      ]
+    },
+    {
+      "word": "Praga (República Checa)",
+      "hints": [
+        "Capital checa con un castillo sobre una colina y un puente gótico de estatuas.",
+        "Su puente sobre el río Moldava tiene estatuas barrocas y un reloj astronómico del siglo XV.",
+        "Franz Kafka nació y vivió aquí, y la ciudad se asocia con su obra."
+      ]
+    },
+    {
+      "word": "Budapest (Hungría)",
+      "hints": [
+        "Capital húngara dividida por un gran río, con baños termales y un parlamento neogótico.",
+        "Sus dos orillas se unieron con un puente de cadenas en el siglo XIX.",
+        "Sus baños termales se usaron desde la época romana y también en tiempos otomanos."
+      ]
+    },
+    {
+      "word": "Viena (Austria)",
+      "hints": [
+        "Capital austriaca de palacios imperiales y cafés históricos con música clásica.",
+        "Fue sede de los Habsburgo y casa de compositores como Mozart, Beethoven o Schubert.",
+        "Su gigantesca noria de 1897 aparece en una famosa película de intriga de posguerra."
+      ]
+    },
+    {
+      "word": "Berlín (Alemania)",
+      "hints": [
+        "Capital alemana con un muro que dividió la ciudad durante décadas.",
+        "Su Puerta de Brandeburgo es un arco neoclásico que fue frontera durante la Guerra Fría.",
+        "En 1989 sus habitantes derribaron una barrera de hormigón con martillos y picos."
+      ]
+    },
+    {
+      "word": "Ámsterdam (Países Bajos)",
+      "hints": [
+        "Capital neerlandesa de canales, bicicletas y casas estrechas con fachadas altas.",
+        "Sus canales concéntricos son Patrimonio de la Humanidad y se construyeron sobre pilotes de madera.",
+        "Una casa conserva el diario de una adolescente escondida durante la ocupación nazi."
+      ]
+    },
+    {
+      "word": "Moscú (Rusia)",
+      "hints": [
+        "Capital rusa con el Kremlin en su corazón y cúpulas de colores.",
+        "Su plaza Roja sirve de escenario a desfiles y a una catedral de cúpulas en forma de cebolla.",
+        "Esa catedral se levantó para celebrar una victoria sobre los tártaros del Volga."
+      ]
+    },
+    {
+      "word": "San Petersburgo (Rusia)",
+      "hints": [
+        "Ciudad rusa fundada por un zar sobre pantanos junto al mar Báltico.",
+        "Se la llamó 'la ventana a Europa' y tiene canales, palacios y un gran museo de arte.",
+        "Fue capital del imperio durante más de dos siglos, hasta que la sede volvió a Moscú."
+      ]
+    },
+    {
+      "word": "Brujas (Bélgica)",
+      "hints": [
+        "Ciudad belga medieval de canales tranquilos y casas de fachadas de ladrillo.",
+        "Tiene un campanario de más de 80 metros y se la llama la Venecia del Norte.",
+        "Venera una reliquia que, según la tradición, contiene sangre de Cristo."
+      ]
+    },
+    {
+      "word": "Dubrovnik (Croacia)",
+      "hints": [
+        "Ciudad amurallada croata a orillas del mar Adriático, muy turística.",
+        "Su muralla medieval rodea casi toda la ciudad y se puede recorrer por el paseo superior.",
+        "Fue una república marítima que comerció con el mundo entero hasta su disolución."
+      ]
+    },
+    {
+      "word": "Lisboa (Portugal)",
+      "hints": [
+        "Capital portuguesa de colinas, tranvías amarillos y un puente sobre el Tajo.",
+        "Se levantó sobre siete colinas y tiene barrios con azulejos y fados nocturnos.",
+        "Un terremoto de 1755 la reconstruyó con calles rectas, después de un enorme incendio."
+      ]
+    },
+    {
+      "word": "Oporto (Portugal)",
+      "hints": [
+        "Ciudad portuguesa del Duero que da nombre al vino dulce más famoso del país.",
+        "En sus bodegas de la orilla del río envejecen vinos dulces y fuertes en barricas.",
+        "Uno de sus puentes de hierro fue obra de un socio de Gustave Eiffel."
+      ]
+    },
+    {
+      "word": "Río de Janeiro (Brasil)",
+      "hints": [
+        "Ciudad brasileña famosa por sus playas, su Carnaval y montañas de granito.",
+        "Entre playas y montañas, su bahía tiene un famoso pico que domina la entrada.",
+        "Fue sede de una corte europea que huyó hasta aquí de las tropas de Napoleón en 1808."
+      ]
+    },
+    {
+      "word": "Sídney (Australia)",
+      "hints": [
+        "Ciudad más poblada de Australia, con un puerto famoso en la costa este.",
+        "Su bahía tiene un puente de acero con un gran arco que cruza hacia el norte.",
+        "Su bahía natural de aguas profundas ha sido hogar de pueblos aborígenes durante milenios."
+      ]
+    },
+    {
+      "word": "Ciudad del Cabo (Sudáfrica)",
+      "hints": [
+        "Ciudad sudafricana a los pies de una gran montaña plana, en el extremo del continente.",
+        "Su montaña tiene una cumbre plana y a veces nubes que bajan por sus laderas como un mantel.",
+        "Fue llamada 'Cabo de las Tormentas' antes de recibir un nombre más optimista."
+      ]
+    },
+    {
+      "word": "Uluru (Ayers Rock, Australia)",
+      "hints": [
+        "Enorme monolito de arenisca roja en el centro de Australia, sagrado para los aborígenes.",
+        "Cambia de color según la luz del día y es un lugar sagrado para el pueblo anangu.",
+        "En 1985 su propiedad volvió a manos de sus dueños tradicionales."
+      ]
+    },
+    {
+      "word": "Plaza Mayor (Madrid, España)",
+      "hints": [
+        "Plaza porticada madrileña con casas de ladrillo, rodeada de soportales.",
+        "Se levanta en pleno centro, con arcos en los bajos y una estatua de un rey en el centro.",
+        "Fue escenario de corridas, ejecuciones y celebraciones de la corte en siglos pasados."
+      ]
+    },
+    {
+      "word": "Palacio Real de Madrid (Madrid, España)",
+      "hints": [
+        "Residencia oficial de la familia real española, en el centro de la capital.",
+        "Tiene más de tres mil habitaciones y fachadas de piedra blanca con un gran patio.",
+        "Se levanta sobre el antiguo Alcázar, que se quemó en 1734."
+      ]
+    },
+    {
+      "word": "Parque del Retiro (Madrid, España)",
+      "hints": [
+        "Gran pulmón verde de la capital española, con un lago de remo y palacios de cristal.",
+        "Allí se puede pasear en barca y ver un monumento al ángel caído en su estanque.",
+        "Antes fue un coto de caza de los monarcas, y hoy es un espacio público abierto a todos."
+      ]
+    },
+    {
+      "word": "Museo del Prado (Madrid, España)",
+      "hints": [
+        "Museo madrileño de pintura con obras de Velázquez, Goya y El Greco.",
+        "Su colección incluye tesoros de arte europeo desde la Edad Media hasta el siglo XIX.",
+        "Su fachada de ladrillo fue diseñada para ser un gabinete de ciencias, no una pinacoteca."
+      ]
+    },
+    {
+      "word": "Reina Sofía (Madrid, España)",
+      "hints": [
+        "Museo de arte moderno de Madrid que alberga el famoso cuadro del Guernica.",
+        "Expone obras del siglo XX y contemporáneas de artistas nacionales e internacionales.",
+        "Ocupa un antiguo hospital del siglo XVIII reconvertido en espacio para el arte."
+      ]
+    },
+    {
+      "word": "Mezquita-Catedral de Córdoba (Córdoba, España)",
+      "hints": [
+        "Templo andaluz que combina un bosque de columnas musulmanas con una nave cristiana.",
+        "Su interior tiene cientos de arcos rojos y blancos que se repiten en un enorme espacio.",
+        "Su construcción comenzó en el siglo VIII y guarda huellas de varias épocas y culturas."
+      ]
+    },
+    {
+      "word": "Giralda (Sevilla, España)",
+      "hints": [
+        "Antiguo minarete convertido en campanario, símbolo de una ciudad andaluza.",
+        "Tiene una estructura de ladrillo con miradores y una veleta en forma de figura femenina.",
+        "Su origen musulmán se aprecia en los pisos que se suben por rampas, sin escalones."
+      ]
+    },
+    {
+      "word": "Catedral de Sevilla (Sevilla, España)",
+      "hints": [
+        "Una de las catedrales góticas más grandes del mundo, en el corazón de una ciudad andaluza.",
+        "Guarda el sepulcro de un descubridor y un retablo mayor dorado de gran tamaño.",
+        "Es una iglesia que se levantó tras derribar una gran mezquita de la época almohade."
+      ]
+    },
+    {
+      "word": "Real Alcázar de Sevilla (Sevilla, España)",
+      "hints": [
+        "Palacio andaluz de estilo mudéjar con patios, jardines y fuentes de azulejos.",
+        "Sus salones combinan arcos de yeso, azulejos y artesonados de madera labrada.",
+        "Algunos de sus espacios fueron palacio de reyes cristianos y se construyeron sobre obras almohades."
+      ]
+    },
+    {
+      "word": "Plaza de España (Sevilla, España)",
+      "hints": [
+        "Plaza monumental en forma de media luna con un canal y azulejos de cada provincia.",
+        "Su gran edificio semicircular tiene pinturas cerámicas que recuerdan la historia de cada provincia.",
+        "Se levantó con motivo de una gran exposición iberoamericana celebrada en los años veinte."
+      ]
+    },
+    {
+      "word": "Acueducto de Segovia (Segovia, España)",
+      "hints": [
+        "Obra romana de grandes arcos de granito que atraviesa la ciudad castellana.",
+        "Está formado por más de cien arcos de granito sin mortero, de dos pisos de altura.",
+        "Sigue en pie desde hace casi dos mil años y transportaba agua desde la sierra."
+      ]
+    },
+    {
+      "word": "Catedral de Burgos (Burgos, España)",
+      "hints": [
+        "Catedral gótica castellana con dos agujas de piedra finamente labradas.",
+        "Sus agujas caladas son de estilo gótico, y su claustro tiene una riqueza escultórica notable.",
+        "Su construcción se prolongó durante siglos y es Patrimonio de la Humanidad desde 1984."
+      ]
+    },
+    {
+      "word": "Muralla de Ávila (Ávila, España)",
+      "hints": [
+        "Conjunto de murallas medievales de granito que rodea casi por completo la ciudad castellana.",
+        "Tiene más de ochenta torreones y casi tres kilómetros de perímetro, todo de piedra.",
+        "Su construcción data del siglo XI y se conserva casi completa como una gran fortaleza."
+      ]
+    },
+    {
+      "word": "Catedral de Santiago de Compostela (Santiago, España)",
+      "hints": [
+        "Templo final de una famosa ruta de peregrinación, levantado sobre la tumba de un apóstol.",
+        "Su fachada barroca del Obradoiro da a una plaza que recibe a los peregrinos que llegan tras días de camino.",
+        "Su cripta guarda la tumba del apóstol, en torno a la cual creció la ciudad."
+      ]
+    },
+    {
+      "word": "Teide (Tenerife, Islas Canarias)",
+      "hints": [
+        "Volcán de mayor altura de España, en una isla atlántica con paisajes lunares.",
+        "Su cumbre supera los 3.700 metros y se ve desde muy lejos cuando el cielo está despejado.",
+        "Su cono se alza sobre una caldera gigante, en la isla más grande del archipiélago."
+      ]
+    },
+    {
+      "word": "Parque Nacional de Doñana (Andalucía, España)",
+      "hints": [
+        "Espacio natural andaluz de marismas, dunas y pinares, refugio de aves migratorias.",
+        "Es un humedal donde se encuentra el lince ibérico y cientos de especies de aves.",
+        "Está junto a la desembocadura del Guadalquivir y tiene dunas móviles."
+      ]
+    },
+    {
+      "word": "Ciudad de las Artes y las Ciencias (Valencia, España)",
+      "hints": [
+        "Complejo futurista de edificios blancos junto a un antiguo cauce del río, en una ciudad levantina.",
+        "Incluye un gran edificio con forma de ojo, un museo interactivo y un acuario enorme.",
+        "Ocupa el antiguo cauce de un río que se desvió tras una gran riada en el siglo XX."
+      ]
+    },
+    {
+      "word": "La Lonja de la Seda (Valencia, España)",
+      "hints": [
+        "Edificio gótico civil que servía de lugar de comercio de la seda en una ciudad levantina.",
+        "Su sala principal tiene columnas helicoidales que parecen retorcerse hacia el techo.",
+        "Fue un mercado de comerciantes de seda de la Edad Media, y hoy es patrimonio mundial."
+      ]
+    },
+    {
+      "word": "Ibiza (isla, Baleares, España)",
+      "hints": [
+        "Isla balear famosa por sus fiestas nocturnas, calas azules y casco antiguo amurallado.",
+        "Su ciudad amurallada se levanta en lo alto, en torno a una antigua fortaleza.",
+        "Sus primeros pobladores llegaron desde el Mediterráneo oriental hace más de dos mil años."
+      ]
+    },
+    {
+      "word": "Sierra Nevada (Granada, España)",
+      "hints": [
+        "Cordillera andaluza con las cumbres más altas de la península, nevadas buena parte del año.",
+        "Su pico más alto supera los 3.400 metros y tiene una estación de esquí cercana a la capital.",
+        "Su nombre alude a la nieve que cubre sus cumbres durante gran parte del año."
+      ]
+    },
+    {
+      "word": "Ronda (Málaga, España)",
+      "hints": [
+        "Ciudad malagueña asentada sobre un profundo tajo, con un puente famoso sobre el abismo.",
+        "Se levanta sobre un gran barranco que la divide en dos partes conectadas por un puente.",
+        "Fue escenario de corridas de toros antiguas, y su plaza de toros es una de las más antiguas."
+      ]
+    },
+    {
+      "word": "Toledo (ciudad monumental, España)",
+      "hints": [
+        "Ciudad monumental castellana rodeada por el río Tajo, con murallas y sinagogas antiguas.",
+        "Sus calles en cuesta conservan templos de tres culturas que convivieron durante siglos.",
+        "Durante la Edad Media fue capital de Castilla, hasta que la corte se trasladó a otro lugar."
+      ]
+    },
+    {
+      "word": "Cuenca (casas colgadas, España)",
+      "hints": [
+        "Ciudad castellana de casas colgadas sobre un barranco, con un museo de arte abstracto.",
+        "Sus viviendas se asoman sobre un profundo tajo del río Huécar, sostenidas por la roca.",
+        "Sus balcones de madera cuelgan sobre el vacío y el casco antiguo es Patrimonio de la Humanidad."
+      ]
+    },
+    {
+      "word": "Mérida (teatro romano, España)",
+      "hints": [
+        "Ciudad extremeña con un gran teatro romano aún en uso, capital de una antigua provincia.",
+        "Tiene uno de los mejores conjuntos arqueológicos del Imperio y un anfiteatro cercano.",
+        "Fue fundada hace más de dos mil años como colonia para veteranos de las legiones."
+      ]
+    },
+    {
+      "word": "Tarragona (conjunto arqueológico romano, España)",
+      "hints": [
+        "Ciudad catalana costera con un conjunto arqueológico romano junto al mar.",
+        "Sus restos incluyen un anfiteatro frente al mar y murallas de sillares de piedra.",
+        "Fue capital de una gran provincia del Imperio y tiene torres que recuerdan su pasado."
+      ]
+    },
+    {
+      "word": "Logroño (La Rioja)",
+      "hints": [
+        "Capital riojana famosa por sus pinchos y calles de tapas en la calle del Laurel.",
+        "Su casco antiguo tiene calles de tapas, un puente sobre el Ebro y una catedral gótica.",
+        "Es una ciudad de tradición vinícola, con muchas bodegas en su entorno."
+      ]
+    },
+    {
+      "word": "Catedral de Santa María de la Redonda (Logroño)",
+      "hints": [
+        "Catedral gótica de dos torres en una capital riojana.",
+        "Tiene una fachada con dos torres y un interior de nave luminosa de estilo gótico.",
+        "Es la sede de la diócesis de la capital riojana y su nombre se asocia a una iglesia antigua."
+      ]
+    },
+    {
+      "word": "Calle del Laurel (Logroño)",
+      "hints": [
+        "Calle riojana llena de bares de tapas, famosa por sus pinchos y el vino.",
+        "Es una vía de ambiente animado, con barras de tapas en cada esquina y mucho público.",
+        "Su nombre alude a un árbol de hojas aromáticas que crecía en su entorno."
+      ]
+    },
+    {
+      "word": "San Millán de la Cogolla (La Rioja)",
+      "hints": [
+        "Pueblo riojano con monasterios que guardan algunos de los primeros textos escritos en castellano.",
+        "Sus monasterios, uno de ellos en la ladera de una montaña, guardan manuscritos antiquísimos.",
+        "Su nombre procede de un santo ermitaño que vivió en las montañas del siglo VI."
+      ]
+    },
+    {
+      "word": "Santo Domingo de la Calzada (La Rioja)",
+      "hints": [
+        "Ciudad riojana de peregrinos con una catedral y un famoso gallo en su interior.",
+        "Tiene una catedral donde habita un gallo y una gallina en una jaula.",
+        "Su nombre procede de un santo que construyó puentes y hospitales para los peregrinos."
+      ]
+    },
+    {
+      "word": "Nájera (La Rioja)",
+      "hints": [
+        "Localidad riojana entre cañones de piedra, antigua capital de un reino medieval.",
+        "Fue capital de un reino medieval y conserva un monasterio junto al río.",
+        "Su nombre alude a los cañones de su entorno y a la historia de reyes navarros."
+      ]
+    },
+    {
+      "word": "Haro (La Rioja)",
+      "hints": [
+        "Ciudad riojana famosa por las bodegas de su casco y sus calles de sillería.",
+        "Tiene una gran tradición bodeguera y sus calles de piedra están llenas de bodegas.",
+        "Su batalla anual de vino enfrenta a participantes con chorros de vino en las calles."
+      ]
+    },
+    {
+      "word": "Briones (La Rioja)",
+      "hints": [
+        "Pueblo riojano que se asoma a las viñas desde un cerro, con casas de piedra.",
+        "Está encaramado en una colina con casas de piedra y rodeado de viñedos.",
+        "Desde su cerro se ve el valle del Ebro cubierto de viñedos."
+      ]
+    },
+    {
+      "word": "Laguardia (Álava, País Vasco, pero limítrofe con Rioja)",
+      "hints": [
+        "Villa alavesa con murallas medievales, bodegas y un casco antiguo en lo alto de un cerro.",
+        "Tiene murallas medievales y sus bodegas excavadas en la roca guardan vino.",
+        "Está en tierras alavesas, donde la viña llega hasta las puertas del pueblo."
+      ]
+    },
+    {
+      "word": "Calahorra (La Rioja)",
+      "hints": [
+        "Ciudad riojana de origen romano, con catedral y una gran tradición de huerta.",
+        "Es una ciudad de origen romano con catedral y una tradición de huertas de verduras.",
+        "Es famosa por la gran producción de verduras de sus huertas, sobre todo pimientos."
+      ]
+    },
+    {
+      "word": "Arnedo (La Rioja)",
+      "hints": [
+        "Localidad riojana conocida por su calzado y por los cañones de piedra que la rodean.",
+        "Tiene una gran tradición de calzado y se asienta junto a un cañón del río.",
+        "Es un pueblo de sierras calizas con un gran monasterio a la sombra de un castillo."
+      ]
+    },
+    {
+      "word": "Cervera del Río Alhama (La Rioja)",
+      "hints": [
+        "Localidad riojana de cañones y murallas de piedra junto al río Alhama, conocida por su patrimonio.",
+        "Está junto a un río rodeado de cañones y su casco histórico tiene casonas señoriales.",
+        "Tiene un casco con buen patrimonio, y un río corre por su cañón."
+      ]
+    },
+    {
+      "word": "Ezcaray (La Rioja)",
+      "hints": [
+        "Villa riojana de montaña con casas de piedra, famosa por sus restaurantes y su vino.",
+        "Es una villa de montaña con casonas de piedra y balcones de madera, junto a un río.",
+        "Está al pie de una sierra cubierta de bosques y es un destino de vacaciones tradicional."
+      ]
+    },
+    {
+      "word": "Anguiano (La Rioja)",
+      "hints": [
+        "Pueblo riojano de montaña con un río que cruza su casco, cerca de la Sierra de la Demanda.",
+        "Está entre montañas, con casas de piedra y un río que cruza el pueblo.",
+        "Está cerca de la Sierra de la Demanda, con bosques y pinares en los alrededores."
+      ]
+    },
+    {
+      "word": "Navarrete (La Rioja)",
+      "hints": [
+        "Villa riojana de calles estrechas y casas de piedra con antiguas bodegas en la ladera.",
+        "Tiene un casco antiguo de casas de piedra y bodegas excavadas en la ladera.",
+        "Es un pueblo de vinos y de casas blancas en la ladera de una sierra."
+      ]
+    },
+    {
+      "word": "Pamplona (Navarra)",
+      "hints": [
+        "Ciudad navarra famosa por su fiesta de julio, con murallas y una calle de encierro.",
+        "Su fiesta de julio se celebra con encierros y una gran procesión por sus calles.",
+        "Su fiesta arranca con un cohete a mediodía del 6 de julio."
+      ]
+    },
+    {
+      "word": "San Fermín (Pamplona)",
+      "hints": [
+        "Santo patrón de Navarra, cuya fiesta de julio llena las calles de una ciudad navarra.",
+        "Su fiesta de julio incluye encierros, procesiones y una gran celebración popular.",
+        "Su figura de patrón sigue viva en las celebraciones de una fecha en julio."
+      ]
+    },
+    {
+      "word": "Plaza del Castillo (Pamplona)",
+      "hints": [
+        "Plaza céntrica de una ciudad navarra, rodeada de cafés y con un kiosco en el centro.",
+        "Es el corazón de la vida social de la ciudad, con cafés y terrazas bajo los árboles.",
+        "Es un punto muy transitado de la ciudad, sobre todo durante sus fiestas de julio."
+      ]
+    },
+    {
+      "word": "Encierro de San Fermín (Pamplona)",
+      "hints": [
+        "Carrera de toros por calles estrechas que se celebra cada mañana de julio en una ciudad navarra.",
+        "Se corre en un recorrido de unos ochocientos metros entre vallas y calles de piedra.",
+        "Es una tradición que comienza con un cohete y la carrera hasta la plaza de toros."
+      ]
+    },
+    {
+      "word": "Catedral de Pamplona (Navarra)",
+      "hints": [
+        "Catedral gótica navarra con una fachada neoclásica que alberga el sepulcro de reyes.",
+        "Su fachada neoclásica da paso a un claustro gótico y a una capilla de muchos siglos.",
+        "Su interior conserva capillas de distintos siglos y un claustro de piedra."
+      ]
+    },
+    {
+      "word": "Olite (Navarra)",
+      "hints": [
+        "Villa navarra con un palacio real de torres de piedra, ejemplo del gótico civil.",
+        "Su palacio real tiene torres de piedra y muros que parecen de cuento de hadas.",
+        "Fue levantado por monarcas de la Baja Edad Media, con torres de aire palaciego."
+      ]
+    },
+    {
+      "word": "Tudela (Navarra)",
+      "hints": [
+        "Ciudad navarra junto al Ebro, con una catedral de origen románico.",
+        "Sus calles del casco antiguo tienen casas de piedra y un barrio de origen judío.",
+        "Fue patria de un viajero judío medieval, autor de un relato de viajes muy conocido."
+      ]
+    },
+    {
+      "word": "Roncesvalles (Navarra)",
+      "hints": [
+        "Pueblo navarro de montaña en el Pirineo, lugar de paso del Camino de Santiago.",
+        "Es un paso de montaña con un antiguo hospital de peregrinos y una iglesia de piedra.",
+        "Allí se narra una batalla de caballeros de un héroe medieval que cayó en la retaguardia."
+      ]
+    },
+    {
+      "word": "Valle de Baztán (Navarra)",
+      "hints": [
+        "Valle navarro de bosques y caseríos de piedra en la vertiente norte del Pirineo.",
+        "Tiene caseríos de piedra y tejados de pizarra, con bosques de hayas y robles.",
+        "Es el escenario de una famosa trilogía de novela negra protagonizada por una inspectora."
+      ]
+    },
+    {
+      "word": "Monasterio de Leyre (Navarra)",
+      "hints": [
+        "Monasterio navarro románico excavado en una montaña, relacionado con los primeros reyes de Navarra.",
+        "Está en la ladera de una sierra y su cripta tiene columnas que sostienen bóvedas.",
+        "Fue panteón de reyes medievales y su iglesia se alza en lo alto del monte."
+      ]
+    },
+    {
+      "word": "Bardenas Reales (Navarra)",
+      "hints": [
+        "Paisaje semidesértico navarro de cárcavas y mesetas de arcilla, con aspecto lunar.",
+        "Es un desierto de cárcavas, mesetas y barrancos formado por la erosión de la arcilla.",
+        "Se usó como escenario de películas del oeste por su aspecto de paisaje extraterrestre."
+      ]
+    },
+    {
+      "word": "Alfaro (La Rioja)",
+      "hints": [
+        "Villa riojana junto al Ebro, famosa por su fiesta de las cabras y sus huertas de verduras.",
+        "Es una villa del Ebro con huertas de pimientos y tradición agrícola.",
+        "Su fiesta tiene una tradición curiosa: sus habitantes participan en una carrera con animales."
+      ]
+    }
+  ]
+}
