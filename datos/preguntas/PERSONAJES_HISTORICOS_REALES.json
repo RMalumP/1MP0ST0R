@@ -122,64 +122,64 @@
       "nota": "Publicado en 1881."
     },
     {
-      "pregunta": "¿Qué genio del Renacimiento escribía sus cuadernos de derecha a izquierda, en espejo?",
+      "pregunta": "¿Qué genio proyectó en 1502 un puente de unos 240 metros sobre el Cuerno de Oro para el sultán otomano, que rechazó la idea?",
       "respuesta": "Leonardo da Vinci",
       "nivel": "dificil",
-      "nota": "Escribía en escritura especular en muchas de sus notas."
+      "nota": "Carta de Leonardo a Bayaceto II."
     },
     {
-      "pregunta": "¿Qué científica polaca tiene cuadernos que aún hoy son radiactivos y se guardan con protección?",
+      "pregunta": "¿Qué rey huno, que había arrasado media Europa, murió en 453 la noche de su boda, según la tradición por una hemorragia nasal?",
+      "respuesta": "Atila",
+      "nivel": "medio",
+      "nota": "Relato de Prisco y Jordanes."
+    },
+    {
+      "pregunta": "¿Qué compositor, según su secretario, contaba exactamente sesenta granos de café para preparar cada taza?",
+      "respuesta": "Ludwig van Beethoven",
+      "nivel": "medio",
+      "nota": "Anécdota de Anton Schindler."
+    },
+    {
+      "pregunta": "¿Qué científico, como director de la Casa de la Moneda, persiguió en persona a los falsificadores, con una dureza que llevó al patíbulo a William Chaloner?",
+      "respuesta": "Isaac Newton",
+      "nivel": "medio",
+      "nota": "Master of the Mint desde 1699."
+    },
+    {
+      "pregunta": "¿Qué científica, ganadora de dos Nobel, equipó unas veinte ambulancias con aparatos de rayos X en la Primera Guerra Mundial y aprendió a conducirlas ella misma?",
       "respuesta": "Marie Curie",
       "nivel": "dificil",
-      "nota": "Sus cuadernos se conservan en cajas de plomo."
+      "nota": "Los «petits Curies»."
     },
     {
       "pregunta": "¿Qué zar ruso impuso un impuesto a quienes llevaran barba?",
       "respuesta": "Pedro el Grande",
       "nivel": "dificil",
-      "nota": "El impuesto de la barba se introdujo en 1698."
+      "nota": "Se introdujo en 1698."
     },
     {
-      "pregunta": "¿Qué físico inglés dirigió la Casa de la Moneda y persiguió a falsificadores?",
-      "respuesta": "Isaac Newton",
-      "nivel": "medio",
-      "nota": "Fue Warden y luego Master of the Mint."
-    },
-    {
-      "pregunta": "¿Qué navegante murió en Filipinas sin completar la primera vuelta al mundo?",
-      "respuesta": "Fernando de Magallanes",
-      "nivel": "medio",
-      "nota": "Juan Sebastián Elcano terminó el viaje."
-    },
-    {
-      "pregunta": "¿Qué astrónomo alemán escribió una de las primeras obras de ciencia ficción, «Somnium»?",
-      "respuesta": "Johannes Kepler",
-      "nivel": "medio",
-      "nota": "Somnium se publicó póstumamente en 1634."
-    },
-    {
-      "pregunta": "¿Qué líder sudafricano llevaba el número 466/64 en la prisión de Robben Island?",
-      "respuesta": "Nelson Mandela",
-      "nivel": "medio",
-      "nota": "Ese era su número de preso."
-    },
-    {
-      "pregunta": "¿Qué gobernante ptolemaica fue la primera de su dinastía en aprender el idioma egipcio?",
+      "pregunta": "¿Qué reina vivió más cerca en el tiempo del primer paseo lunar, en 1969, que de la construcción de la Gran Pirámide?",
       "respuesta": "Cleopatra",
       "nivel": "facil",
-      "nota": "Hablaba varias lenguas, entre ellas el egipcio."
+      "nota": "Pirámide hacia 2560 a. C.; Cleopatra murió en 30 a. C."
     },
     {
-      "pregunta": "¿Qué compositor vienés nacido en Salzburgo fue bautizado como Joannes Chrysostomus?",
+      "pregunta": "¿Qué compositor tuvo de mascota un estornino que silbaba fragmentos de su música y, cuando murió, le organizó un funeral con poema incluido?",
       "respuesta": "Wolfgang Amadeus Mozart",
       "nivel": "facil",
-      "nota": "Su nombre de pila completo fue Joannes Chrysostomus Wolfgangus Theophilus."
+      "nota": "Compró el estornino en 1784; lo enterró en 1787."
     },
     {
-      "pregunta": "¿Qué científico italiano tiene su dedo medio exhibido en un museo de Florencia?",
+      "pregunta": "¿Qué científico italiano tiene su dedo medio expuesto en un museo de Florencia?",
       "respuesta": "Galileo Galilei",
       "nivel": "facil",
-      "nota": "El dedo se conserva en el Museo Galileo de Florencia."
+      "nota": "Museo Galileo de Florencia."
+    },
+    {
+      "pregunta": "¿Qué líder tenía por nombre de nacimiento Rolihlahla, que en xhosa se suele traducir como «alborotador»?",
+      "respuesta": "Nelson Mandela",
+      "nivel": "medio",
+      "nota": "Nelson fue el nombre inglés que le dio una maestra."
     }
   ]
 }

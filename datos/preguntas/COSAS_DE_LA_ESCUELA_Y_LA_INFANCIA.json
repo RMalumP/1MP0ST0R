@@ -122,64 +122,64 @@
       "nota": "Joseph Priestley, «A Chart of Biography» (1765)."
     },
     {
-      "pregunta": "¿Qué juego de encajar piezas creó el cartógrafo John Spilsbury en el siglo XVIII para enseñar geografía?",
+      "pregunta": "¿Qué pasatiempo vivió una fiebre en la Gran Depresión de los años treinta porque en EE. UU. se alquilaba por unos pocos centavos?",
       "respuesta": "Puzzle",
       "nivel": "dificil",
-      "nota": "Eran mapas recortados en piezas."
+      "nota": "Bibliotecas de alquiler y ediciones semanales."
     },
     {
-      "pregunta": "¿Qué objeto de escritura mezcla grafito y arcilla gracias a Nicolas-Jacques Conté en 1795?",
+      "pregunta": "¿Qué objeto de escritura se perfeccionó en 1795 cuando Nicolas-Jacques Conté mezcló grafito con arcilla ante la falta de grafito inglés?",
       "respuesta": "Lápiz",
       "nivel": "dificil",
-      "nota": "La mezcla permitió minas más resistentes."
+      "nota": "Bloqueo por la guerra con Gran Bretaña."
     },
     {
-      "pregunta": "¿Qué fábula de Tomás de Iriarte trata de una joven que imagina negocios con su cántaro de leche?",
-      "respuesta": "La lechera",
-      "nivel": "dificil",
-      "nota": "Es una fábula del siglo XVIII."
+      "pregunta": "¿Qué juguete se hizo pequeñito en 1953 porque la hija de su inventor solo podía llevar al colegio juguetes que cupieran en una caja de cerillas?",
+      "respuesta": "Cochecito de juguete",
+      "nivel": "medio",
+      "nota": "Matchbox, de Jack Odell."
     },
     {
-      "pregunta": "¿Cómo se llama la esfera terrestre que Martin Behaim fabricó en 1492, la más antigua conservada?",
+      "pregunta": "¿Qué objeto escolar de hacia 1510 lleva grabado «Hic sunt dracones» («aquí hay dragones»)?",
       "respuesta": "Globo terráqueo",
-      "nivel": "facil",
-      "nota": "Su nombre es Erdapfel, «manzana de la Tierra»."
+      "nivel": "dificil",
+      "nota": "Globo Hunt-Lenox."
     },
     {
-      "pregunta": "¿Qué objeto escolar, llamado «rubber» en inglés, descubrió Joseph Priestley en 1770 para deshacer marcas de lápiz?",
+      "pregunta": "¿Qué objeto escolar sustituyó a la miga de pan, que era lo que se usaba para deshacer el trazo de lápiz antes de 1770?",
       "respuesta": "Goma de borrar",
       "nivel": "facil",
-      "nota": "Priestley observó que el caucho borra el grafito."
+      "nota": "Priestley, 1770."
     },
     {
-      "pregunta": "¿Qué libro de mapas debe su nombre a un titán de la mitología griega que sostiene el mundo?",
+      "pregunta": "¿Qué libro de mapas se considera el primero moderno desde 1570, con el título «Teatro del orbe de la Tierra», de Abraham Ortelius?",
       "respuesta": "Atlas geográfico",
-      "nivel": "facil",
-      "nota": "Mercator usó el nombre Atlas en 1595."
+      "nivel": "dificil",
+      "nota": "Theatrum Orbis Terrarum."
     },
     {
-      "pregunta": "¿Qué objeto de escritura patentó László Bíró en 1938?",
+      "pregunta": "¿Qué útil de escritura compró la Real Fuerza Aérea británica por miles en la Segunda Guerra Mundial porque, a diferencia de las plumas, no goteaba en altura?",
       "respuesta": "Bolígrafo",
       "nivel": "medio",
-      "nota": "Bíró era periodista húngaro."
+      "nota": "Unas 30.000 unidades Biro para la RAF."
     },
     {
-      "pregunta": "¿Qué masa moldeable inventó el británico William Harbutt en 1897 para modelar?",
-      "respuesta": "Plastilina",
-      "nivel": "medio",
-      "nota": "Se patentó como masa de modelar."
+      "pregunta": "¿Qué juguete giratorio, que se lanza con una cuerda, ya entretenía a los niños de Ur hace unos 5.000 años?",
+      "respuesta": "Trompo",
+      "nivel": "facil",
+      "nota": "Peonza hallada en Ur, hacia 3500 a. C."
     },
     {
-      "pregunta": "¿Qué pasatiempo inventó Arthur Wynne en 1913 para el suplemento dominical del New York World?",
+      "pregunta": "¿Qué pasatiempo protagonizó en 1924 el primer libro de la editorial Simon & Schuster, que se vendió con un lápiz de regalo?",
       "respuesta": "Crucigrama",
       "nivel": "medio",
-      "nota": "Fue publicado en 1913 en Estados Unidos."
+      "nota": "The Cross Word Puzzle Book."
     },
     {
-      "pregunta": "¿Qué juguete de figuras de cabeza redonda y manos en forma de gancho nació en Alemania en 1974?",
+      "pregunta": "¿Qué juguete alemán de figuras de 7,5 cm nació de una crisis del petróleo, porque el plástico se encareció y había que gastar menos?",
       "respuesta": "Playmobil",
       "nivel": "medio",
-      "nota": "Lo fabrica la empresa geobra Brandstätter."
+      "nota": "Hans Beck, crisis de 1973."
     }
   ]
 }

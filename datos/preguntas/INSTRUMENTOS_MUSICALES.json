@@ -122,64 +122,64 @@
       "nota": "Cuerdas simpáticas bajo las principales."
     },
     {
-      "pregunta": "¿Qué instrumento aborigen de Australia se fabrica con un tronco hueco que han roído las termitas?",
+      "pregunta": "¿Qué instrumento aborigen se toca soplando mientras se toma aire por la nariz, para que el sonido no se interrumpa nunca?",
       "respuesta": "Didgeridoo",
       "nivel": "facil",
-      "nota": "Se fabrica tradicionalmente con troncos ahuecados por termitas."
+      "nota": "Respiración circular."
     },
     {
-      "pregunta": "¿Qué instrumento chino de dos cuerdas tenía tradicionalmente la caja de resonancia cubierta de piel de serpiente?",
+      "pregunta": "¿Qué instrumento chino de dos cuerdas tocaba el músico ciego Abing, cuya pieza «La luna reflejada en la segunda fuente» hizo llorar al director Seiji Ozawa?",
       "respuesta": "Erhu",
-      "nivel": "facil",
-      "nota": "Muchos ejemplares usan piel de pitón."
+      "nivel": "dificil",
+      "nota": "Ozawa la escuchó en 1978 en Pekín."
     },
     {
-      "pregunta": "¿Qué instrumento de viento fue patentado en 1846 por el belga Adolphe Sax?",
+      "pregunta": "¿Qué instrumento de viento lleva el nombre de un inventor belga tan propenso a los accidentes que sobrevivió a un envenenamiento, una caída desde un tercer piso y una explosión de pólvora?",
       "respuesta": "Saxofón",
       "nivel": "facil",
-      "nota": "Sax lo patentó en Francia."
+      "nota": "Adolphe Sax."
     },
     {
-      "pregunta": "¿Qué instrumento de cuerda es el símbolo nacional de Paraguay?",
+      "pregunta": "¿Qué instrumento de cuerda es el instrumento nacional de Paraguay?",
       "respuesta": "Arpa",
       "nivel": "medio",
-      "nota": "El arpa paraguaya es el instrumento nacional."
+      "nota": "El arpa paraguaya, sin pedales."
     },
     {
-      "pregunta": "¿Qué instrumento de percusión suena al agitar una calabaza llena de semillas?",
-      "respuesta": "Maracas",
+      "pregunta": "¿Qué instrumento tuvo como primer modelo comercial, hacia 1932, uno apodado «sartén» por su aspecto?",
+      "respuesta": "Guitarra eléctrica",
       "nivel": "medio",
-      "nota": "Pueden ser de calabaza seca o de plástico."
+      "nota": "Rickenbacker «Frying Pan»."
     },
     {
-      "pregunta": "¿Qué teclado de cintas magnéticas aparece en el «Strawberry Fields Forever» de los Beatles?",
+      "pregunta": "¿Qué teclado de los años sesenta solo podía sonar unos ocho segundos seguidos con cada tecla, porque la cinta de esa tecla se acababa?",
       "respuesta": "Mellotron",
       "nivel": "medio",
-      "nota": "Reproduce grabaciones de instrumentos reales en cinta."
+      "nota": "Cada tecla reproduce unos 8 segundos de cinta."
     },
     {
-      "pregunta": "¿Qué instrumento de madera fue perfeccionado hacia 1700 por el fabricante alemán Johann Christoph Denner?",
+      "pregunta": "¿Qué instrumento de madera inspiró a Mozart su último concierto, escrito en 1791 para su amigo Anton Stadler?",
       "respuesta": "Clarinete",
       "nivel": "dificil",
-      "nota": "Denner es el nombre asociado al clarinete moderno."
+      "nota": "Concierto para clarinete K. 622."
     },
     {
-      "pregunta": "¿Qué instrumento inventó Bartolomeo Cristofori hacia 1700 como evolución del clave?",
+      "pregunta": "¿Qué instrumento tiene un marco de hierro que soporta cerca de 20 toneladas de tensión de sus cuerdas?",
       "respuesta": "Piano",
-      "nivel": "dificil",
-      "nota": "Lo presentó en Florencia."
+      "nivel": "medio",
+      "nota": "Un piano de cola puede rondar las 18-20 toneladas."
     },
     {
-      "pregunta": "¿Qué instrumento electrónico se toca sin contacto, moviendo las manos entre dos antenas?",
+      "pregunta": "¿Qué instrumento tiene un inventor soviético que ideó también un micrófono espía sin pilas, escondido en un escudo de madera regalado a la embajada de Estados Unidos en Moscú?",
       "respuesta": "Theremin",
       "nivel": "dificil",
-      "nota": "Lo inventó Léon Theremin en 1920."
+      "nota": "«The Thing», 1945."
     },
     {
-      "pregunta": "¿Qué instrumento andino se hacía tradicionalmente con el caparazón de un armadillo?",
+      "pregunta": "¿Qué pequeño instrumento andino suele tener diez cuerdas, agrupadas en cinco pares?",
       "respuesta": "Charango",
       "nivel": "dificil",
-      "nota": "Hoy se fabrica también con madera."
+      "nota": "Cinco órdenes dobles."
     }
   ]
 }

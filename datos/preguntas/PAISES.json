@@ -122,64 +122,64 @@
       "nota": "Antes se llamaba Suazilandia."
     },
     {
-      "pregunta": "¿Qué país africano debe su nombre a la palabra portuguesa para «gambas»?",
+      "pregunta": "¿Qué país centroafricano se vende como «África en miniatura» por reunir selva, sabana, desierto, montañas y costa?",
       "respuesta": "Camerún",
       "nivel": "facil",
-      "nota": "Deriva de camarões, gambas en portugués."
+      "nota": "Apodo turístico de Camerún."
     },
     {
-      "pregunta": "¿Qué país alberga el cosmódromo de Baikonur, desde el que se lanzó el Sputnik?",
+      "pregunta": "¿Qué país de Asia Central tuvo como capital hasta 1997 una ciudad cuyo nombre se suele traducir como «padre de las manzanas», y alberga bosques de manzanos silvestres, antepasados de los actuales?",
       "respuesta": "Kazajistán",
       "nivel": "facil",
-      "nota": "Rusia alquila el cosmódromo a Kazajistán."
+      "nota": "Alma-Ata (hoy Almatý); Malus sieversii."
     },
     {
-      "pregunta": "¿Qué país está enteramente situado a más de 1.000 metros de altitud?",
+      "pregunta": "¿Qué país africano de montaña vende agua a su vecino sudafricano mediante enormes presas y túneles?",
       "respuesta": "Lesoto",
       "nivel": "facil",
-      "nota": "Su punto más bajo está a unos 1.400 metros."
+      "nota": "Lesotho Highlands Water Project."
     },
     {
-      "pregunta": "¿Qué país de Oceanía tiene la mayor población de camellos salvajes del mundo?",
+      "pregunta": "¿Qué país levantó a principios del siglo XX varias vallas que sumaban más de 3.000 kilómetros para frenar a los conejos?",
       "respuesta": "Australia",
       "nivel": "medio",
-      "nota": "Hay cerca de un millón de camellos asilvestrados."
+      "nota": "Rabbit-proof fence, 1901-1907."
     },
     {
-      "pregunta": "¿Qué país europeo tiene cientos de miles de búnkeres de hormigón levantados por orden de su dictador?",
+      "pregunta": "¿Qué país europeo se proclamó en 1967 el primer Estado oficialmente ateo del mundo?",
       "respuesta": "Albania",
       "nivel": "medio",
-      "nota": "Enver Hoxha ordenó construir más de cien mil búnkeres."
+      "nota": "Campaña de Hoxha, 1967."
     },
     {
-      "pregunta": "¿Qué país del Cáucaso fue el primero en adoptar el cristianismo como religión oficial?",
+      "pregunta": "¿Qué país del Cáucaso guarda en una cueva el zapato de cuero más antiguo que se conoce, de hace unos 5.500 años?",
       "respuesta": "Armenia",
       "nivel": "medio",
-      "nota": "Lo hizo a comienzos del siglo IV."
+      "nota": "Cueva Areni-1, hallado en 2008."
     },
     {
-      "pregunta": "¿Qué país africano cambió de nombre en 2018, antes conocido como Suazilandia?",
+      "pregunta": "¿Qué reino africano es la última monarquía absoluta del continente?",
       "respuesta": "Eswatini",
       "nivel": "medio",
-      "nota": "Desde 2018 se llama oficialmente Reino de Eswatini."
+      "nota": "Reino de Eswatini, rey Mswati III."
     },
     {
-      "pregunta": "¿Qué país del sudeste asiático es el más bombardeado per cápita de la historia?",
+      "pregunta": "¿Qué país del sudeste asiático nació en el siglo XIV como el reino del «millón de elefantes»?",
       "respuesta": "Laos",
       "nivel": "dificil",
-      "nota": "Recibió más de dos millones de toneladas de bombas durante la guerra de Vietnam."
+      "nota": "Lan Xang, fundado hacia 1353."
     },
     {
-      "pregunta": "¿Qué país sudamericano es el único de habla inglesa de todo el continente?",
+      "pregunta": "¿Qué país sudamericano presume de la catarata Kaieteur, una caída única de 226 metros, casi cuatro veces más alta que el Niágara?",
       "respuesta": "Guyana",
       "nivel": "dificil",
-      "nota": "Suriname y la Guayana Francesa hablan neerlandés y francés."
+      "nota": "Kaieteur: 226 m de caída."
     },
     {
-      "pregunta": "¿Qué país de tamaño continental tiene un único huso horario oficial?",
+      "pregunta": "¿Qué país imprimió el primer papel moneda del mundo, siglos antes de que Europa lo usara?",
       "respuesta": "China",
-      "nivel": "dificil",
-      "nota": "Usa la hora de Pekín en todo su territorio."
+      "nivel": "medio",
+      "nota": "Dinastía Song, siglo XI."
     }
   ]
 }

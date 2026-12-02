@@ -122,40 +122,40 @@
       "nota": "Schwebebahn de Wuppertal."
     },
     {
-      "pregunta": "¿Qué sistema de transporte subterráneo se inauguró en Londres en 1863 como el primero del mundo?",
+      "pregunta": "¿Qué sistema de transporte tiene en Moscú estaciones con lámparas de araña, mosaicos y estatuas, apodadas «palacios del pueblo»?",
       "respuesta": "Metro",
       "nivel": "facil",
-      "nota": "La primera línea de la Metropolitan Railway se abrió en 1863."
+      "nota": "Metro de Moscú, años treinta."
     },
     {
-      "pregunta": "¿Qué vehículo sumergible ideó el catalán Narcís Monturiol, al que llamó Ictíneo?",
+      "pregunta": "¿Qué vehículo ideado por el catalán Narcís Monturiol, bautizado Ictíneo, fue el primero con un motor que no consumía el oxígeno del aire?",
       "respuesta": "Submarino",
-      "nivel": "facil",
-      "nota": "El Ictíneo se botó en Barcelona en 1859."
+      "nivel": "dificil",
+      "nota": "Ictíneo II, 1864."
     },
     {
-      "pregunta": "¿Qué vehículo se desliza sobre un colchón de aire y fue ideado por el británico Christopher Cockerell?",
+      "pregunta": "¿Qué vehículo nació de experimentar con una lata de comida para gatos dentro de otra de café y una aspiradora?",
       "respuesta": "Hovercraft",
       "nivel": "facil",
-      "nota": "Cockerell lo patentó en 1955."
+      "nota": "Christopher Cockerell."
     },
     {
-      "pregunta": "¿Qué medio de transporte voló por primera vez en 1903 en Kitty Hawk durante apenas 12 segundos?",
+      "pregunta": "¿Qué medio de transporte hizo su primer vuelo comercial regular en 1914, en Florida, con un único pasajero que pagó 400 dólares en una subasta por el billete?",
       "respuesta": "Avión",
       "nivel": "medio",
-      "nota": "El primer vuelo de los Wright duró unos 12 segundos."
+      "nota": "Línea St. Petersburg-Tampa, 1 de enero de 1914."
     },
     {
-      "pregunta": "¿Qué vehículo patentó Karl Benz en 1886 y se considera el primer automóvil práctico?",
+      "pregunta": "¿Qué vehículo protagonizó la primera multa por exceso de velocidad, en 1896, por ir a 13 km/h donde el límite eran 3 km/h, y fue perseguido por un policía en bicicleta?",
       "respuesta": "Coche",
       "nivel": "medio",
-      "nota": "Era el Patent-Motorwagen."
+      "nota": "Walter Arnold, Kent, 1896."
     },
     {
-      "pregunta": "¿Qué vehículo de dos ruedas paralelas presentó Dean Kamen en 2001?",
+      "pregunta": "¿Qué vehículo de dos ruedas hizo caer en 2003 a un presidente de Estados Unidos durante sus vacaciones en Maine?",
       "respuesta": "Segway",
       "nivel": "medio",
-      "nota": "Se anunció en 2001 con gran expectación."
+      "nota": "George W. Bush, Kennebunkport."
     },
     {
       "pregunta": "¿Qué medio de transporte sobre raíles ganó el concurso de Rainhill de 1829 con la locomotora Rocket?",
@@ -164,22 +164,22 @@
       "nota": "Rocket fue diseñada por George Stephenson."
     },
     {
-      "pregunta": "¿Qué medio de transporte llevó en 1783 a los primeros humanos en vuelo tripulado, gracias a los Montgolfier?",
+      "pregunta": "¿En qué medio de transporte quiso Luis XVI que volaran primero dos condenados a muerte, antes de que dos nobles consiguieran el honor?",
       "respuesta": "Globo aerostático",
       "nivel": "dificil",
-      "nota": "Pilâtre de Rozier y el marqués d'Arlandes volaron en noviembre de 1783."
+      "nota": "Pilâtre de Rozier y el marqués d'Arlandes, 1783."
     },
     {
-      "pregunta": "¿Qué aeronave de rotor horizontal, el VS-300 de Sikorsky, fue un hito en 1939?",
+      "pregunta": "¿Qué aeronave debe su nombre a dos palabras griegas que significan «espiral» y «ala»?",
       "respuesta": "Helicóptero",
       "nivel": "dificil",
-      "nota": "El VS-300 fue uno de los primeros helicópteros prácticos."
+      "nota": "Del griego helix y pteron."
     },
     {
-      "pregunta": "¿Qué aparato de elevación con freno de seguridad presentó Elisha Otis en Nueva York en 1854?",
+      "pregunta": "¿Qué aparato tiene, sobre todo en Estados Unidos, un botón de «cerrar puertas» que muchas veces está desactivado y no hace nada?",
       "respuesta": "Ascensor",
       "nivel": "dificil",
-      "nota": "Otis demostró su freno en la Exposición de Nueva York."
+      "nota": "Muchos están desactivados por accesibilidad."
     }
   ]
 }

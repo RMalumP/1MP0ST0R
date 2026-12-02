@@ -122,64 +122,64 @@
       "nota": "Inscrita en la Lista Representativa de la UNESCO en 2010."
     },
     {
-      "pregunta": "¿Qué deporte de hielo se juega con piedras de granito de la isla escocesa de Ailsa Craig?",
+      "pregunta": "¿En qué deporte frotar el hielo con una escoba sirve para que una piedra de unos 20 kilos llegue más lejos?",
       "respuesta": "Curling",
       "nivel": "facil",
-      "nota": "Las piedras se fabrican con granito de Ailsa Craig."
+      "nota": "El barrido reduce la fricción."
     },
     {
-      "pregunta": "¿Qué deporte escocés fue prohibido en 1457 por el rey Jacobo II, que temía que distrajera a sus soldados?",
+      "pregunta": "¿Qué deporte practicó un astronauta en la Luna en 1971, con un hierro 6 improvisado?",
       "respuesta": "Golf",
       "nivel": "facil",
-      "nota": "La prohibición afectó a los súbditos del reino."
+      "nota": "Alan Shepard, Apolo 14."
     },
     {
-      "pregunta": "¿Qué carrera de larga distancia mide 42,195 km por una decisión de los Juegos de Londres de 1908?",
+      "pregunta": "¿Qué prueba ganó en los primeros Juegos Olímpicos modernos, en 1896, un aguador griego llamado Spyridon Louis?",
       "respuesta": "Maratón",
       "nivel": "facil",
-      "nota": "La distancia oficial de la maratón se fijó en Londres 1908."
+      "nota": "Atenas 1896."
     },
     {
-      "pregunta": "¿Qué arte marcial creó Jigoro Kano y su nombre significa «camino suave»?",
+      "pregunta": "¿Qué deporte de combate incorporó a las mujeres como disciplina olímpica de pleno derecho en Barcelona 1992?",
       "respuesta": "Judo",
       "nivel": "dificil",
-      "nota": "«Ju» significa suave y «do», camino."
+      "nota": "En Seúl 1988 fue demostración."
     },
     {
-      "pregunta": "¿Qué deporte de raqueta debe su nombre a una mansión de Gloucestershire?",
+      "pregunta": "¿En qué deporte de raqueta el proyectil, hecho con plumas de ganso, puede superar los 400 km/h en un remate?",
       "respuesta": "Bádminton",
       "nivel": "medio",
-      "nota": "El juego se practicaba en la casa Badminton."
+      "nota": "El volante es el proyectil más rápido de los deportes de raqueta."
     },
     {
       "pregunta": "¿Qué deporte inventó James Naismith en 1891 usando cestas de melocotón?",
       "respuesta": "Baloncesto",
       "nivel": "medio",
-      "nota": "Las cestas originales eran cestos de melocotones."
+      "nota": "Las cestas originales eran de melocotones."
     },
     {
-      "pregunta": "¿Qué deporte de lanzamiento es el nacional de Colombia y usa mechas con pólvora?",
+      "pregunta": "¿Qué deporte colombiano tiene su origen en un juego de los muiscas, que lanzaban discos de oro, y se conoce también como «turmequé»?",
       "respuesta": "Tejo",
       "nivel": "medio",
-      "nota": "Se juega con discos de metal y explosivos de pólvora."
+      "nota": "Turmequé (Boyacá)."
     },
     {
-      "pregunta": "¿Qué deporte acuático deriva de una embarcación inuit de piel de foca?",
+      "pregunta": "¿Qué embarcación ligera, que se maneja con una pala de doble hoja, debutó como disciplina olímpica en los Juegos de Berlín 1936?",
       "respuesta": "Kayak",
       "nivel": "dificil",
-      "nota": "El término procede del inuit."
+      "nota": "Piragüismo en Berlín 1936."
     },
     {
-      "pregunta": "¿Qué deporte de raqueta y pared fue inventado en 1969 en Acapulco por Enrique Corcuera?",
+      "pregunta": "¿Qué deporte de pared llegó a España en 1974 de la mano del príncipe Alfonso de Hohenlohe, que lo instaló en el Marbella Club?",
       "respuesta": "Pádel",
       "nivel": "dificil",
-      "nota": "Corcuera lo creó en Acapulco."
+      "nota": "Primeras pistas españolas, Marbella."
     },
     {
-      "pregunta": "¿Qué deporte ideó William G. Morgan en 1895 con el nombre de «mintonette»?",
+      "pregunta": "¿En qué deporte las «Brujas de Oriente» japonesas ganaron el oro olímpico en casa en 1964?",
       "respuesta": "Voleibol",
       "nivel": "dificil",
-      "nota": "Morgan era profesor de educación física."
+      "nota": "Tokio 1964, debut olímpico del voleibol."
     }
   ]
 }

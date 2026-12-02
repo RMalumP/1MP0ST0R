@@ -122,64 +122,64 @@
       "nota": "Anna Pavlova; el país de origen del postre es disputado, el nombre no."
     },
     {
-      "pregunta": "¿Qué lácteo de Castilla-La Mancha se hace con leche de oveja?",
-      "respuesta": "Queso manchego",
+      "pregunta": "¿Qué plato italiano logró que el «arte» de quien lo prepara a mano en Nápoles fuera declarado Patrimonio Inmaterial de la Humanidad en 2017?",
+      "respuesta": "Pizza",
       "nivel": "facil",
-      "nota": "Se elabora con leche de oveja de la raza manchega."
+      "nota": "UNESCO, diciembre de 2017: arte del pizzaiolo napolitano."
     },
     {
-      "pregunta": "¿Qué infusión sudamericana se bebe en calabaza con bombilla?",
+      "pregunta": "¿Qué infusión fue declarada «infusión nacional» por ley en Argentina en 2013?",
       "respuesta": "Mate",
       "nivel": "facil",
-      "nota": "Se toma sobre todo en Argentina, Uruguay y Paraguay."
+      "nota": "Ley 26.871 (2013)."
     },
     {
-      "pregunta": "¿Qué pata curada de cerdo español procede de animales alimentados con bellotas?",
+      "pregunta": "¿Qué manjar español puede tardar en estar listo tanto como una carrera universitaria, hasta cuatro años de curación?",
       "respuesta": "Jamón ibérico",
       "nivel": "facil",
-      "nota": "Las bellotas dan al jamón su sabor característico."
+      "nota": "Los de bellota 100 % ibéricos pueden curarse entre 36 y 48 meses."
     },
     {
-      "pregunta": "¿Qué plato valenciano debe su nombre al recipiente de cocción en el que se prepara?",
+      "pregunta": "¿Qué plato de arroz provoca peleas familiares por rascar el «socarrat», la capa tostada y crujiente del fondo?",
       "respuesta": "Paella",
       "nivel": "medio",
-      "nota": "Paella viene del latín patella, sartén."
+      "nota": "El socarrat es la capa de arroz caramelizado pegada al fondo."
     },
     {
-      "pregunta": "¿Qué pan agrio etíope se elabora con teff y sirve a la vez de plato y de cubierto?",
+      "pregunta": "¿Qué pan etíope, de masa fermentada durante días, sirve a la vez de plato, cubierto y servilleta?",
       "respuesta": "Injera",
       "nivel": "medio",
-      "nota": "Se usa para mojar o recoger los guisos."
+      "nota": "Se come con la mano; la injera recoge los guisos."
     },
     {
-      "pregunta": "¿Qué pequeño fruto verde gallego es famoso por el refrán «unos pican y otros no»?",
+      "pregunta": "¿Qué pimientos verdes gallegos llegaron, según la tradición, desde México de la mano de frailes franciscanos del convento de Herbón?",
       "respuesta": "Pimientos del padrón",
       "nivel": "medio",
-      "nota": "Su picor es impredecible, casi como una ruleta."
+      "nota": "Tradición ligada al convento franciscano de Herbón (Padrón)."
     },
     {
-      "pregunta": "¿Qué dulce portugués fue creado por monjes del monasterio de los Jerónimos de Belém?",
+      "pregunta": "¿Qué dulce portugués se vende desde 1837 en una pastelería de Belém que presume de que su receta solo la conoce un puñado de maestros pasteleros?",
       "respuesta": "Pastel de nata",
       "nivel": "dificil",
-      "nota": "La receta original se atribuye a los monjes de Belém."
+      "nota": "Pastéis de Belém, receta secreta."
     },
     {
-      "pregunta": "¿Qué bollo en forma de media luna tiene origen austriaco y no francés?",
+      "pregunta": "¿Qué bollería francesa suele venderse, tradicionalmente, recta si lleva mantequilla y curva si no la lleva?",
       "respuesta": "Croissant",
       "nivel": "dificil",
-      "nota": "Sus antecedentes son el kipferl vienés."
+      "nota": "Costumbre de las panaderías francesas: croissant au beurre recto, ordinaire curvo."
     },
     {
-      "pregunta": "¿Qué col fermentada alemana ayudó a los marineros de Cook a combatir el escorbuto?",
+      "pregunta": "¿Qué plato alemán de col fermentada rebautizaron en Estados Unidos como «col de la libertad» durante la Primera Guerra Mundial?",
       "respuesta": "Sauerkraut",
       "nivel": "dificil",
-      "nota": "El capitán Cook la llevaba para prevenir el escorbuto."
+      "nota": "«Liberty cabbage», 1917-1918."
     },
     {
-      "pregunta": "¿Qué plato japonés nació como pescado conservado en arroz fermentado?",
+      "pregunta": "¿Qué plato japonés suele servirse con un «wasabi» que, fuera de Japón, casi siempre es rábano picante teñido de verde?",
       "respuesta": "Sushi",
-      "nivel": "dificil",
-      "nota": "El narezushi era un pescado fermentado con arroz."
+      "nivel": "medio",
+      "nota": "El wasabi auténtico es raro y caro."
     }
   ]
 }

@@ -125,60 +125,60 @@
       "pregunta": "¿Qué pequeño mamífero africano enseña a sus crías a comer escorpiones después de que los adultos les quiten el aguijón?",
       "respuesta": "Suricata",
       "nivel": "medio",
-      "nota": "Los adultos retiran el aguijón a los escorpiones para que las crías los coman."
+      "nota": "Los adultos desactivan al escorpión para que las crías practiquen (Thornton y McAuliffe, 2006)."
     },
     {
-      "pregunta": "¿Qué marsupial australiano tiene huellas dactilares tan parecidas a las humanas que pueden confundirse con ellas?",
+      "pregunta": "¿Qué marsupial australiano alimenta a sus crías con una papilla que sale de su propio intestino, para que luego puedan digerir el eucalipto?",
       "respuesta": "Koala",
       "nivel": "medio",
-      "nota": "Sus huellas son casi indistinguibles de las de una persona."
+      "nota": "La cría come «pap», heces blandas con microbios que digieren el eucalipto."
     },
     {
-      "pregunta": "¿Qué mamífero de la selva del Congo tiene una lengua tan larga que puede limpiarse los ojos con ella?",
+      "pregunta": "¿Qué animal da nombre a una reserva de fauna del noreste del Congo declarada Patrimonio Mundial por la UNESCO en 1996?",
       "respuesta": "Okapi",
       "nivel": "medio",
-      "nota": "Su lengua puede superar los 30 cm."
+      "nota": "Reserva de Fauna de Okapis, bosque de Ituri (RD Congo)."
     },
     {
-      "pregunta": "¿Qué ave tropical de pico enorme tiene por dentro una estructura de espuma de queratina y es casi hueco?",
+      "pregunta": "¿Qué ave tropical lleva un pico enorme que pesa muy poco porque por dentro es una espuma de finas fibras óseas?",
       "respuesta": "Tucán",
       "nivel": "medio",
-      "nota": "El pico está formado por una red de queratina con mucho aire."
+      "nota": "Por dentro, una espuma de trabéculas óseas con cubierta de queratina."
     },
     {
-      "pregunta": "¿Qué ave diminuta puede volar hacia atrás, algo casi único entre las aves?",
+      "pregunta": "¿Qué ave diminuta, campeona del vuelo, es tan mala caminando que usa las patas casi solo para posarse?",
       "respuesta": "Colibrí",
       "nivel": "facil",
-      "nota": "Puede mantener el vuelo hacia atrás durante un tiempo."
+      "nota": "Patas muy cortas; se desplazan de lado sobre la rama."
     },
     {
-      "pregunta": "¿Qué mamífero doméstico no puede vomitar?",
+      "pregunta": "¿Qué mamífero doméstico, por mal que le siente la comida, no puede vomitar?",
       "respuesta": "Caballo",
       "nivel": "facil",
-      "nota": "Tiene un esfínter muy fuerte y no puede devolver el contenido del estómago."
+      "nota": "Esfínter muy fuerte en la entrada del estómago."
     },
     {
-      "pregunta": "¿Qué anfibio mexicano puede regenerar patas, cola y partes del corazón?",
+      "pregunta": "¿Qué anfibio mexicano conserva toda la vida las branquias externas, como si nunca hubiera dejado de ser renacuajo?",
       "respuesta": "Axolote",
       "nivel": "facil",
-      "nota": "Regenera tejidos complejos a lo largo de su vida."
+      "nota": "Neotenia: mantiene rasgos larvarios de adulto."
     },
     {
       "pregunta": "¿Qué insecto tiene machos que nacen de huevos no fecundados y por eso no tienen padre?",
       "respuesta": "Abeja melífera",
       "nivel": "dificil",
-      "nota": "Los zánganos se desarrollan a partir de óvulos sin fecundar."
+      "nota": "Los zánganos son haploides; tienen abuelo pero no padre."
     },
     {
-      "pregunta": "¿Qué ave de patas largas debe su color rosa a los crustáceos que come, no a su plumaje?",
+      "pregunta": "¿Qué ave de patas largas come con la cabeza boca abajo y filtra el agua con el pico, bombeándola con una lengua que funciona como un pistón?",
       "respuesta": "Flamenco",
       "nivel": "dificil",
-      "nota": "El color procede de carotenoides de las algas y crustáceos."
+      "nota": "Alimentación por filtración con lengua que actúa de bomba."
     },
     {
-      "pregunta": "¿Qué animal de granja tiene el pene en forma de sacacorchos?",
+      "pregunta": "¿Qué animal de granja tiene un macho con anatomía íntima en espiral, como un sacacorchos, y una hembra con una cerradura a juego?",
       "respuesta": "Cerdo",
-      "nivel": "dificil",
+      "nivel": "medio",
       "nota": "picante"
     }
   ]

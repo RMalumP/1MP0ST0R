@@ -122,64 +122,65 @@
       "nota": "Ébano negro (Diospyros)."
     },
     {
-      "pregunta": "¿Qué planta de gran flor amarilla sigue al Sol de este a oeste cuando es joven?",
+      "pregunta": "¿Qué «flor» amarilla es en realidad miles de florecillas apretadas, dispuestas en espirales que siguen la sucesión de Fibonacci?",
       "respuesta": "Girasol",
       "nivel": "facil",
-      "nota": "Sus capítulos jóvenes siguen al sol (heliotropismo)."
+      "nota": "Capítulo con flósculos en espirales de Fibonacci."
     },
     {
-      "pregunta": "¿Qué árbol mediterráneo puede descortezarse periódicamente sin morir, porque regenera su corcho?",
+      "pregunta": "¿Qué árbol tiene que esperar unos 40 años para dar su primer corcho de calidad, el que sí sirve para hacer tapones?",
       "respuesta": "Alcornoque",
       "nivel": "facil",
-      "nota": "El corcho se extrae cada cierto número de años."
+      "nota": "El primer corcho (virgen) y el segundo no sirven para tapones; el tercero, hacia los 40 años, sí."
     },
     {
-      "pregunta": "¿Qué árbol australiano es el alimento casi exclusivo del koala?",
+      "pregunta": "¿Qué árbol australiano es famoso por dar una sombra pésima, porque sus hojas cuelgan casi de canto al sol?",
       "respuesta": "Eucalipto",
       "nivel": "facil",
-      "nota": "El koala come sobre todo hojas de eucalipto."
+      "nota": "Hojas adultas colgantes, orientadas verticalmente."
     },
     {
-      "pregunta": "¿Qué árbol de ribera contiene salicina, una sustancia que dio origen a la aspirina?",
+      "pregunta": "¿De qué árbol de ribera se hace la madera de los bates de críquet?",
       "respuesta": "Sauce",
       "nivel": "dificil",
-      "nota": "La salicina es precursora del ácido acetilsalicílico."
+      "nota": "Salix alba var. caerulea (sauce blanco)."
     },
     {
-      "pregunta": "¿Qué tubérculo andino tiene miles de variedades nativas solo en Perú?",
+      "pregunta": "¿Qué tubérculo cuenta con más de 4.000 variedades nativas en los Andes, de colores que van del morado al amarillo y el rojo?",
       "respuesta": "Patata",
       "nivel": "dificil",
-      "nota": "Perú conserva miles de variedades de papa."
+      "nota": "El Centro Internacional de la Papa cita más de 4.000 variedades nativas andinas."
     },
     {
-      "pregunta": "¿Qué flor desató una de las primeras burbujas especulativas de la historia en los Países Bajos del siglo XVII?",
+      "pregunta": "¿Qué flor tuvo que comer la población neerlandesa en el duro invierno de 1944-45, aprovechando sus bulbos?",
       "respuesta": "Tulipán",
       "nivel": "dificil",
-      "nota": "La llamada «tulipomanía» de 1637."
+      "nota": "Hongerwinter: se comieron bulbos de tulipán."
     },
     {
-      "pregunta": "¿Qué planta aromática mediterránea tiene un nombre latino que significa «rocío de mar»?",
+      "pregunta": "¿Qué planta aromática, de las que se echan al cordero asado, dejó en 2017 de tener género propio para ser, científicamente, una salvia?",
       "respuesta": "Romero",
       "nivel": "medio",
-      "nota": "Del latín ros marinus."
+      "nota": "Salvia rosmarinus desde 2017."
     },
     {
-      "pregunta": "¿Qué árbol tiene un fruto que en realidad es una inflorescencia cerrada hacia dentro?",
+      "pregunta": "¿Bajo qué árbol, en su especie «sagrada», alcanzó Buda la iluminación en Bodh Gaya?",
       "respuesta": "Higuera",
       "nivel": "medio",
-      "nota": "El higo es un sicono, una inflorescencia invaginada."
+      "palabra": "Higuera",
+      "nota": "Ficus religiosa, la higuera sagrada o árbol de Bodhi."
     },
     {
-      "pregunta": "¿Qué árbol africano almacena agua en un tronco esponjoso y puede vivir más de mil años?",
+      "pregunta": "¿Qué árbol africano abre sus grandes flores blancas de noche, las poliniza con murciélagos y las marchita en menos de un día?",
       "respuesta": "Baobab",
       "nivel": "medio",
-      "nota": "Algunos ejemplares superan los mil años."
+      "nota": "Flores nocturnas de vida muy corta."
     },
     {
-      "pregunta": "¿Qué planta, que parece un árbol, es en realidad una hierba gigante?",
+      "pregunta": "¿Qué gigante de apariencia leñosa es en realidad una hierba, y algunas de sus especies solo florecen una vez cada 60 a 120 años?",
       "respuesta": "Bambú",
       "nivel": "medio",
-      "nota": "Pertenece a la familia de las gramíneas."
+      "nota": "Familia de las gramíneas; floración gregaria muy espaciada."
     }
   ]
 }

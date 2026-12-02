@@ -122,64 +122,64 @@
       "nota": "Funcionaba con motor de gasolina."
     },
     {
-      "pregunta": "¿Qué invento de oficina nació de un adhesivo débil que nadie sabía usar?",
+      "pregunta": "¿Qué papelitos adhesivos de oficina son amarillos porque en el laboratorio de al lado solo tenían papel de borrador de ese color?",
       "respuesta": "Post-it",
       "nivel": "facil",
-      "nota": "Spencer Silver creó el adhesivo en 3M sin una aplicación clara."
+      "nota": "El amarillo fue casualidad (3M)."
     },
     {
-      "pregunta": "¿Qué adhesivo se descubrió por accidente al buscar plástico transparente para miras de armas en la Segunda Guerra Mundial?",
+      "pregunta": "¿Qué adhesivo de ferretería se usa en criminología para hacer visibles huellas dactilares, al evaporarlo sobre un objeto?",
       "respuesta": "Pegamento instantáneo",
       "nivel": "facil",
-      "nota": "Harry Coover lo descubrió en 1942."
+      "nota": "Cianoacrilato: «fumigación» de huellas."
     },
     {
-      "pregunta": "¿Qué herramienta ajustable fue patentada en 1891 por el sueco Johan Petter Johansson?",
-      "respuesta": "Llave inglesa",
-      "nivel": "facil",
-      "nota": "Johansson patentó una llave ajustable en Suecia."
+      "pregunta": "¿Qué herramienta de cuchilla segmentada se inspiró, según su inventor japonés Yoshio Okada en 1956, en las tabletas de chocolate?",
+      "respuesta": "Cutter",
+      "nivel": "dificil",
+      "nota": "Olfa: cuchilla que se rompe en segmentos."
     },
     {
-      "pregunta": "¿Qué electrodoméstico nació tras derretirse una barra de chocolate en el bolsillo de un ingeniero?",
+      "pregunta": "¿Qué electrodoméstico medía en su primera versión comercial 1,8 metros de alto y pesaba unos 340 kilos?",
       "respuesta": "Microondas",
       "nivel": "medio",
-      "nota": "Percy Spencer lo descubrió hacia 1945."
+      "nota": "Raytheon Radarange, 1947."
     },
     {
-      "pregunta": "¿Qué herramienta de escritura, pese a su nombre, no lleva plomo en su mina?",
+      "pregunta": "¿Qué objeto de escritura recibió en 1858 la primera patente con una goma de borrar pegada en un extremo, del estadounidense Hymen Lipman?",
       "respuesta": "Lápiz",
       "nivel": "medio",
-      "nota": "Su mina es de grafito y arcilla."
+      "nota": "La patente se anuló años después."
     },
     {
-      "pregunta": "¿Qué utensilio antiadherente debe su revestimiento a un descubrimiento accidental de 1938?",
+      "pregunta": "¿Qué utensilio de cocina se recubrió de teflón en Francia, en 1954, tras sugerírselo la mujer de un ingeniero que ya lo usaba en sus aparejos de pesca?",
       "respuesta": "Sartén",
       "nivel": "medio",
-      "nota": "Roy Plunkett descubrió el PTFE trabajando con gases refrigerantes."
+      "nota": "Marc Grégoire y Colette: nació Tefal."
     },
     {
-      "pregunta": "¿Qué aparato de cocina italiano de aluminio patentó Alfonso Bialetti en 1933?",
+      "pregunta": "¿En qué objeto de cocina, en versión gigante, fueron enterradas en 2016 las cenizas de Renato Bialetti?",
       "respuesta": "Cafetera",
-      "nivel": "medio",
-      "nota": "Es la conocida cafetera moka."
+      "nivel": "dificil",
+      "nota": "Cafetera moka gigante."
     },
     {
-      "pregunta": "¿Qué objeto del hogar lleva encendido desde 1901 en un cuartel de bomberos de California?",
+      "pregunta": "¿Qué objeto cotidiano fue limitado deliberadamente a unas 1.000 horas de vida por un cártel de fabricantes en 1924?",
       "respuesta": "Bombilla",
       "nivel": "dificil",
-      "nota": "Es la llamada «Centennial Light» de Livermore."
+      "nota": "Cártel Phoebus."
     },
     {
-      "pregunta": "¿Qué dispositivo mostró Douglas Engelbart en 1968 en la llamada «madre de todas las demos»?",
+      "pregunta": "¿Qué periférico recibió nombre de animal porque su primer modelo tenía un cable saliendo por detrás, como una cola?",
       "respuesta": "Ratón de ordenador",
-      "nivel": "dificil",
-      "nota": "Fue presentado en San Francisco en diciembre de 1968."
+      "nivel": "facil",
+      "nota": "Laboratorio de Engelbart."
     },
     {
-      "pregunta": "¿Qué aparato presentado en 1973 por Martin Cooper hizo la primera llamada desde un dispositivo portátil?",
+      "pregunta": "¿Qué aparato costaba casi 4.000 dólares en su primera versión comercial y tardaba unas diez horas en cargarse para ofrecer solo media hora de charla?",
       "respuesta": "Teléfono móvil",
       "nivel": "dificil",
-      "nota": "El prototipo era el DynaTAC de Motorola."
+      "nota": "Motorola DynaTAC 8000X: 3.995 dólares."
     }
   ]
 }
