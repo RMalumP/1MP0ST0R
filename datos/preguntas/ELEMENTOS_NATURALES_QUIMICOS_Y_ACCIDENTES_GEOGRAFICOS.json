@@ -120,6 +120,66 @@
       "respuesta": "Valle de Arán",
       "nivel": "dificil",
       "nota": "Pertenece a la cuenca del Garona."
+    },
+    {
+      "pregunta": "¿Qué metal puede estirarse hasta formar un hilo de varios kilómetros con solo un gramo?",
+      "respuesta": "Oro",
+      "nivel": "facil",
+      "nota": "Un gramo puede estirarse en un hilo de unos 3 km."
+    },
+    {
+      "pregunta": "¿Qué elemento, cuyo nombre significa «portador de luz», brilla en la oscuridad por oxidación lenta?",
+      "respuesta": "Fósforo",
+      "nivel": "facil",
+      "nota": "El fósforo blanco presenta quimioluminiscencia."
+    },
+    {
+      "pregunta": "¿Qué masa de agua siberiana contiene cerca del 20 % del agua dulce no helada del planeta?",
+      "respuesta": "Lago Baikal",
+      "nivel": "facil",
+      "nota": "Es el lago de agua dulce más profundo del mundo."
+    },
+    {
+      "pregunta": "¿Qué metal tiene el símbolo químico Ag, derivado de la palabra latina argentum?",
+      "respuesta": "Plata",
+      "nivel": "medio",
+      "nota": "Argentum significa plata en latín."
+    },
+    {
+      "pregunta": "¿Qué elemento debe su nombre a la palabra griega para «color» por los pigmentos que forma?",
+      "respuesta": "Cromo",
+      "nivel": "medio",
+      "nota": "Del griego chroma."
+    },
+    {
+      "pregunta": "¿Qué elemento fue descubierto en el Sol antes que en la Tierra?",
+      "respuesta": "Helio",
+      "nivel": "medio",
+      "nota": "Se detectó en el espectro solar en 1868."
+    },
+    {
+      "pregunta": "¿Qué archipiélago español da nombre a un pájaro cantor muy popular?",
+      "respuesta": "Islas Canarias",
+      "nivel": "medio",
+      "nota": "El canario debe su nombre a las islas."
+    },
+    {
+      "pregunta": "¿Qué elemento, cuyo nombre viene del griego «verde pálido», se usó como arma química en la Primera Guerra Mundial?",
+      "respuesta": "Cloro",
+      "nivel": "dificil",
+      "nota": "Se usó en el frente de Ypres en 1915."
+    },
+    {
+      "pregunta": "¿Qué gas noble radiactivo es, según la OMS, la segunda causa de cáncer de pulmón tras el tabaco?",
+      "respuesta": "Radón",
+      "nivel": "dificil",
+      "nota": "Se acumula en espacios cerrados mal ventilados."
+    },
+    {
+      "pregunta": "¿Qué gas noble constituye casi el 1 % del aire que respiramos?",
+      "respuesta": "Argón",
+      "nivel": "dificil",
+      "nota": "Es el tercer componente más abundante del aire."
     }
   ]
 }

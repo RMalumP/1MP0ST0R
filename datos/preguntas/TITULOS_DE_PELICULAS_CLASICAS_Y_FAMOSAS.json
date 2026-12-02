@@ -1,0 +1,147 @@
+{
+  "id": "TITULOS_DE_PELICULAS_CLASICAS_Y_FAMOSAS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué película de 1942 se rodó sin tener terminado el final del guion, que se escribía sobre la marcha?",
+      "respuesta": "Casablanca",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué película de 1975 tuvo un monstruo marino mecánico que el equipo apodó «Bruce» por el abogado del director?",
+      "respuesta": "Tiburón",
+      "nivel": "medio",
+      "nota": "El apodo se debe al abogado Bruce Ramer."
+    },
+    {
+      "pregunta": "¿Qué película de 1982 hizo subir las ventas de unos dulces de cacahuete tras negarse una marca de chocolate a aparecer?",
+      "respuesta": "E.T. el extraterrestre",
+      "nivel": "medio",
+      "nota": "Mars rechazó salir y Reese's Pieces sí."
+    },
+    {
+      "pregunta": "¿Qué película de 1957, ambientada en el sudeste asiático, se rodó en Ceilán?",
+      "respuesta": "El puente sobre el río Kwai",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué película de Hitchcock de 1960 tardó siete días en rodar su escena de la ducha, con jarabe de chocolate como «sangre»?",
+      "respuesta": "Psicosis",
+      "nivel": "dificil",
+      "nota": "Jarabe de chocolate en vez de sangre para el blanco y negro."
+    },
+    {
+      "pregunta": "¿Qué película de Hitchcock de 1958 popularizó un travelling que estira el fondo mientras el encuadre se mantiene?",
+      "respuesta": "Vértigo",
+      "nivel": "dificil",
+      "nota": "El llamado «efecto Vértigo» o dolly zoom."
+    },
+    {
+      "pregunta": "¿Qué película de 1941 intentó suprimir el magnate de prensa en cuyo perfil se inspiró?",
+      "respuesta": "Ciudadano Kane",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué película de 1968 tiene un ordenador cuyo nombre se obtiene desplazando una letra cada una de IBM?",
+      "respuesta": "2001: Una odisea del espacio",
+      "nivel": "dificil",
+      "nota": "HAL sale de retroceder una letra en IBM. Kubrick lo negó."
+    },
+    {
+      "pregunta": "¿Qué película de 1971 retiró su director de las salas británicas tras una ola de imitaciones violentas?",
+      "respuesta": "La naranja mecánica",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿En qué película de 1980 Darth Vader revela su parentesco con Luke con una frase que casi todo el mundo cita mal?",
+      "respuesta": "El Imperio contraataca",
+      "nivel": "dificil",
+      "nota": "La frase correcta es «No, yo soy tu padre»."
+    },
+    {
+      "pregunta": "¿Qué película de 1960 incluye un famoso baño de la actriz sueca Anita Ekberg en la Fontana di Trevi?",
+      "respuesta": "La dolce vita",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué comedia de 1959 termina con la frase «Nadie es perfecto», que dice un millonario a un hombre disfrazado de mujer?",
+      "respuesta": "Con faldas y a lo loco",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué película de 1972 hizo que Marlon Brando se metiera bolas de algodón en las mejillas para cambiar su voz?",
+      "respuesta": "El Padrino",
+      "nivel": "facil",
+      "nota": "Brando usó algodón en las mejillas para el papel de Vito Corleone."
+    },
+    {
+      "pregunta": "¿Qué película de 1985 cambió de actor protagonista a mitad del rodaje, tras unas tres semanas con otro?",
+      "respuesta": "Regreso al futuro",
+      "nivel": "medio",
+      "nota": "Eric Stoltz fue sustituido por Michael J. Fox."
+    },
+    {
+      "pregunta": "¿Qué película de 1990 hizo famosa la canción «Unchained Melody» en su versión de los Righteous Brothers?",
+      "respuesta": "Ghost",
+      "nivel": "facil",
+      "nota": "La canción ya existía, pero la película la relanzó."
+    },
+    {
+      "pregunta": "¿Qué película de Almodóvar de 1999 ganó el Oscar a mejor película de habla no inglesa?",
+      "respuesta": "Todo sobre mi madre",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué película española de 1997 tuvo un remake en Hollywood protagonizado por Tom Cruise?",
+      "respuesta": "Abre los ojos",
+      "nivel": "facil",
+      "nota": "Remake: «Vanilla Sky» (2001)."
+    },
+    {
+      "pregunta": "¿Qué película española de terror de 2007 tuvo un remake estadounidense titulado «Quarantine»?",
+      "respuesta": "REC",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué película de Fernando Trueba de 1992 ganó el Oscar a mejor película de habla no inglesa?",
+      "respuesta": "Belle Époque",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué película de 1939 le dio a su actriz secundaria el primer Oscar otorgado a una persona afroamericana?",
+      "respuesta": "Lo que el viento se llevó",
+      "nivel": "facil",
+      "nota": "Hattie McDaniel, 1940."
+    },
+    {
+      "pregunta": "¿Qué película de 1981 resuelve un duelo de espadas con un disparo porque su protagonista estaba enfermo del estómago?",
+      "respuesta": "Indiana Jones: En busca del arca perdida",
+      "nivel": "dificil",
+      "nota": "Según relató Harrison Ford, que tenía disentería."
+    },
+    {
+      "pregunta": "¿Qué película de 1980 hizo que su protagonista engordara unos 27 kilos para el papel final?",
+      "respuesta": "Toro salvaje",
+      "nivel": "dificil",
+      "nota": "Robert De Niro ganó unos 27 kilos."
+    },
+    {
+      "pregunta": "¿Qué película de 1991 dio un Oscar a un actor que apenas tiene unos 16 minutos en pantalla?",
+      "respuesta": "El silencio de los corderos",
+      "nivel": "medio",
+      "nota": "Anthony Hopkins, unos 16 minutos."
+    },
+    {
+      "pregunta": "¿Qué película de Carlos Saura, de 1976, toma su título de un refrán que advierte sobre los ojos?",
+      "respuesta": "Cría cuervos",
+      "nivel": "medio",
+      "nota": "Refrán: «Cría cuervos y te sacarán los ojos»."
+    },
+    {
+      "pregunta": "¿Qué película de 1979 se rodó en Filipinas y sufrió el infarto de su protagonista durante el rodaje?",
+      "respuesta": "Apocalypse Now",
+      "nivel": "dificil",
+      "nota": "Martin Sheen sufrió un infarto en 1977 durante el rodaje."
+    }
+  ]
+}

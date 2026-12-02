@@ -120,6 +120,66 @@
       "respuesta": "Eswatini",
       "nivel": "dificil",
       "nota": "Antes se llamaba Suazilandia."
+    },
+    {
+      "pregunta": "¿Qué país africano debe su nombre a la palabra portuguesa para «gambas»?",
+      "respuesta": "Camerún",
+      "nivel": "facil",
+      "nota": "Deriva de camarões, gambas en portugués."
+    },
+    {
+      "pregunta": "¿Qué país alberga el cosmódromo de Baikonur, desde el que se lanzó el Sputnik?",
+      "respuesta": "Kazajistán",
+      "nivel": "facil",
+      "nota": "Rusia alquila el cosmódromo a Kazajistán."
+    },
+    {
+      "pregunta": "¿Qué país está enteramente situado a más de 1.000 metros de altitud?",
+      "respuesta": "Lesoto",
+      "nivel": "facil",
+      "nota": "Su punto más bajo está a unos 1.400 metros."
+    },
+    {
+      "pregunta": "¿Qué país de Oceanía tiene la mayor población de camellos salvajes del mundo?",
+      "respuesta": "Australia",
+      "nivel": "medio",
+      "nota": "Hay cerca de un millón de camellos asilvestrados."
+    },
+    {
+      "pregunta": "¿Qué país caribeño es conocido como la isla de las especias por su nuez moscada?",
+      "respuesta": "Granada",
+      "nivel": "medio",
+      "nota": "Es uno de los mayores productores mundiales de nuez moscada."
+    },
+    {
+      "pregunta": "¿Qué país del Cáucaso fue el primero en adoptar el cristianismo como religión oficial?",
+      "respuesta": "Armenia",
+      "nivel": "medio",
+      "nota": "Lo hizo a comienzos del siglo IV."
+    },
+    {
+      "pregunta": "¿Qué país africano cambió de nombre en 2018, antes conocido como Suazilandia?",
+      "respuesta": "Eswatini",
+      "nivel": "medio",
+      "nota": "Desde 2018 se llama oficialmente Reino de Eswatini."
+    },
+    {
+      "pregunta": "¿Qué país del sudeste asiático es el más bombardeado per cápita de la historia?",
+      "respuesta": "Laos",
+      "nivel": "dificil",
+      "nota": "Recibió más bombas que el total lanzado en la Segunda Guerra Mundial en Europa, según fuentes habituales."
+    },
+    {
+      "pregunta": "¿Qué país sudamericano es el único de habla inglesa de todo el continente?",
+      "respuesta": "Guyana",
+      "nivel": "dificil",
+      "nota": "Suriname y la Guayana Francesa hablan neerlandés y francés."
+    },
+    {
+      "pregunta": "¿Qué país de tamaño continental tiene un único huso horario oficial?",
+      "respuesta": "China",
+      "nivel": "dificil",
+      "nota": "Usa la hora de Pekín en todo su territorio."
     }
   ]
 }

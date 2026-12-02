@@ -1,0 +1,142 @@
+{
+  "id": "VERANO",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué insecto estival produce su canto con unos órganos llamados timbales?",
+      "respuesta": "Cigarra",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué insecto veraniego pica porque solo las hembras necesitan sangre para desarrollar sus huevos?",
+      "respuesta": "Mosquito",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué tela colgante para descansar tiene un nombre de origen taíno, pueblo del Caribe?",
+      "respuesta": "Hamaca",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué insecto veraniego cultiva pulgones para ordeñarlos y obtener su melaza?",
+      "respuesta": "Hormiga",
+      "nivel": "facil",
+      "nota": "Muchas hormigas cuidan pulgones por la melaza que producen."
+    },
+    {
+      "pregunta": "¿Qué insecto veraniego saborea con los pies, donde tiene receptores del gusto?",
+      "respuesta": "Mariposa",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué fruta veraniega no es un cruce de melocotón y ciruela, sino una variedad lisa de melocotón?",
+      "respuesta": "Nectarina",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué plato valenciano de arroz debe su nombre al recipiente en el que se cocina?",
+      "respuesta": "Paella",
+      "nivel": "medio",
+      "nota": "Del latín «patella», sartén."
+    },
+    {
+      "pregunta": "¿Qué crema lleva un factor de protección cuyo índice creó en 1962 un químico suizo?",
+      "respuesta": "Protector solar",
+      "nivel": "medio",
+      "nota": "Franz Greiter, creador del FPS."
+    },
+    {
+      "pregunta": "¿Qué fruta tropical es la fruta nacional de la India y de Pakistán?",
+      "respuesta": "Mango",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "Pese a que parece que el agua avanza hacia la playa, ¿qué se desplaza por el mar sin que el agua viaje con ella?",
+      "respuesta": "Ola",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué fruta tropical es en realidad una agrupación de muchas bayas soldadas entre sí?",
+      "respuesta": "Piña",
+      "nivel": "medio",
+      "nota": "Fruto múltiple."
+    },
+    {
+      "pregunta": "¿Qué fruto tropical, que se suele llamar nuez, es en realidad una drupa?",
+      "respuesta": "Coco",
+      "nivel": "medio",
+      "nota": "La drupa es un fruto con hueso."
+    },
+    {
+      "pregunta": "¿Qué sopa fría andaluza, en su versión original, no llevaba tomate sino pan, ajo y aceite?",
+      "respuesta": "Gazpacho",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué plato peruano de pescado se «cocina» solo con el ácido de los cítricos?",
+      "respuesta": "Ceviche",
+      "nivel": "medio",
+      "nota": "El limón desnaturaliza las proteínas sin calor."
+    },
+    {
+      "pregunta": "¿Qué bebida valenciana blanca se elabora con un tubérculo, la chufa?",
+      "respuesta": "Horchata",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué sistema, ideado en 1902 por Willis Carrier para controlar la humedad de una imprenta, se usa hoy para refrescar?",
+      "respuesta": "Aire acondicionado",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué fuego ritual se enciende la noche de San Juan en Alicante, junto a monumentos de cartón piedra?",
+      "respuesta": "Hoguera",
+      "nivel": "medio",
+      "nota": "Las Hogueras de Alicante."
+    },
+    {
+      "pregunta": "¿Qué fruta veraniega tiene su origen en el desierto del Kalahari, en África?",
+      "respuesta": "Sandía",
+      "nivel": "facil",
+      "nota": "Origen africano de la especie."
+    },
+    {
+      "pregunta": "¿Qué tubo de buceo recibe un nombre alemán que significa «hocico»?",
+      "respuesta": "Esnórquel",
+      "nivel": "dificil",
+      "nota": "Del alemán «Schnorchel»."
+    },
+    {
+      "pregunta": "¿Qué actividad al aire libre, con tiendas, nació de un ensayo en la isla inglesa de Brownsea en 1907?",
+      "respuesta": "Campamento",
+      "nivel": "dificil",
+      "nota": "Experimento de Baden-Powell."
+    },
+    {
+      "pregunta": "¿Qué tocado veraniego, que debe su nombre a un país centroamericano, se teje sobre todo en Ecuador?",
+      "respuesta": "Sombrero de paja",
+      "nivel": "dificil",
+      "nota": "Los llamados «panamá» se fabrican sobre todo en Ecuador."
+    },
+    {
+      "pregunta": "¿Qué insecto estival, en algunas especies, pasa hasta 17 años bajo tierra antes de salir en masa?",
+      "respuesta": "Cigarra",
+      "nivel": "dificil",
+      "nota": "Cigarras periódicas de Norteamérica."
+    },
+    {
+      "pregunta": "¿Qué fruta roja, pese a su nombre, no es una baya botánica porque sus semillas están por fuera?",
+      "respuesta": "Fresas",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué fruta veraniega es en realidad una infrutescencia con cientos de flores dentro?",
+      "respuesta": "Higo",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué insecto veraniego localiza a sus víctimas gracias a antenas que detectan el CO2 exhalado?",
+      "respuesta": "Mosquito",
+      "nivel": "medio"
+    }
+  ]
+}

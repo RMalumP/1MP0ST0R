@@ -120,6 +120,66 @@
       "respuesta": "Pavlova",
       "nivel": "dificil",
       "nota": "Anna Pavlova; el país de origen del postre es disputado, el nombre no."
+    },
+    {
+      "pregunta": "¿Qué lácteo de Castilla-La Mancha se hace con leche de oveja?",
+      "respuesta": "Queso manchego",
+      "nivel": "facil",
+      "nota": "Se elabora con leche de oveja de la raza manchega."
+    },
+    {
+      "pregunta": "¿Qué infusión sudamericana se bebe en calabaza con bombilla?",
+      "respuesta": "Mate",
+      "nivel": "facil",
+      "nota": "Se toma sobre todo en Argentina, Uruguay y Paraguay."
+    },
+    {
+      "pregunta": "¿Qué pata curada de cerdo español procede de animales alimentados con bellotas?",
+      "respuesta": "Jamón ibérico",
+      "nivel": "facil",
+      "nota": "Las bellotas dan al jamón su sabor característico."
+    },
+    {
+      "pregunta": "¿Qué plato valenciano debe su nombre al recipiente de cocción en el que se prepara?",
+      "respuesta": "Paella",
+      "nivel": "medio",
+      "nota": "Paella viene del latín patella, sartén."
+    },
+    {
+      "pregunta": "¿Qué pan agrio etíope se elabora con teff y sirve a la vez de plato y de cubierto?",
+      "respuesta": "Injera",
+      "nivel": "medio",
+      "nota": "Se usa para mojar o recoger los guisos."
+    },
+    {
+      "pregunta": "¿Qué pequeño fruto verde gallego es famoso por el refrán «unos pican y otros no»?",
+      "respuesta": "Pimientos del padrón",
+      "nivel": "medio",
+      "nota": "Su picor es impredecible, casi como una ruleta."
+    },
+    {
+      "pregunta": "¿Qué dulce portugués fue creado por monjes del monasterio de los Jerónimos de Belém?",
+      "respuesta": "Pastel de nata",
+      "nivel": "dificil",
+      "nota": "La receta original se atribuye a los monjes de Belém."
+    },
+    {
+      "pregunta": "¿Qué bollo en forma de media luna tiene origen austriaco y no francés?",
+      "respuesta": "Croissant",
+      "nivel": "dificil",
+      "nota": "Sus antecedentes son el kipferl vienés."
+    },
+    {
+      "pregunta": "¿Qué col fermentada alemana ayudó a los marineros de Cook a combatir el escorbuto?",
+      "respuesta": "Sauerkraut",
+      "nivel": "dificil",
+      "nota": "El capitán Cook la llevaba para prevenir el escorbuto."
+    },
+    {
+      "pregunta": "¿Qué plato japonés nació como pescado conservado en arroz fermentado?",
+      "respuesta": "Sushi",
+      "nivel": "dificil",
+      "nota": "El narezushi era un pescado fermentado con arroz."
     }
   ]
 }

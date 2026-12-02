@@ -1,0 +1,135 @@
+{
+  "id": "MEDIOS_DE_COMUNICACION",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué diario español de referencia publicó su primer número en mayo de 1976?",
+      "respuesta": "El País",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué emisora generalista española se remonta a 1924, cuando se llamaba Unión Radio?",
+      "respuesta": "Cadena SER",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué canal, cabecera de RTVE, emitió su primer programa el 28 de octubre de 1956?",
+      "respuesta": "La 1",
+      "nivel": "facil",
+      "nota": "Entonces TVE."
+    },
+    {
+      "pregunta": "¿Qué emisora británica empezó en 1922 como empresa privada de radio, con otro nombre?",
+      "respuesta": "BBC",
+      "nivel": "medio",
+      "nota": "British Broadcasting Company."
+    },
+    {
+      "pregunta": "¿Qué cadena de noticias se hizo famosa por su emisión en directo de la Guerra del Golfo de 1991?",
+      "respuesta": "CNN",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué periódico estadounidense adoptó en 1897 el lema «Todas las noticias aptas para imprimirse»?",
+      "respuesta": "The New York Times",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué diario británico, fundado en 1821, es hoy de tendencia progresista?",
+      "respuesta": "The Guardian",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué emisora española, fundada en 2006 por Federico Jiménez Losantos, es de tendencia liberal-conservadora?",
+      "respuesta": "esRadio",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué canal de noticias estadounidense fundó en 1996 Roger Ailes, antiguo asesor de presidentes republicanos?",
+      "respuesta": "Fox News",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cadena de noticias con sede en Catar nació en 1996 aprovechando a periodistas del servicio árabe de la BBC?",
+      "respuesta": "Al Jazeera",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué emisora pública alemana de radiodifusión internacional se fundó en 1953?",
+      "respuesta": "Deutsche Welle",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué canal internacional de noticias francés empezó a emitir en 2006 en varios idiomas?",
+      "respuesta": "France 24",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué canal paneuropeo de noticias, con sede en Lyon, empezó a emitir en 1993?",
+      "respuesta": "EuroNews",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué cadena española estrenó en el año 2000 el reality Gran Hermano, cuyo título viene de la novela de Orwell?",
+      "respuesta": "Telecinco",
+      "nivel": "facil",
+      "nota": "Gran Hermano, de «1984»."
+    },
+    {
+      "pregunta": "¿Qué cadena privada española nació en 1990 como filial de un grupo controlado por Silvio Berlusconi?",
+      "respuesta": "Telecinco",
+      "nivel": "dificil",
+      "nota": "Pertenece al grupo Mediaset."
+    },
+    {
+      "pregunta": "¿Qué cadena de radio de tendencia católica fue creada por la Conferencia Episcopal Española?",
+      "respuesta": "COPE",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué diario español de información general nació en 1989 de la mano de Pedro J. Ramírez?",
+      "respuesta": "El Mundo",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué periódico gallego de tirada regional nació en 1882 en A Coruña?",
+      "respuesta": "La Voz de Galicia",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué diario conservador de Madrid fundó en 1903 Torcuato Luca de Tena?",
+      "respuesta": "ABC",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué diario francés de tirada nacional nació en 1944 por decisión del gobierno provisional de De Gaulle?",
+      "respuesta": "Le Monde",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué canal de noticias por cable, creado por Ted Turner en 1980, fue el primero en emitir noticias las 24 horas?",
+      "respuesta": "CNN",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué periódico estadounidense publicó en 1971 los Papeles del Pentágono?",
+      "respuesta": "The New York Times",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué diario británico eliminó en 1959 la ciudad de su nombre original?",
+      "respuesta": "The Guardian",
+      "nivel": "medio",
+      "nota": "Antes se llamaba Manchester Guardian."
+    },
+    {
+      "pregunta": "¿Qué emisora británica inició en 1936 el primer servicio regular de televisión del mundo?",
+      "respuesta": "BBC",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué cadena británica estrenó en 1963 una serie de ciencia ficción sobre un viajero del tiempo llamado Doctor?",
+      "respuesta": "BBC",
+      "nivel": "facil"
+    }
+  ]
+}

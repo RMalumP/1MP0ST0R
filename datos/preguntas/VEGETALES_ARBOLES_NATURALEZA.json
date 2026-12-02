@@ -120,6 +120,66 @@
       "respuesta": "Ébano",
       "nivel": "dificil",
       "nota": "Ébano negro (Diospyros)."
+    },
+    {
+      "pregunta": "¿Qué planta de gran flor amarilla sigue al Sol de este a oeste cuando es joven?",
+      "respuesta": "Girasol",
+      "nivel": "facil",
+      "nota": "Sus capítulos jóvenes siguen al sol (heliotropismo)."
+    },
+    {
+      "pregunta": "¿Qué árbol mediterráneo puede descortezarse periódicamente sin morir, porque regenera su corcho?",
+      "respuesta": "Alcornoque",
+      "nivel": "facil",
+      "nota": "El corcho se extrae cada cierto número de años."
+    },
+    {
+      "pregunta": "¿Qué árbol australiano es el alimento casi exclusivo del koala?",
+      "respuesta": "Eucalipto",
+      "nivel": "facil",
+      "nota": "El koala come sobre todo hojas de eucalipto."
+    },
+    {
+      "pregunta": "¿Qué árbol de ribera contiene salicina, una sustancia que dio origen a la aspirina?",
+      "respuesta": "Sauce",
+      "nivel": "dificil",
+      "nota": "La salicina es precursora del ácido acetilsalicílico."
+    },
+    {
+      "pregunta": "¿Qué tubérculo andino tiene miles de variedades nativas solo en Perú?",
+      "respuesta": "Patata",
+      "nivel": "dificil",
+      "nota": "Perú conserva miles de variedades de papa."
+    },
+    {
+      "pregunta": "¿Qué flor desató una de las primeras burbujas especulativas de la historia en los Países Bajos del siglo XVII?",
+      "respuesta": "Tulipán",
+      "nivel": "dificil",
+      "nota": "La llamada «tulipomanía» de 1637."
+    },
+    {
+      "pregunta": "¿Qué planta aromática mediterránea tiene un nombre latino que significa «rocío de mar»?",
+      "respuesta": "Romero",
+      "nivel": "medio",
+      "nota": "Del latín ros marinus."
+    },
+    {
+      "pregunta": "¿Qué árbol tiene un fruto que en realidad es una inflorescencia cerrada hacia dentro?",
+      "respuesta": "Higuera",
+      "nivel": "medio",
+      "nota": "El higo es un sicono, una inflorescencia invaginada."
+    },
+    {
+      "pregunta": "¿Qué árbol africano almacena agua en un tronco esponjoso y puede vivir más de mil años?",
+      "respuesta": "Baobab",
+      "nivel": "medio",
+      "nota": "Algunos ejemplares superan los mil años."
+    },
+    {
+      "pregunta": "¿Qué planta, que parece un árbol, es en realidad una hierba gigante?",
+      "respuesta": "Bambú",
+      "nivel": "medio",
+      "nota": "Pertenece a la familia de las gramíneas."
     }
   ]
 }

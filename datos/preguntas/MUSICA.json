@@ -1,0 +1,146 @@
+{
+  "id": "MUSICA",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué canción de Queen, de casi seis minutos, pasó nueve semanas en el número uno británico en 1975?",
+      "respuesta": "Bohemian Rhapsody",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué canción de Nirvana toma su título de un desodorante que una amiga de la banda escribió en una pared?",
+      "respuesta": "Smells Like Teen Spirit",
+      "nivel": "medio",
+      "nota": "Anécdota del graffiti de Kathleen Hanna."
+    },
+    {
+      "pregunta": "¿Qué canción de Frank Sinatra adapta un tema francés titulado «Comme d'habitude»?",
+      "respuesta": "My Way",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué concurso musical anual ganó ABBA en 1974 con «Waterloo»?",
+      "respuesta": "Eurovision",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué antigua discográfica británica, hoy parte de Universal, publicó los discos de The Beatles?",
+      "respuesta": "EMI",
+      "nivel": "medio",
+      "nota": "Los Beatles grabaron con EMI y su sello Parlophone."
+    },
+    {
+      "pregunta": "¿Qué guitarrista zurdo tocaba guitarras de diestro dadas la vuelta y con las cuerdas invertidas?",
+      "respuesta": "Jimmy Hendrix",
+      "nivel": "medio",
+      "nota": "Así tocaba, aunque la grafía es «Jimi»."
+    },
+    {
+      "pregunta": "¿Qué cantante español fue portero en las categorías inferiores del Real Madrid?",
+      "respuesta": "Julio Iglesias",
+      "nivel": "medio",
+      "nota": "Un accidente de tráfico en 1963 truncó su carrera como portero."
+    },
+    {
+      "pregunta": "¿Qué cantante estadounidense compró en 1985 los derechos de muchas canciones de The Beatles?",
+      "respuesta": "Michael Jackson",
+      "nivel": "medio",
+      "nota": "Compró el catálogo de ATV Music."
+    },
+    {
+      "pregunta": "¿Qué éxito de Whitney Houston de 1992 fue escrito originalmente por Dolly Parton?",
+      "respuesta": "I Will Always Love You",
+      "nivel": "medio",
+      "nota": "Dolly Parton la compuso en 1973."
+    },
+    {
+      "pregunta": "¿Qué vocalista de The Rolling Stones llegó a estudiar en la London School of Economics?",
+      "respuesta": "Mick Jagger",
+      "nivel": "medio",
+      "nota": "Estudió en la LSE antes de dedicarse al grupo."
+    },
+    {
+      "pregunta": "¿Qué canción de 1993, de los sevillanos Los del Río, fue un éxito mundial con coreografía de gestos?",
+      "respuesta": "Macarena",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué grupo sueco toma su nombre de las iniciales de sus cuatro integrantes?",
+      "respuesta": "ABBA",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cantante colombiana grabó la canción oficial del Mundial de fútbol de Sudáfrica 2010?",
+      "respuesta": "Shakira",
+      "nivel": "facil",
+      "nota": "«Waka Waka (Esto es África)»."
+    },
+    {
+      "pregunta": "¿Qué cantante de Queen nació en la isla de Zanzíbar?",
+      "respuesta": "Freddie Mercury",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cantante de The Doors fue enterrado en el cementerio parisino de Père Lachaise?",
+      "respuesta": "Jim Morrison",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué grupo británico de rock progresivo debe su nombre a dos bluesmen estadounidenses?",
+      "respuesta": "Pink Floyd",
+      "nivel": "facil",
+      "nota": "Pink Anderson y Floyd Council."
+    },
+    {
+      "pregunta": "¿Qué canción de The Beatles nació con otro título dedicado a Julian Lennon?",
+      "respuesta": "Hey Jude",
+      "nivel": "facil",
+      "nota": "Inicialmente se llamaba «Hey Jules»."
+    },
+    {
+      "pregunta": "¿Qué álbum de Michael Jackson, de 1982, es uno de los más vendidos de la historia?",
+      "respuesta": "Thriller",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué guitarrista montó con piezas de otras la famosa «Frankenstrat», con franjas de colores?",
+      "respuesta": "Eddie Van Halen",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué canción de The Beatles tuvo al principio una letra provisional sobre huevos revueltos?",
+      "respuesta": "Yesterday",
+      "nivel": "dificil",
+      "nota": "La letra provisional era «scrambled eggs»."
+    },
+    {
+      "pregunta": "¿Qué grupo español de los 80 tomó su nombre de un juego de construcción británico, con otra grafía?",
+      "respuesta": "Mecano",
+      "nivel": "dificil",
+      "nota": "Del juguete Meccano."
+    },
+    {
+      "pregunta": "¿Qué guitarrista de Black Sabbath, tras un accidente en una fábrica, usó dedales caseros para tocar?",
+      "respuesta": "Tony Iommi",
+      "nivel": "dificil",
+      "nota": "Perdió parte de dos dedos y usó dedales de plástico."
+    },
+    {
+      "pregunta": "¿Qué grupo australiano tomó su nombre de la inscripción de una máquina de coser que vio su hermana?",
+      "respuesta": "AC/DC",
+      "nivel": "dificil",
+      "nota": "Anécdota contada por la familia Young."
+    },
+    {
+      "pregunta": "¿Qué éxito de 1989 del grupo francés Kaoma fue prohibido en algunos lugares por considerarse demasiado sensual?",
+      "respuesta": "Lambada",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué canción de Led Zeppelin, muy célebre, nunca salió como sencillo en Estados Unidos?",
+      "respuesta": "Stairway to Heaven",
+      "nivel": "dificil",
+      "nota": "Dato a comprobar: no salió como single en EE. UU."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "MODA_ROPA_COMPLEMENTOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué prenda patentaron en 1873 Levi Strauss y Jacob Davis, reforzada con remaches metálicos?",
+      "respuesta": "Pantalón vaquero",
+      "nivel": "facil",
+      "nota": "Patente de 1873 para pantalones de trabajo reforzados con remaches."
+    },
+    {
+      "pregunta": "¿Qué tejido natural, hecho con fibras de una planta, se usó para envolver a las momias egipcias?",
+      "respuesta": "Lino",
+      "nivel": "facil",
+      "nota": "Las vendas de muchas momias eran de lino."
+    },
+    {
+      "pregunta": "¿Qué prenda de cabeza, símbolo de libertad en la Revolución francesa, debe su nombre a una región de Anatolia?",
+      "respuesta": "Gorro",
+      "nivel": "facil",
+      "nota": "Gorro frigio, de la antigua Frigia."
+    },
+    {
+      "pregunta": "¿Qué marca deportiva estadounidense tiene un logotipo diseñado en 1971 por una estudiante que cobró 35 dólares?",
+      "respuesta": "Nike",
+      "nivel": "facil",
+      "nota": "El diseño lo hizo Carolyn Davidson."
+    },
+    {
+      "pregunta": "¿Qué chaqueta acolchada creó en 1936 el fabricante estadounidense Eddie Bauer, inspirada en el relleno de aves?",
+      "respuesta": "Plumífero",
+      "nivel": "facil",
+      "nota": "Modelo Skyliner, una de las primeras chaquetas de pluma comerciales."
+    },
+    {
+      "pregunta": "¿Qué prenda del cuello debe su nombre a los mercenarios de un pueblo balcánico que la llevaban en el ejército francés del siglo XVII?",
+      "respuesta": "Corbata",
+      "nivel": "facil",
+      "nota": "Del francés «cravate», derivado de «croate» (croata)."
+    },
+    {
+      "pregunta": "¿Qué técnica de teñido anudado, de colores psicodélicos, se asocia al movimiento hippie de los años 60?",
+      "respuesta": "Tie-dye",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué calzado, hoy símbolo de elegancia, se inventó en origen para que los jinetes persas se afirmaran en los estribos?",
+      "respuesta": "Tacones",
+      "nivel": "medio",
+      "nota": "Los tacones nacieron en la equitación persa y llegaron a Europa."
+    },
+    {
+      "pregunta": "¿Qué prenda, en color blanco, popularizó la reina Victoria de Inglaterra en su boda de 1840?",
+      "respuesta": "Vestido",
+      "nivel": "medio",
+      "nota": "Se casó con satén blanco en 1840."
+    },
+    {
+      "pregunta": "¿Qué accesorio, considerado en origen un objeto de mujer, se popularizó entre los soldados de la Primera Guerra Mundial?",
+      "respuesta": "Reloj de pulsera",
+      "nivel": "medio",
+      "nota": "En las trincheras era más práctico que el de bolsillo."
+    },
+    {
+      "pregunta": "¿Qué moda, inspirada en los internados de élite de Nueva Inglaterra, se caracteriza por polos y chaquetas de pana?",
+      "respuesta": "Estilo preppy",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué marca española de moda abrió su primera tienda en 1975 en A Coruña?",
+      "respuesta": "Zara",
+      "nivel": "medio",
+      "nota": "La primera tienda estaba en la calle Juan Flórez."
+    },
+    {
+      "pregunta": "¿Qué accesorio de Hermès debe su nombre a una actriz británica que en un vuelo de 1984 se quejó de no hallar un modelo práctico?",
+      "respuesta": "Bolso",
+      "nivel": "medio",
+      "nota": "Jane Birkin, en un vuelo de Air France."
+    },
+    {
+      "pregunta": "¿Qué marca deportiva alemana nació de la ruptura de dos hermanos de Herzogenaurach, que luego fundó también Puma?",
+      "respuesta": "Adidas",
+      "nivel": "medio",
+      "nota": "Adolf y Rudolf Dassler."
+    },
+    {
+      "pregunta": "¿Qué diseñador francés lanzó en 1966 el esmoquin femenino «Le Smoking»?",
+      "respuesta": "Saint Laurent",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué invento de Benjamin Franklin sirve para ver de lejos y de cerca a la vez?",
+      "respuesta": "Gafas graduadas",
+      "nivel": "medio",
+      "nota": "Lentes bifocales, hacia 1784."
+    },
+    {
+      "pregunta": "¿Qué tejido impermeable, patentado en 1879 por el sastre inglés Thomas Burberry, da nombre a una prenda?",
+      "respuesta": "Gabardina",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué tela de algodón resistente debe su nombre a una ciudad de Menorca, donde se fabricaba?",
+      "respuesta": "Mahón",
+      "nivel": "dificil",
+      "nota": "Tela que recibe el nombre de la ciudad de Mahón."
+    },
+    {
+      "pregunta": "¿Qué fibra sintética se usó primero en cepillos de dientes, en 1938, antes que en medias?",
+      "respuesta": "Nailon",
+      "nivel": "dificil",
+      "nota": "DuPont: cepillos en 1938 y medias en 1940."
+    },
+    {
+      "pregunta": "¿Qué tejido de lana escocesa debe su nombre a un error de escritura de un comerciante londinense?",
+      "respuesta": "Tweed",
+      "nivel": "dificil",
+      "nota": "Anécdota clásica: «tweel» leído como el río Tweed. Su origen exacto se discute."
+    },
+    {
+      "pregunta": "¿Qué marca de calzado, fundada en Mallorca, toma su nombre de una palabra mallorquina que significa «campesino»?",
+      "respuesta": "Camper",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué zapatilla de lona lleva el nombre de un jugador de baloncesto que después trabajó como vendedor de la marca?",
+      "respuesta": "Converse",
+      "nivel": "dificil",
+      "nota": "Las All Star llevan el nombre de Chuck Taylor."
+    },
+    {
+      "pregunta": "¿Qué marca de zapatillas de skate californiana, fundada en 1966, debe su nombre al apellido de sus fundadores?",
+      "respuesta": "Vans",
+      "nivel": "dificil",
+      "nota": "Fundada en Anaheim (California)."
+    },
+    {
+      "pregunta": "¿Qué modisto lanzó en 1947 el «New Look», con faldas amplias y cintura muy marcada?",
+      "respuesta": "Dior",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué casa italiana creó en 1947 un bolso con asa de bambú, por la escasez de cuero de la posguerra?",
+      "respuesta": "Gucci",
+      "nivel": "dificil"
+    }
+  ]
+}

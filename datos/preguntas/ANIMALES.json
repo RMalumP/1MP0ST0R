@@ -120,6 +120,66 @@
       "respuesta": "Loro gris africano",
       "nivel": "dificil",
       "nota": "Alex, el loro del experimento de Pepperberg, aprendió el concepto de «ninguno»."
+    },
+    {
+      "pregunta": "¿Qué pequeño mamífero africano enseña a sus crías a comer escorpiones después de que los adultos les quiten el aguijón?",
+      "respuesta": "Suricata",
+      "nivel": "medio",
+      "nota": "Los adultos retiran el aguijón a los escorpiones para que las crías los coman."
+    },
+    {
+      "pregunta": "¿Qué marsupial australiano tiene huellas dactilares tan parecidas a las humanas que pueden confundirse con ellas?",
+      "respuesta": "Koala",
+      "nivel": "medio",
+      "nota": "Sus huellas son casi indistinguibles de las de una persona."
+    },
+    {
+      "pregunta": "¿Qué mamífero de la selva del Congo tiene una lengua tan larga que puede limpiarse los ojos con ella?",
+      "respuesta": "Okapi",
+      "nivel": "medio",
+      "nota": "Su lengua puede superar los 30 cm."
+    },
+    {
+      "pregunta": "¿Qué ave tropical de pico enorme tiene por dentro una estructura de espuma de queratina y es casi hueco?",
+      "respuesta": "Tucán",
+      "nivel": "medio",
+      "nota": "El pico está formado por una red de queratina con mucho aire."
+    },
+    {
+      "pregunta": "¿Qué ave diminuta puede volar hacia atrás, algo casi único entre las aves?",
+      "respuesta": "Colibrí",
+      "nivel": "facil",
+      "nota": "Puede mantener el vuelo hacia atrás durante un tiempo."
+    },
+    {
+      "pregunta": "¿Qué mamífero doméstico no puede vomitar?",
+      "respuesta": "Caballo",
+      "nivel": "facil",
+      "nota": "Tiene un esfínter muy fuerte y no puede devolver el contenido del estómago."
+    },
+    {
+      "pregunta": "¿Qué anfibio mexicano puede regenerar patas, cola y partes del corazón?",
+      "respuesta": "Axolote",
+      "nivel": "facil",
+      "nota": "Regenera tejidos complejos a lo largo de su vida."
+    },
+    {
+      "pregunta": "¿Qué insecto tiene machos que nacen de huevos no fecundados y por eso no tienen padre?",
+      "respuesta": "Abeja melífera",
+      "nivel": "dificil",
+      "nota": "Los zánganos se desarrollan a partir de óvulos sin fecundar."
+    },
+    {
+      "pregunta": "¿Qué ave de patas largas debe su color rosa a los crustáceos que come, no a su plumaje?",
+      "respuesta": "Flamenco",
+      "nivel": "dificil",
+      "nota": "El color procede de carotenoides de las algas y crustáceos."
+    },
+    {
+      "pregunta": "¿Qué cefalópodo de aguas profundas tiene el ojo más grande del reino animal?",
+      "respuesta": "Calamar gigante",
+      "nivel": "dificil",
+      "nota": "Sus ojos pueden alcanzar unos 27 cm de diámetro."
     }
   ]
 }

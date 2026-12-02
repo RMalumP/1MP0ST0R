@@ -1,0 +1,136 @@
+{
+  "id": "VIDEOJUEGOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué juego de construcción con bloques creó el programador sueco Markus Persson, conocido como «Notch»?",
+      "respuesta": "Minecraft",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué juego de lucha de 1992 usó fotos digitalizadas de actores reales para sus luchadores?",
+      "respuesta": "Mortal Kombat",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué simulador de vida de Maxis tiene un idioma inventado llamado simlish?",
+      "respuesta": "The Sims",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué RPG de Bethesda tiene un grito de poder llamado «Fus Ro Dah»?",
+      "respuesta": "The Elder Scrolls V: Skyrim",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué shooter de Valve tiene como protagonista a un físico llamado Gordon Freeman?",
+      "respuesta": "Half-Life",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué puzle de bloques se incluyó en el lote de lanzamiento de la Game Boy en Norteamérica en 1989?",
+      "respuesta": "Tetris",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué puzle de bloques nació en 1984 en un ordenador soviético, el Elektronika 60?",
+      "respuesta": "Tetris",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿En qué plataformas de 1985 el fontanero protagonista lleva el nombre del casero de la empresa?",
+      "respuesta": "Super Mario Bros.",
+      "nivel": "medio",
+      "nota": "El casero era Mario Segale, de Nintendo of America."
+    },
+    {
+      "pregunta": "¿Qué shooter táctico de Valve nació como una modificación de Half-Life?",
+      "respuesta": "Counter-Strike",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué puzle en primera persona de Valve popularizó la frase «la tarta es una mentira»?",
+      "respuesta": "Portal",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué juego de lucha de Nintendo dirige Masahiro Sakurai, creador también de Kirby?",
+      "respuesta": "Super Smash Bros. Ultimate",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué juego de carreras de EA de 2003 popularizó el tuning de coches entre los jugadores?",
+      "respuesta": "Need for Speed: Underground",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué juego de acción de 2018 con un guerrero nórdico se presenta sin cortes de cámara aparentes?",
+      "respuesta": "God of War",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué juego de Irrational Games, ambientado en una ciudad submarina, se inspiró en la escritora Ayn Rand?",
+      "respuesta": "BioShock",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué battle royale de Epic Games empezó como un juego cooperativo de supervivencia contra zombis?",
+      "respuesta": "Fortnite",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué survival horror de Capcom de 1998 se llamó «Biohazard 2» en Japón?",
+      "respuesta": "Resident Evil 2",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué RPG de acción de FromSoftware muestra la frase «You Died» cada vez que el jugador muere?",
+      "respuesta": "Dark Souls",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué gorila de un arcade de 1981 tiene un nombre que, según sus creadores, significa «terco»?",
+      "respuesta": "Donkey Kong",
+      "nivel": "dificil",
+      "nota": "Nombre elegido para sugerir «terco»."
+    },
+    {
+      "pregunta": "¿Qué MMORPG sufrió en 2005 un brote virtual de una maldición que se estudió como una epidemia real?",
+      "respuesta": "World of Warcraft",
+      "nivel": "dificil",
+      "nota": "Corrupted Blood."
+    },
+    {
+      "pregunta": "¿Qué arcade de Namco se llamó «Puck-Man» en Japón y cambió de nombre en EE. UU. por temor a vandalismo?",
+      "respuesta": "Pac-Man",
+      "nivel": "dificil",
+      "nota": "En EE. UU. temían que la P se cambiara por una F."
+    },
+    {
+      "pregunta": "¿Qué erizo azul de Sega iba a llamarse «Mr. Needlemouse» en sus primeros bocetos?",
+      "respuesta": "Sonic the Hedgehog",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué saga de Nintendo toma su nombre de una escritora estadounidense de los años 20?",
+      "respuesta": "The Legend of Zelda",
+      "nivel": "dificil",
+      "nota": "Miyamoto ha dicho que se inspiró en Zelda Fitzgerald."
+    },
+    {
+      "pregunta": "¿Qué shooter 3D de id Software tuvo una banda sonora compuesta en parte por Trent Reznor?",
+      "respuesta": "Quake",
+      "nivel": "dificil",
+      "nota": "Dato a comprobar."
+    },
+    {
+      "pregunta": "¿En qué juego de Konami aparece Alucard, el hijo de Drácula, cuyo nombre es Drácula al revés?",
+      "respuesta": "Castlevania: Symphony of the Night",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué saga de Nintendo de 1986 reveló al final que su protagonista era una mujer?",
+      "respuesta": "Metroid",
+      "nivel": "dificil"
+    }
+  ]
+}
