@@ -2,96 +2,128 @@
   "id": "VIDEOJUEGOS",
   "preguntas": [
     {
-      "pregunta": "¿Qué juego de construcción con bloques creó el programador sueco Markus Persson, conocido como «Notch»?",
+      "pregunta": "¿Qué juego tiene un enemigo verde que nació de un error, cuando su creador confundió el alto y el ancho del modelo de un cerdo?",
       "respuesta": "Minecraft",
-      "nivel": "facil"
+      "nivel": "facil",
+      "nota": "El creeper, de Notch."
     },
     {
-      "pregunta": "¿Qué juego de lucha de 1992 usó fotos digitalizadas de actores reales para sus luchadores?",
-      "respuesta": "Mortal Kombat",
-      "nivel": "facil"
-    },
-    {
-      "pregunta": "¿Qué simulador de vida de Maxis tiene un idioma inventado llamado simlish?",
+      "pregunta": "¿Qué simulador de vida tiene un idioma inventado, el simlish, y una cruel fama por dejar morir a sus personajes retirando la escalera de la piscina?",
       "respuesta": "The Sims",
       "nivel": "facil"
     },
     {
-      "pregunta": "¿Qué RPG de Bethesda tiene un grito de poder llamado «Fus Ro Dah»?",
+      "pregunta": "¿Qué RPG de Bethesda tiene un idioma inventado para sus dragones y un grito cuyo significado es «Fuerza, Equilibrio, Empuje»?",
       "respuesta": "The Elder Scrolls V: Skyrim",
-      "nivel": "facil"
+      "nivel": "facil",
+      "nota": "Fus Ro Dah."
     },
     {
-      "pregunta": "¿Qué shooter de Valve tiene como protagonista a un físico llamado Gordon Freeman?",
+      "pregunta": "¿Qué saga de Valve lleva años esperando una tercera entrega mientras su protagonista, Gordon Freeman, nunca dice ni una palabra?",
       "respuesta": "Half-Life",
       "nivel": "facil"
     },
     {
-      "pregunta": "¿Qué puzle de bloques se incluyó en el lote de lanzamiento de la Game Boy en Norteamérica en 1989?",
-      "respuesta": "Tetris",
+      "pregunta": "¿Qué saga de Nintendo lleva el nombre de la princesa y no el de su héroe, Link, que es quien suele rescatarla?",
+      "respuesta": "The Legend of Zelda",
       "nivel": "facil"
     },
     {
-      "pregunta": "¿Qué puzle de bloques nació en 1984 en un ordenador soviético, el Elektronika 60?",
-      "respuesta": "Tetris",
+      "pregunta": "¿Qué shooter de 1993 se ha conseguido ejecutar hasta en la pantalla de una prueba de embarazo?",
+      "respuesta": "Doom",
+      "nivel": "facil",
+      "nota": "Hazaña del modder Foone."
+    },
+    {
+      "pregunta": "¿Qué comecocos nació, según su diseñador, de una pizza a la que le faltaba una porción?",
+      "respuesta": "Pac-Man",
+      "nivel": "facil",
+      "nota": "Toru Iwatani."
+    },
+    {
+      "pregunta": "¿Qué plataformas de 1985 tienen un protagonista con gorra y bigote porque los píxeles de la época no permitían dibujarle ni pelo ni boca?",
+      "respuesta": "Super Mario Bros.",
+      "nivel": "facil",
+      "nota": "Lo explicó Shigeru Miyamoto."
+    },
+    {
+      "pregunta": "¿Qué juego de lucha de 1992 ayudó a provocar las audiencias del Senado de EE. UU. que acabaron creando el sistema de clasificación por edades ESRB?",
+      "respuesta": "Mortal Kombat",
+      "nivel": "medio",
+      "nota": "Audiencias de 1993."
+    },
+    {
+      "pregunta": "¿Qué juego de lucha de 1991 popularizó los combos gracias a un fallo de programación que los desarrolladores decidieron dejar?",
+      "respuesta": "Street Fighter II",
       "nivel": "medio"
     },
     {
-      "pregunta": "¿En qué plataformas de 1985 el fontanero protagonista lleva el nombre del casero de la empresa?",
-      "respuesta": "Super Mario Bros.",
+      "pregunta": "¿En qué RPG el héroe, un soldado de espada gigante, se disfraza de mujer para colarse en la mansión de un mafioso?",
+      "respuesta": "Final Fantasy VII",
       "nivel": "medio",
-      "nota": "El casero era Mario Segale, de Nintendo of America."
+      "nota": "picante"
     },
     {
-      "pregunta": "¿Qué shooter táctico de Valve nació como una modificación de Half-Life?",
+      "pregunta": "¿Qué survival horror de 1998 cuenta cómo un policía novato empieza su primer día de trabajo en una ciudad llena de zombis?",
+      "respuesta": "Resident Evil 2",
+      "nivel": "medio",
+      "nota": "Leon S. Kennedy."
+    },
+    {
+      "pregunta": "¿Qué battle royale nació como un añadido hecho en pocos meses a un juego cooperativo de zombis, tras el éxito de PUBG?",
+      "respuesta": "Fortnite",
+      "nivel": "medio",
+      "nota": "El modo «Salvar el mundo» era el juego original."
+    },
+    {
+      "pregunta": "¿Qué juego de Konami de 1997 tiene como protagonista al hijo de Drácula, con un nombre que es Drácula al revés, y bautizó un género junto a Metroid?",
+      "respuesta": "Castlevania: Symphony of the Night",
+      "nivel": "medio",
+      "nota": "Alucard; de ahí «metroidvania»."
+    },
+    {
+      "pregunta": "¿Qué shooter nació como mod de un juego de Valve, obra de dos aficionados, Minh Le y Jess Cliffe, y acabó comprándolo la propia Valve?",
       "respuesta": "Counter-Strike",
       "nivel": "medio"
     },
     {
-      "pregunta": "¿Qué puzle en primera persona de Valve popularizó la frase «la tarta es una mentira»?",
-      "respuesta": "Portal",
-      "nivel": "medio"
+      "pregunta": "¿Qué juego de Nintendo de 1986 reveló al final que su cazarrecompensas era una mujer, con menos ropa cuanto más rápido lo terminabas?",
+      "respuesta": "Metroid",
+      "nivel": "medio",
+      "nota": "picante"
     },
     {
-      "pregunta": "¿Qué juego de lucha de Nintendo dirige Masahiro Sakurai, creador también de Kirby?",
-      "respuesta": "Super Smash Bros. Ultimate",
-      "nivel": "medio"
+      "pregunta": "¿En qué western de 2018 los caballos tienen tanto detalle que sus testículos se encogen con el frío?",
+      "respuesta": "Red Dead Redemption 2",
+      "nivel": "medio",
+      "nota": "Detalle conocido del juego."
     },
     {
-      "pregunta": "¿Qué juego de carreras de EA de 2003 popularizó el tuning de coches entre los jugadores?",
-      "respuesta": "Need for Speed: Underground",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué juego de acción de 2018 con un guerrero nórdico se presenta sin cortes de cámara aparentes?",
-      "respuesta": "God of War",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué juego de Irrational Games, ambientado en una ciudad submarina, se inspiró en la escritora Ayn Rand?",
-      "respuesta": "BioShock",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué battle royale de Epic Games empezó como un juego cooperativo de supervivencia contra zombis?",
-      "respuesta": "Fortnite",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué survival horror de Capcom de 1998 se llamó «Biohazard 2» en Japón?",
-      "respuesta": "Resident Evil 2",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué RPG de acción de FromSoftware muestra la frase «You Died» cada vez que el jugador muere?",
-      "respuesta": "Dark Souls",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué gorila de un arcade de 1981 tiene un nombre que, según sus creadores, significa «terco»?",
+      "pregunta": "¿Qué arcade de 1981 presentó a Mario cuando se llamaba «Jumpman» y era carpintero, no fontanero?",
       "respuesta": "Donkey Kong",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué puzle de bloques hizo millonarios a todos menos a su creador soviético, Alexey Pajitnov, que no cobró nada hasta 1996?",
+      "respuesta": "Tetris",
       "nivel": "dificil",
-      "nota": "Nombre elegido para sugerir «terco»."
+      "nota": "Nació en 1984 en un Elektronika 60."
+    },
+    {
+      "pregunta": "¿Qué puzle de Valve nació como un proyecto de estudiantes de DigiPen llamado «Narbacular Drop», cuyo equipo fichó la compañía?",
+      "respuesta": "Portal",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué shooter de 1996 lleva el logotipo de Nine Inch Nails en las cajas de munición de su pistola de clavos, por la banda sonora de Trent Reznor?",
+      "respuesta": "Quake",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué juego de sigilo de 1998 tiene un jefe que «lee» tu tarjeta de memoria y al que se vence cambiando el mando de puerto?",
+      "respuesta": "Metal Gear Solid",
+      "nivel": "dificil",
+      "nota": "Psycho Mantis."
     },
     {
       "pregunta": "¿Qué MMORPG sufrió en 2005 un brote virtual de una maldición que se estudió como una epidemia real?",
@@ -100,37 +132,15 @@
       "nota": "Corrupted Blood."
     },
     {
-      "pregunta": "¿Qué arcade de Namco se llamó «Puck-Man» en Japón y cambió de nombre en EE. UU. por temor a vandalismo?",
-      "respuesta": "Pac-Man",
-      "nivel": "dificil",
-      "nota": "En EE. UU. temían que la P se cambiara por una F."
-    },
-    {
-      "pregunta": "¿Qué erizo azul de Sega iba a llamarse «Mr. Needlemouse» en sus primeros bocetos?",
+      "pregunta": "¿Qué mascota de Sega iba a llamarse «Mr. Needlemouse» antes de convertirse en un erizo azul supersónico?",
       "respuesta": "Sonic the Hedgehog",
       "nivel": "dificil"
     },
     {
-      "pregunta": "¿Qué saga de Nintendo toma su nombre de una escritora estadounidense de los años 20?",
-      "respuesta": "The Legend of Zelda",
+      "pregunta": "¿Qué shooter de 2007 ambientado en una ciudad submarina esconde un giro en el que «¿serías tan amable?» es en realidad una orden de control mental?",
+      "respuesta": "BioShock",
       "nivel": "dificil",
-      "nota": "Miyamoto ha dicho que se inspiró en Zelda Fitzgerald."
-    },
-    {
-      "pregunta": "¿Qué shooter 3D de id Software tuvo una banda sonora compuesta en parte por Trent Reznor?",
-      "respuesta": "Quake",
-      "nivel": "dificil",
-      "nota": "Dato a comprobar."
-    },
-    {
-      "pregunta": "¿En qué juego de Konami aparece Alucard, el hijo de Drácula, cuyo nombre es Drácula al revés?",
-      "respuesta": "Castlevania: Symphony of the Night",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué saga de Nintendo de 1986 reveló al final que su protagonista era una mujer?",
-      "respuesta": "Metroid",
-      "nivel": "dificil"
+      "nota": "Rapture; inspirado en Ayn Rand."
     }
   ]
 }

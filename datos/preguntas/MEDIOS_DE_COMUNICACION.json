@@ -2,134 +2,139 @@
   "id": "MEDIOS_DE_COMUNICACION",
   "preguntas": [
     {
-      "pregunta": "¿Qué diario español de referencia publicó su primer número en mayo de 1976?",
-      "respuesta": "El País",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué emisora generalista española se remonta a 1924, cuando se llamaba Unión Radio?",
-      "respuesta": "Cadena SER",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué canal, cabecera de RTVE, emitió su primer programa el 28 de octubre de 1956?",
-      "respuesta": "La 1",
+      "pregunta": "¿Qué cadena estrenó en 2000 un concurso de convivencia cuyo título alude a la novela «1984» de Orwell, donde unas telepantallas vigilaban a todos?",
+      "respuesta": "Telecinco",
       "nivel": "facil",
-      "nota": "Entonces TVE."
+      "nota": "Gran Hermano."
     },
     {
-      "pregunta": "¿Qué emisora británica empezó en 1922 como empresa privada de radio, con otro nombre?",
+      "pregunta": "¿Qué cadena musical lleva en su nombre la cifra de canciones de su lista de éxitos, copiada de las listas estadounidenses?",
+      "respuesta": "Los 40",
+      "nivel": "facil",
+      "nota": "Nació como «Los 40 Principales», inspirada en el Top 40."
+    },
+    {
+      "pregunta": "¿Qué cadena británica emitió en 1963 el primer episodio de una serie de un viajero del tiempo, un día después del asesinato de Kennedy, y tuvo que repetirlo la semana siguiente?",
+      "respuesta": "BBC",
+      "nivel": "facil",
+      "nota": "Doctor Who, 23 de noviembre de 1963."
+    },
+    {
+      "pregunta": "¿Qué diario nació en mayo de 1976, medio año después de la muerte de Franco, con Juan Luis Cebrián de primer director?",
+      "respuesta": "El País",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cadena de radio comparte nombre con el verbo más existencial del idioma, y sus siglas significan «Sociedad Española de Radiodifusión»?",
+      "respuesta": "Cadena SER",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cadena fue la primera televisión privada de España en empezar a emitir con regularidad, en enero de 1990, unas semanas antes que Telecinco?",
+      "respuesta": "Antena 3",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué canal de noticias se hizo famoso en 1991 al emitir en directo desde Bagdad cómo caían las bombas, mientras sus periodistas se resguardaban en un hotel?",
+      "respuesta": "CNN",
+      "nivel": "facil",
+      "nota": "Peter Arnett, Bernard Shaw y John Holliman, desde el hotel Al Rashid."
+    },
+    {
+      "pregunta": "¿Qué diario fundó en 1989 Pedro J. Ramírez tras ser cesado como director de Diario 16?",
+      "respuesta": "El Mundo",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cadena emitió en 1957 un reportaje sobre la «cosecha del espagueti» en Suiza y recibió llamadas de espectadores que querían plantar espaguetis?",
       "respuesta": "BBC",
       "nivel": "medio",
-      "nota": "British Broadcasting Company."
+      "nota": "Inocentada del programa Panorama, 1 de abril de 1957."
     },
     {
-      "pregunta": "¿Qué cadena de noticias se hizo famosa por su emisión en directo de la Guerra del Golfo de 1991?",
+      "pregunta": "¿Qué canal de noticias, nacido en 1980 y apodado al principio «Chicken Noodle News» por sus escasos medios, creó Ted Turner?",
       "respuesta": "CNN",
-      "nivel": "medio"
+      "nivel": "medio",
+      "nota": "Fue el primer canal de noticias de 24 horas."
     },
     {
-      "pregunta": "¿Qué periódico estadounidense adoptó en 1897 el lema «Todas las noticias aptas para imprimirse»?",
+      "pregunta": "¿Qué diario, apodado «la Dama Gris» por su sobriedad, adoptó en 1896 el lema «Todas las noticias que merezcan imprimirse»?",
       "respuesta": "The New York Times",
+      "nivel": "medio",
+      "nota": "Lema de Adolph Ochs."
+    },
+    {
+      "pregunta": "¿Qué diario británico, nacido en 1821 en Mánchester, quitó esa ciudad de su nombre en 1959?",
+      "respuesta": "The Guardian",
+      "nivel": "medio",
+      "nota": "Antes: Manchester Guardian."
+    },
+    {
+      "pregunta": "¿Qué canal, soñado por Jacques Chirac como respuesta francesa a la CNN y la BBC, emite desde 2006 en francés, inglés, árabe y español?",
+      "respuesta": "France 24",
       "nivel": "medio"
     },
     {
-      "pregunta": "¿Qué diario británico, fundado en 1821, es hoy de tendencia progresista?",
-      "respuesta": "The Guardian",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué emisora española, fundada en 2006 por Federico Jiménez Losantos, es de tendencia liberal-conservadora?",
-      "respuesta": "esRadio",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué canal de noticias estadounidense fundó en 1996 Roger Ailes, antiguo asesor de presidentes republicanos?",
-      "respuesta": "Fox News",
-      "nivel": "facil"
-    },
-    {
-      "pregunta": "¿Qué cadena de noticias con sede en Catar nació en 1996 aprovechando a periodistas del servicio árabe de la BBC?",
-      "respuesta": "Al Jazeera",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué emisora pública alemana de radiodifusión internacional se fundó en 1953?",
-      "respuesta": "Deutsche Welle",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué canal internacional de noticias francés empezó a emitir en 2006 en varios idiomas?",
-      "respuesta": "France 24",
-      "nivel": "facil"
-    },
-    {
-      "pregunta": "¿Qué canal paneuropeo de noticias, con sede en Lyon, empezó a emitir en 1993?",
-      "respuesta": "EuroNews",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué cadena española estrenó en el año 2000 el reality Gran Hermano, cuyo título viene de la novela de Orwell?",
-      "respuesta": "Telecinco",
-      "nivel": "facil",
-      "nota": "Gran Hermano, de «1984»."
-    },
-    {
-      "pregunta": "¿Qué cadena privada española nació en 1990 como filial de un grupo controlado por Silvio Berlusconi?",
-      "respuesta": "Telecinco",
-      "nivel": "dificil",
-      "nota": "Pertenece al grupo Mediaset."
-    },
-    {
-      "pregunta": "¿Qué cadena de radio de tendencia católica fue creada por la Conferencia Episcopal Española?",
+      "pregunta": "¿Qué emisora española esconde en sus siglas el nombre «Cadena de Ondas Populares Españolas»?",
       "respuesta": "COPE",
       "nivel": "medio"
     },
     {
-      "pregunta": "¿Qué diario español de información general nació en 1989 de la mano de Pedro J. Ramírez?",
-      "respuesta": "El Mundo",
-      "nivel": "medio"
+      "pregunta": "¿Qué diario español nació en 1903 como revista semanal y no fue diario hasta 1905, con una cabecera que alude a las primeras letras del alfabeto?",
+      "respuesta": "ABC",
+      "nivel": "medio",
+      "nota": "Fundado por Torcuato Luca de Tena."
     },
     {
-      "pregunta": "¿Qué periódico gallego de tirada regional nació en 1882 en A Coruña?",
+      "pregunta": "¿Qué diario nacido en A Coruña en 1882 es hoy el más vendido de Galicia?",
       "respuesta": "La Voz de Galicia",
       "nivel": "medio"
     },
     {
-      "pregunta": "¿Qué diario conservador de Madrid fundó en 1903 Torcuato Luca de Tena?",
-      "respuesta": "ABC",
+      "pregunta": "¿Qué diario de Barcelona, fundado en 1881 por los hermanos Carlos y Bartolomé Godó, es hoy uno de los más leídos de Cataluña?",
+      "respuesta": "La Vanguardia",
       "nivel": "medio"
     },
     {
-      "pregunta": "¿Qué diario francés de tirada nacional nació en 1944 por decisión del gobierno provisional de De Gaulle?",
-      "respuesta": "Le Monde",
-      "nivel": "dificil"
+      "pregunta": "¿Qué diario británico fue apodado «The Grauniad» por sus célebres erratas?",
+      "respuesta": "The Guardian",
+      "nivel": "dificil",
+      "nota": "Apodo popularizado por la revista Private Eye."
     },
     {
-      "pregunta": "¿Qué canal de noticias por cable, creado por Ted Turner en 1980, fue el primero en emitir noticias las 24 horas?",
-      "respuesta": "CNN",
-      "nivel": "facil"
-    },
-    {
-      "pregunta": "¿Qué periódico estadounidense publicó en 1971 los Papeles del Pentágono?",
+      "pregunta": "¿Qué diario, tras publicar en 1971 los Papeles del Pentágono, fue frenado por orden judicial a los pocos días, hasta que el Tribunal Supremo le dio la razón?",
       "respuesta": "The New York Times",
       "nivel": "dificil"
     },
     {
-      "pregunta": "¿Qué diario británico eliminó en 1959 la ciudad de su nombre original?",
-      "respuesta": "The Guardian",
-      "nivel": "medio",
-      "nota": "Antes se llamaba Manchester Guardian."
-    },
-    {
-      "pregunta": "¿Qué emisora británica inició en 1936 el primer servicio regular de televisión del mundo?",
-      "respuesta": "BBC",
+      "pregunta": "¿Qué cadena, cuyo nombre en árabe significa «La Isla», nació en 1996 en Catar con periodistas de la BBC en árabe?",
+      "respuesta": "Al Jazeera",
       "nivel": "dificil"
     },
     {
-      "pregunta": "¿Qué cadena británica estrenó en 1963 una serie de ciencia ficción sobre un viajero del tiempo llamado Doctor?",
-      "respuesta": "BBC",
-      "nivel": "facil"
+      "pregunta": "¿Qué emisora alemana de radio y televisión internacional, cuyo nombre significa «onda alemana», empezó en 1953 desde Colonia?",
+      "respuesta": "Deutsche Welle",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué canal británico de noticias, lanzado en 1989 por Rupert Murdoch, fue el primero en emitir las 24 horas en el Reino Unido?",
+      "respuesta": "Sky News",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué diario francés nació el 19 de diciembre de 1944, a petición de De Gaulle, en las oficinas de «Le Temps»?",
+      "respuesta": "Le Monde",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué televisión autonómica fue la primera de España, con su primera emisión el 31 de diciembre de 1982, y emite en euskera?",
+      "respuesta": "ETB",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué cadena de radio nació en 1990 impulsada por la ONCE, la organización de ciegos?",
+      "respuesta": "Onda Cero",
+      "nivel": "dificil"
     }
   ]
 }

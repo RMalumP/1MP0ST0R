@@ -2,147 +2,154 @@
   "id": "MODA_ROPA_COMPLEMENTOS",
   "preguntas": [
     {
-      "pregunta": "¿Qué prenda patentaron en 1873 Levi Strauss y Jacob Davis, reforzada con remaches metálicos?",
-      "respuesta": "Pantalón vaquero",
+      "pregunta": "Cuenta la leyenda que una emperatriz china descubrió la fibra más lujosa cuando un capullo de gusano cayó en su té y se deshizo en un hilo larguísimo. ¿Qué fibra?",
+      "respuesta": "Seda",
       "nivel": "facil",
-      "nota": "Patente de 1873 para pantalones de trabajo reforzados con remaches."
+      "nota": "Leyenda de la emperatriz Leizu; es leyenda, no hecho histórico comprobado."
     },
     {
-      "pregunta": "¿Qué tejido natural, hecho con fibras de una planta, se usó para envolver a las momias egipcias?",
+      "pregunta": "¿Qué tejido vegetal envolvió momias en el antiguo Egipto y hoy se arruga con solo mirarlo, para desesperación de quien plancha?",
       "respuesta": "Lino",
       "nivel": "facil",
-      "nota": "Las vendas de muchas momias eran de lino."
+      "nota": "Las vendas de muchas momias egipcias eran de lino."
     },
     {
-      "pregunta": "¿Qué prenda de cabeza, símbolo de libertad en la Revolución francesa, debe su nombre a una región de Anatolia?",
+      "pregunta": "¿Qué calzado playero de dos tiras se inspira en las «zōri», las sandalias de paja de Japón?",
+      "respuesta": "Chanclas",
+      "nivel": "facil",
+      "nota": "Las Havaianas brasileñas (1962) se basaron en las zōri japonesas."
+    },
+    {
+      "pregunta": "¿Qué prenda es la «mini», cuyo nombre eligió la diseñadora Mary Quant en honor a su coche favorito?",
+      "respuesta": "Falda",
+      "nivel": "facil",
+      "nota": "Mary Quant la bautizó por el Mini."
+    },
+    {
+      "pregunta": "¿Qué prenda de oficinista debe su nombre a los mercenarios croatas del siglo XVII, que llevaban un pañuelo anudado al cuello?",
+      "respuesta": "Corbata",
+      "nivel": "facil",
+      "nota": "Del francés «cravate», deformación de «croate»."
+    },
+    {
+      "pregunta": "¿Qué prenda de cabeza, símbolo de la Revolución francesa, se llama «frigio» por una antigua región de la actual Turquía?",
       "respuesta": "Gorro",
       "nivel": "facil",
       "nota": "Gorro frigio, de la antigua Frigia."
     },
     {
-      "pregunta": "¿Qué marca deportiva estadounidense tiene un logotipo diseñado en 1971 por una estudiante que cobró 35 dólares?",
-      "respuesta": "Nike",
+      "pregunta": "¿Qué prenda lleva en la cadera un diminuto bolsillo nacido para guardar el reloj de bolsillo, hoy usado para monedas, entradas y chicles?",
+      "respuesta": "Pantalón vaquero",
       "nivel": "facil",
-      "nota": "El diseño lo hizo Carolyn Davidson."
+      "nota": "El «watch pocket» de los vaqueros de Levi's."
     },
     {
-      "pregunta": "¿Qué chaqueta acolchada creó en 1936 el fabricante estadounidense Eddie Bauer, inspirada en el relleno de aves?",
+      "pregunta": "¿Qué prenda acolchada ideó Eddie Bauer tras casi morir de frío mientras pescaba en 1936?",
       "respuesta": "Plumífero",
       "nivel": "facil",
-      "nota": "Modelo Skyliner, una de las primeras chaquetas de pluma comerciales."
+      "nota": "Bauer patentó su chaqueta de plumón (Skyliner) en 1940."
     },
     {
-      "pregunta": "¿Qué prenda del cuello debe su nombre a los mercenarios de un pueblo balcánico que la llevaban en el ejército francés del siglo XVII?",
-      "respuesta": "Corbata",
-      "nivel": "facil",
-      "nota": "Del francés «cravate», derivado de «croate» (croata)."
-    },
-    {
-      "pregunta": "¿Qué técnica de teñido anudado, de colores psicodélicos, se asocia al movimiento hippie de los años 60?",
-      "respuesta": "Tie-dye",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué calzado, hoy símbolo de elegancia, se inventó en origen para que los jinetes persas se afirmaran en los estribos?",
+      "pregunta": "¿Qué calzado usaba Luis XIV para ganar unos centímetros, reservando el rojo para los nobles de su corte?",
       "respuesta": "Tacones",
       "nivel": "medio",
-      "nota": "Los tacones nacieron en la equitación persa y llegaron a Europa."
+      "nota": "Los «talons rouges» eran un privilegio de la corte."
     },
     {
-      "pregunta": "¿Qué prenda, en color blanco, popularizó la reina Victoria de Inglaterra en su boda de 1840?",
-      "respuesta": "Vestido",
+      "pregunta": "¿Qué tela debe su nombre a la expresión francesa «de Nîmes», mientras que su pariente «jeans» alude a Génova?",
+      "respuesta": "Denim",
       "nivel": "medio",
-      "nota": "Se casó con satén blanco en 1840."
+      "nota": "Serge de Nîmes; «jeans» viene de Gênes."
     },
     {
-      "pregunta": "¿Qué accesorio, considerado en origen un objeto de mujer, se popularizó entre los soldados de la Primera Guerra Mundial?",
+      "pregunta": "¿Qué fibra vegetal toma su nombre en español del árabe «al-qutn», igual que «cotton» en inglés?",
+      "respuesta": "Algodón",
+      "nivel": "medio",
+      "nota": "Del árabe «al-quṭn»."
+    },
+    {
+      "pregunta": "¿Qué accesorio creó Cartier en 1904 para un amigo aviador, Santos-Dumont, harto de sacar el de bolsillo mientras volaba?",
       "respuesta": "Reloj de pulsera",
       "nivel": "medio",
-      "nota": "En las trincheras era más práctico que el de bolsillo."
+      "nota": "Reloj Cartier Santos."
     },
     {
-      "pregunta": "¿Qué moda, inspirada en los internados de élite de Nueva Inglaterra, se caracteriza por polos y chaquetas de pana?",
-      "respuesta": "Estilo preppy",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué marca española de moda abrió su primera tienda en 1975 en A Coruña?",
+      "pregunta": "¿Qué marca de moda iba a llamarse «Zorba» hasta que descubrieron que en la misma calle de A Coruña ya había un bar con ese nombre?",
       "respuesta": "Zara",
       "nivel": "medio",
-      "nota": "La primera tienda estaba en la calle Juan Flórez."
+      "nota": "Amancio Ortega reordenó las letras ya preparadas para el rótulo."
     },
     {
-      "pregunta": "¿Qué accesorio de Hermès debe su nombre a una actriz británica que en un vuelo de 1984 se quejó de no hallar un modelo práctico?",
-      "respuesta": "Bolso",
-      "nivel": "medio",
-      "nota": "Jane Birkin, en un vuelo de Air France."
-    },
-    {
-      "pregunta": "¿Qué marca deportiva alemana nació de la ruptura de dos hermanos de Herzogenaurach, que luego fundó también Puma?",
+      "pregunta": "¿Qué marca alemana juntó el apodo de su fundador, Adi, con las tres primeras letras de su apellido, Dassler?",
       "respuesta": "Adidas",
       "nivel": "medio",
-      "nota": "Adolf y Rudolf Dassler."
+      "nota": "Su hermano Rudolf fundó Puma."
     },
     {
-      "pregunta": "¿Qué diseñador francés lanzó en 1966 el esmoquin femenino «Le Smoking»?",
-      "respuesta": "Saint Laurent",
-      "nivel": "medio"
-    },
-    {
-      "pregunta": "¿Qué invento de Benjamin Franklin sirve para ver de lejos y de cerca a la vez?",
-      "respuesta": "Gafas graduadas",
+      "pregunta": "¿Qué casa francesa de lujo tiene un bolso con nombre de actriz inglesa, nacido tras charlar con el director de la casa en un avión en 1984?",
+      "respuesta": "Hermès",
       "nivel": "medio",
-      "nota": "Lentes bifocales, hacia 1784."
+      "nota": "Jane Birkin y Jean-Louis Dumas, en un vuelo París-Londres."
     },
     {
-      "pregunta": "¿Qué tejido impermeable, patentado en 1879 por el sastre inglés Thomas Burberry, da nombre a una prenda?",
-      "respuesta": "Gabardina",
-      "nivel": "dificil"
+      "pregunta": "¿Qué estilo, de camisas de franela y ropa gastada, le costó el puesto a Marc Jacobs en Perry Ellis cuando lo llevó a la pasarela?",
+      "respuesta": "Estilo grunge",
+      "nivel": "medio",
+      "nota": "Jacobs fue despedido tras su colección grunge de 1992."
     },
     {
-      "pregunta": "¿Qué tela de algodón resistente debe su nombre a una ciudad de Menorca, donde se fabricaba?",
-      "respuesta": "Mahón",
+      "pregunta": "¿Qué casa italiana firmó el vestido verde de Jennifer Lopez en los Grammy de 2000, cuyo escote inspiró, según Google, su buscador de imágenes?",
+      "respuesta": "Versace",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué prenda tejía la máquina que inventó en 1589 el inglés William Lee, a quien Isabel I negó la patente por miedo al paro de los tejedores a mano?",
+      "respuesta": "Medias",
       "nivel": "dificil",
-      "nota": "Tela que recibe el nombre de la ciudad de Mahón."
+      "nota": "Telar de medias de William Lee."
     },
     {
-      "pregunta": "¿Qué fibra sintética se usó primero en cepillos de dientes, en 1938, antes que en medias?",
-      "respuesta": "Nailon",
-      "nivel": "dificil",
-      "nota": "DuPont: cepillos en 1938 y medias en 1940."
-    },
-    {
-      "pregunta": "¿Qué tejido de lana escocesa debe su nombre a un error de escritura de un comerciante londinense?",
+      "pregunta": "¿Qué tejido de lana de las Hébridas tiene una ley británica que obliga a que lo teja a mano un isleño en su propia casa?",
       "respuesta": "Tweed",
       "nivel": "dificil",
-      "nota": "Anécdota clásica: «tweel» leído como el río Tweed. Su origen exacto se discute."
+      "nota": "Se trata del Harris Tweed, protegido por una ley de 1993."
     },
     {
-      "pregunta": "¿Qué marca de calzado, fundada en Mallorca, toma su nombre de una palabra mallorquina que significa «campesino»?",
-      "respuesta": "Camper",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué zapatilla de lona lleva el nombre de un jugador de baloncesto que después trabajó como vendedor de la marca?",
-      "respuesta": "Converse",
+      "pregunta": "¿Qué estampado escocés prohibió una ley británica tras la derrota jacobita de Culloden, en 1746, y no volvió a ser legal hasta 1782?",
+      "respuesta": "Tartán",
       "nivel": "dificil",
-      "nota": "Las All Star llevan el nombre de Chuck Taylor."
+      "nota": "Dress Act de 1746, derogada en 1782."
     },
     {
-      "pregunta": "¿Qué marca de zapatillas de skate californiana, fundada en 1966, debe su nombre al apellido de sus fundadores?",
-      "respuesta": "Vans",
-      "nivel": "dificil",
-      "nota": "Fundada en Anaheim (California)."
-    },
-    {
-      "pregunta": "¿Qué modisto lanzó en 1947 el «New Look», con faldas amplias y cintura muy marcada?",
-      "respuesta": "Dior",
-      "nivel": "dificil"
-    },
-    {
-      "pregunta": "¿Qué casa italiana creó en 1947 un bolso con asa de bambú, por la escasez de cuero de la posguerra?",
+      "pregunta": "¿Qué casa italiana ideó en 1947 un bolso con asa de bambú, porque la posguerra había dejado sin cuero?",
       "respuesta": "Gucci",
-      "nivel": "dificil"
+      "nivel": "dificil",
+      "nota": "Bolso Bamboo, 1947."
+    },
+    {
+      "pregunta": "¿Qué modisto vio cómo a su clienta Nan Kempner le negaban la entrada a un restaurante de Nueva York por ir con pantalón, y ella se los quitó y entró con la chaqueta como minivestido?",
+      "respuesta": "Saint Laurent",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué marca de estilo preppy fundó un neoyorquino que cambió su apellido de nacimiento, Lifshitz?",
+      "respuesta": "Ralph Lauren",
+      "nivel": "dificil",
+      "nota": "Nació como Ralph Lifshitz, en el Bronx."
+    },
+    {
+      "pregunta": "¿Qué marca barcelonesa de ropa colorida fundó en 1984 un suizo, Thomas Meyer?",
+      "respuesta": "Desigual",
+      "nivel": "dificil",
+      "nota": "Fundada en Barcelona en 1984."
+    },
+    {
+      "pregunta": "¿Qué marca de zapatos nacida en Inca, Mallorca, se llama «campesino» en mallorquín?",
+      "respuesta": "Camper",
+      "nivel": "dificil",
+      "nota": "Fundada en 1975 por Lorenzo Fluxà."
     }
   ]
 }
