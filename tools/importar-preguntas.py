@@ -91,6 +91,7 @@ def main():
     vistas_global = {}
     totales = {'f': 0, 'm': 0, 'd': 0}
     por_cat = {}
+    resp_cat = {}
 
     for ruta in a.archivos:
         try:
@@ -101,12 +102,13 @@ def main():
         cat = next((c for c in datos['categorias'] if c['id'] == cid), None)
         if not cat:
             print('✗ %s: la categoría "%s" no existe en %s' % (ruta, cid, a.html)); errores += 1; continue
-        if cid in por_cat:
-            print('✗ %s: la categoría "%s" ya venía en otro archivo' % (ruta, cid)); errores += 1; continue
+        # Una categoría puede repartirse en varios archivos (ANIMALES.json, ANIMALES__t3.json…): se suman en orden.
         claves = {}
         for w in cat['palabras']:
             claves.setdefault(pista_clave(w), w)
-        salida, avisos, respuestas = [], [], {}
+        salida, avisos = por_cat.setdefault(cid, []), []
+        respuestas = resp_cat.setdefault(cid, {})
+        antes = len(salida)
         for n, it in enumerate(src.get('preguntas', []), 1):
             if not isinstance(it, dict):
                 avisos.append('ERROR: entrada %d no es un objeto' % n); errores += 1; continue
@@ -141,10 +143,10 @@ def main():
                 avisos.append('ERROR: %s la palabra «%s» no está en la categoría' % (ref, it.get('palabra'))); errores += 1; continue
             salida.append(e)
             totales[e['n']] += 1
-        por_cat[cid] = salida
-        enl = sum(1 for e in salida if 'w' in e)
-        cuenta = {k: sum(1 for e in salida if e['n'] == k) for k in 'fmd'}
-        print('%s: %d preguntas (fácil %d · medio %d · difícil %d) · %d enlazadas a palabras' % (cid, len(salida), cuenta['f'], cuenta['m'], cuenta['d'], enl))
+        nuevas = salida[antes:]
+        enl = sum(1 for e in nuevas if 'w' in e)
+        cuenta = {k: sum(1 for e in nuevas if e['n'] == k) for k in 'fmd'}
+        print('%s: %d preguntas (fácil %d · medio %d · difícil %d) · %d enlazadas a palabras' % (ruta.split('/')[-1], len(nuevas), cuenta['f'], cuenta['m'], cuenta['d'], enl))
         for x in avisos:
             print('  ⚠', x)
 
