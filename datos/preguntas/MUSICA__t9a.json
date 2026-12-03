@@ -1,0 +1,208 @@
+{
+  "id": "MUSICA",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué grupo británico provocó protestas y quemas de discos en EE. UU. en 1966, tras una frase de uno de sus miembros sobre ser más populares que Jesús?",
+      "respuesta": "Los Beatles",
+      "nivel": "medio",
+      "nota": "Frase de John Lennon, publicada en marzo de 1966."
+    },
+    {
+      "pregunta": "¿De qué grupo es la guitarra Red Special, que su guitarrista Brian May construyó con su padre usando madera de una repisa de chimenea?",
+      "respuesta": "Queen",
+      "nivel": "dificil",
+      "nota": "Construida con su padre, Harold May."
+    },
+    {
+      "pregunta": "¿Qué grupo británico cambió en el Ed Sullivan Show de 1967 la frase «Let's spend the night together» por «Let's spend some time together»?",
+      "respuesta": "The Rolling Stones",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué banda británica debe su nombre a una frase de Keith Moon, que dijo que el grupo se hundiría como un globo de plomo?",
+      "respuesta": "Led Zeppelin",
+      "nivel": "medio",
+      "nota": "Jimmy Page cambió la ortografía a «Zeppelin»."
+    },
+    {
+      "pregunta": "¿Qué grupo grabó «Tommy», una ópera rock sobre un niño sordo, ciego y mudo?",
+      "respuesta": "The Who",
+      "nivel": "facil",
+      "nota": "Escrita por Pete Townshend."
+    },
+    {
+      "pregunta": "¿Qué banda de grunge desbancó en 1992 de la cima de Billboard a «Dangerous», el disco de Michael Jackson?",
+      "respuesta": "Nirvana",
+      "nivel": "dificil",
+      "nota": "Lo hizo con «Nevermind»."
+    },
+    {
+      "pregunta": "¿Qué grupo de thrash metal demandó en el año 2000 a Napster, la plataforma de intercambio de música?",
+      "respuesta": "Metallica",
+      "nivel": "facil",
+      "nota": "Demanda de abril de 2000."
+    },
+    {
+      "pregunta": "¿Qué banda tardó casi 15 años en publicar su álbum «Chinese Democracy», de 2008?",
+      "respuesta": "Guns N' Roses",
+      "nivel": "medio",
+      "nota": "Grabado durante unos 14 años."
+    },
+    {
+      "pregunta": "¿Qué grupo debe su nombre a un término que usaban los pilotos de la Segunda Guerra Mundial para unas luces misteriosas en el cielo?",
+      "respuesta": "Foo Fighters",
+      "nivel": "dificil",
+      "nota": "«Foo fighter» se usaba para aparatos no identificados."
+    },
+    {
+      "pregunta": "¿Qué grupo de punk rock vio cómo su álbum «American Idiot» se convertía en musical de Broadway?",
+      "respuesta": "Green Day",
+      "nivel": "medio",
+      "nota": "Estreno en Broadway en 2010."
+    },
+    {
+      "pregunta": "¿Qué grupo se llamó al principio «Tony Flow and the Miraculously Majestic Masters of Mayhem»?",
+      "respuesta": "Red Hot Chili Peppers",
+      "nivel": "dificil",
+      "nota": "Nombre primitivo de la banda, hacia 1983."
+    },
+    {
+      "pregunta": "¿Qué banda británica se llamó Starfish antes de adoptar su nombre actual?",
+      "respuesta": "Coldplay",
+      "nivel": "facil",
+      "nota": "Nombre anterior: Starfish."
+    },
+    {
+      "pregunta": "¿Qué grupo británico tomó su nombre de una canción de Talking Heads?",
+      "respuesta": "Radiohead",
+      "nivel": "dificil",
+      "nota": "De «Radio Head», del álbum «True Stories»."
+    },
+    {
+      "pregunta": "¿Qué grupo de britpop se llamó The Rain antes de elegir su nombre definitivo?",
+      "respuesta": "Oasis",
+      "nivel": "dificil",
+      "nota": "Lo formaron los hermanos Gallagher."
+    },
+    {
+      "pregunta": "¿Qué grupo tiene una canción de amor, «Every Breath You Take», que su autor describió como una historia de vigilancia obsesiva?",
+      "respuesta": "The Police",
+      "nivel": "medio",
+      "nota": "Sting la describió así."
+    },
+    {
+      "pregunta": "¿Qué grupo estadounidense eligió su nombre abriendo un diccionario al azar?",
+      "respuesta": "R.E.M.",
+      "nivel": "medio",
+      "nota": "Lo tomaron de un diccionario."
+    },
+    {
+      "pregunta": "¿Qué cantante de rock aparece en el vídeo de «Dancing in the Dark» bailando con una joven Courteney Cox?",
+      "respuesta": "Bruce Springsteen",
+      "nivel": "dificil",
+      "nota": "Cox aún no era famosa; Friends llegó en 1994."
+    },
+    {
+      "pregunta": "¿Qué cantautor ganó el Nobel de Literatura en 2016 y no acudió a la ceremonia de entrega?",
+      "respuesta": "Bob Dylan",
+      "nivel": "facil",
+      "nota": "Premio por crear nuevas expresiones poéticas en la canción estadounidense."
+    },
+    {
+      "pregunta": "¿Qué cantante fue la primera mujer negra en encabezar el cartel principal del festival Coachella?",
+      "respuesta": "Beyoncé",
+      "nivel": "medio",
+      "nota": "Actuó en 2018."
+    },
+    {
+      "pregunta": "¿Qué cantante toma su nombre artístico de una canción de Queen?",
+      "respuesta": "Lady Gaga",
+      "nivel": "facil",
+      "nota": "«Radio Ga Ga»."
+    },
+    {
+      "pregunta": "¿Qué cantante tuvo una canción, «Darling Nikki», que en 1985 impulsó las etiquetas de advertencia en los discos de EE. UU.?",
+      "respuesta": "Prince",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué vocalista estudió Economía en la London School of Economics antes de dedicarse al rock?",
+      "respuesta": "Mick Jagger",
+      "nivel": "facil",
+      "nota": "Estudió allí antes de formar The Rolling Stones."
+    },
+    {
+      "pregunta": "¿Qué guitarrista se hizo famoso en Londres por unas pintadas que proclamaban que era Dios?",
+      "respuesta": "Eric Clapton",
+      "nivel": "medio",
+      "nota": "«Clapton is God», 1967."
+    },
+    {
+      "pregunta": "¿Qué guitarrista de Guns N' Roses se llama de nacimiento Saul Hudson?",
+      "respuesta": "Slash",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cantante de reggae sufrió un melanoma que empezó con una lesión en un dedo del pie jugando al fútbol?",
+      "respuesta": "Bob Marley",
+      "nivel": "dificil",
+      "nota": "Lesión en 1977; murió en 1981."
+    },
+    {
+      "pregunta": "¿Qué cantante puertorriqueño empezó de niño en el grupo infantil Menudo?",
+      "respuesta": "Ricky Martin",
+      "nivel": "facil",
+      "nota": "Menudo, grupo de Puerto Rico."
+    },
+    {
+      "pregunta": "¿Qué cantante fue portero del Real Madrid en las categorías inferiores y lo dejó tras un accidente de coche que le dejó temporalmente paralizado?",
+      "respuesta": "Julio Iglesias",
+      "nivel": "medio",
+      "nota": "Accidente en 1968."
+    },
+    {
+      "pregunta": "¿Qué cantante española tiene como apellidos de nacimiento Vila Tobella?",
+      "respuesta": "Rosalía",
+      "nivel": "dificil",
+      "nota": "Nombre completo: Rosalía Vila Tobella."
+    },
+    {
+      "pregunta": "¿Qué rapero español se llama de verdad Antón Álvarez?",
+      "respuesta": "C. Tangana",
+      "nivel": "dificil",
+      "nota": "Nombre real: Antón Álvarez."
+    },
+    {
+      "pregunta": "¿Qué cantante ganó la primera edición de Operación Triunfo, en 2001?",
+      "respuesta": "David Bisbal",
+      "nivel": "facil",
+      "nota": "Ganó la final de 2001."
+    },
+    {
+      "pregunta": "¿Qué cantante mexicana protagonizó la telenovela «Marimar» de 1994?",
+      "respuesta": "Thalía",
+      "nivel": "medio",
+      "nota": "Telenovela de Televisa."
+    },
+    {
+      "pregunta": "¿Qué cantante mexicano lleva el apodo «El Sol de México»?",
+      "respuesta": "Luis Miguel",
+      "nivel": "facil",
+      "nota": "Apodo de su carrera de bolero."
+    },
+    {
+      "pregunta": "¿Qué rapero puertorriqueño trabajó empaquetando la compra en un supermercado antes de hacerse famoso?",
+      "respuesta": "Bad Bunny",
+      "nivel": "medio",
+      "nota": "Supermercado Pueblo, en Puerto Rico."
+    },
+    {
+      "pregunta": "¿Qué cantante fue una de las Mouseketeers del programa infantil de Disney de los 90, antes de la fama?",
+      "respuesta": "Britney Spears",
+      "nivel": "facil",
+      "nota": "The All-New Mickey Mouse Club, 1993."
+    }
+  ]
+}
