@@ -1348,6 +1348,19 @@ return out.slice(0, IMG_ALT_MAX);
 });
 _imgAlt[key] = prom; return prom;
 }
+// Lupa: la foto a pantalla casi completa mientras se mantiene pulsada.
+const IMG_LUPA_MS = 350;
+// Miniatura más grande de Wikimedia (…/330px-Archivo.jpg → …/960px-Archivo.jpg); si no existe, se queda la pequeña.
+const imgGrande = src => /\/thumb\//.test(src) ? src.replace(/\/\d+px-([^/?]+)(\?.*)?$/, '/960px-$1') : src;
+function abrirLupa(src) {
+cerrarLupa();
+const fondo = document.createElement('div'); fondo.id = 'img-lupa'; fondo.className = 'img-lupa';
+const im = document.createElement('img'); im.alt = ''; im.src = src;
+const grande = imgGrande(src);
+if (grande !== src && isTrustedSrc(grande)) { const g = new Image(); g.onload = () => { if (im.isConnected) im.src = grande; }; g.src = grande; }
+fondo.appendChild(im); document.body.appendChild(fondo);
+}
+function cerrarLupa() { const l = document.getElementById('img-lupa'); if (l) l.parentNode.removeChild(l); }
 function carruselImagen(container, word, catName, primera) {
 const alt = word.split('(')[0].trim();
 let lista = null, i = 0, ocupado = false;
@@ -1361,8 +1374,20 @@ if (!lista || lista.length < 2) { nota.textContent = 'No hay más fotos de esta 
 i = (i + 1) % lista.length; vibrate(10);
 pinta(lista[i], 'Foto ' + (i + 1) + ' de ' + lista.length + ' · toca para ver otra');
 };
+// Mantener pulsada la foto la amplía hasta que se suelta; ese gesto no cuenta como toque (no pasa de foto).
+let lupaT = null, lupaHecha = false;
+const lupaFin = () => { clearTimeout(lupaT); lupaT = null; cerrarLupa(); };
+container.addEventListener('pointerdown', e => {
+const im = container.querySelector('img.word-img'); if (!im) return;
+lupaHecha = false; clearTimeout(lupaT);
+lupaT = setTimeout(() => { lupaHecha = true; abrirLupa(im.src); vibrate(15); }, IMG_LUPA_MS);
+try { container.setPointerCapture(e.pointerId); } catch (x) { /* sin captura */ }
+});
+['pointerup', 'pointercancel', 'lostpointercapture'].forEach(ev => container.addEventListener(ev, lupaFin));
+container.addEventListener('contextmenu', e => e.preventDefault()); // sin menú de «guardar imagen» al mantener
 container.addEventListener('click', e => {
 e.stopPropagation(); // tocar la foto no tapa la carta
+if (lupaHecha) { lupaHecha = false; return; } // venía de ampliar: no pasa de foto
 if (ocupado) return;
 if (lista && lista.length > 1) { siguiente(); return; }
 ocupado = true; nota.textContent = '🔍 Buscando más fotos…'; if (!container.contains(nota)) container.appendChild(nota);

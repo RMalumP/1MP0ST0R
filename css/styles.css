@@ -123,3 +123,8 @@
 .img-carrusel .word-img{transition:opacity .15s}
 .img-carrusel:active .word-img{opacity:.7}
 .word-img-nota{font-size:.68rem;color:var(--text-faded);margin-top:6px;letter-spacing:.04em}
+.img-carrusel{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+.img-carrusel img{-webkit-user-drag:none;pointer-events:none}
+.img-lupa{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:rgba(5,5,10,.88);pointer-events:none;animation:lupaIn .12s ease-out}
+.img-lupa img{max-width:94vw;max-height:86vh;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.6);object-fit:contain}
+@keyframes lupaIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
