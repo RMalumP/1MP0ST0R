@@ -1214,7 +1214,7 @@ return [...new Set((ctx ? base.map(w => w + ' (' + ctx + ')') : []).concat(base)
 }
 // Último recurso: buscar el archivo directamente en Wikimedia Commons (el nombre del archivo debe contener la palabra).
 function commonsFile(query, cleanWord) { return commonsFiles(query, cleanWord).then(l => l[0] || null); }
-function commonsFiles(query, cleanWord) {
+function commonsFiles(query, cleanWord, sinNombre) {
 if (wikiEnPausa()) { _imgNetErr++; return Promise.resolve([]); }
 const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
 const t = setTimeout(() => { if (ctl) ctl.abort(); }, IMG_TIMEOUT_MS);
@@ -1227,7 +1227,7 @@ const want = imgNorm(cleanWord).split(' ').filter(Boolean);
 const ps = Object.values(pages).sort((a, b) => (a.index || 99) - (b.index || 99)).filter(x => {
 const ii = x.imageinfo && x.imageinfo[0]; if (!ii || !ii.thumburl || !/^image\/(jpeg|png|webp|gif)$/.test(ii.mime || '')) return false;
 const nombre = imgNorm(String(x.title).replace(/^(file|archivo):/i, '').replace(/\.[a-z0-9]+$/i, ''));
-return want.length > 0 && want.every(w => nombre.split(' ').includes(w)) && !IMG_BLOCK_RE.test(nombre);
+return (sinNombre || (want.length > 0 && want.every(w => nombre.split(' ').includes(w)))) && !IMG_BLOCK_RE.test(nombre);
 });
 if (ps.length) imgLog('commons', query, '→', ps.map(p => p.title)); else imgLog('commons sin coincidencia', query);
 return ps.map(p => p.imageinfo[0].thumburl);
@@ -1331,12 +1331,31 @@ else { imgLog('sin imagen', word); container.innerHTML = ''; }
 const _imgAlt = {}, IMG_ALT_MAX = 12;
 // Identifica el archivo (no la miniatura): en .../thumb/a/ab/Archivo.jpg/300px-Archivo.jpg es «archivo.jpg».
 const imgId = src => { const seg = String(src).split('?')[0].split('/'); const k = seg.indexOf('thumb'); return decodeURIComponent(k >= 0 && seg.length > k + 3 ? seg[k + 3] : seg.pop()).replace(/^\d+px-/, '').toLowerCase(); };
+// Palabras que acotan la búsqueda de fotos alternativas según el tipo de categoría (en español y en inglés).
+const IMG_PISTA_CAT = {
+ANIMALES: 'animal', VEGETALES_ARBOLES_NATURALEZA: 'planta', COMIDAS_BEBIDAS: 'comida', INSTRUMENTOS_MUSICALES: 'instrumento',
+OBJETOS_COTIDIANOS_HERRAMIENTAS: 'objeto', MEDIOS_DE_TRANSPORTE: 'vehículo', DEPORTES: 'deporte', MODA_ROPA_COMPLEMENTOS: 'ropa',
+CONSTELACIONES_SIGNOS_ZODIACO: 'constelación'
+};
+const IMG_PISTA_STOP = new Set(['para', 'como', 'muy', 'con', 'sin', 'del', 'los', 'las', 'una', 'uno', 'que', 'entre', 'sobre']);
+// Una sola palabra: la primera con sentido del paréntesis («árbol africano…» → árbol) o, si no hay, el tipo de categoría.
+// Solo en categorías de cosas: en las de personas y títulos el nombre ya es inconfundible.
+function pistaImagen(ctx, catName) {
+const cat = CATEGORIES.find(c => c.name.trim() === String(catName || '').trim());
+const deCat = cat && IMG_PISTA_CAT[cat.id]; if (!deCat) return '';
+const m = String(ctx || '').split(/[\s,;]+/).find(w => w.length > 3 && !IMG_PISTA_STOP.has(imgNorm(w)) && !/\d/.test(w));
+return m || deCat;
+}
 function alternativasImagen(word, catName, primera) {
 const key = word.toLowerCase().trim().replace(/\s+/g, ' ');
 if (_imgAlt[key]) return _imgAlt[key];
 const m = word.match(/\(([^)]+)\)/), ctx = m ? m[1].trim() : '', clean = word.split('(')[0].trim(), q = ctx ? clean + ' ' + ctx : clean;
 const pais = /pa[ií]s|country/i.test(String(catName || '').replace(/_/g, ' '));
-const fuentes = [pais ? findGeneral(clean, ctx) : null, searchTitles('es', q, clean), searchTitles('en', q, clean), commonsFiles(clean, clean), ctx ? commonsFiles(q, clean) : null, openverseImages(q, clean)];
+// Commons y Openverse buscan por nombre de archivo: con la palabra sola cuelan homónimos («Ébano» → una persona),
+// así que se busca junto con el contexto (paréntesis y tipo de categoría): menos fotos, pero que cuadran.
+// Con pista, Commons busca también en descripciones y categorías («Ébano árbol» → Diospyros ebenum), así que no se exige el nombre en el archivo.
+const pista = pistaImagen(ctx, catName);
+const fuentes = [pais ? findGeneral(clean, ctx) : null, searchTitles('es', q, clean), searchTitles('en', q, clean), pista ? commonsFiles(clean + ' ' + pista, clean, true) : commonsFiles(clean, clean), openverseImages(q, clean)];
 const prom = Promise.all(fuentes.map(f => Promise.resolve(f).catch(() => null))).then(rs => {
 const out = [], vistos = new Set();
 [primera].concat(...rs.map(r => Array.isArray(r) ? r : [r])).forEach(src => {
