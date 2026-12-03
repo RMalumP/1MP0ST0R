@@ -50,18 +50,6 @@
       "nota": "Lo cuenta en su libro «Serve to Win» (2013)."
     },
     {
-      "pregunta": "¿Qué adolescente de 17 años salió en portada de Sports Illustrated como «El Elegido» sin haber jugado un minuto en la NBA?",
-      "respuesta": "LeBron James",
-      "nivel": "medio",
-      "nota": "Portada de 2002, instituto St. Vincent-St. Mary de Akron."
-    },
-    {
-      "pregunta": "¿Qué mariscal de campo fue el elegido número 199 del draft de 2000, como quien dice a la hora de recoger las sillas, y acabó con siete anillos?",
-      "respuesta": "Tom Brady",
-      "nivel": "dificil",
-      "nota": "Sexta ronda, puesto 199, Patriots."
-    },
-    {
       "pregunta": "¿Qué tenista juega zurdo solo porque su tío se lo propuso de niño, ya que de natural es diestro?",
       "respuesta": "Rafael Nadal",
       "nivel": "facil",
@@ -72,12 +60,6 @@
       "respuesta": "Conor McGregor",
       "nivel": "facil",
       "nota": "Aprendiz de fontanero antes de las MMA."
-    },
-    {
-      "pregunta": "¿Qué tenista ganó el Abierto de Australia 2017 sin perder un set y con un secreto de unas ocho semanas que ni el público conocía?",
-      "respuesta": "Serena Williams",
-      "nivel": "medio",
-      "nota": "Embarazada de unas 8 semanas; lo reveló después."
     },
     {
       "pregunta": "¿En qué Mundial se estrenó el VAR, para que los árbitros pudieran por fin ver la tele como el resto del mundo?",
@@ -121,12 +103,6 @@
       "nota": "De niño fue recogepelotas en el Swiss Indoors de Basilea."
     },
     {
-      "pregunta": "¿Qué gimnasta estadounidense de 1,42 m tiene tantos elementos con su apellido en el código de puntuación que casi parece un menú?",
-      "respuesta": "Simone Biles",
-      "nivel": "medio",
-      "nota": "Varios elementos oficiales llevan su nombre."
-    },
-    {
       "pregunta": "¿Qué futbolista de 1,65 m «superó» en 1986 a un portero inglés veinte centímetros más alto, y el árbitro no vio la mano?",
       "respuesta": "Diego Maradona",
       "nivel": "medio",
@@ -155,12 +131,6 @@
       "respuesta": "Floyd Mayweather",
       "nivel": "dificil",
       "nota": "Nació Floyd Joy Sinclair."
-    },
-    {
-      "pregunta": "¿Qué futbolista tiene un primer «contrato» del Barça escrito en una servilleta de papel en 2000, firmada por Carles Rexach?",
-      "respuesta": "Lionel Messi",
-      "nivel": "dificil",
-      "nota": "Servilleta del 14-12-2000 en Barcelona."
     },
     {
       "pregunta": "¿Qué piloto debutó en la F1 en 1991 en Spa, clasificó séptimo con un Jordan y abandonó en la primera vuelta por el embrague?",
