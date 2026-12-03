@@ -2,162 +2,202 @@
   "id": "STAR_TREK",
   "preguntas": [
     {
-      "pregunta": "¿Qué saludo con la mano, con los dedos separados en forma de V, copió Leonard Nimoy de una bendición judía que vio de niño en una sinagoga?",
+      "pregunta": "¿Qué gesto de la mano, que medio mundo intenta hacer y acaba con los dedos retorcidos, copió Leonard Nimoy de una bendición judía que vio de niño en una sinagoga?",
       "respuesta": "Símbolo vulcano",
       "nivel": "medio",
       "nota": "Bendición de los kohanim, según contó el propio Nimoy."
     },
     {
-      "pregunta": "¿Qué oficial de comunicaciones de la Enterprise estuvo a punto de dejar la serie en 1967 hasta que Martin Luther King Jr. la convenció para que se quedara?",
+      "pregunta": "¿Qué oficial de comunicaciones estuvo a punto de dejar la Enterprise en 1967 hasta que Martin Luther King Jr. le dijo que su papel era demasiado importante para abandonarlo?",
       "respuesta": "Uhura",
       "nivel": "medio",
-      "nota": "La actriz era Nichelle Nichols."
+      "nota": "Nichelle Nichols contó el encuentro con King en una gala; se quedó en la serie."
     },
     {
-      "pregunta": "¿Qué invento de Star Trek, pensado al principio para ahorrar en rodaje, evitaba que la nave tuviera que aterrizar en cada planeta?",
+      "pregunta": "¿Qué artilugio ideó Gene Roddenberry por pura tacañería de presupuesto, para no tener que rodar a la nave aterrizando y despegando en cada planeta?",
       "respuesta": "Teleportación",
-      "nivel": "medio",
-      "nota": "Ahorro de presupuesto en la serie original."
+      "nivel": "facil",
+      "nota": "El transportador ahorraba el coste de efectos de aterrizaje."
     },
     {
-      "pregunta": "¿Qué criaturas peludas de la serie original, que no paran de reproducirse y ronronean, fueron ideadas por el guionista David Gerrold?",
+      "pregunta": "¿Qué bolas de pelo ronroneantes, ideadas por David Gerrold en 1967, se multiplican tanto que acaban cayéndole a Kirk encima desde el techo?",
       "respuesta": "Tribbles",
       "nivel": "facil",
-      "nota": "Episodio de 1967."
+      "nota": "«The Trouble with Tribbles», 1967."
     },
     {
-      "pregunta": "¿Qué androide de la Enterprise-D convivía con un gato llamado Spot?",
+      "pregunta": "¿Qué androide de la Enterprise-D adoptó a un gato llamado Spot, al que llegó a dedicarle un poema?",
       "respuesta": "Data",
-      "nivel": "medio"
+      "nivel": "facil",
+      "nota": "Oda «Ode to Spot», episodio «Schisms»."
     },
     {
-      "pregunta": "¿En qué sala de la Enterprise-D, donde un androide se divierte con un detective victoriano, se puede recrear cualquier escenario que se pida?",
+      "pregunta": "¿Qué sala de la Enterprise-D, donde en 1988 Data y Geordi jugaron a ser Holmes y Watson, acabó creando a un Moriarty con conciencia propia?",
       "respuesta": "Holocubierta",
-      "nivel": "medio",
-      "nota": "Episodio de la segunda temporada, de 1988."
+      "nivel": "facil",
+      "nota": "«Elementary, Dear Data» (1988): Sherlock Holmes, época victoriana. No confundir con «The Big Goodbye», con el detective Dixon Hill, años 40."
     },
     {
-      "pregunta": "¿Qué raza guerrera de Star Trek tenía la frente lisa en la serie original, hasta que en 1979 le pusieron crestas en la cara?",
+      "pregunta": "¿Qué raza guerrera lució frente lisa hasta 1979 y décadas después una serie lo achacó a un virus genético, para tapar el cambio de maquillaje?",
       "respuesta": "Klingons",
-      "nivel": "medio",
-      "nota": "Rediseño en la película de 1979."
+      "nivel": "facil",
+      "nota": "Crestas desde la película de 1979; explicación en «Star Trek: Enterprise» (2005)."
     },
     {
-      "pregunta": "¿Qué idioma inventado por el lingüista Marc Okrand para los guerreros de la serie tiene su propio diccionario oficial?",
+      "pregunta": "¿Qué idioma inventado por Marc Okrand tiene diccionario oficial desde 1985 y hasta una ópera completa cantada en él?",
       "respuesta": "Klingon",
-      "nivel": "dificil",
-      "nota": "The Klingon Dictionary, publicado en 1992."
+      "nivel": "medio",
+      "nota": "The Klingon Dictionary (1985); ópera «’u», La Haya, 2010."
     },
     {
-      "pregunta": "¿Qué raza comerciante de Star Trek se rige por unas Reglas de Adquisición, cuya número uno dice que, una vez que tienes su dinero, nunca se lo devuelves?",
+      "pregunta": "¿Qué raza de orejas enormes y bolsillos aún mayores tiene como Regla de Adquisición número 1 no devolver nunca el dinero que ya tienes en la mano?",
       "respuesta": "Ferengis",
-      "nivel": "medio",
-      "nota": "Regla 1 de la Adquisición."
+      "nivel": "facil",
+      "nota": "Regla 1: «Once you have their money, never give it back»."
     },
     {
-      "pregunta": "¿Qué pueblo de Star Trek lleva un pendiente en la oreja como símbolo religioso y venera a unos seres llamados Profetas?",
+      "pregunta": "¿Qué pueblo de DS9, con la nariz arrugada y un pendiente en la oreja como símbolo de fe, vive pendiente de lo que digan unos Profetas del agujero de gusano?",
       "respuesta": "Bajoranos",
-      "nivel": "facil"
+      "nivel": "facil",
+      "nota": "El pendiente es símbolo religioso bajorano."
     },
     {
-      "pregunta": "¿Qué colectivo cibernético de Star Trek avisa siempre de que la resistencia es fútil?",
+      "pregunta": "¿Qué colectivo cibernético, sin vacaciones ni intimidad y con una Reina interpretada por Alice Krige, convirtió a Picard en Locutus?",
       "respuesta": "Borg",
-      "nivel": "facil"
+      "nivel": "facil",
+      "nota": "Alice Krige: Reina Borg en «Primer contacto» (1996)."
     },
     {
-      "pregunta": "¿Qué ex Borg del Voyager, enfundada en un traje ajustado que hizo historia, debe su nombre a su número de implante?",
+      "pregunta": "¿Qué ex Borg de la Voyager, famosa por un mono plateado ajustadísimo, se llama así por su designación dentro del colectivo?",
       "respuesta": "Seven of Nine",
-      "nivel": "medio",
+      "nivel": "facil",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué piloto de la Enterprise está interpretado por un actor que de niño pasó por un campo de internamiento japonés en Estados Unidos?",
+      "pregunta": "¿Qué piloto de la Enterprise tiene un apellido prestado de un mar, porque Roddenberry quería un nombre que sonara a toda Asia a la vez?",
       "respuesta": "Hikaru Sulu",
       "nivel": "dificil",
-      "nota": "George Takei, internado de niño durante la Segunda Guerra Mundial."
+      "nota": "Mar de Sulu; Roddenberry quería un apellido que representara a toda Asia."
     },
     {
-      "pregunta": "¿Qué computadora de la Enterprise, creada por el doctor Richard Daystrom, tomó el control de la nave y casi la destruye?",
+      "pregunta": "¿Qué ordenador, ideado por Daystrom para jubilar a la tripulación, se quedó con el mando de la Enterprise en 1968 y atacó a naves de su propia flota?",
       "respuesta": "M-5",
       "nivel": "dificil",
-      "nota": "Episodio de 1968."
+      "nota": "«The Ultimate Computer», 1968."
     },
     {
-      "pregunta": "¿Qué farol defensivo inventó Kirk para asustar a un misterioso comandante que resultó ser un títere?",
+      "pregunta": "¿Qué sustancia inexistente inventó Kirk en 1966 para farolear ante una nave cuyo terrorífico comandante resultó ser un títere?",
       "respuesta": "Corbomita",
       "nivel": "dificil",
-      "nota": "Episodio de 1966; el comandante Balok era un títere."
+      "nota": "«The Corbomita Maneuver» (1966): el títere de Balok escondía al verdadero Balok, interpretado por Clint Howard."
     },
     {
-      "pregunta": "¿Qué cuadrante de la galaxia, a unos 70.000 años luz de casa, fue el destino forzoso de la nave Voyager?",
+      "pregunta": "¿En qué región de la galaxia calculó Janeway que, sin cobertura y con la cocina de Neelix, tardarían unos 75 años en volver a casa?",
       "respuesta": "Cuadrante Delta",
-      "nivel": "facil",
-      "nota": "Unos 70.000 años luz de la Tierra."
+      "nivel": "medio",
+      "nota": "En «Caretaker», 75 años a máxima velocidad."
     },
     {
-      "pregunta": "¿Qué motor de curvatura ficticio inspiró al físico mexicano Miguel Alcubierre a proponer en 1994 una forma teórica de superar la velocidad de la luz?",
+      "pregunta": "¿Qué motor ficticio de Star Trek inspiró al físico mexicano Miguel Alcubierre a proponer en 1994 una burbuja de espacio que, sobre el papel, adelanta a la luz?",
       "respuesta": "Warp drive",
       "nivel": "dificil",
       "nota": "Alcubierre publicó su propuesta en 1994."
     },
     {
-      "pregunta": "¿En qué película de la saga muere el capitán de la serie original, que comparte aventura con el capitán de la Enterprise-D?",
+      "pregunta": "¿En qué película de 1994 se juntan Kirk y Picard, y a Kirk lo despachan con un puente que se derrumba tras rodarse otro final en que moría de un disparo?",
       "respuesta": "Star Trek: Generaciones",
       "nivel": "medio",
-      "nota": "Kirk muere en esa película, de 1994."
+      "nota": "Kirk muere en el puente del Valle de Fuego; final original rehecho tras pases de prueba."
     },
     {
-      "pregunta": "¿Qué película de la saga dirigió el propio Leonard Nimoy, y en la que la Enterprise acaba destruida?",
+      "pregunta": "¿En qué película de 1984, dirigida por Leonard Nimoy, Kirk se carga su propia Enterprise para que no caiga en manos enemigas?",
       "respuesta": "Star Trek III: En busca de Spock",
       "nivel": "medio",
-      "nota": "Nimoy la dirigió en 1984."
+      "nota": "Nimoy la dirigió en 1984; la nave se autodestruye."
     },
     {
-      "pregunta": "¿En qué película de la saga la tripulación viaja al pasado para llevarse al futuro dos ballenas jorobadas?",
+      "pregunta": "¿En qué película de 1986 la tripulación viaja a los años ochenta para robar dos ballenas jorobadas, porque una sonda solo contesta en su idioma?",
       "respuesta": "Star Trek IV: Misión salvar la Tierra",
-      "nivel": "facil"
+      "nivel": "facil",
+      "nota": "Las ballenas George y Gracie."
     },
     {
-      "pregunta": "¿Qué película de la saga dirigió su propio protagonista, William Shatner, y es una de las más criticadas de toda la franquicia?",
+      "pregunta": "¿Qué película de 1989, dirigida por William Shatner, incluye una hoguera con Kirk, Spock y McCoy cantando «Row, Row, Row Your Boat»?",
       "respuesta": "Star Trek V: La última frontera",
       "nivel": "medio",
-      "nota": "Shatner la dirigió en 1989."
+      "nota": "Shatner la dirigió en 1989; escena de la hoguera."
     },
     {
-      "pregunta": "¿Qué película de la saga toma su título de un monólogo de Hamlet sobre lo que hay tras la muerte, el lugar del que no vuelve ningún viajero?",
+      "pregunta": "¿Qué película de 1991, en la que un villano dice que no has leído a Shakespeare hasta leerlo en el original klingon, toma el título de un monólogo de Hamlet?",
       "respuesta": "Star Trek VI: País desconocido",
       "nivel": "dificil",
-      "nota": "El título viene de Hamlet, acto III."
+      "nota": "Título de «Hamlet», acto III: «the undiscovered country»."
     },
     {
-      "pregunta": "¿Qué película de la saga, de 1979, tiene como villana una nave que resulta ser una antigua sonda de la NASA?",
+      "pregunta": "¿Qué película de 1979, apodada «The Motionless Picture» por lo lenta, tiene como amenaza una vieja sonda terrestre convertida en monstruo?",
       "respuesta": "Star Trek: La película",
       "nivel": "medio",
-      "nota": "V'Ger era la sonda Voyager 6."
+      "nota": "V'Ger era la sonda ficticia Voyager 6."
     },
     {
-      "pregunta": "¿En qué película de la saga, de 2002, el villano es un clon de Picard interpretado por Tom Hardy?",
+      "pregunta": "¿En qué película de 2002 el villano es un clon de Picard con mucho peor genio, interpretado por un joven Tom Hardy?",
       "respuesta": "Star Trek: Némesis",
       "nivel": "dificil",
       "nota": "El villano se llama Shinzon."
     },
     {
-      "pregunta": "¿En qué película de 2013 el villano se hace llamar John Harrison, aunque en realidad es un superhumano de la serie original?",
+      "pregunta": "¿En qué película de 2013 un villano británico que se hace llamar John Harrison es en realidad un viejo conocido de la serie original, criogenizado?",
       "respuesta": "Star Trek: En la oscuridad",
       "nivel": "dificil",
       "nota": "Benedict Cumberbatch interpreta a Khan."
     },
     {
-      "pregunta": "¿Qué serie de la franquicia, de 2001, tiene como cabecera una balada cantada por el tenor Russell Watson?",
+      "pregunta": "¿Qué serie de 2001 rompió la tradición instrumental de la saga con una cabecera cantada por Russell Watson que a muchos fans les sentó fatal?",
       "respuesta": "Star Trek: Enterprise",
       "nivel": "dificil",
-      "nota": "La canción es «Faith of the Heart», de Diane Warren."
+      "nota": "«Faith of the Heart», de Diane Warren; antes la grabó Rod Stewart (1998)."
     },
     {
-      "pregunta": "¿Qué franquicia empezó con un piloto rechazado por la cadena, en el que el capitán era Christopher Pike?",
+      "pregunta": "¿Qué serie de 1966 logró algo rarísimo: tras rechazar NBC su primer piloto, con el capitán Pike, por demasiado cerebral, le encargó un segundo?",
       "respuesta": "Star Trek: La serie original",
+      "nivel": "medio",
+      "nota": "Piloto «The Cage» rechazado; segundo piloto: «Where No Man Has Gone Before»."
+    },
+    {
+      "pregunta": "¿Qué reptiliano rival de Kirk fue derrotado en 1967 con un cañón casero cargado de diamantes, en un páramo rocoso del desierto?",
+      "respuesta": "Gorn",
+      "nivel": "medio",
+      "nota": "Episodio «Arena» (1967), rodado en Vasquez Rocks."
+    },
+    {
+      "pregunta": "¿Qué jefe de seguridad de DS9, cambiaformas, tiene que volver a su estado líquido cada dieciséis horas, y lo hace en un cubo?",
+      "respuesta": "Odo",
+      "nivel": "dificil",
+      "nota": "Debe regenerarse en su cubo cada 16 horas."
+    },
+    {
+      "pregunta": "¿Qué joven prodigio de la Enterprise-D lleva de nombre de pila el segundo nombre de Gene Roddenberry y fue de los personajes más criticados por los fans?",
+      "respuesta": "Wesley Crusher",
+      "nivel": "dificil",
+      "nota": "Roddenberry: Eugene Wesley Roddenberry."
+    },
+    {
+      "pregunta": "¿Qué ingeniero jefe de la Enterprise, escocés de acento y apellido, lo interpretaba un canadiense al que le faltaba un dedo y cuya mano los planos ocultaban?",
+      "respuesta": "Montgomery Scott",
+      "nivel": "medio",
+      "nota": "James Doohan perdió un dedo de la mano derecha en el Día D."
+    },
+    {
+      "pregunta": "¿Qué arma klingon, cuyo nombre se traduce como «espada del honor», diseñó el artista de efectos Dan Curry para La nueva generación?",
+      "respuesta": "Bat'leth",
+      "nivel": "dificil",
+      "nota": "Diseñada por Dan Curry para TNG."
+    },
+    {
+      "pregunta": "¿Qué oficial de comunicaciones protagonizó en 1968 un beso con Kirk, forzado por telequinesia, considerado de los primeros interraciales de la ficción televisiva de EE. UU.?",
+      "respuesta": "Uhura",
       "nivel": "facil",
-      "nota": "Piloto «The Cage», rechazado por NBC."
+      "nota": "picante"
     }
   ]
 }
