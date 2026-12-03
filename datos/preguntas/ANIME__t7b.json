@@ -1,0 +1,131 @@
+{
+  "id": "ANIME",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué protagonista de Dragon Ball debe su nombre a un mono legendario de la novela china «Viaje al Oeste»?",
+      "respuesta": "Goku",
+      "nivel": "medio",
+      "nota": "Goku es la lectura japonesa de Sun Wukong (悟空), el Rey Mono de Viaje al Oeste."
+    },
+    {
+      "pregunta": "¿Qué ninja de Konoha debe su nombre a unos remolinos marinos famosos de la costa de Tokushima, en Japón?",
+      "respuesta": "Naruto Uzumaki",
+      "nivel": "medio",
+      "nota": "Kishimoto lo tomó de los remolinos del estrecho de Naruto."
+    },
+    {
+      "pregunta": "¿Qué sapo ermitaño de Naruto comparte nombre con un héroe del folclore japonés que, según la leyenda, controlaba sapos gigantes?",
+      "respuesta": "Jiraiya",
+      "nivel": "dificil",
+      "nota": "Jiraiya, héroe de la leyenda japonesa que invocaba sapos."
+    },
+    {
+      "pregunta": "¿Qué dios destructor de Dragon Ball se pone de muy mal humor si no tiene su postre favorito, el pudin?",
+      "respuesta": "Beerus",
+      "nivel": "medio",
+      "nota": "Su obsesión por el pudin es un gag recurrente de la serie."
+    },
+    {
+      "pregunta": "¿Qué espadachín de One Piece es famoso por perderse siempre, aunque esté en la cubierta del mismo barco?",
+      "respuesta": "Roronoa Zoro",
+      "nivel": "facil",
+      "nota": "Su pésimo sentido de la orientación es un gag constante."
+    },
+    {
+      "pregunta": "¿Qué emperador pirata perdió un brazo en el mar defendiendo a un niño de un monstruo marino, y ese niño acabó con su sombrero de paja?",
+      "respuesta": "Shanks",
+      "nivel": "medio",
+      "nota": "Perdió el brazo protegiendo a Luffy de un Rey de los Mares."
+    },
+    {
+      "pregunta": "¿Qué carpintero cyborg de One Piece tiene que echarse litros de cola para funcionar?",
+      "respuesta": "Franky",
+      "nivel": "medio",
+      "nota": "Funciona con cola; es su combustible habitual."
+    },
+    {
+      "pregunta": "¿Qué rey de los piratas tenía el barco Oro Jackson y fue ejecutado en Loguetown?",
+      "respuesta": "Gol D. Roger",
+      "nivel": "dificil",
+      "nota": "Roger fue ejecutado en Loguetown; su barco se llamaba Oro Jackson."
+    },
+    {
+      "pregunta": "¿Qué gato cósmico ha perdido las orejas más de una vez porque se las comieron los ratones?",
+      "respuesta": "Doraemon",
+      "nivel": "medio",
+      "nota": "Gag recurrente de la serie: ratones que le roen las orejas."
+    },
+    {
+      "pregunta": "¿Qué detective de Death Note se sienta siempre en cuclillas y devora tartas y dulces sin parar?",
+      "respuesta": "L",
+      "nivel": "facil",
+      "nota": "Se sienta en cuclillas y come dulces: rasgo de su personaje."
+    },
+    {
+      "pregunta": "¿Qué dios de la muerte de Death Note se alimenta sobre todo de manzanas?",
+      "respuesta": "Ryuk",
+      "nivel": "facil",
+      "nota": "Ryuk es famoso por su debilidad por las manzanas."
+    },
+    {
+      "pregunta": "¿Qué sucesor rebelde de un famoso detective masticaba chocolate sin parar en Death Note?",
+      "respuesta": "Mello",
+      "nivel": "facil",
+      "nota": "Mello es conocido por su afición al chocolate."
+    },
+    {
+      "pregunta": "¿Qué espadachina de Shingeki no Kyojin lleva desde niña una bufanda roja que le regaló su amigo de la infancia?",
+      "respuesta": "Mikasa Ackerman",
+      "nivel": "facil",
+      "nota": "La bufanda se la regaló Eren."
+    },
+    {
+      "pregunta": "¿Qué capitán de Shingeki no Kyojin se obsesiona con la limpieza hasta extremos absurdos?",
+      "respuesta": "Levi Ackerman",
+      "nivel": "facil",
+      "nota": "Su manía por la limpieza es un rasgo muy conocido del personaje."
+    },
+    {
+      "pregunta": "¿Qué profesor de la U.A. de My Hero Academia pasa tanto tiempo dentro de un saco de dormir que parece un capullo?",
+      "respuesta": "Eraserhead",
+      "nivel": "medio",
+      "nota": "Shota Aizawa, alias Eraserhead, duerme en un saco."
+    },
+    {
+      "pregunta": "¿Qué alquimista de acero se enfada siempre que alguien comenta lo bajito que es?",
+      "respuesta": "Edward Elric",
+      "nivel": "dificil",
+      "nota": "Su complejo por la estatura es un gag habitual de Fullmetal Alchemist."
+    },
+    {
+      "pregunta": "¿Qué coronel de Fullmetal Alchemist chasquea los dedos para generar fuego, con guantes bordados con círculos de transmutación?",
+      "respuesta": "Roy Mustang",
+      "nivel": "dificil",
+      "nota": "Sus guantes llevan círculos de transmutación."
+    },
+    {
+      "pregunta": "¿Qué francotiradora de Fullmetal Alchemist tiene un perro llamado Black Hayate?",
+      "respuesta": "Riza Hawkeye",
+      "nivel": "dificil",
+      "nota": "Black Hayate es su perro."
+    },
+    {
+      "pregunta": "¿Qué héroe de One Punch Man perdió todo el pelo tras años de entrenamiento durísimo?",
+      "respuesta": "Saitama",
+      "nivel": "dificil",
+      "nota": "Se quedó calvo por el entrenamiento; es un gag de la serie."
+    },
+    {
+      "pregunta": "¿Qué banda de villanos de Pokémon incluye a un gato que sabe hablar?",
+      "respuesta": "Team Rocket",
+      "nivel": "facil",
+      "nota": "Meowth, el gato de Team Rocket, habla."
+    },
+    {
+      "pregunta": "¿Qué franquicia debe su nombre a una contracción de «monstruos de bolsillo» en japonés?",
+      "respuesta": "Pokémon",
+      "nivel": "dificil",
+      "nota": "Del japonés Poketto Monsutā (monstruos de bolsillo)."
+    }
+  ]
+}

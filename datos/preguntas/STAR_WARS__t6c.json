@@ -2,162 +2,166 @@
   "id": "STAR_WARS",
   "preguntas": [
     {
-      "pregunta": "¿Qué héroe de la saga iba a llamarse «Starkiller» en los primeros borradores del guion?",
+      "pregunta": "¿Qué granjero galáctico iba a apellidarse «Starkiller» («asesino de estrellas») en los borradores de 1976, antes de acabar con un apellido menos sanguinario?",
       "respuesta": "Luke Skywalker",
       "nivel": "medio",
-      "nota": "En los borradores de 1976 se llamaba Luke Starkiller."
+      "nota": "En borradores de 1974-76 era Luke Starkiller."
     },
     {
-      "pregunta": "¿Qué maestro Jedi de orejas puntiagudas habla con la sintaxis al revés y tiene la voz del titiritero de Miss Piggy?",
+      "pregunta": "¿Qué maestro Jedi de orejas puntiagudas habla con la sintaxis al revés y comparte titiritero con una cerdita diva llamada Miss Piggy?",
       "respuesta": "Yoda",
       "nivel": "facil",
-      "nota": "Frank Oz, que también fue Miss Piggy."
+      "nota": "Frank Oz manejó y dio voz a ambos."
     },
     {
-      "pregunta": "¿Qué peludo copiloto del Halcón tiene un rugido hecho con sonidos de oso, morsa y león?",
+      "pregunta": "¿Qué peludo copiloto del Halcón ruge con una mezcla de oso, morsa y otros animales que Ben Burtt grabó de animales de verdad?",
       "respuesta": "Chewbacca",
       "nivel": "medio",
-      "nota": "Ben Burtt mezcló esos animales para crear su voz."
+      "nota": "Burtt mezcló oso (Tarra), morsa, león, tigre y tejón."
     },
     {
-      "pregunta": "¿Qué ewok de Endor fue interpretado por el mismo actor que luego hizo de profesor Flitwick en Harry Potter?",
+      "pregunta": "¿Qué ewok de Endor lo interpretó un niño de 11 años que entró porque el actor previsto cayó enfermo, y que luego fue profesor Flitwick en Harry Potter?",
       "respuesta": "Wicket W. Warrick",
       "nivel": "facil",
-      "nota": "El actor es Warwick Davis."
+      "nota": "Warwick Davis sustituyó a Kenny Baker, que enfermó."
     },
     {
-      "pregunta": "¿Qué gobernador imperial reapareció en Rogue One gracias a la CGI, aunque su intérprete original había muerto en 1994?",
+      "pregunta": "¿Qué gobernador imperial «resucitó» en Rogue One gracias a la CGI, 22 años después de morir su intérprete original, Peter Cushing?",
       "respuesta": "Grand Moff Tarkin",
       "nivel": "medio",
-      "nota": "Peter Cushing murió en 1994; en Rogue One lo recrearon digitalmente con Guy Henry de actor."
+      "nota": "Cushing murió en 1994; Rogue One (2016) usó CGI y a Guy Henry."
     },
     {
-      "pregunta": "¿Qué gran almirante imperial nació en una novela de 1991 de Timothy Zahn y volvió décadas después en las series animadas?",
+      "pregunta": "¿Qué gran almirante azul nació en una novela de 1991 de Timothy Zahn y años después fue readmitido en el canon oficial con la serie Rebels?",
       "respuesta": "Thrawn",
       "nivel": "dificil",
-      "nota": "Apareció en Heir to the Empire (1991) y regresó en Star Wars Rebels."
+      "nota": "Heir to the Empire (1991); en Rebels desde 2016."
     },
     {
-      "pregunta": "¿Qué planeta desértico tiene la casa de los Lars en un hotel de Túnez que de verdad existe?",
+      "pregunta": "¿Qué planeta desértico tiene la granja de los Lars rodada en un hotel tunecino de Matmata donde hoy se puede dormir?",
       "respuesta": "Tatooine",
       "nivel": "facil",
-      "nota": "Hotel Sidi Driss, en Matmata."
+      "nota": "Hotel Sidi Driss, en Matmata (Túnez)."
     },
     {
-      "pregunta": "¿Qué planeta helado, escenario del ataque de los AT-AT, se rodó en un glaciar de Noruega?",
+      "pregunta": "¿Qué planeta helado, escenario del ataque de los AT-AT, se rodó en las nieves de un glaciar de Noruega con la tormenta metiéndose en el rodaje?",
       "respuesta": "Hoth",
       "nivel": "facil",
-      "nota": "Escenas de El Imperio contraataca rodadas en Finse."
+      "nota": "El Imperio contraataca, rodada en Finse (Hardangerjøkulen)."
     },
     {
-      "pregunta": "¿En qué taberna de Tatooine toca la banda Figrin D'an y los Nodos Modales?",
+      "pregunta": "¿En qué taberna, que no admite droides, toca la banda Figrin D'an y los Nodos Modales?",
       "respuesta": "Cantina de Mos Eisley",
-      "nivel": "dificil",
-      "nota": "Banda de la película de 1977."
+      "nivel": "medio",
+      "nota": "Banda de la película de 1977; «We don't serve their kind here»."
     },
     {
-      "pregunta": "¿Qué arma de los Jedi debe su zumbido a un micrófono acercado a un proyector de cine?",
+      "pregunta": "¿Qué arma Jedi suena así por la mezcla del ronroneo de un proyector de cine con la interferencia que un televisor metía en un micrófono?",
       "respuesta": "Sable de luz",
       "nivel": "medio",
-      "nota": "Ben Burtt lo grabó con el zumbido de un proyector."
+      "nota": "Ben Burtt: motor de proyector + interferencia de un televisor."
     },
     {
-      "pregunta": "¿Qué caza imperial debe su nombre a sus dos motores iónicos gemelos?",
+      "pregunta": "¿Qué caza imperial chilla con un barrito de elefante mezclado con el sonido de un coche sobre asfalto mojado?",
       "respuesta": "TIE Fighter",
-      "nivel": "facil",
-      "nota": "TIE son las siglas de Twin Ion Engine."
+      "nivel": "medio",
+      "nota": "Efecto sonoro de Ben Burtt."
     },
     {
       "pregunta": "¿Qué nave presume su piloto de haber hecho la Ruta de Kessel en menos de doce parsecs, que es una unidad de distancia?",
       "respuesta": "El Halcón Milenario",
       "nivel": "facil",
-      "nota": "Frase de Han Solo en la película de 1977; el parsec mide distancia, no tiempo."
+      "nota": "Frase de Han Solo en 1977; el parsec mide distancia, no tiempo."
     },
     {
-      "pregunta": "¿Qué líder supremo de la Primera Orden, interpretado con captura de movimiento por Andy Serkis, muere en El último Jedi?",
+      "pregunta": "¿Qué líder supremo de la Primera Orden, creado con captura de movimiento por el actor que fue Gollum, acaba cortado en dos por su aprendiz?",
       "respuesta": "Snoke",
-      "nivel": "medio"
+      "nivel": "medio",
+      "nota": "Andy Serkis; muere en El último Jedi."
     },
     {
-      "pregunta": "¿Qué Sith de Episodio II fue interpretado por un actor que era esgrimista experto y grabó discos de heavy metal?",
+      "pregunta": "¿Qué Sith de Episodio II lo interpretó un actor que fue Drácula, esgrimista experto y, ya mayor, cantante de heavy metal?",
       "respuesta": "Conde Dooku",
       "nivel": "dificil",
-      "nota": "El actor es Christopher Lee."
+      "nota": "Christopher Lee; discos Charlemagne (2010 y 2013)."
     },
     {
-      "pregunta": "En Knights of the Old Republic, ¿qué Sith famoso es el protagonista sin saberlo, porque tiene la memoria borrada?",
+      "pregunta": "En Knights of the Old Republic, ¿qué señor Sith descubres que eres tú mismo, después de haber perdido la memoria?",
       "respuesta": "Darth Revan",
       "nivel": "dificil",
-      "nota": "El jugador encarna a Revan, que ha perdido la memoria."
+      "nota": "El personaje del jugador es Revan, con amnesia."
     },
     {
-      "pregunta": "¿Qué droide asesino de The Mandalorian tiene la voz del director de Thor: Ragnarok?",
+      "pregunta": "¿Qué droide cazarrecompensas de The Mandalorian, con la voz del director de Thor: Ragnarok, acaba reprogramado como niñero?",
       "respuesta": "IG-11",
       "nivel": "dificil",
-      "nota": "Le pone la voz Taika Waititi."
+      "nota": "Taika Waititi pone la voz."
     },
     {
-      "pregunta": "¿Qué ex stormtrooper tenía el número de serie FN-2187 antes de unirse a la Resistencia?",
+      "pregunta": "¿Qué ex stormtrooper, antes conocido solo como FN-2187, estrenó nombre cuando Poe Dameron decidió no llamarlo por su número?",
       "respuesta": "Finn",
-      "nivel": "medio"
+      "nivel": "facil",
+      "nota": "En El despertar de la Fuerza."
     },
     {
-      "pregunta": "¿Qué protagonista de la trilogía de 2015 resulta ser nieta del emperador Palpatine en la última entrega?",
+      "pregunta": "¿Qué protagonista de la trilogía iniciada en 2015 resulta ser la nieta del emperador Palpatine en la última entrega?",
       "respuesta": "Rey",
       "nivel": "medio",
       "nota": "Revelado en El ascenso de Skywalker (2019)."
     },
     {
-      "pregunta": "¿Qué cazarrecompensas acabó dentro de un Sarlacc después de que fallara su propulsor?",
+      "pregunta": "¿Qué cazarrecompensas terminó en el Sarlacc tras un golpe a ciegas de Han Solo que le disparó el propulsor?",
       "respuesta": "Boba Fett",
-      "nivel": "facil"
+      "nivel": "facil",
+      "nota": "El retorno del Jedi (1983)."
     },
     {
-      "pregunta": "¿Qué cazarrecompensas sirvió de molde genético para el ejército de clones de la República?",
+      "pregunta": "¿Qué cazarrecompensas donó su ADN a un ejército entero de clones y se quedó con uno como «hijo»?",
       "respuesta": "Jango Fett",
       "nivel": "facil",
-      "nota": "Padre de Boba Fett."
+      "nota": "Boba Fett es el clon sin alterar que pidió como pago."
     },
     {
-      "pregunta": "¿Qué princesa, cautiva de un gángster gigante, luce un biquini de metal dorado que ya es icono del cine?",
+      "pregunta": "¿Qué princesa, cautiva de un gánster gigante, convirtió un biquini de metal dorado en un icono que su intérprete, Carrie Fisher, llevó siempre con humor?",
       "respuesta": "Leia Organa",
       "nivel": "facil",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué película de la saga tiene la frase «Luke, yo soy tu padre», que en realidad nunca se dice así?",
+      "pregunta": "¿En qué película de la saga Han Solo, a punto de ser congelado, responde con un «Lo sé» improvisado en lugar del «Yo también te quiero» del guion?",
       "respuesta": "Star Wars: Episodio V",
       "nivel": "medio",
-      "nota": "La frase real es «No, yo soy tu padre»."
+      "nota": "Idea de Harrison Ford, aceptada por Irvin Kershner."
     },
     {
-      "pregunta": "¿Qué película de la saga iba a llamarse «La venganza de los Jedi» hasta que Lucas cambió el título?",
+      "pregunta": "¿Qué película de la saga se anunció como «La venganza de los Jedi» hasta que Lucas concluyó que un Jedi no se venga?",
       "respuesta": "Star Wars: Episodio VI",
       "nivel": "medio",
-      "nota": "El título original era Revenge of the Jedi."
+      "nota": "Revenge of the Jedi; se cambió a Return of the Jedi en 1982-83."
     },
     {
-      "pregunta": "¿Qué película de la saga sobre un contrabandista joven terminó dirigida por Ron Howard tras despedir a sus directores?",
+      "pregunta": "¿Qué película de la saga perdió en 2017 a los directores de La LEGO película en pleno rodaje y la terminó Ron Howard?",
       "respuesta": "Solo",
       "nivel": "dificil",
-      "nota": "Lord y Miller fueron despedidos en 2017."
+      "nota": "Phil Lord y Chris Miller dejaron el proyecto en junio de 2017."
     },
     {
-      "pregunta": "¿Qué antología de 2021 reúne cortos animados hechos por estudios de anime japoneses?",
+      "pregunta": "¿Qué antología de 2021 dejó a estudios de anime japoneses hacer cortos de la saga a su manera, fuera del canon?",
       "respuesta": "Star Wars: Visions",
-      "nivel": "dificil"
+      "nivel": "dificil",
+      "nota": "Disney+, 9 cortos en la primera temporada."
     },
     {
-      "pregunta": "¿En qué serie apareció por primera vez un bebé de la misma especie que Yoda, conocido como «Baby Yoda»?",
+      "pregunta": "¿En qué serie debutó un bebé de la especie de Yoda tan secreto que no había ni un juguete suyo en las tiendas antes del estreno?",
       "respuesta": "Star Wars: The Mandalorian",
       "nivel": "dificil",
-      "nota": "El bebé se llama Grogu."
+      "nota": "Grogu; estreno en Disney+, noviembre de 2019."
     },
     {
-      "pregunta": "¿Qué anciana contrabandista de El despertar de la Fuerza regenta una taberna en un castillo de Takodana?",
+      "pregunta": "¿Qué contrabandista de unos mil años regenta un castillo-taberna en Takodana y es un personaje digital con la captura de movimiento de Lupita Nyong'o?",
       "respuesta": "Maz Kanata",
       "nivel": "dificil",
-      "nota": "Su intérprete, Lupita Nyong'o, la interpretó con captura de movimiento."
+      "nota": "El despertar de la Fuerza (2015)."
     }
   ]
 }
