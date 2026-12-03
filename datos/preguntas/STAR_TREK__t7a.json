@@ -1,0 +1,163 @@
+{
+  "id": "STAR_TREK",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué saludo con la mano, con los dedos separados en forma de V, copió Leonard Nimoy de una bendición judía que vio de niño en una sinagoga?",
+      "respuesta": "Símbolo vulcano",
+      "nivel": "medio",
+      "nota": "Bendición de los kohanim, según contó el propio Nimoy."
+    },
+    {
+      "pregunta": "¿Qué oficial de comunicaciones de la Enterprise estuvo a punto de dejar la serie en 1967 hasta que Martin Luther King Jr. la convenció para que se quedara?",
+      "respuesta": "Uhura",
+      "nivel": "medio",
+      "nota": "La actriz era Nichelle Nichols."
+    },
+    {
+      "pregunta": "¿Qué invento de Star Trek, pensado al principio para ahorrar en rodaje, evitaba que la nave tuviera que aterrizar en cada planeta?",
+      "respuesta": "Teleportación",
+      "nivel": "medio",
+      "nota": "Ahorro de presupuesto en la serie original."
+    },
+    {
+      "pregunta": "¿Qué criaturas peludas de la serie original, que no paran de reproducirse y ronronean, fueron ideadas por el guionista David Gerrold?",
+      "respuesta": "Tribbles",
+      "nivel": "facil",
+      "nota": "Episodio de 1967."
+    },
+    {
+      "pregunta": "¿Qué androide de la Enterprise-D convivía con un gato llamado Spot?",
+      "respuesta": "Data",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿En qué sala de la Enterprise-D, donde un androide se divierte con un detective victoriano, se puede recrear cualquier escenario que se pida?",
+      "respuesta": "Holocubierta",
+      "nivel": "medio",
+      "nota": "Episodio de la segunda temporada, de 1988."
+    },
+    {
+      "pregunta": "¿Qué raza guerrera de Star Trek tenía la frente lisa en la serie original, hasta que en 1979 le pusieron crestas en la cara?",
+      "respuesta": "Klingons",
+      "nivel": "medio",
+      "nota": "Rediseño en la película de 1979."
+    },
+    {
+      "pregunta": "¿Qué idioma inventado por el lingüista Marc Okrand para los guerreros de la serie tiene su propio diccionario oficial?",
+      "respuesta": "Klingon",
+      "nivel": "dificil",
+      "nota": "The Klingon Dictionary, publicado en 1992."
+    },
+    {
+      "pregunta": "¿Qué raza comerciante de Star Trek se rige por unas Reglas de Adquisición, cuya número uno dice que, una vez que tienes su dinero, nunca se lo devuelves?",
+      "respuesta": "Ferengis",
+      "nivel": "medio",
+      "nota": "Regla 1 de la Adquisición."
+    },
+    {
+      "pregunta": "¿Qué pueblo de Star Trek lleva un pendiente en la oreja como símbolo religioso y venera a unos seres llamados Profetas?",
+      "respuesta": "Bajoranos",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué colectivo cibernético de Star Trek avisa siempre de que la resistencia es fútil?",
+      "respuesta": "Borg",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué ex Borg del Voyager, enfundada en un traje ajustado que hizo historia, debe su nombre a su número de implante?",
+      "respuesta": "Seven of Nine",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué piloto de la Enterprise está interpretado por un actor que de niño pasó por un campo de internamiento japonés en Estados Unidos?",
+      "respuesta": "Hikaru Sulu",
+      "nivel": "dificil",
+      "nota": "George Takei, internado de niño durante la Segunda Guerra Mundial."
+    },
+    {
+      "pregunta": "¿Qué computadora de la Enterprise, creada por el doctor Richard Daystrom, tomó el control de la nave y casi la destruye?",
+      "respuesta": "M-5",
+      "nivel": "dificil",
+      "nota": "Episodio de 1968."
+    },
+    {
+      "pregunta": "¿Qué farol defensivo inventó Kirk para asustar a un misterioso comandante que resultó ser un títere?",
+      "respuesta": "Corbomita",
+      "nivel": "dificil",
+      "nota": "Episodio de 1966; el comandante Balok era un títere."
+    },
+    {
+      "pregunta": "¿Qué cuadrante de la galaxia, a unos 70.000 años luz de casa, fue el destino forzoso de la nave Voyager?",
+      "respuesta": "Cuadrante Delta",
+      "nivel": "facil",
+      "nota": "Unos 70.000 años luz de la Tierra."
+    },
+    {
+      "pregunta": "¿Qué motor de curvatura ficticio inspiró al físico mexicano Miguel Alcubierre a proponer en 1994 una forma teórica de superar la velocidad de la luz?",
+      "respuesta": "Warp drive",
+      "nivel": "dificil",
+      "nota": "Alcubierre publicó su propuesta en 1994."
+    },
+    {
+      "pregunta": "¿En qué película de la saga muere el capitán de la serie original, que comparte aventura con el capitán de la Enterprise-D?",
+      "respuesta": "Star Trek: Generaciones",
+      "nivel": "medio",
+      "nota": "Kirk muere en esa película, de 1994."
+    },
+    {
+      "pregunta": "¿Qué película de la saga dirigió el propio Leonard Nimoy, y en la que la Enterprise acaba destruida?",
+      "respuesta": "Star Trek III: En busca de Spock",
+      "nivel": "medio",
+      "nota": "Nimoy la dirigió en 1984."
+    },
+    {
+      "pregunta": "¿En qué película de la saga la tripulación viaja al pasado para llevarse al futuro dos ballenas jorobadas?",
+      "respuesta": "Star Trek IV: Misión salvar la Tierra",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué película de la saga dirigió su propio protagonista, William Shatner, y es una de las más criticadas de toda la franquicia?",
+      "respuesta": "Star Trek V: La última frontera",
+      "nivel": "medio",
+      "nota": "Shatner la dirigió en 1989."
+    },
+    {
+      "pregunta": "¿Qué película de la saga toma su título de un monólogo de Hamlet sobre lo que hay tras la muerte, el lugar del que no vuelve ningún viajero?",
+      "respuesta": "Star Trek VI: País desconocido",
+      "nivel": "dificil",
+      "nota": "El título viene de Hamlet, acto III."
+    },
+    {
+      "pregunta": "¿Qué película de la saga, de 1979, tiene como villana una nave que resulta ser una antigua sonda de la NASA?",
+      "respuesta": "Star Trek: La película",
+      "nivel": "medio",
+      "nota": "V'Ger era la sonda Voyager 6."
+    },
+    {
+      "pregunta": "¿En qué película de la saga, de 2002, el villano es un clon de Picard interpretado por Tom Hardy?",
+      "respuesta": "Star Trek: Némesis",
+      "nivel": "dificil",
+      "nota": "El villano se llama Shinzon."
+    },
+    {
+      "pregunta": "¿En qué película de 2013 el villano se hace llamar John Harrison, aunque en realidad es un superhumano de la serie original?",
+      "respuesta": "Star Trek: En la oscuridad",
+      "nivel": "dificil",
+      "nota": "Benedict Cumberbatch interpreta a Khan."
+    },
+    {
+      "pregunta": "¿Qué serie de la franquicia, de 2001, tiene como cabecera una balada cantada por el tenor Russell Watson?",
+      "respuesta": "Star Trek: Enterprise",
+      "nivel": "dificil",
+      "nota": "La canción es «Faith of the Heart», de Diane Warren."
+    },
+    {
+      "pregunta": "¿Qué franquicia empezó con un piloto rechazado por la cadena, en el que el capitán era Christopher Pike?",
+      "respuesta": "Star Trek: La serie original",
+      "nivel": "facil",
+      "nota": "Piloto «The Cage», rechazado por NBC."
+    }
+  ]
+}
