@@ -1,0 +1,161 @@
+{
+  "id": "ANIME_CLASICOS_DIBUJOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué gato cósmico del siglo XXII tiene como comida favorita los dorayaki, unos bollos rellenos de judía roja?",
+      "respuesta": "Doraemon",
+      "nivel": "facil",
+      "nota": "Los dorayaki son dos discos de bizcocho con pasta de judía roja (anko)."
+    },
+    {
+      "pregunta": "¿Qué robot gigante creado por Go Nagai en 1972 tiene la cabeza inspirada en el casco de un samurái?",
+      "respuesta": "Mazinger Z",
+      "nivel": "facil",
+      "nota": "Su cabeza imita un kabuto, el casco samurái."
+    },
+    {
+      "pregunta": "¿Qué héroe de Eternia, creado por Mattel, grita «¡Por el poder de Grayskull!» para convertirse en un musculoso rubio?",
+      "respuesta": "He-Man",
+      "nivel": "facil",
+      "nota": "Primero fue juguete (1982) y luego serie (1983)."
+    },
+    {
+      "pregunta": "¿Qué pequeños seres azules creados por el belga Peyo deben su nombre a un «schtroumpf» que él dijo en una cena al olvidarse de la palabra «sal»?",
+      "respuesta": "Los Pitufos",
+      "nivel": "facil",
+      "nota": "Anécdota muy repetida; la versión exacta varía según la fuente."
+    },
+    {
+      "pregunta": "¿Qué niña argentina de Quino detesta la sopa y protagonizó una tira que se publicó entre 1964 y 1973?",
+      "respuesta": "Mafalda",
+      "nivel": "facil",
+      "nota": "Quino la dibujó desde 1964 hasta 1973."
+    },
+    {
+      "pregunta": "¿Qué vaquero de cómic, dibujado por el belga Morris, dispara más rápido que su sombra?",
+      "respuesta": "Lucky Luke",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué familia de dibujos de Hanna-Barbera vive en el año 2062, en una ciudad suspendida en el aire?",
+      "respuesta": "Los Supersónicos",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué minino del cuento de Perrault convence a su amo para que se haga pasar por el marqués de Carabás?",
+      "respuesta": "Gato con botas",
+      "nivel": "facil",
+      "nota": "Cuento de Charles Perrault (1697)."
+    },
+    {
+      "pregunta": "¿Qué compañera de Heidi, que va en silla de ruedas, vuelve a caminar en la montaña?",
+      "respuesta": "Clara",
+      "nivel": "facil",
+      "nota": "Recupera el uso de las piernas gracias al aire de los Alpes."
+    },
+    {
+      "pregunta": "¿Cómo se llama en España el futbolista que en Japón se llama Tsubasa Ozora?",
+      "respuesta": "Oliver Atom",
+      "nivel": "medio",
+      "nota": "Serie de Yoichi Takahashi, «Capitán Tsubasa»."
+    },
+    {
+      "pregunta": "¿Con qué título llegó a España la serie de fútbol japonesa cuyo protagonista original se llama Tsubasa Ozora?",
+      "respuesta": "Oliver y Benji",
+      "nivel": "medio",
+      "nota": "En Latinoamérica se emitió como «Supercampeones»."
+    },
+    {
+      "pregunta": "¿Cómo se llama en España el portero de Supercampeones que en japonés se llama Genzo Wakabayashi?",
+      "respuesta": "Benji Price",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué serie japonesa de 1974, dirigida por Isao Takahata, adapta la historia de una niña que vive con su abuelo en los Alpes?",
+      "respuesta": "Heidi",
+      "nivel": "medio",
+      "nota": "Producida por Nippon Animation."
+    },
+    {
+      "pregunta": "¿Qué niño italiano de la serie «De los Apeninos a los Andes» viaja a Argentina en busca de su madre?",
+      "respuesta": "Marco",
+      "nivel": "medio",
+      "nota": "Basado en el capítulo «Dagli Appennini alle Ande» de «Corazón», de Edmondo De Amicis (1886)."
+    },
+    {
+      "pregunta": "¿Qué heroína de Eternia es la gemela del Príncipe Adam y cabalga un pegaso?",
+      "respuesta": "She-Ra",
+      "nivel": "medio",
+      "nota": "Su caballo alado se llama Viento Veloz (Swift Wind)."
+    },
+    {
+      "pregunta": "¿Qué guerrera de Eternia es hija adoptiva de Man-At-Arms, el maestro de armas de He-Man?",
+      "respuesta": "Teela",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué huérfana pecosa y pelirroja de los dibujos japoneses tuvo como primer amor a Anthony?",
+      "respuesta": "Candy Candy",
+      "nivel": "medio",
+      "nota": "Basada en el manga de Kyoko Mizuki y Yumiko Igarashi."
+    },
+    {
+      "pregunta": "¿Qué cuatro hermanos forajidos de los cómics de Lucky Luke se llaman Joe, William, Jack y Averell?",
+      "respuesta": "Los Dalton",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué niña traviesa de cómic, dibujada por la estadounidense Marjorie Buell, debutó en 1935 en The Saturday Evening Post?",
+      "respuesta": "La pequeña Lulú",
+      "nivel": "dificil",
+      "nota": "Creada por Marjorie Henderson Buell; su primera aparición fue en 1935."
+    },
+    {
+      "pregunta": "¿Qué niño de Mafalda es hijo de un tendero gallego y tiene un almacén en el barrio?",
+      "respuesta": "Manolito",
+      "nivel": "dificil",
+      "nota": "Su padre es gallego y regenta el almacén familiar."
+    },
+    {
+      "pregunta": "¿Qué pastor alemán fue rescatado en 1918 de un refugio bombardeado en Francia por un soldado estadounidense?",
+      "respuesta": "Rintintín",
+      "nivel": "dificil",
+      "nota": "Lo encontró Lee Duncan, un soldado estadounidense, en Francia en 1918."
+    },
+    {
+      "pregunta": "¿Qué pequeño vikingo listo nació en las novelas del sueco Runer Jonsson y acabó siendo protagonista de dibujos?",
+      "respuesta": "Vickie el vikingo",
+      "nivel": "dificil",
+      "nota": "Novelas de Runer Jonsson, años sesenta."
+    },
+    {
+      "pregunta": "¿Qué caballero inglés de Julio Verne apuesta 20.000 libras a que da la vuelta al mundo en 80 días?",
+      "respuesta": "Willy Fog",
+      "nivel": "dificil",
+      "nota": "En la novela se llama Phileas Fogg; «Willy Fog» es el nombre de la serie de dibujos."
+    },
+    {
+      "pregunta": "¿Qué minino callejero de Hanna-Barbera, jefe de su pandilla, se inspiró en el sargento Bilko de Phil Silvers?",
+      "respuesta": "Don Gato",
+      "nivel": "dificil",
+      "nota": "Top Cat, serie de 1961."
+    },
+    {
+      "pregunta": "¿Qué familia prehistórica de Hanna-Barbera fue la primera serie de dibujos animados emitida en horario de máxima audiencia?",
+      "respuesta": "Los Picapiedra",
+      "nivel": "dificil",
+      "nota": "Estreno en 1960 en la cadena ABC. Afirmación muy repetida: comprobar antes de usar."
+    },
+    {
+      "pregunta": "¿Qué niña de dibujos, sobrina de un detective ciborg despistado, resuelve de verdad los casos junto al perro Brain?",
+      "respuesta": "Penny",
+      "nivel": "dificil",
+      "nota": "Sobrina de Inspector Gadget."
+    },
+    {
+      "pregunta": "¿Qué gato del hechicero Gargamel lleva el nombre de un ángel asociado a la muerte en varias tradiciones religiosas?",
+      "respuesta": "Azrael",
+      "nivel": "dificil"
+    }
+  ]
+}

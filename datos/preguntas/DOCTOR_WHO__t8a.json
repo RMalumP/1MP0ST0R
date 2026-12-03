@@ -1,0 +1,185 @@
+{
+  "id": "DOCTOR_WHO",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué Doctor conducía un coche amarillo llamado Bessie, con el que recorría la campiña inglesa?",
+      "respuesta": "Tercer Doctor",
+      "nivel": "medio",
+      "nota": "Jon Pertwee; Bessie era un roadster amarillo."
+    },
+    {
+      "pregunta": "¿Qué Doctor repartía caramelos de gominola con forma de bebé y llevaba una bufanda interminable?",
+      "respuesta": "Cuarto Doctor",
+      "nivel": "facil",
+      "nota": "Tom Baker; los «jelly babies» eran su debilidad."
+    },
+    {
+      "pregunta": "¿Qué Doctor había interpretado antes al veterinario Tristan Farnon en la serie «Todas las criaturas grandes y pequeñas»?",
+      "respuesta": "Quinto Doctor",
+      "nivel": "dificil",
+      "nota": "Peter Davison interpretó a Tristan Farnon."
+    },
+    {
+      "pregunta": "¿Qué Doctor, antes de ser famoso, se ganaba la vida como mago y payaso de fiestas infantiles?",
+      "respuesta": "Séptimo Doctor",
+      "nivel": "medio",
+      "nota": "Sylvester McCoy."
+    },
+    {
+      "pregunta": "¿Qué Doctor, de 26 años al ser elegido, fue el más joven de su historia hasta esa fecha?",
+      "respuesta": "Undécimo Doctor",
+      "nivel": "dificil",
+      "nota": "Matt Smith."
+    },
+    {
+      "pregunta": "¿Qué Doctor fue la primera mujer en interpretar al personaje, en 2018?",
+      "respuesta": "Decimotercer Doctor",
+      "nivel": "facil",
+      "nota": "Jodie Whittaker."
+    },
+    {
+      "pregunta": "¿Qué Doctor solía gritar «¡Allons-y!» al empezar una nueva aventura?",
+      "respuesta": "Décimo Doctor",
+      "nivel": "facil",
+      "nota": "David Tennant."
+    },
+    {
+      "pregunta": "¿Qué jovencita viajaba en la TARDIS como nieta del Primer Doctor y acabó quedándose a vivir en la Tierra del siglo XXII?",
+      "respuesta": "Susan Foreman",
+      "nivel": "medio",
+      "nota": "The Dalek Invasion of Earth (2164)."
+    },
+    {
+      "pregunta": "¿Qué dependienta londinense trabajaba en los grandes almacenes Henrik's antes de viajar con el Doctor?",
+      "respuesta": "Rose Tyler",
+      "nivel": "facil",
+      "nota": "Henrik's es su trabajo en la primera temporada moderna."
+    },
+    {
+      "pregunta": "¿Qué arqueóloga, esposa del Doctor, nació con el nombre de Melody Pond?",
+      "respuesta": "River Song",
+      "nivel": "medio",
+      "nota": "Hija de Amy Pond y Rory Williams."
+    },
+    {
+      "pregunta": "¿Qué aprendiz de soldador, compañero del Decimotercer Doctor, tiene dispraxia, un trastorno de la coordinación motora?",
+      "respuesta": "Ryan Sinclair",
+      "nivel": "medio",
+      "nota": "La serie lo presenta con naturalidad."
+    },
+    {
+      "pregunta": "¿Qué enfermero de Leadworth, guardián romano de la Pandorica durante dos mil años, murió y regresó una y otra vez?",
+      "respuesta": "Rory Williams",
+      "nivel": "facil",
+      "nota": "Conocido como el Último Centurión."
+    },
+    {
+      "pregunta": "¿Qué agente inmortal de Torchwood coquetea con cualquier cosa que se mueve, desde la Londres de 1941?",
+      "respuesta": "Capitán Jack Harkness",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué fuerza militar internacional, dirigida por el Brigadier Lethbridge-Stewart, combate amenazas alienígenas en la Tierra?",
+      "respuesta": "Unidad",
+      "nivel": "medio",
+      "nota": "UNIT: United Nations Intelligence Taskforce."
+    },
+    {
+      "pregunta": "¿Qué nave del Doctor, con forma de cabina policial, es la sigla de «Time And Relative Dimension In Space»?",
+      "respuesta": "TARDIS",
+      "nivel": "facil",
+      "nota": "Time And Relative Dimension In Space."
+    },
+    {
+      "pregunta": "¿Qué perro robot de Tom Baker tiene un nombre que suena a «canine»?",
+      "respuesta": "K-9",
+      "nivel": "facil",
+      "nota": "Juego de palabras: K9 suena a «canine»."
+    },
+    {
+      "pregunta": "¿En qué planeta yacen las tumbas congeladas de los Cybermen, escenario de una historia de 1967?",
+      "respuesta": "Telos",
+      "nivel": "medio",
+      "nota": "The Tomb of the Cybermen."
+    },
+    {
+      "pregunta": "¿Qué planeta gemelo de la Tierra, escondido al otro lado del Sol, fue el origen de los Cybermen en 1966?",
+      "respuesta": "Mondas",
+      "nivel": "dificil",
+      "nota": "The Tenth Planet."
+    },
+    {
+      "pregunta": "¿En qué planeta acaba el Quinto Doctor regenerándose tras intoxicarse con una sustancia llamada Spectrox?",
+      "respuesta": "Androzani",
+      "nivel": "dificil",
+      "nota": "The Caves of Androzani (1984)."
+    },
+    {
+      "pregunta": "¿Qué mutantes con forma de cilindro y ventosa, creados por Terry Nation en 1963, gritan «¡Exterminad!»?",
+      "respuesta": "Los Daleks",
+      "nivel": "facil",
+      "nota": "Diseño de Raymond Cusick."
+    },
+    {
+      "pregunta": "¿Qué humanos reconstruidos con piezas metálicas, que casi no sienten emociones, debutaron en 1966?",
+      "respuesta": "Los Cybermen",
+      "nivel": "medio",
+      "nota": "The Tenth Planet."
+    },
+    {
+      "pregunta": "¿Qué raza reptiliana, que habitaba la Tierra mucho antes que nosotros, dio nombre a un periodo geológico?",
+      "respuesta": "Los Silurianos",
+      "nivel": "medio",
+      "nota": "El nombre viene del periodo Silúrico."
+    },
+    {
+      "pregunta": "¿Qué cambiaformas se escondieron en el lago Ness en una historia de 1975 protagonizada por Tom Baker?",
+      "respuesta": "Los Zygons",
+      "nivel": "dificil",
+      "nota": "Terror of the Zygons (1975)."
+    },
+    {
+      "pregunta": "¿Qué policías alienígenas con cabeza de rinoceronte aparecieron en 2007 en la serie moderna?",
+      "respuesta": "Los Judoon",
+      "nivel": "facil",
+      "nota": "Primera aparición en «Smith and Jones»."
+    },
+    {
+      "pregunta": "¿Qué criaturas hechas de grasa humana se fabricaban como adorables «bebés» en una empresa de 2008?",
+      "respuesta": "Los Adipose",
+      "nivel": "facil",
+      "nota": "Adipose Industries."
+    },
+    {
+      "pregunta": "¿Qué cangrejos gigantes protagonizan una historia de 1967 de la serie clásica?",
+      "respuesta": "Los Macra",
+      "nivel": "dificil",
+      "nota": "The Macra Terror (1967)."
+    },
+    {
+      "pregunta": "¿Qué guerreros clónicos, con un parche en el cuello para respirar, debutaron en 1974?",
+      "respuesta": "Los Sontaranes",
+      "nivel": "dificil",
+      "nota": "The Time Warrior (1974)."
+    },
+    {
+      "pregunta": "¿Qué archienemigo del Doctor, regenerado en mujer en la era moderna, responde al nombre de Missy?",
+      "respuesta": "El Amo",
+      "nivel": "dificil",
+      "nota": "Michelle Gomez."
+    },
+    {
+      "pregunta": "¿Qué proceso, que apareció por primera vez en 1966 cuando el Primer Doctor se transformó en otro, permite a los Señores del Tiempo cambiar de cuerpo?",
+      "respuesta": "Regeneración",
+      "nivel": "dificil",
+      "nota": "The Tenth Planet (1966)."
+    },
+    {
+      "pregunta": "¿Qué planeta natal de los Señores del Tiempo quedó oculto en un universo de bolsillo durante la Guerra del Tiempo?",
+      "respuesta": "Gallifrey",
+      "nivel": "dificil",
+      "nota": "Se reveló en «El día del Doctor» (2013)."
+    }
+  ]
+}

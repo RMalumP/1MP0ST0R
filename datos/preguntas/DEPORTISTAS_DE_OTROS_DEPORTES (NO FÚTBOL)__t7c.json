@@ -1,0 +1,233 @@
+{
+  "id": "DEPORTISTAS_DE_OTROS_DEPORTES (NO FÚTBOL)",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué pívot, nacido como Lew Alcindor, se puso el uniforme de piloto en la comedia de aviones Aterriza como puedas, plagada de dobles sentidos?",
+      "respuesta": "Kareem Abdul-Jabbar",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué pívot anotó 100 puntos en un solo partido en 1962, en Hershey, un pueblo de Pensilvania famoso por sus chocolatinas?",
+      "respuesta": "Wilt Chamberlain",
+      "nivel": "medio",
+      "nota": "Partido ante los Knicks. Hershey es la sede de la marca de chocolate."
+    },
+    {
+      "pregunta": "¿Qué jugador ganó once anillos de la NBA en trece temporadas y, en 1966, fue el primer entrenador negro de la liga?",
+      "respuesta": "Bill Russell",
+      "nivel": "facil",
+      "nota": "Once anillos con los Celtics, 1956-1969; entrenador desde 1966."
+    },
+    {
+      "pregunta": "¿Qué escolta de los Lakers, nacido en Filadelfia, pasó buena parte de su infancia en Italia porque su padre jugaba allí?",
+      "respuesta": "Kobe Bryant",
+      "nivel": "dificil",
+      "nota": "Su padre, Joe Bryant, jugó en el baloncesto italiano."
+    },
+    {
+      "pregunta": "¿Qué pívot protagonizó en 1996 la película Kazaam, en la que hacía de genio atrapado en un radiocasete?",
+      "respuesta": "Shaquille O'Neal",
+      "nivel": "dificil",
+      "nota": "Comedia familiar de 1996."
+    },
+    {
+      "pregunta": "¿Qué tenista alemana ganó en 1988 los cuatro Grand Slam y además el oro olímpico, un año que se llamó Golden Slam?",
+      "respuesta": "Steffi Graf",
+      "nivel": "facil",
+      "nota": "Temporada 1988, con oro en Seúl."
+    },
+    {
+      "pregunta": "¿Qué tenista sueco ganó cinco Wimbledon seguidos, de 1976 a 1980, y se retiró con solo 26 años?",
+      "respuesta": "Björn Borg",
+      "nivel": "dificil",
+      "nota": "Se retiró en 1983."
+    },
+    {
+      "pregunta": "¿Qué tenista reconoció en sus memorias, tituladas Open, que durante años jugó con peluquín?",
+      "respuesta": "Andre Agassi",
+      "nivel": "medio",
+      "nota": "Memorias Open (2009)."
+    },
+    {
+      "pregunta": "¿Qué tenista, campeona de Wimbledon en 2017, nació en Caracas aunque compite con bandera española?",
+      "respuesta": "Garbiñe Muguruza",
+      "nivel": "dificil",
+      "nota": "Nacida en Venezuela en 1993."
+    },
+    {
+      "pregunta": "¿Qué velocista se quedó con el oro de los 100 m de Seúl 1988 cuando le quitaron la medalla a Ben Johnson por dopaje?",
+      "respuesta": "Carl Lewis",
+      "nivel": "facil",
+      "nota": "Ben Johnson fue descalificado por dopaje."
+    },
+    {
+      "pregunta": "¿Qué atleta ganó cuatro oros en los Juegos de Berlín 1936, en plena propaganda nazi?",
+      "respuesta": "Jesse Owens",
+      "nivel": "medio",
+      "nota": "100 m, 200 m, salto de longitud y relevo 4x100."
+    },
+    {
+      "pregunta": "¿Qué nadador ganó siete oros en Múnich 1972 y se hizo icono de los setenta gracias a su bigote?",
+      "respuesta": "Mark Spitz",
+      "nivel": "facil",
+      "nota": "Siete oros en una misma edición de los Juegos."
+    },
+    {
+      "pregunta": "¿Qué nadadora ganó el oro de los 800 m libres en Londres 2012 con solo 15 años?",
+      "respuesta": "Katie Ledecky",
+      "nivel": "medio",
+      "nota": "Nacida en 1997."
+    },
+    {
+      "pregunta": "¿Qué atleta español ganó el oro de los 1500 m en el estadio de Montjuïc, en Barcelona 1992?",
+      "respuesta": "Fermín Cacho",
+      "nivel": "medio",
+      "nota": "Juegos Olímpicos de Barcelona 1992."
+    },
+    {
+      "pregunta": "¿Qué ciclista español tenía un pulso en reposo de unas 28 pulsaciones por minuto, lo que alimentó las leyendas sobre su corazón?",
+      "respuesta": "Miguel Induráin",
+      "nivel": "dificil",
+      "nota": "Cifra muy citada, aproximada."
+    },
+    {
+      "pregunta": "¿Qué ciclista español, apodado Perico, ganó el Tour de Francia de 1988?",
+      "respuesta": "Pedro Delgado",
+      "nivel": "facil",
+      "nota": "Tour de 1988."
+    },
+    {
+      "pregunta": "¿Qué escalador, apodado el Águila de Toledo, fue el primer español en ganar el Tour de Francia, en 1959?",
+      "respuesta": "Federico Bahamontes",
+      "nivel": "medio",
+      "nota": "Tour de 1959."
+    },
+    {
+      "pregunta": "¿Qué ciclista gallego ganó el Tour de 2006 cuando el vencedor original, Floyd Landis, fue descalificado por dopaje?",
+      "respuesta": "Óscar Pereiro",
+      "nivel": "dificil",
+      "nota": "Landis fue descalificado tras el Tour de 2006."
+    },
+    {
+      "pregunta": "¿Qué ciclista español ganó el oro olímpico en ruta en Pekín 2008?",
+      "respuesta": "Samuel Sánchez",
+      "nivel": "facil",
+      "nota": "Carrera en ruta, Juegos de Pekín 2008."
+    },
+    {
+      "pregunta": "¿Qué piloto de MotoGP lleva el dorsal 93 porque es el año en que nació?",
+      "respuesta": "Marc Márquez",
+      "nivel": "facil",
+      "nota": "Nacido en 1993."
+    },
+    {
+      "pregunta": "¿Qué piloto, campeón mundial de rallies en 1990 y 1992, ganó el Dakar 2010 con 47 años?",
+      "respuesta": "Carlos Sainz Sr.",
+      "nivel": "medio",
+      "nota": "Dakar 2010, en coches."
+    },
+    {
+      "pregunta": "¿Qué piloto colombiano ganó las 500 Millas de Indianápolis en su año de debut, en 2000?",
+      "respuesta": "Juan Pablo Montoya",
+      "nivel": "medio",
+      "nota": "Indy 500 de 2000."
+    },
+    {
+      "pregunta": "¿Qué piloto ganó seis veces el Gran Premio de Mónaco, un circuito donde se nota mucho lo que tiene de curvas?",
+      "respuesta": "Ayrton Senna",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué piloto ganó su primer Gran Premio de F1 en 2016, con 18 años, en el de España?",
+      "respuesta": "Max Verstappen",
+      "nivel": "facil",
+      "nota": "GP de España 2016, con 18 años."
+    },
+    {
+      "pregunta": "¿Qué piloto finlandés, apodado Iceman, pidió por radio que lo dejaran en paz porque sabía perfectamente lo que hacía?",
+      "respuesta": "Kimi Räikkönen",
+      "nivel": "medio",
+      "nota": "Frase de radio muy citada."
+    },
+    {
+      "pregunta": "¿Qué piloto austriaco volvió a correr seis semanas después de un gravísimo accidente en Nürburgring y acabó cuarto en Monza?",
+      "respuesta": "Niki Lauda",
+      "nivel": "medio",
+      "nota": "Accidente de 1976; regreso en Monza."
+    },
+    {
+      "pregunta": "¿Qué piloto francés, apodado El Profesor, ganó cuatro mundiales de F1?",
+      "respuesta": "Alain Prost",
+      "nivel": "facil",
+      "nota": "Cuatro títulos mundiales."
+    },
+    {
+      "pregunta": "¿Qué piloto escocés, apodado El Escocés Volador, ganó tres mundiales y después se convirtió en gran defensor de la seguridad en la F1?",
+      "respuesta": "Jackie Stewart",
+      "nivel": "medio",
+      "nota": "Tres títulos mundiales."
+    },
+    {
+      "pregunta": "¿Qué piloto de cinco mundiales fue secuestrado en La Habana en 1958, en vísperas de una carrera?",
+      "respuesta": "Juan Manuel Fangio",
+      "nivel": "dificil",
+      "nota": "Lo retuvo un grupo revolucionario cubano."
+    },
+    {
+      "pregunta": "¿Qué piloto británico se proclamó campeón del mundo en 1996, igual que su padre, que ya lo había sido dos veces?",
+      "respuesta": "Damon Hill",
+      "nivel": "dificil",
+      "nota": "Su padre, Graham Hill, fue campeón en 1962 y 1968."
+    },
+    {
+      "pregunta": "¿Qué piloto británico ganó el mundial de 2009 con Brawn GP, un equipo nacido de la retirada de Honda?",
+      "respuesta": "Jenson Button",
+      "nivel": "dificil",
+      "nota": "Brawn GP compró el equipo tras la retirada de Honda."
+    },
+    {
+      "pregunta": "¿Qué piloto de rally francés ganó nueve mundiales seguidos, entre 2004 y 2012?",
+      "respuesta": "Sebastian Loeb",
+      "nivel": "facil",
+      "nota": "Campeonato del Mundo de Rallies."
+    },
+    {
+      "pregunta": "¿Qué piloto español acumuló trece títulos mundiales de motociclismo, en varias cilindradas?",
+      "respuesta": "Ángel Nieto",
+      "nivel": "dificil",
+      "nota": "Trece mundiales."
+    },
+    {
+      "pregunta": "¿Qué piloto alemán ganó su primer mundial en 1994 tras chocar con su principal rival en la última carrera?",
+      "respuesta": "Michael Schumacher",
+      "nivel": "dificil",
+      "nota": "Adelaida 1994, choque con Damon Hill."
+    },
+    {
+      "pregunta": "¿Qué base de Michigan State ganó en 1979 la final universitaria frente al equipo de Larry Bird?",
+      "respuesta": "Magic Johnson",
+      "nivel": "dificil",
+      "nota": "Final NCAA de 1979 contra Indiana State."
+    },
+    {
+      "pregunta": "¿Qué pívot de los Spurs fue nadador en las Islas Vírgenes antes de pasarse al baloncesto?",
+      "respuesta": "Tim Duncan",
+      "nivel": "dificil",
+      "nota": "Nadó por las Islas Vírgenes de EE. UU."
+    },
+    {
+      "pregunta": "¿Qué tenista estadounidense, famoso por sus broncas con los árbitros, soltó en Wimbledon el «¡No puede hablar en serio!» al juez de silla?",
+      "respuesta": "John McEnroe",
+      "nivel": "facil",
+      "nota": "Wimbledon 1981; en inglés, «You cannot be serious»."
+    },
+    {
+      "pregunta": "¿Qué tenista española ganó Wimbledon en 1994, en una final frente a Martina Navratilova?",
+      "respuesta": "Conchita Martínez",
+      "nivel": "medio",
+      "nota": "Final de 1994."
+    }
+  ]
+}
