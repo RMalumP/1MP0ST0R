@@ -2,7 +2,7 @@
   "id": "SERIES_INTERNACIONALES",
   "preguntas": [
     {
-      "pregunta": "¿En qué serie de Disney+ el bebé verde que los fans llaman «Baby Yoda» tiene de nombre oficial Grogu?",
+      "pregunta": "¿En qué serie de Disney+ un bebé verde, aficionado a zamparse ranas y apodado «Baby Yoda» por los fans, se llama oficialmente Grogu?",
       "respuesta": "The Mandalorian",
       "nivel": "facil",
       "nota": "«Baby Yoda» es un apodo de los fans; en la serie se llama Grogu."
@@ -32,7 +32,7 @@
       "nota": "Kenny muere en casi todos los episodios."
     },
     {
-      "pregunta": "¿En qué animación el protagonista se congela el 31 de diciembre de 1999 y despierta mil años después?",
+      "pregunta": "¿En qué animación un repartidor de pizzas cae por accidente en una cámara de criogenia en Nochevieja de 1999 y despierta en el año 2999?",
       "respuesta": "Futurama",
       "nivel": "facil",
       "nota": "Fry, criogenizado en 1999 y despierto en 2999."
@@ -44,16 +44,16 @@
       "nota": "«Plata o plomo»: dinero o balas."
     },
     {
-      "pregunta": "¿Qué miniserie de Netflix sobre ajedrez disparó las ventas de tableros y las partidas en línea?",
+      "pregunta": "¿Qué miniserie de Netflix hizo que en 2020 medio planeta corriese a comprar tableros de ajedrez y a jugar partidas en línea?",
       "respuesta": "The Queen's Gambit",
       "nivel": "facil",
-      "nota": "Repunte del interés por el ajedrez tras su estreno en 2020."
+      "nota": "Repunte de ventas de tableros y de usuarios en plataformas de ajedrez tras su estreno en octubre de 2020."
     },
     {
-      "pregunta": "¿Qué drama de época inglés se graba en el castillo de Highclere?",
+      "pregunta": "¿Qué drama de época inglés se graba en el castillo de Highclere, donde en la vida real aún vive un conde que no es actor?",
       "respuesta": "Downton Abbey",
       "nivel": "facil",
-      "nota": "Highclere Castle, en Hampshire, es la casa de la serie."
+      "nota": "Highclere Castle (Hampshire), residencia de los condes de Carnarvon."
     },
     {
       "pregunta": "¿En qué producción de Netflix el malvado conde Olaf lo interpreta Neil Patrick Harris?",
@@ -68,16 +68,16 @@
       "nota": "Frank Underwood rompe la cuarta pared."
     },
     {
-      "pregunta": "¿Qué sitcom neoyorquina tiene la sintonía «I'll Be There for You», de The Rembrandts?",
+      "pregunta": "¿En qué sitcom neoyorquina el ligón Joey popularizó el saludo «How you doin'?» para entrarle a cualquiera?",
       "respuesta": "Friends",
       "nivel": "facil",
-      "nota": "La sintonía es de The Rembrandts."
+      "nota": "picante"
     },
     {
-      "pregunta": "¿Qué miniserie sobre un desastre nuclear soviético se rodó sobre todo en Lituania?",
+      "pregunta": "¿Qué miniserie sobre un desastre nuclear se rodó en Lituania, donde la central de Ignalina, gemela de la real, hizo de escenario?",
       "respuesta": "Chernobyl",
-      "nivel": "facil",
-      "nota": "Rodaje principal en Lituania."
+      "nivel": "medio",
+      "nota": "Rodaje principal en Lituania; Ignalina tenía reactores RBMK como el de la central real."
     },
     {
       "pregunta": "¿Qué adaptación estadounidense de la comedia británica de Ricky Gervais se ambienta en Scranton, Pensilvania?",
@@ -86,7 +86,7 @@
       "nota": "Se ambienta en Scranton (Pensilvania)."
     },
     {
-      "pregunta": "¿En qué sitcom de científicos la actriz que hace de Amy tiene un doctorado en neurociencia de verdad?",
+      "pregunta": "¿En qué sitcom de científicos la actriz que hace de neurobióloga Amy es neurocientífica de verdad, con doctorado?",
       "respuesta": "The Big Bang Theory",
       "nivel": "medio",
       "nota": "Mayim Bialik, doctorada en neurociencia."
@@ -104,10 +104,10 @@
       "nota": "Cooper alaba el «damn fine coffee» y la tarta de cerezas."
     },
     {
-      "pregunta": "¿Qué animación para adultos obligó a McDonald's a volver a vender su salsa Szechuan en 2017?",
+      "pregunta": "¿Qué animación para adultos provocó en 2017 colas furiosas en McDonald's por una salsa Szechuan que la cadena había sacado en 1998 con Mulan?",
       "respuesta": "Rick and Morty",
       "nivel": "medio",
-      "nota": "Vinculado al episodio «Rickshank Redemption»."
+      "nota": "Rick la reclama en «Rickshank Redemption» (abril de 2017); promoción limitada en octubre de 2017."
     },
     {
       "pregunta": "¿En qué comedia británica el «cura guapo» que descoloca a la protagonista lo interpreta Andrew Scott?",
@@ -116,7 +116,7 @@
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué serie de espías soviéticos ambientada en los 80 tiene como tapadera una agencia de viajes?",
+      "pregunta": "¿Qué serie de espías soviéticos en pleno Washington de los 80 tiene como tapadera una agencia de viajes, ideal para desaparecer sin dar explicaciones?",
       "respuesta": "The Americans",
       "nivel": "medio",
       "nota": "La tapadera de los protagonistas es una agencia de viajes."
@@ -128,10 +128,10 @@
       "nota": "Sorkin lo convirtió en seña de identidad de la serie."
     },
     {
-      "pregunta": "¿En qué serie de gladiadores interpreta Lucy Lawless, la de Xena, a una mujer llamada Lucrecia?",
+      "pregunta": "¿En qué serie de gladiadores, tan generosa en piel como en sangre, Lucy Lawless, la de Xena, interpreta a Lucrecia?",
       "respuesta": "Spartacus",
       "nivel": "medio",
-      "nota": "Lucy Lawless interpreta a Lucrecia."
+      "nota": "picante"
     },
     {
       "pregunta": "¿Qué serie de HBO, sobre una funeraria, abre casi cada capítulo con la muerte de alguien?",
@@ -146,10 +146,10 @@
       "nota": "Janet es una entidad con toda la información."
     },
     {
-      "pregunta": "¿Qué comedia policial fue cancelada por una cadena y rescatada por otra tras la presión de sus fans?",
+      "pregunta": "¿Qué comedia policial fue cancelada por una cadena y rescatada por otra al día siguiente, tras un alboroto de sus fans en redes?",
       "respuesta": "Brooklyn Nine-Nine",
       "nivel": "medio",
-      "nota": "Fox la canceló en 2018; la recogió NBC."
+      "nota": "Fox la canceló en mayo de 2018 y NBC la recogió al día siguiente."
     },
     {
       "pregunta": "¿En qué animación para adultos el caballo protagonista fue estrella en los 90 de la sitcom «Horsin' Around»?",
@@ -158,10 +158,10 @@
       "nota": "«Horsin' Around» es una sitcom ficticia dentro de la serie."
     },
     {
-      "pregunta": "¿Qué drama médico estadounidense toma su nombre de un manual de anatomía publicado en 1858?",
+      "pregunta": "¿Qué drama médico, que ni siquiera escribe igual el apellido del autor, toma su título de un manual de anatomía de 1858?",
       "respuesta": "Grey's Anatomy",
-      "nivel": "dificil",
-      "nota": "Henry Gray, «Anatomy of the Human Body» (1858)."
+      "nivel": "medio",
+      "nota": "Henry Gray, «Anatomy of the Human Body» (1858): Gray's, no Grey's."
     },
     {
       "pregunta": "¿En qué serie de acción cada temporada transcurre en un único día, con el agente Jack Bauer?",
@@ -182,16 +182,16 @@
       "nota": "Unos 70 000 años luz de la Tierra."
     },
     {
-      "pregunta": "¿Qué space western de Joss Whedon se canceló tras emitirse solo 11 de sus 14 episodios?",
+      "pregunta": "¿Qué space western de Joss Whedon se canceló tras emitirse solo 11 de sus 14 episodios, pero sus fans consiguieron una película?",
       "respuesta": "Firefly",
       "nivel": "dificil",
-      "nota": "Se produjeron 14 episodios; la cadena emitió 11."
+      "nota": "Se produjeron 14 episodios; se emitieron 11. La película es «Serenity» (2005)."
     },
     {
-      "pregunta": "¿En qué serie de supervivencia se repiten los números 4, 8, 15, 16, 23 y 42 en la trama?",
+      "pregunta": "¿En qué serie de supervivencia, Hurley gana la lotería con los números 4, 8, 15, 16, 23 y 42, que luego persiguen a todos?",
       "respuesta": "Lost",
       "nivel": "dificil",
-      "nota": "Son los «Números» que aparecen en la escotilla."
+      "nota": "Los «Números» de Lost; Hurley gana la lotería con ellos."
     },
     {
       "pregunta": "¿Qué antología de suspense abre con una sintonía basada en la «Marcha fúnebre de una marioneta» de Gounod?",
@@ -206,10 +206,10 @@
       "nota": "Estreno: 10 de noviembre de 1969."
     },
     {
-      "pregunta": "¿En qué serie de espionaje la asesina protagonista se llama como una forma poética de diecinueve versos?",
+      "pregunta": "¿En qué serie de espionaje la asesina Villanelle, que se llama como una forma poética de 19 versos, flirtea sin pudor con la agente que la persigue?",
       "respuesta": "Killing Eve",
       "nivel": "dificil",
-      "nota": "Villanelle: forma poética de 19 versos."
+      "nota": "picante"
     },
     {
       "pregunta": "¿Cómo se titula en inglés la serie española de atracos con máscaras de Dalí?",
