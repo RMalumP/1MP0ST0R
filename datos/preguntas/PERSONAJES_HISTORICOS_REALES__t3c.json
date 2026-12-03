@@ -1,0 +1,300 @@
+{
+  "id": "PERSONAJES_HISTORICOS_REALES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué emperador francés pidió por carta a Josefina que no se lavara antes de su regreso en tres días?",
+      "respuesta": "Napoleón Bonaparte",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué conquistador puso el nombre de su caballo, Bucéfalo, a una ciudad que fundó en la India?",
+      "respuesta": "Alejandro Magno",
+      "nivel": "facil",
+      "nota": "Bucefalia, junto al río Hidaspes."
+    },
+    {
+      "pregunta": "¿Qué escultor renacentista grabó su nombre en la banda que cruza el pecho de la Virgen de su Piedad, tras oír que la atribuían a otro?",
+      "respuesta": "Miguel Ángel",
+      "nivel": "medio",
+      "nota": "Única obra que firmó; basílica de San Pedro, Vaticano."
+    },
+    {
+      "pregunta": "¿Qué dramaturgo inglés dejó a su mujer en el testamento la «segunda mejor cama»?",
+      "respuesta": "William Shakespeare",
+      "nivel": "dificil",
+      "nota": "Testamento de 1616, a Anne Hathaway."
+    },
+    {
+      "pregunta": "¿Qué compositor barroco alemán tuvo unos veinte hijos entre sus dos matrimonios?",
+      "respuesta": "Johann Sebastian Bach",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué filósofo alemán se derrumbó en Turín abrazando a un caballo que estaban azotando?",
+      "respuesta": "Friedrich Nietzsche",
+      "nivel": "facil",
+      "nota": "Enero de 1889, en Turín."
+    },
+    {
+      "pregunta": "¿Qué filósofo griego debe su apodo a sus anchas espaldas, según Diógenes Laercio?",
+      "respuesta": "Platón",
+      "nivel": "dificil",
+      "nota": "Su nombre original era Arístocles."
+    },
+    {
+      "pregunta": "¿Qué filósofo griego abandonó Atenas para que los atenienses no pecaran dos veces contra la filosofía?",
+      "respuesta": "Aristóteles",
+      "nivel": "medio",
+      "nota": "Se refugió en Calcis en 323 a. C."
+    },
+    {
+      "pregunta": "¿Qué filósofo ateniense, al saber que el oráculo de Delfos lo llamaba el más sabio, dijo que no sabía nada?",
+      "respuesta": "Sócrates",
+      "nivel": "facil",
+      "nota": "Relatado en la Apología de Platón."
+    },
+    {
+      "pregunta": "¿Qué sabio chino escribió que la madera podrida no se puede tallar?",
+      "respuesta": "Confucio",
+      "nivel": "dificil",
+      "nota": "Analectas 5.10, sobre Zai Yu."
+    },
+    {
+      "pregunta": "¿Qué futuro líder indio fue echado de un tren de Sudáfrica por viajar en primera clase con billete?",
+      "respuesta": "Mahatma Gandhi",
+      "nivel": "dificil",
+      "nota": "Pietermaritzburg, 1893."
+    },
+    {
+      "pregunta": "¿Qué activista estadounidense fue el más joven en recibir el Nobel de la Paz, con 35 años?",
+      "respuesta": "Martin Luther King Jr.",
+      "nivel": "medio",
+      "nota": "Premio concedido en 1964."
+    },
+    {
+      "pregunta": "¿Qué primer ministro británico ganó el Nobel de Literatura en 1953 por su oratoria y sus escritos históricos?",
+      "respuesta": "Winston Churchill",
+      "nivel": "medio",
+      "nota": "Nobel de Literatura 1953."
+    },
+    {
+      "pregunta": "¿Qué presidente de EE. UU. fue el único con una patente, por un sistema para elevar barcos varados?",
+      "respuesta": "Abraham Lincoln",
+      "nivel": "dificil",
+      "nota": "Patente nº 6469, de 1849."
+    },
+    {
+      "pregunta": "¿Qué navegante fue devuelto a España encadenado en 1500, tras las denuncias de Francisco de Bobadilla?",
+      "respuesta": "Cristóbal Colón",
+      "nivel": "medio",
+      "nota": "Bobadilla lo envió de vuelta en 1500."
+    },
+    {
+      "pregunta": "¿Qué viajero veneciano dictó sus memorias mientras estaba preso en Génova?",
+      "respuesta": "Marco Polo",
+      "nivel": "dificil",
+      "nota": "Dictado a Rustichello de Pisa, hacia 1298."
+    },
+    {
+      "pregunta": "¿Qué conquistador del Perú cuidó cerdos de joven en su Extremadura natal?",
+      "respuesta": "Francisco Pizarro",
+      "nivel": "facil",
+      "nota": "Nacido en Trujillo (Cáceres)."
+    },
+    {
+      "pregunta": "¿Qué emperador guardaba tablillas bajo la almohada para practicar la escritura, según su biógrafo Eginardo?",
+      "respuesta": "Carlomagno",
+      "nivel": "dificil",
+      "nota": "Vida de Carlomagno, de Eginardo."
+    },
+    {
+      "pregunta": "¿Qué rey francés bailó de joven el papel del Sol en un ballet de la corte?",
+      "respuesta": "Luis XIV de Francia",
+      "nivel": "facil",
+      "nota": "Ballet de la Nuit, 1653."
+    },
+    {
+      "pregunta": "¿Qué reina francesa tenía en Versalles una aldea de mentira con granja y lechería para jugar a ser campesina?",
+      "respuesta": "María Antonieta",
+      "nivel": "facil",
+      "nota": "Hameau de la Reine, Versalles."
+    },
+    {
+      "pregunta": "¿Qué revolucionario mexicano firmó un contrato exclusivo para filmar su campaña con una productora estadounidense?",
+      "respuesta": "Pancho Villa",
+      "nivel": "medio",
+      "nota": "Mutual Film, 1914."
+    },
+    {
+      "pregunta": "¿Qué médico argentino, con asma, recorrió Sudamérica en moto con un amigo a los 23 años?",
+      "respuesta": "Che Guevara",
+      "nivel": "facil",
+      "nota": "Viaje de 1951-1952 con Alberto Granado."
+    },
+    {
+      "pregunta": "¿Qué líder bolchevique tiene el cerebro conservado y estudiado en un instituto de Moscú?",
+      "respuesta": "Vladimir Lenin",
+      "nivel": "dificil",
+      "nota": "Instituto del Cerebro de Moscú."
+    },
+    {
+      "pregunta": "¿Qué dictador soviético tenía el apodo revolucionario de «Koba»?",
+      "respuesta": "Iósif Stalin",
+      "nivel": "medio",
+      "nota": "Apodo tomado de un bandido de novela georgiana."
+    },
+    {
+      "pregunta": "¿Qué dictador fue rechazado dos veces por la Academia de Bellas Artes de Viena?",
+      "respuesta": "Adolf Hitler",
+      "nivel": "medio",
+      "nota": "Admisiones fallidas en 1907 y 1908."
+    },
+    {
+      "pregunta": "¿Qué primera ministra británica trabajó como química en una empresa de alimentación, investigando helados?",
+      "respuesta": "Margaret Thatcher",
+      "nivel": "medio",
+      "nota": "Trabajó en J. Lyons & Co."
+    },
+    {
+      "pregunta": "¿Qué presidente de EE. UU. ganó un Pulitzer con un libro sobre senadores que arriesgaron su carrera por una causa?",
+      "respuesta": "John F. Kennedy",
+      "nivel": "dificil",
+      "nota": "Profiles in Courage, Pulitzer de 1957."
+    },
+    {
+      "pregunta": "¿Qué inventor serbio sentía, según sus biógrafos, pánico a las perlas?",
+      "respuesta": "Nikola Tesla",
+      "nivel": "dificil",
+      "nota": "Margaritofobia."
+    },
+    {
+      "pregunta": "¿Qué astrónomo polaco, según la tradición, vio la primera copia de su libro en su lecho de muerte?",
+      "respuesta": "Nicolás Copérnico",
+      "nivel": "dificil",
+      "nota": "De revolutionibus, 1543."
+    },
+    {
+      "pregunta": "¿Qué novelista inglés trabajó de niño pegando etiquetas en botes de betún?",
+      "respuesta": "Charles Dickens",
+      "nivel": "facil",
+      "nota": "Fábrica de betún de Warren, Londres."
+    },
+    {
+      "pregunta": "¿Qué novelista ruso sobrevivió en 1849 a un fusilamiento simulado, tras ser condenado a muerte?",
+      "respuesta": "Fiódor Dostoyevski",
+      "nivel": "dificil",
+      "nota": "Plaza Semiónovski, diciembre de 1849."
+    },
+    {
+      "pregunta": "¿Qué novelista inglesa publicó su primera obra firmada solo como «Una dama»?",
+      "respuesta": "Jane Austen",
+      "nivel": "dificil",
+      "nota": "Sentido y sensibilidad, 1811, «By a Lady»."
+    },
+    {
+      "pregunta": "¿Qué pintor malagueño tenía tantos nombres de pila que superan la veintena?",
+      "respuesta": "Pablo Picasso",
+      "nivel": "facil",
+      "nota": "Más de veinte nombres de bautismo."
+    },
+    {
+      "pregunta": "¿Qué pintor neerlandés vendió, según la versión más extendida, un solo cuadro en vida?",
+      "respuesta": "Vincent van Gogh",
+      "nivel": "dificil",
+      "nota": "Se suele citar «La viña roja»."
+    },
+    {
+      "pregunta": "¿Qué muralista mexicano vio cómo destruían su mural del Rockefeller Center por incluir el rostro de Lenin?",
+      "respuesta": "Diego Rivera",
+      "nivel": "medio",
+      "nota": "Mural destruido en 1934."
+    },
+    {
+      "pregunta": "¿Qué pintor surrealista paseaba por París con un ocelote atado con correa?",
+      "respuesta": "Salvador Dalí",
+      "nivel": "facil",
+      "nota": "El ocelote se llamaba Babou."
+    },
+    {
+      "pregunta": "¿Qué artista pop guardó unas seiscientas cajas con cartas, facturas y objetos cotidianos, a las que llamó cápsulas del tiempo?",
+      "respuesta": "Andy Warhol",
+      "nivel": "dificil",
+      "nota": "610 cajas (Time Capsules)."
+    },
+    {
+      "pregunta": "¿Qué cómico británico se quedó sin permiso para volver a EE. UU. en 1952, por sospechas políticas?",
+      "respuesta": "Charlie Chaplin",
+      "nivel": "medio",
+      "nota": "Permiso revocado mientras viajaba a Londres."
+    },
+    {
+      "pregunta": "¿Qué actriz dijo que, para irse a la cama, lo único que llevaba puesto era Chanel nº 5?",
+      "respuesta": "Marilyn Monroe",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué escritor español perdió el uso de la mano izquierda en la batalla de Lepanto?",
+      "respuesta": "Cervantes",
+      "nivel": "medio",
+      "nota": "Batalla de Lepanto, 1571."
+    },
+    {
+      "pregunta": "¿Qué físico británico prestó su voz sintetizada a una canción de Pink Floyd?",
+      "respuesta": "Stephen Hawking",
+      "nivel": "medio",
+      "nota": "«Keep Talking», 1994 (The Division Bell)."
+    },
+    {
+      "pregunta": "¿Qué rey de España prohibió las capas largas y los sombreros de ala ancha, lo que acabó en motín en Madrid?",
+      "respuesta": "Carlos III",
+      "palabra": "Carlos III (Rey de España)",
+      "nivel": "facil",
+      "nota": "Motín de Esquilache, 1766."
+    },
+    {
+      "pregunta": "¿Qué padre del psicoanálisis fumaba unos veinte puros al día?",
+      "respuesta": "Sigmund Freud",
+      "nivel": "facil",
+      "nota": "Le diagnosticaron cáncer de mandíbula en 1923."
+    },
+    {
+      "pregunta": "¿Qué pensador alemán dirigió en Manchester la fábrica textil de su familia mientras escribía con Marx?",
+      "respuesta": "Friedrich Engels",
+      "nivel": "medio",
+      "nota": "Empresa Ermen & Engels."
+    },
+    {
+      "pregunta": "¿Qué psiquiatra suizo construyó una torre de piedra a orillas del lago de Zúrich y tallaba en sus muros?",
+      "respuesta": "Carl Jung",
+      "nivel": "medio",
+      "nota": "Torre de Bollingen, desde 1923."
+    },
+    {
+      "pregunta": "¿Qué faraón tuvo, según se calcula, unos cien hijos y mandó tallar su nombre en templos por todo Egipto?",
+      "respuesta": "Ramsés II",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué rey de Babilonia mandó grabar en una estela un código de 282 leyes?",
+      "respuesta": "Hammurabi",
+      "nivel": "dificil",
+      "nota": "Estela de basalto, hacia 1750 a. C."
+    },
+    {
+      "pregunta": "¿Qué líder bíblico se quejó de que tenía la boca pesada y la lengua torpe?",
+      "respuesta": "Moisés",
+      "nivel": "facil",
+      "nota": "Éxodo 4,10."
+    },
+    {
+      "pregunta": "¿Qué médico griego creía que la salud dependía del equilibrio de cuatro humores corporales?",
+      "respuesta": "Hipócrates",
+      "nivel": "medio",
+      "nota": "Teoría humoral, atribuida a la escuela hipocrática."
+    }
+  ]
+}
