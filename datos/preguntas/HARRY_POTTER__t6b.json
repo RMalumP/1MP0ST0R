@@ -97,10 +97,10 @@
       "nota": "El cáliz de fuego: Ollivander lo dice al pesar las varitas."
     },
     {
-      "pregunta": "¿Qué deporte de escobas registró un partido que duró tres meses en 1473?",
+      "pregunta": "¿En qué deporte de escobas se cometieron, en un solo Mundial de 1473, las setecientas faltas conocidas del reglamento?",
       "respuesta": "Quidditch",
       "nivel": "medio",
-      "nota": "Quidditch a través de los tiempos."
+      "nota": "Quidditch a través de los tiempos: final de 1473, Transilvania contra Flandes"
     },
     {
       "pregunta": "¿Qué criatura de sangre plateada te mantiene con vida, pero maldito, si la bebes?",
@@ -163,12 +163,6 @@
       "pregunta": "¿Qué profesor engreído ganó cinco veces el premio a la sonrisa más encantadora de la revista «Corazón de Bruja»?",
       "respuesta": "Gilderoy Lockhart",
       "nivel": "facil",
-      "nota": "picante"
-    },
-    {
-      "pregunta": "¿Qué auror de pelo rosa chicle vio cómo su patronus pasaba a ser un lobo por amor a Lupin?",
-      "respuesta": "Nymphadora Tonks",
-      "nivel": "dificil",
       "nota": "picante"
     },
     {
