@@ -2,184 +2,184 @@
   "id": "DOCTOR_WHO",
   "preguntas": [
     {
-      "pregunta": "¿Qué Doctor conducía un coche amarillo llamado Bessie, con el que recorría la campiña inglesa?",
+      "pregunta": "¿Qué Doctor, desterrado en la Tierra, se desplazaba en un descapotable amarillo llamado Bessie en vez de en su nave?",
       "respuesta": "Tercer Doctor",
       "nivel": "medio",
-      "nota": "Jon Pertwee; Bessie era un roadster amarillo."
+      "nota": "Jon Pertwee; Bessie, roadster Edwardian amarillo."
     },
     {
-      "pregunta": "¿Qué Doctor repartía caramelos de gominola con forma de bebé y llevaba una bufanda interminable?",
+      "pregunta": "¿Qué Doctor ofrecía gominolas con forma de bebé hasta a sus enemigos, con una bufanda tan larga que daba para tropezar con ella?",
       "respuesta": "Cuarto Doctor",
       "nivel": "facil",
-      "nota": "Tom Baker; los «jelly babies» eran su debilidad."
+      "nota": "Tom Baker; le ofrece un «jelly baby» incluso a Davros."
     },
     {
-      "pregunta": "¿Qué Doctor había interpretado antes al veterinario Tristan Farnon en la serie «Todas las criaturas grandes y pequeñas»?",
+      "pregunta": "¿Qué Doctor interpretó antes al veterinario Tristan Farnon, más aficionado a ligar que a curar vacas, en «Todas las criaturas grandes y pequeñas»?",
       "respuesta": "Quinto Doctor",
       "nivel": "dificil",
-      "nota": "Peter Davison interpretó a Tristan Farnon."
+      "nota": "Peter Davison; Tristan Farnon."
     },
     {
-      "pregunta": "¿Qué Doctor, antes de ser famoso, se ganaba la vida como mago y payaso de fiestas infantiles?",
+      "pregunta": "¿Qué Doctor, antes de serlo, metía un hurón en sus pantalones como número cómico en espectáculos callejeros y teatrales?",
       "respuesta": "Séptimo Doctor",
       "nivel": "medio",
-      "nota": "Sylvester McCoy."
+      "nota": "picante"
     },
     {
-      "pregunta": "¿Qué Doctor, de 26 años al ser elegido, fue el más joven de su historia hasta esa fecha?",
+      "pregunta": "¿Qué Doctor, elegido con solo 26 años, es el más joven de la historia y proclamó que las pajaritas son geniales?",
       "respuesta": "Undécimo Doctor",
       "nivel": "dificil",
-      "nota": "Matt Smith."
+      "nota": "Matt Smith, anunciado en 2009 con 26 años."
     },
     {
-      "pregunta": "¿Qué Doctor fue la primera mujer en interpretar al personaje, en 2018?",
+      "pregunta": "¿Qué Doctor rompió en 2018 una tradición de 55 años y se convirtió en la primera mujer en el papel?",
       "respuesta": "Decimotercer Doctor",
       "nivel": "facil",
       "nota": "Jodie Whittaker."
     },
     {
-      "pregunta": "¿Qué Doctor solía gritar «¡Allons-y!» al empezar una nueva aventura?",
+      "pregunta": "¿Qué Doctor tomó prestado del francés el grito de «¡Allons-y!» para lanzarse a cada aventura?",
       "respuesta": "Décimo Doctor",
       "nivel": "facil",
       "nota": "David Tennant."
     },
     {
-      "pregunta": "¿Qué jovencita viajaba en la TARDIS como nieta del Primer Doctor y acabó quedándose a vivir en la Tierra del siglo XXII?",
+      "pregunta": "¿Qué nieta del Primer Doctor se quedó en la Tierra del año 2164 porque su abuelo, por su bien, la dejó fuera y cerró la puerta de la TARDIS?",
       "respuesta": "Susan Foreman",
       "nivel": "medio",
-      "nota": "The Dalek Invasion of Earth (2164)."
+      "nota": "The Dalek Invasion of Earth: él la deja y cierra la puerta."
     },
     {
-      "pregunta": "¿Qué dependienta londinense trabajaba en los grandes almacenes Henrik's antes de viajar con el Doctor?",
+      "pregunta": "¿Qué dependienta de los almacenes Henrik's conoció al Doctor cuando los maniquíes del sótano cobraron vida?",
       "respuesta": "Rose Tyler",
       "nivel": "facil",
-      "nota": "Henrik's es su trabajo en la primera temporada moderna."
+      "nota": "Rose (2005): los autones; Henrik's."
     },
     {
-      "pregunta": "¿Qué arqueóloga, esposa del Doctor, nació con el nombre de Melody Pond?",
+      "pregunta": "¿Qué arqueóloga, esposa del Doctor, nació como Melody Pond y lleva un diario con citas que él aún no ha vivido?",
       "respuesta": "River Song",
       "nivel": "medio",
       "nota": "Hija de Amy Pond y Rory Williams."
     },
     {
-      "pregunta": "¿Qué aprendiz de soldador, compañero del Decimotercer Doctor, tiene dispraxia, un trastorno de la coordinación motora?",
+      "pregunta": "¿Qué compañero del Decimotercer Doctor, con dispraxia (un trastorno de la coordinación), pasa su primera aventura intentando aprender a montar en bici?",
       "respuesta": "Ryan Sinclair",
       "nivel": "medio",
-      "nota": "La serie lo presenta con naturalidad."
+      "nota": "Ryan tiene dispraxia, tratada con naturalidad."
     },
     {
-      "pregunta": "¿Qué enfermero de Leadworth, guardián romano de la Pandorica durante dos mil años, murió y regresó una y otra vez?",
+      "pregunta": "¿Qué enfermero apodado «el Último Centurión», convertido en autón romano, hizo guardia casi 2.000 años junto a la Pandórica y ni así pidió una baja?",
       "respuesta": "Rory Williams",
-      "nivel": "facil",
-      "nota": "Conocido como el Último Centurión."
+      "nivel": "medio",
+      "nota": "Casi 2.000 años custodiando la Pandórica."
     },
     {
-      "pregunta": "¿Qué agente inmortal de Torchwood coquetea con cualquier cosa que se mueve, desde la Londres de 1941?",
+      "pregunta": "¿Qué capitán inmortal, que flirtea con humanos, alienígenas y casi cualquier cosa que se mueva, conoció al Doctor en el Londres de 1941?",
       "respuesta": "Capitán Jack Harkness",
       "nivel": "medio",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué fuerza militar internacional, dirigida por el Brigadier Lethbridge-Stewart, combate amenazas alienígenas en la Tierra?",
+      "pregunta": "¿Qué organización militar, que pasó de ser «de las Naciones Unidas» a «Unificada», combate amenazas alienígenas bajo las órdenes de un brigadier?",
       "respuesta": "Unidad",
       "nivel": "medio",
-      "nota": "UNIT: United Nations Intelligence Taskforce."
+      "nota": "UNIT: United Nations Intelligence Taskforce, luego Unified Intelligence Taskforce."
     },
     {
-      "pregunta": "¿Qué nave del Doctor, con forma de cabina policial, es la sigla de «Time And Relative Dimension In Space»?",
+      "pregunta": "¿Qué nave, cuyas siglas bautizó su nieta Susan, se quedó atascada con forma de cabina de policía y es más grande por dentro?",
       "respuesta": "TARDIS",
       "nivel": "facil",
-      "nota": "Time And Relative Dimension In Space."
+      "nota": "Circuito camaleón averiado; «Time And Relative Dimension In Space»."
     },
     {
-      "pregunta": "¿Qué perro robot de Tom Baker tiene un nombre que suena a «canine»?",
+      "pregunta": "¿Qué perro robot, con un láser en el hocico y un nombre que suena a «canine», ladra poco y dispara mucho?",
       "respuesta": "K-9",
       "nivel": "facil",
-      "nota": "Juego de palabras: K9 suena a «canine»."
+      "nota": "K9 suena a «canine»; debuta en 1977."
     },
     {
-      "pregunta": "¿En qué planeta yacen las tumbas congeladas de los Cybermen, escenario de una historia de 1967?",
+      "pregunta": "¿En qué planeta dormían la siesta, durante siglos y en tumbas heladas, los Cybermen de una historia de 1967?",
       "respuesta": "Telos",
       "nivel": "medio",
-      "nota": "The Tomb of the Cybermen."
+      "nota": "The Tomb of the Cybermen (1967)."
     },
     {
-      "pregunta": "¿Qué planeta gemelo de la Tierra, escondido al otro lado del Sol, fue el origen de los Cybermen en 1966?",
+      "pregunta": "¿Qué «gemelo» perdido de la Tierra, de donde salieron los Cybermen, reapareció en 1966 chupando la energía de nuestro mundo?",
       "respuesta": "Mondas",
       "nivel": "dificil",
-      "nota": "The Tenth Planet."
+      "nota": "The Tenth Planet (1966)."
     },
     {
-      "pregunta": "¿En qué planeta acaba el Quinto Doctor regenerándose tras intoxicarse con una sustancia llamada Spectrox?",
+      "pregunta": "¿En qué planeta se regeneró el Quinto Doctor, tras envenenarse con spectrox, cuyo remedio era leche de murciélago de la reina?",
       "respuesta": "Androzani",
       "nivel": "dificil",
-      "nota": "The Caves of Androzani (1984)."
+      "nota": "The Caves of Androzani (1984); Androzani Minor."
     },
     {
-      "pregunta": "¿Qué mutantes con forma de cilindro y ventosa, creados por Terry Nation en 1963, gritan «¡Exterminad!»?",
+      "pregunta": "¿Qué mutantes, dentro de una carcasa que diseñó Raymond Cusick (dicen que inspirado en un pimentero), gritan «¡Exterminad!»?",
       "respuesta": "Los Daleks",
       "nivel": "facil",
-      "nota": "Diseño de Raymond Cusick."
+      "nota": "Creados por Terry Nation en 1963."
     },
     {
-      "pregunta": "¿Qué humanos reconstruidos con piezas metálicas, que casi no sienten emociones, debutaron en 1966?",
+      "pregunta": "¿Qué enemigos metálicos, que cambiaron sus órganos por piezas y ya ni ligan ni se sonrojan, llevaban la cara tapada con tela en su debut?",
       "respuesta": "Los Cybermen",
       "nivel": "medio",
-      "nota": "The Tenth Planet."
+      "nota": "picante"
     },
     {
-      "pregunta": "¿Qué raza reptiliana, que habitaba la Tierra mucho antes que nosotros, dio nombre a un periodo geológico?",
+      "pregunta": "¿Qué reptiles inteligentes, bautizados con el nombre de un periodo geológico que el propio Doctor admite que no les corresponde, despertaron tras hibernar?",
       "respuesta": "Los Silurianos",
       "nivel": "medio",
-      "nota": "El nombre viene del periodo Silúrico."
+      "nota": "Doctor Who and the Silurians (1970): «misnomer»."
     },
     {
-      "pregunta": "¿Qué cambiaformas se escondieron en el lago Ness en una historia de 1975 protagonizada por Tom Baker?",
+      "pregunta": "¿Qué cambiaformas, que ocultaban su nave bajo el lago Ness con un monstruo de mascota, aparecieron en una historia de 1975 con Tom Baker?",
       "respuesta": "Los Zygons",
       "nivel": "dificil",
-      "nota": "Terror of the Zygons (1975)."
+      "nota": "Terror of the Zygons (1975); el Skarasen."
     },
     {
-      "pregunta": "¿Qué policías alienígenas con cabeza de rinoceronte aparecieron en 2007 en la serie moderna?",
+      "pregunta": "¿Qué policías intergalácticos con cabeza de rinoceronte trasladaron un hospital entero a la Luna en 2007?",
       "respuesta": "Los Judoon",
-      "nivel": "facil",
-      "nota": "Primera aparición en «Smith and Jones»."
+      "nivel": "medio",
+      "nota": "«Smith and Jones» (2007)."
     },
     {
-      "pregunta": "¿Qué criaturas hechas de grasa humana se fabricaban como adorables «bebés» en una empresa de 2008?",
+      "pregunta": "¿Qué criaturas, fabricadas con grasa humana y vendidas como adorables «bebés» por una empresa de adelgazamiento, aparecieron en 2008?",
       "respuesta": "Los Adipose",
       "nivel": "facil",
-      "nota": "Adipose Industries."
+      "nota": "Adipose Industries; «Partners in Crime»."
     },
     {
-      "pregunta": "¿Qué cangrejos gigantes protagonizan una historia de 1967 de la serie clásica?",
+      "pregunta": "¿Qué cangrejos gigantes, que tenían a una colonia humana hipnotizada con eslóganes alegres, aparecen en una historia de 1967 con los episodios originales perdidos?",
       "respuesta": "Los Macra",
       "nivel": "dificil",
       "nota": "The Macra Terror (1967)."
     },
     {
-      "pregunta": "¿Qué guerreros clónicos, con un parche en el cuello para respirar, debutaron en 1974?",
+      "pregunta": "¿Qué guerreros clónicos con cabeza de patata tienen su punto débil en un orificio de la nuca, por el que se «alimentan», y debutaron en 1973-74?",
       "respuesta": "Los Sontaranes",
       "nivel": "dificil",
-      "nota": "The Time Warrior (1974)."
+      "nota": "Probic vent; debut en The Time Warrior (1973-74)."
     },
     {
-      "pregunta": "¿Qué archienemigo del Doctor, regenerado en mujer en la era moderna, responde al nombre de Missy?",
+      "pregunta": "¿Qué archienemigo del Doctor se regeneró en mujer y pasó a llamarse Missy, diminutivo de «Mistress» (maldad con encanto)?",
       "respuesta": "El Amo",
       "nivel": "dificil",
-      "nota": "Michelle Gomez."
+      "nota": "Michelle Gomez, 2014."
     },
     {
-      "pregunta": "¿Qué proceso, que apareció por primera vez en 1966 cuando el Primer Doctor se transformó en otro, permite a los Señores del Tiempo cambiar de cuerpo?",
+      "pregunta": "¿Qué truco, que en 1966 aún no tenía nombre y se bautizó como tal en 1974, permite a los Señores del Tiempo cambiar de cuerpo en lugar de morirse?",
       "respuesta": "Regeneración",
       "nivel": "dificil",
-      "nota": "The Tenth Planet (1966)."
+      "nota": "Primera vez en The Tenth Planet (1966); término en Planet of the Spiders (1974)."
     },
     {
-      "pregunta": "¿Qué planeta natal de los Señores del Tiempo quedó oculto en un universo de bolsillo durante la Guerra del Tiempo?",
+      "pregunta": "¿Qué planeta, que los Doctores escondieron en un cuadro dentro de un universo de bolsillo, se salvó de la Guerra del Tiempo en 2013?",
       "respuesta": "Gallifrey",
       "nivel": "dificil",
-      "nota": "Se reveló en «El día del Doctor» (2013)."
+      "nota": "«El día del Doctor» (2013)."
     }
   ]
 }
