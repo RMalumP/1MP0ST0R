@@ -2,21 +2,22 @@
   "id": "PERSONAJES_PELICULAS_SERIES",
   "preguntas": [
     {
-      "pregunta": "¿Qué arqueólogo de cine debe su nombre a un perro malamute que tenía George Lucas, llamado como un estado de EE. UU.?",
+      "pregunta": "¿Qué arqueólogo de cine debe su nombre al peludo copiloto de George Lucas, un perro malamute que también inspiró a Chewbacca?",
       "respuesta": "Indiana Jones",
-      "nivel": "dificil"
+      "nivel": "dificil",
+      "nota": "El malamute de Lucas se llamaba Indiana."
     },
     {
-      "pregunta": "¿Qué contrabandista de la galaxia disparaba primero a Greedo en la versión original de 1977, hasta que Lucas retocó la escena en 1997?",
+      "pregunta": "¿Qué contrabandista pasó de disparar primero a Greedo en 1977 a recibir un disparo fallido de este en la edición especial de 1997?",
       "respuesta": "Han Solo",
       "nivel": "medio",
-      "nota": "En la edición especial de 1997, Greedo dispara primero."
+      "nota": "En 1977 Han dispara sin que Greedo lo haga; en 1997 Greedo dispara primero y falla."
     },
     {
-      "pregunta": "¿Qué oficial de la nave Nostromo tiene un gato naranja llamado Jones que sobrevive hasta el final de Alien?",
+      "pregunta": "¿Qué oficial de la Nostromo arriesga el pellejo por rescatar al gato Jones, con el monstruo suelto por la nave?",
       "respuesta": "Ellen Ripley",
       "nivel": "facil",
-      "nota": "El gato sale con Ripley en la lanzadera."
+      "nota": "Jones es el gato de la nave; sale con Ripley en la lanzadera."
     },
     {
       "pregunta": "¿Qué asesino de Halloween llevaba una máscara que era en origen la de un capitán de la Enterprise, pintada de blanco?",
@@ -37,40 +38,40 @@
       "nota": "Segunda película (1981). La máscara de hockey llegó en la tercera (1982)."
     },
     {
-      "pregunta": "¿Qué patriarca mafioso de cine tenía el rostro hinchado porque su intérprete se metía algodón en las mejillas?",
+      "pregunta": "¿Qué patriarca mafioso consiguió el papel tras una prueba de cámara en la que su intérprete se rellenó las mejillas de algodón para parecer un bulldog?",
       "respuesta": "Don Vito Corleone",
       "nivel": "medio",
-      "nota": "Marlon Brando usó algodón en las mejillas para cambiar su aspecto."
+      "nota": "Brando usó algodón en la prueba; en la película, una prótesis dental."
     },
     {
-      "pregunta": "¿Qué heredero de una familia mafiosa neoyorquina estuvo a punto de ir a otro actor, porque la productora no quería a Al Pacino?",
+      "pregunta": "¿Qué heredero de una familia mafiosa neoyorquina estuvo a punto de ser de otro actor porque Paramount prefería a Redford o a Ryan O'Neal antes que a Al Pacino?",
       "respuesta": "Michael Corleone",
       "nivel": "dificil",
       "nota": "Paramount se opuso a Pacino; Coppola lo impuso."
     },
     {
-      "pregunta": "¿Qué héroe escocés de Mel Gibson luce falda en la pantalla, algo que seguramente no existía en su época?",
+      "pregunta": "¿Qué héroe escocés que Mel Gibson pintó de azul y vistió con falda murió siglos antes de que existiera el kilt?",
       "respuesta": "William Wallace",
       "nivel": "facil",
-      "nota": "El kilt moderno no existía en el siglo XIII; Wallace murió en 1305."
+      "nota": "Wallace murió en 1305; el kilt es posterior (siglos XVI-XVII)."
     },
     {
-      "pregunta": "¿Qué delincuente de Kubrick canta «Cantando bajo la lluvia» mientras golpea a un escritor en su casa?",
+      "pregunta": "¿Qué protagonista de Kubrick, con los ojos abiertos a la fuerza ante una pantalla, le costó a su actor un arañazo real en la córnea?",
       "respuesta": "Alex DeLarge",
-      "nivel": "medio",
-      "nota": "Canta «Singin' in the Rain» durante la agresión."
+      "nivel": "dificil",
+      "nota": "Malcolm McDowell se arañó la córnea rodando la escena del tratamiento Ludovico."
     },
     {
-      "pregunta": "¿Qué personaje de Kubrick, al romper una puerta a hachazos, imita la frase de un famoso presentador de televisión?",
+      "pregunta": "¿Qué personaje, al abrir una puerta a hachazos, soltó una frase improvisada de un presentador de televisión famoso?",
       "respuesta": "Jack Torrance",
-      "nivel": "medio",
+      "nivel": "dificil",
       "nota": "«Aquí está Johnny», como Johnny Carson; improvisación de Nicholson."
     },
     {
-      "pregunta": "¿Qué protagonista de un libro infantil es el de una historia que doce editoriales rechazaron antes de publicarse?",
+      "pregunta": "¿Qué joven mago, rechazado por doce editoriales, triunfó cuando la hija de ocho años de un editor leyó el primer capítulo y pidió más?",
       "respuesta": "Harry Potter",
       "nivel": "facil",
-      "nota": "Bloomsbury la publicó; la hija de 8 años del presidente pidió más."
+      "nota": "Alice Newton, 8 años, hija del presidente de Bloomsbury."
     },
     {
       "pregunta": "¿Qué villano mágico, nacido como Tom Marvolo Riddle, adoptó un nombre que sale de reordenar las letras de su nombre de nacimiento?",
@@ -97,16 +98,16 @@
       "nota": "Su nombre original es Sméagol."
     },
     {
-      "pregunta": "¿Qué detective famoso se asocia con una gorra de cazador que popularizaron las ilustraciones de Sidney Paget?",
+      "pregunta": "¿Qué detective nunca pronuncia en los libros su frase más famosa, «Elemental, querido Watson»?",
       "respuesta": "Sherlock Holmes",
-      "nivel": "facil",
-      "nota": "Las ilustraciones de Paget en The Strand la hicieron famosa."
+      "nivel": "medio",
+      "nota": "Dice «Elemental» y «mi querido Watson» por separado, nunca la frase entera."
     },
     {
-      "pregunta": "¿Qué espía de Ian Fleming debe su nombre a un ornitólogo autor de una guía sobre las aves de las Antillas?",
+      "pregunta": "¿Qué espía con licencia para matar y para conquistar debe su nombre a un ornitólogo autor de una guía de aves de las Antillas?",
       "respuesta": "James Bond",
       "nivel": "medio",
-      "nota": "Fleming tomó el nombre del ornitólogo, autor de «Birds of the West Indies»."
+      "nota": "picante"
     },
     {
       "pregunta": "¿Qué pirata de Disney se inspiró, según su intérprete, en un guitarrista de los Rolling Stones y en un zorrillo de dibujos?",
@@ -115,16 +116,16 @@
       "nota": "Johnny Depp: Keith Richards y Pepé Le Pew."
     },
     {
-      "pregunta": "¿Qué villano de Star Wars tiene la voz de un actor que no se acreditó en la película original de 1977?",
+      "pregunta": "¿Qué villano galáctico fue doblado por James Earl Jones, sin créditos en 1977, porque el actor bajo el casco tenía acento de granjero de Bristol?",
       "respuesta": "Darth Vader",
       "nivel": "facil",
-      "nota": "La voz es de James Earl Jones."
+      "nota": "David Prowse, apodado «Darth Farmer»; Jones no salió acreditado en 1977."
     },
     {
-      "pregunta": "¿Qué boxeador de cine, famoso por beberse huevos crudos, se inspiró en un púgil que aguantó 15 asaltos ante Ali?",
+      "pregunta": "¿Qué boxeador de cine, famoso por beberse huevos crudos, se inspiró en parte en un púgil que llegó hasta el asalto 15 ante Ali?",
       "respuesta": "Rocky Balboa",
       "nivel": "medio",
-      "nota": "picante"
+      "nota": "Chuck Wepner, 1975; Stallone vio el combate."
     },
     {
       "pregunta": "¿Qué policía de un rascacielos de Los Ángeles se inspira en una novela de 1979 de Roderick Thorp titulada «Nothing Lasts Forever»?",
@@ -147,29 +148,29 @@
     {
       "pregunta": "¿Qué protagonista de Brad Pitt nace con aspecto de anciano y rejuvenece con los años, idea de un cuento de F. Scott Fitzgerald?",
       "respuesta": "Benjamin Button",
-      "nivel": "medio",
+      "nivel": "dificil",
       "nota": "El cuento es de 1922."
     },
     {
-      "pregunta": "¿Qué ogro verde nació en un libro infantil de William Steig publicado en 1990?",
+      "pregunta": "¿Qué ogro verde, cuyo nombre viene de una palabra yidis que significa «miedo», nació en un libro infantil de 1990?",
       "respuesta": "Shrek",
       "nivel": "facil",
-      "nota": "Libro «Shrek!» (1990)."
+      "nota": "Libro «Shrek!» (1990) de William Steig; del yidis «shrek», susto."
     },
     {
-      "pregunta": "¿Qué villano de Nolan, interpretado por Heath Ledger, se encerró unas seis semanas en un hotel de Londres para prepararse?",
+      "pregunta": "¿Qué villano de Nolan se encerró, según contó su intérprete Heath Ledger, unas seis semanas en un hotel de Londres para prepararse?",
       "respuesta": "El Joker",
       "nivel": "medio",
       "nota": "Llevó un diario del personaje mientras se aislaba."
     },
     {
-      "pregunta": "¿Qué publicitario de Nueva York es en realidad un veterano que robó la identidad de un teniente muerto en Corea?",
+      "pregunta": "¿Qué publicitario de Madison Avenue, con fama de conquistador, es en realidad un veterano que robó la identidad de un teniente muerto en Corea?",
       "respuesta": "Don Draper",
       "nivel": "dificil",
-      "nota": "Su nombre real es Dick Whitman."
+      "nota": "picante"
     },
     {
-      "pregunta": "¿Qué columnista de Nueva York escribe cada semana sobre el sexo en la ciudad, y vive en la calle Perry número 66?",
+      "pregunta": "¿Qué columnista neoyorquina que escribe sobre el sexo en la ciudad tiene su portal de ficción en un edificio real de la calle Perry 66?",
       "respuesta": "Carrie Bradshaw",
       "nivel": "dificil",
       "nota": "picante"
@@ -193,10 +194,10 @@
       "nota": "Congelado el 31-12-1999; despierta en el año 3000."
     },
     {
-      "pregunta": "¿Qué sicario de Pulp Fiction recita un versículo de Ezequiel que no existe en la Biblia?",
+      "pregunta": "¿Qué sicario recita un «Ezequiel 25:17» casi todo inventado, inspirado en una película de Sonny Chiba?",
       "respuesta": "Jules Winnfield",
-      "nivel": "medio",
-      "nota": "El texto es una mezcla inventada por Tarantino."
+      "nivel": "dificil",
+      "nota": "Tarantino adaptó un texto de «The Bodyguard» (1976), con Sonny Chiba."
     }
   ]
 }
