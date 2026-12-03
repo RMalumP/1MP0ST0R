@@ -1113,6 +1113,7 @@ return !IMG_BLOCK_RE.test(check);
 }
 function isTrustedSrc(src) {
 return src.startsWith('https://upload.wikimedia.org') ||
+src.startsWith('https://thumb.wikimedia.org') ||   // miniaturas: Wikimedia las sirve desde aquí desde 2026
 src.startsWith('https://commons.wikimedia.org') ||
 src.startsWith('https://upload.wikipedia.org') ||
 src.startsWith('https://api.openverse.org/v1/images/');
