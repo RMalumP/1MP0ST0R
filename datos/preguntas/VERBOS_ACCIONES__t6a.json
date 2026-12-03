@@ -2,133 +2,133 @@
   "id": "VERBOS_ACCIONES",
   "preguntas": [
     {
-      "pregunta": "¿Qué acción, muy contagiosa, ya practican los fetos dentro del útero, mucho antes de ver la luz?",
+      "pregunta": "¿Qué acción, tan contagiosa que a veces te pasa solo con leerla, ya practican los fetos en el útero, sin haber visto una sola película aburrida?",
       "respuesta": "Bostezar",
       "nivel": "facil",
-      "nota": "Se ha observado en ecografías desde alrededor de la semana 11 de gestación."
+      "nota": "Se ha observado en ecografías desde alrededor de la semana 11 de gestación (Reissland, 2012)."
     },
     {
-      "pregunta": "¿Qué reflejo sufre una parte notable de la población al pasar de un sitio oscuro a la luz del sol?",
+      "pregunta": "¿Qué reflejo sufre entre el 18 % y el 35 % de la gente al salir de un sitio oscuro al sol, como si la luz les hiciera cosquillas en la nariz?",
       "respuesta": "Estornudar",
       "nivel": "facil",
-      "nota": "Síndrome ACHOO. Las estimaciones van del 17 % al 35 % según el estudio."
+      "nota": "Síndrome ACHOO (reflejo fótico del estornudo). Las estimaciones van del 18 % al 35 % según el estudio."
     },
     {
-      "pregunta": "¿Qué actividad tan humana comparten las ratas, que emiten chillidos ultrasónicos cuando les haces cosquillas?",
+      "pregunta": "¿Qué hacen las ratas, con chillidos ultrasónicos que casi ningún humano oye, cuando un investigador les hace cosquillas en la barriga?",
       "respuesta": "Reír",
       "nivel": "facil",
-      "nota": "Estudios de Jaak Panksepp sobre vocalizaciones de juego en ratas."
+      "nota": "picante"
     },
     {
-      "pregunta": "¿Qué es capaz de hacer una pulga, con un impulso de más de 100 veces su propia longitud?",
+      "pregunta": "¿Qué hace una pulga, con un impulso de unas 100 veces su propia longitud, sin pagar entrada en ningún circo?",
       "respuesta": "Saltar",
       "nivel": "facil",
-      "nota": "Dato aproximado: varía según la especie."
+      "nota": "Dato aproximado: varía según la especie; en pulgas de gato ronda las 100 veces su longitud."
     },
     {
-      "pregunta": "¿Qué hizo en 1926 la estadounidense Gertrude Ederle para ser la primera mujer en cruzar el Canal de la Mancha?",
+      "pregunta": "¿Qué hizo en 1926 la estadounidense Gertrude Ederle para ser la primera mujer en cruzar el Canal de la Mancha, y encima más rápido que los hombres hasta entonces?",
       "respuesta": "Nadar",
       "nivel": "facil",
       "nota": "Tardó unas 14 horas y media, batiendo el récord masculino de la travesía."
     },
     {
-      "pregunta": "¿Qué dejó de hacer durante 264 horas, en 1964, el adolescente Randy Gardner en un experimento?",
+      "pregunta": "¿Qué dejó de hacer el adolescente Randy Gardner durante 264 horas seguidas, entre 1963 y 1964, para un experimento de los de «no lo hagan en casa»?",
       "respuesta": "Dormir",
       "nivel": "facil",
-      "nota": "Once días sin dormir. Sigue citado como récord de privación voluntaria de sueño."
+      "nota": "Once días sin dormir. Se cita como récord de privación voluntaria de sueño documentada científicamente."
     },
     {
-      "pregunta": "¿Qué puede hacer un vencejo común durante meses seguidos sin posarse, según un estudio con geolocalizadores?",
+      "pregunta": "¿Qué puede hacer un vencejo común durante meses seguidos sin posarse, comiendo y hasta durmiendo sobre la marcha, según un estudio con geolocalizadores?",
       "respuesta": "Volar",
       "nivel": "facil",
-      "nota": "Hasta unos 200 días sin aterrizar, según el estudio con sensores en las aves."
+      "nota": "Hedenström et al., 2016: hasta unos 10 meses seguidos sin posarse fuera de la época de cría."
     },
     {
-      "pregunta": "¿Qué hicieron los astronautas del Apolo en la Luna que podría dejar huellas durante millones de años?",
+      "pregunta": "¿Qué hicieron los astronautas del Apolo en la Luna, con unas huellas que, sin viento ni lluvia, podrían durar millones de años?",
       "respuesta": "Caminar",
       "nivel": "facil",
-      "nota": "Sin viento ni lluvia, las huellas apenas se erosionan."
+      "nota": "Sin atmósfera, las huellas solo se erosionan por micrometeoritos; la cifra de millones de años es una estimación."
     },
     {
-      "pregunta": "¿Qué haces unas 20.000 veces al día gracias a unos pulmones con una superficie interior de unos 70 m²?",
+      "pregunta": "¿Qué haces unas 20.000 veces al día, sin pensarlo, con unos pulmones cuya superficie interior de alvéolos se suele comparar a un piso de unos 70 m²?",
       "respuesta": "Respirar",
       "nivel": "facil",
-      "nota": "Cifras habituales: unos 70 m² de alvéolos; algunas fuentes dan hasta 100 m²."
+      "nota": "Cifras habituales: unos 12-20 respiraciones por minuto (≈20.000 al día) y unos 70 m² de alvéolos; hay estimaciones de hasta 100 m² o más."
     },
     {
-      "pregunta": "¿Qué hacían sin parar en Estrasburgo, en 1518, cientos de personas durante semanas, hasta que algunas murieron de agotamiento?",
+      "pregunta": "¿Qué hacían sin parar en Estrasburgo, en 1518, cientos de personas durante días, hasta que según las crónicas algunas cayeron agotadas?",
       "respuesta": "Bailar",
       "nivel": "medio",
-      "nota": "La llamada epidemia de baile de 1518. La causa exacta sigue sin estar clara."
+      "nota": "La llamada epidemia de baile de 1518. La causa exacta sigue sin estar clara; el número de muertos es incierto."
     },
     {
-      "pregunta": "¿Qué acción impuso el médico Ignaz Semmelweis en el hospital de Viena en 1847 para frenar la fiebre puerperal?",
+      "pregunta": "¿Qué acción impuso el médico Ignaz Semmelweis a sus colegas del hospital de Viena en 1847, para espanto de unos médicos que no querían oír que sus manos mataban?",
       "respuesta": "Lavar",
       "nivel": "medio",
-      "nota": "Se refería a lavarse las manos con cloruro de cal."
+      "nota": "Se refería a lavarse las manos con solución de cloruro de cal antes de atender partos."
     },
     {
-      "pregunta": "¿Qué hace el agua en la cima del Everest, a unos 70 grados, por culpa de la baja presión del aire?",
+      "pregunta": "¿Qué hace el agua en la cima del Everest, a unos 70 grados, de modo que allí arriba el té sale tibio y decepcionante?",
       "respuesta": "Hervir",
       "nivel": "medio",
-      "nota": "A 8.849 metros, el agua hierve hacia los 70 °C."
+      "nota": "A 8.849 metros, el agua hierve hacia los 70-71 °C."
     },
     {
-      "pregunta": "¿Qué hacía Leonardo da Vinci de derecha a izquierda, en espejo, en sus cuadernos?",
+      "pregunta": "¿Qué hacía Leonardo da Vinci de derecha a izquierda, en espejo, en sus cuadernos, por lo que hay que leerlos con un espejo en la mano?",
       "respuesta": "Escribir",
       "nivel": "medio",
       "nota": "Escritura especular. Se debate si era por ser zurdo o por discreción."
     },
     {
-      "pregunta": "¿Qué hizo, según su propia anécdota, el químico Kekulé para ver la forma en anillo del benceno, con una serpiente que se mordía la cola?",
+      "pregunta": "¿Qué dijo el químico Kekulé que hizo ante la chimenea al ver una serpiente mordiéndose la cola, algo en lo que los freudianos encontrarían mucho que comentar?",
       "respuesta": "Soñar",
       "nivel": "medio",
-      "nota": "Kekulé lo contó en 1890; los historiadores matizan la anécdota."
+      "nota": "picante"
     },
     {
-      "pregunta": "¿Qué verbo viene del latín 'tripalium', un aparato de tortura formado por tres palos?",
+      "pregunta": "¿Qué verbo se suele relacionar con el 'tripalium', un aparato de tres palos que algunos dicen que era de tortura, aunque la etimología se discute?",
       "respuesta": "Trabajar",
       "nivel": "medio",
-      "nota": "Del latín tripaliare, derivado de tripalium."
+      "nota": "Tradicionalmente de tripaliare, derivado de tripalium; el origen como instrumento de tortura es discutido por los filólogos."
     },
     {
-      "pregunta": "¿Qué se hace con la cerilla de fricción que inventó el químico John Walker en 1826 y que nunca patentó?",
+      "pregunta": "¿Qué se hace con la cerilla de fricción que inventó el químico John Walker en 1826, y que, por generoso o por despistado, nunca patentó?",
       "respuesta": "Encender",
       "nivel": "medio",
       "nota": "Walker no la patentó; la vendió en Inglaterra como un producto más."
     },
     {
-      "pregunta": "¿Qué hace la bacteria E. coli, en condiciones ideales, cada veinte minutos aproximadamente?",
+      "pregunta": "¿Qué hace la bacteria E. coli cada veinte minutos en condiciones ideales, de modo que en un día sería una plaga bíblica?",
       "respuesta": "Dividir",
       "nivel": "medio",
-      "nota": "Tiempo de duplicación de unos 20 minutos en condiciones óptimas."
+      "nota": "Tiempo de duplicación de unos 20 minutos en condiciones óptimas de laboratorio; en la realidad, mucho más lento."
     },
     {
-      "pregunta": "¿Qué verbo viene de la palabra latina para 'piedrecita', porque los romanos contaban con ellas?",
+      "pregunta": "¿Qué verbo viene de la palabra latina para 'piedrecita', porque los romanos hacían las cuentas con ellas?",
       "respuesta": "Calcular",
       "nivel": "medio",
-      "nota": "Del latín calculus. Los romanos usaban piedrecitas en el ábaco."
+      "nota": "Del latín calculus, piedrecita usada para contar (como en el ábaco)."
     },
     {
-      "pregunta": "¿Qué hizo el médico Duncan MacDougall en 1907 con enfermos agonizantes para intentar medir el peso del alma?",
+      "pregunta": "¿Qué hizo el médico Duncan MacDougall en 1907 con enfermos agonizantes en una cama-balanza, para intentar medir el peso del alma?",
       "respuesta": "Pesar",
       "nivel": "dificil",
-      "nota": "Concluyó que el alma pesaba 21 gramos. Es pseudociencia."
+      "nota": "Concluyó que el alma pesaba 21 gramos con seis pacientes. Es pseudociencia."
     },
     {
-      "pregunta": "¿Qué verbo viene del latín 'cor', corazón, porque antiguamente se creía que la memoria estaba en el corazón?",
+      "pregunta": "¿Qué verbo viene del latín 'cor', corazón, porque antiguamente se creía que la memoria se guardaba en el pecho y no en la cabeza?",
       "respuesta": "Recordar",
       "nivel": "dificil",
       "nota": "Del latín recordari: re- más cor, cordis."
     },
     {
-      "pregunta": "¿Qué verbo viene de un latín que significaba 'sopesar', como hacía el comerciante en su balanza?",
+      "pregunta": "¿Qué verbo viene de un latín que significaba 'sopesar', como hacía el tendero con su balanza, y por eso pensar un poco cuesta dinero?",
       "respuesta": "Pensar",
       "nivel": "dificil",
-      "nota": "Del latín pensare, pesar algo."
+      "nota": "Del latín pensare, frecuentativo de pendere, pesar."
     },
     {
-      "pregunta": "¿Qué verbo viene del latín 'decidere', que significaba 'cortar'?",
+      "pregunta": "¿Qué verbo viene del latín 'decidere', que significaba 'cortar', como si cada vez que lo haces cogieras las tijeras?",
       "respuesta": "Decidir",
       "nivel": "dificil",
       "nota": "De de- más caedere, cortar. Decidir era, etimológicamente, cortar por lo sano."
@@ -137,25 +137,25 @@
       "pregunta": "¿Qué verbo comparte raíz latina con 'leer', porque ambos vienen de 'legere', que significaba escoger o recoger?",
       "respuesta": "Elegir",
       "nivel": "dificil",
-      "nota": "Elegir es e- más legere. Leer también viene de legere."
+      "nota": "Elegir es e- más legere. Leer también viene de legere (recoger con la vista)."
     },
     {
-      "pregunta": "¿Qué hizo Eddie Hall en 2016 para convertirse en el primer hombre en un peso muerto de 500 kilos?",
+      "pregunta": "¿Qué hizo en 2016 el británico Eddie Hall, apodado «La Bestia», para ser el primer hombre en lograr 500 kilos en peso muerto, y acabar con sangre en la nariz?",
       "respuesta": "Levantar",
       "nivel": "dificil",
-      "nota": "Peso muerto de 500 kg. Comprobar la fecha exacta antes de dar por buena la pregunta."
+      "nota": "9 de julio de 2016, Leeds: 500 kg en peso muerto. Tras el intento sufrió una hemorragia nasal."
     },
     {
-      "pregunta": "¿Qué acción se creía limitada a unas 7 veces con papel normal, hasta que una estudiante la logró 12 veces en 2002?",
+      "pregunta": "¿Qué acción se creía imposible de repetir más de 7 veces con una hoja de papel, hasta que en 2002 una estudiante la logró 12 veces con rollo de papel higiénico?",
       "respuesta": "Doblar",
       "nivel": "dificil",
-      "nota": "Britney Gallivan, 2002, con un rollo de papel de unos 1,2 km."
+      "nota": "Britney Gallivan, 2002, con unos 1,2 km de papel higiénico (12 dobleces). El 7 era el límite popular."
     },
     {
-      "pregunta": "¿Qué actividad practicaban hace al menos 45.500 años en Sulawesi, con un cerdo verrugoso como una de las primeras obras?",
+      "pregunta": "¿Qué actividad practicaban en Sulawesi hace al menos 45.500 años, con un cerdo verrugoso como protagonista, mucho antes de que existieran los museos?",
       "respuesta": "Pintar",
       "nivel": "dificil",
-      "nota": "Pintura rupestre de la cueva de Leang Tedongnge, datada en un estudio de 2024."
+      "nota": "Cerdo de Leang Tedongnge (≈45.500 años), publicado en 2021. El de 2024 es Leang Karampuang (≈51.200 años)."
     }
   ]
 }
