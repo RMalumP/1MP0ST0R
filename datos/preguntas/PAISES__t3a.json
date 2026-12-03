@@ -1,85 +1,156 @@
 {
   "id": "PAISES",
   "preguntas": [
-    {"pregunta": "¿Qué país asiático tiene algunas de las minas de lapislázuli más antiguas del mundo, en la provincia de Badajshán?", "respuesta": "Afganistán", "nivel": "medio", "nota": "Mina de Sar-e Sang."},
-    {"pregunta": "¿Qué país tuvo una ley con un nombre que ocupaba media línea, sobre el etiquetado de la carne de vacuno?", "respuesta": "Alemania", "nivel": "dificil", "nota": "Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz; derogada."},
-    {"pregunta": "¿Qué pequeño país pirenaico no tiene aeropuerto comercial ni ferrocarril?", "respuesta": "Andorra", "nivel": "medio", "nota": "Solo tiene helipuerto."},
-    {"pregunta": "¿Qué país de Oriente Medio no tuvo salas de cine comerciales hasta 2018?", "respuesta": "Arabia Saudita", "nivel": "medio", "nota": "Reabrieron los cines en abril de 2018."},
-    {"pregunta": "¿En qué país sudamericano se encuentra Ushuaia, la ciudad habitada más austral del mundo?", "respuesta": "Argentina", "nivel": "facil", "nota": "Provincia de Tierra del Fuego."},
-    {"pregunta": "¿Qué país tiene un pueblo a orillas de un lago, Hallstatt, que China copió entero en una réplica?", "respuesta": "Austria", "nivel": "medio", "nota": "Réplica en Huizhou, provincia de Guangdong."},
-    {"pregunta": "¿Qué país del Cáucaso se conoce como «tierra del fuego» por sus llamas naturales y sus pozos de petróleo?", "respuesta": "Azerbaiyán", "nivel": "medio", "nota": "picante"},
-    {"pregunta": "¿Qué país caribeño tiene unas 700 islas, un paraíso ideal para escapadas en pareja, aunque solo unas 30 están habitadas?", "respuesta": "Bahamas", "nivel": "facil", "nota": "picante"},
-    {"pregunta": "¿Qué país tiene como fruta nacional la yaca, el fruto más grande que crece en los árboles?", "respuesta": "Bangladés", "nivel": "facil", "nota": "La yaca es la fruta nacional."},
-    {"pregunta": "¿Qué país del golfo Pérsico tiene un árbol de unos 400 años que sobrevive en pleno desierto sin fuente de agua visible?", "respuesta": "Baréin", "nivel": "dificil", "nota": "Árbol de la Vida, en el desierto de Al-Hajar."},
-    {"pregunta": "¿Qué país batió el récord mundial de días sin gobierno, con 541, entre 2010 y 2011?", "respuesta": "Bélgica", "nivel": "dificil", "nota": "541 días sin gobierno federal."},
-    {"pregunta": "¿Qué país centroamericano es el único en el que el inglés es idioma oficial?", "respuesta": "Belice", "nivel": "medio", "nota": "Antigua colonia británica."},
-    {"pregunta": "¿Qué país africano, cuna del vudú, reconoció esa religión como oficial en 1996?", "respuesta": "Benín", "nivel": "dificil", "nota": "Reconocimiento del vodun en 1996."},
-    {"pregunta": "¿Qué país europeo comparte con Polonia el bosque de Białowieża, el último bosque primigenio de Europa?", "respuesta": "Bielorrusia", "nivel": "medio", "nota": "Hogar de bisontes europeos."},
-    {"pregunta": "¿Qué país asiático trasladó su capital en 2005 a una ciudad con una autopista de veinte carriles?", "respuesta": "Birmania", "palabra": "Birmania (Myanmar)", "nivel": "medio", "nota": "Naipyidó."},
-    {"pregunta": "¿Qué país sudamericano lleva más de un siglo sin salida al mar, tras perderla en la guerra del Pacífico?", "respuesta": "Bolivia", "nivel": "facil", "nota": "Guerra del Pacífico, 1879-1884."},
-    {"pregunta": "¿En qué país balcánico se reconstruyó en 2004 un puente del siglo XVI que la guerra había destruido en 1993?", "respuesta": "Bosnia y Herzegovina", "nivel": "dificil", "nota": "Puente Viejo de Mostar."},
-    {"pregunta": "¿Qué país africano tiene la mayor población de elefantes del continente, con más de cien mil ejemplares?", "respuesta": "Botsuana", "nivel": "dificil", "nota": "Unos 130.000 elefantes."},
-    {"pregunta": "¿Qué país sudamericano toma su nombre de un árbol cuya madera daba un tinte rojo intenso?", "respuesta": "Brasil", "nivel": "medio", "nota": "Pau-brasil."},
-    {"pregunta": "¿Qué país del sudeste asiático tiene un palacio real con más de 1.700 habitaciones?", "respuesta": "Brunéi", "nivel": "dificil", "nota": "Istana Nurul Iman."},
-    {"pregunta": "¿Qué país europeo da nombre a la bacteria Lactobacillus que convierte la leche en yogur?", "respuesta": "Bulgaria", "nivel": "facil", "nota": "Lactobacillus bulgaricus."},
-    {"pregunta": "¿Qué país africano tiene sus tambores ceremoniales reconocidos por la Unesco como patrimonio inmaterial?", "respuesta": "Burundi", "nivel": "medio", "nota": "Tambores de Burundi, 2014."},
-    {"pregunta": "¿Qué país del Himalaya mide su progreso con la Felicidad Nacional Bruta en lugar del PIB?", "respuesta": "Bután", "nivel": "facil", "nota": "Desde los años setenta."},
-    {"pregunta": "¿Qué país tiene en su bandera el templo de Angkor Wat, el mayor monumento religioso del mundo?", "respuesta": "Camboya", "nivel": "facil", "nota": "El templo aparece en la bandera."},
-    {"pregunta": "¿Qué país tiene la costa más larga del mundo, con más de 200.000 kilómetros?", "respuesta": "Canadá", "nivel": "facil", "nota": "Unos 202.000 km."},
-    {"pregunta": "¿Qué país del golfo Pérsico tiene más de cuatro quintas partes de sus habitantes llegados del extranjero?", "respuesta": "Catar", "nivel": "dificil", "nota": "Más del 80 % de extranjeros."},
-    {"pregunta": "¿Qué país africano ha visto cómo su gran lago se reducía hasta un 90 % desde los años sesenta?", "respuesta": "Chad", "nivel": "facil", "nota": "Lago Chad."},
-    {"pregunta": "¿En qué isla mediterránea se dice que nació Afrodita, la diosa del amor, de la espuma del mar?", "respuesta": "Chipre", "nivel": "medio", "nota": "picante"},
-    {"pregunta": "¿Qué país tiene más especies de aves que ningún otro, con más de 1.900 registradas?", "respuesta": "Colombia", "nivel": "dificil", "nota": "Récord mundial de aves."},
-    {"pregunta": "¿En qué archipiélago del Índico vive el celacanto, un pez que se daba por extinguido desde hace 66 millones de años?", "respuesta": "Comoras", "nivel": "dificil", "nota": "Celacanto de las Comoras."},
-    {"pregunta": "¿Qué país tuvo su propia zona horaria, media hora distinta a la de su vecino del sur, entre 2015 y 2018?", "respuesta": "Corea del Norte", "nivel": "dificil", "nota": "UTC+8:30."},
-    {"pregunta": "¿Qué país asiático eliminó en 2023 la costumbre de contar la edad desde antes de nacer, por la que los bebés ya tenían un año?", "respuesta": "Corea del Sur", "nivel": "dificil", "nota": "Edad coreana abolida en junio de 2023."},
-    {"pregunta": "¿Qué país centroamericano lleva desde 1948 sin ejército?", "respuesta": "Costa Rica", "nivel": "facil", "nota": "Abolido en 1948."},
-    {"pregunta": "¿Qué país europeo dio al mundo la corbata, inspirada en los mercenarios de la Francia de Luis XIV?", "respuesta": "Croacia", "nivel": "facil", "nota": "Los «croatas» de la guardia real."},
-    {"pregunta": "¿Qué país caribeño alberga el segundo lago de agua hirviendo más grande del mundo?", "respuesta": "Dominica", "nivel": "dificil", "nota": "Boiling Lake."},
-    {"pregunta": "¿Qué país sudamericano debe su nombre a la línea que lo cruza, aunque su monumento a esa línea está mal situado?", "respuesta": "Ecuador", "nivel": "facil", "nota": "Mitad del Mundo: unos 240 m de desvío según GPS."},
-    {"pregunta": "¿En qué país gobernó Cleopatra, la seductora reina, que vivió más cerca en el tiempo de la llegada a la Luna que de la gran pirámide?", "respuesta": "Egipto", "nivel": "dificil", "nota": "picante"},
-    {"pregunta": "¿En qué país se puede esquiar en pleno desierto, dentro de un centro comercial?", "respuesta": "Emiratos Árabes Unidos", "nivel": "facil", "nota": "Ski Dubai."},
-    {"pregunta": "¿Qué país africano tiene una capital de arquitectura art déco de la época italiana, declarada Patrimonio Mundial?", "respuesta": "Eritrea", "nivel": "medio", "nota": "Asmara, 2017."},
-    {"pregunta": "¿Qué país tiene un dragón como símbolo de su capital, presente en sus puentes y en su escudo?", "respuesta": "Eslovenia", "nivel": "facil", "nota": "Liubliana."},
-    {"pregunta": "¿En qué país hay un pueblo que cambió su nombre por el de un concurso de televisión, «Verdad o consecuencias»?", "respuesta": "Estados Unidos", "nivel": "dificil", "nota": "Truth or Consequences, Nuevo México, 1950."},
-    {"pregunta": "¿Qué país africano, origen del café, nunca fue colonizado de forma duradera, salvo unos cinco años de ocupación italiana?", "respuesta": "Etiopía", "nivel": "medio", "nota": "Ocupación italiana 1936-1941."},
-    {"pregunta": "¿En qué país asiático empieza la temporada navideña en septiembre?", "respuesta": "Filipinas", "nivel": "facil", "nota": "Los «ber months»."},
-    {"pregunta": "¿Qué país europeo tiene una de las zonas marítimas exclusivas más grandes del mundo gracias a sus territorios de ultramar?", "respuesta": "Francia", "nivel": "medio", "nota": "Entre las dos mayores del mundo."},
-    {"pregunta": "¿Qué país africano tiene casi nueve de cada diez hectáreas de su superficie cubiertas de selva?", "respuesta": "Gabón", "nivel": "facil", "nota": "Unos 88 % de cobertura forestal."},
-    {"pregunta": "¿Qué país africano es una franja estrecha a lo largo de un río, rodeada por su vecino salvo por una pequeña costa atlántica?", "respuesta": "Gambia", "nivel": "facil", "nota": "Rodeada por Senegal."},
-    {"pregunta": "¿Qué país caucásico usa desde hace unos 8.000 años tinajas de barro enterradas, llamadas qvevri?", "respuesta": "Georgia", "nivel": "facil", "nota": "Patrimonio de la Unesco, 2013."},
-    {"pregunta": "¿Qué país africano se llamó Costa de Oro hasta su independencia en 1957?", "respuesta": "Ghana", "nivel": "facil", "nota": "Gold Coast."},
-    {"pregunta": "¿Qué país europeo tiene unas 6.000 islas, aunque menos de 230 están habitadas?", "respuesta": "Grecia", "nivel": "facil", "nota": "Unas 227 habitadas."},
-    {"pregunta": "¿En qué país centroamericano la moneda lleva el nombre de un pájaro de plumas verdes?", "respuesta": "Guatemala", "nivel": "facil", "nota": "Quetzal."},
-    {"pregunta": "¿Qué país caribeño nació de una revuelta de esclavos que derrotó a las tropas de Napoleón?", "respuesta": "Haití", "nivel": "dificil", "nota": "Independencia en 1804."},
-    {"pregunta": "¿Qué país centroamericano tiene una moneda con el nombre de un cacique indígena que resistió a los conquistadores?", "respuesta": "Honduras", "nivel": "medio", "nota": "Lempira."},
-    {"pregunta": "¿Qué país europeo vio nacer el cubo de Rubik, que al principio se llamó «cubo mágico»?", "respuesta": "Hungría", "nivel": "facil", "nota": "Ernő Rubik, 1974."},
-    {"pregunta": "¿Qué país tiene la red postal más grande del mundo, con más de 150.000 oficinas?", "respuesta": "India", "nivel": "dificil", "nota": "India Post."},
-    {"pregunta": "¿En qué país se produce el café kopi luwak, el más caro del mundo, cuyos granos pasan antes por el intestino de una civeta?", "respuesta": "Indonesia", "nivel": "facil", "nota": "Civeta de las palmeras."},
-    {"pregunta": "¿Qué país tiene un desierto donde se han medido en la superficie temperaturas de unos 70 grados, según satélites?", "respuesta": "Irán", "nivel": "dificil", "nota": "Dasht-e Lut."},
-    {"pregunta": "¿Qué país europeo, verde y húmedo, no tiene ninguna serpiente autóctona?", "respuesta": "Irlanda", "nivel": "medio", "nota": "picante"},
-    {"pregunta": "¿Qué país europeo ordena su guía telefónica por nombre de pila, porque sus apellidos cambian cada generación?", "respuesta": "Islandia", "nivel": "medio", "nota": "Apellidos patronímicos."},
-    {"pregunta": "¿Qué país oceánico usaba mapas de palos y conchas para navegar entre sus atolones?", "respuesta": "Islas Marshall", "nivel": "dificil", "nota": "Mapas de palo."},
-    {"pregunta": "¿Qué país oceánico, con casi mil islas, debe su nombre a un rey bíblico famoso por su riqueza?", "respuesta": "Islas Salomón", "nivel": "medio", "nota": "Unas 990 islas."},
-    {"pregunta": "¿En qué país nació la app de navegación Waze, la de los avisos de radares y atascos?", "respuesta": "Israel", "nivel": "medio", "nota": "Creada en 2008."},
-    {"pregunta": "¿Qué país caribeño presentó un equipo de bobsleigh en los Juegos de Invierno de 1988?", "respuesta": "Jamaica", "nivel": "dificil", "nota": "Calgary 1988."},
-    {"pregunta": "¿Qué país tiene un desierto que ha servido de escenario para películas como Lawrence de Arabia y Marte?", "respuesta": "Jordania", "nivel": "medio", "nota": "Wadi Rum."},
-    {"pregunta": "¿Qué país africano tiene una isla donde no circulan coches y el transporte se hace a lomos de burros?", "respuesta": "Kenia", "nivel": "facil", "nota": "Isla de Lamu."},
-    {"pregunta": "¿Qué país de Asia Central tiene un lago enorme, el Issyk-Kul, que casi nunca se congela?", "respuesta": "Kirguistán", "nivel": "dificil", "nota": "Lago de montaña salado."},
-    {"pregunta": "¿Qué país africano fue fundado por esclavos emancipados llegados desde Norteamérica?", "respuesta": "Liberia", "nivel": "medio", "nota": "Fundado en 1822 por colonos estadounidenses."},
-    {"pregunta": "¿Qué país alpino abolió su ejército en 1868 y hoy no tiene fuerzas armadas propias?", "respuesta": "Liechtenstein", "nivel": "dificil", "nota": "Ejército abolido en 1868."},
-    {"pregunta": "¿Qué país tiene un barrio de Vilna que se proclamó república independiente en 1997, con constitución propia?", "respuesta": "Lituania", "nivel": "medio", "nota": "Uzupis."},
-    {"pregunta": "¿Qué país europeo dio nombre al acuerdo que suprimió las fronteras interiores, firmado en un pueblo a orillas del Mosela?", "respuesta": "Luxemburgo", "nivel": "medio", "nota": "Schengen, 1985."},
-    {"pregunta": "¿Qué país balcánico tuvo que añadir un punto cardinal a su nombre en 2019, tras un acuerdo con Grecia?", "respuesta": "Macedonia del Norte", "nivel": "dificil", "nota": "Acuerdo de Prespa."},
-    {"pregunta": "¿Qué país tiene la cámara subterránea más grande conocida del mundo, en la cueva de Sarawak?", "respuesta": "Malasia", "nivel": "dificil", "nota": "Sarawak Chamber, Gunung Mulu."},
-    {"pregunta": "¿Qué país africano tiene un lago con más especies de peces de agua dulce que ningún otro del mundo?", "respuesta": "Malaui", "nivel": "medio", "nota": "Lago Malaui."},
-    {"pregunta": "¿Qué país celebró en 2009 un consejo de ministros bajo el agua, con buzos, para llamar la atención sobre el clima?", "respuesta": "Maldivas", "nivel": "facil", "nota": "Gabinete submarino."},
-    {"pregunta": "¿Qué país africano fue hogar de Mansa Musa, al que muchos consideran la persona más rica de la historia?", "respuesta": "Malí", "nivel": "medio", "nota": "Riqueza estimada en el siglo XIV."},
-    {"pregunta": "¿Qué país europeo no tiene ni un solo río permanente y se abastece sobre todo de agua desalada?", "respuesta": "Malta", "nivel": "facil", "nota": "Desalinización."},
-    {"pregunta": "¿En qué país africano las cabras trepan a los árboles para comer el fruto del argán?", "respuesta": "Marruecos", "nivel": "facil", "nota": "Cabras trepadoras del suroeste."},
-    {"pregunta": "¿En qué isla del Índico vivió el dodo, un ave que se extinguió a finales del siglo XVII?", "respuesta": "Mauricio", "nivel": "facil", "nota": "Extinto hacia 1681."},
-    {"pregunta": "¿Qué país africano tiene una estructura circular visible desde el espacio, conocida como el Ojo del Sáhara?", "respuesta": "Mauritania", "nivel": "medio", "nota": "Estructura de Richat."},
-    {"pregunta": "¿En qué país pasa el invierno la mariposa monarca, en bosques de oyamel de Michoacán?", "respuesta": "México", "nivel": "facil", "nota": "Reserva de la mariposa monarca."},
-    {"pregunta": "¿Qué país oceánico usaba como moneda enormes discos de piedra llamados rai?", "respuesta": "Micronesia", "nivel": "dificil", "nota": "Piedras rai de la isla de Yap."}
+    {
+      "pregunta": "¿Qué país tuvo una ley con un nombre que ocupaba media línea, sobre el etiquetado de la carne de vacuno?",
+      "respuesta": "Alemania",
+      "nivel": "dificil",
+      "nota": "Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz; derogada."
+    },
+    {
+      "pregunta": "¿Qué pequeño país pirenaico no tiene aeropuerto comercial ni ferrocarril?",
+      "respuesta": "Andorra",
+      "nivel": "medio",
+      "nota": "Solo tiene helipuerto."
+    },
+    {
+      "pregunta": "¿Qué país de Oriente Medio no tuvo salas de cine comerciales hasta 2018?",
+      "respuesta": "Arabia Saudita",
+      "nivel": "medio",
+      "nota": "Reabrieron los cines en abril de 2018."
+    },
+    {
+      "pregunta": "¿Qué país del golfo Pérsico tiene un árbol de unos 400 años que sobrevive en pleno desierto sin fuente de agua visible?",
+      "respuesta": "Baréin",
+      "nivel": "dificil",
+      "nota": "Árbol de la Vida, en el desierto de Al-Hajar."
+    },
+    {
+      "pregunta": "¿Qué país batió el récord mundial de días sin gobierno, con 541, entre 2010 y 2011?",
+      "respuesta": "Bélgica",
+      "nivel": "dificil",
+      "nota": "541 días sin gobierno federal."
+    },
+    {
+      "pregunta": "¿Qué país asiático trasladó su capital en 2005 a una ciudad con una autopista de veinte carriles?",
+      "respuesta": "Birmania",
+      "palabra": "Birmania (Myanmar)",
+      "nivel": "medio",
+      "nota": "Naipyidó."
+    },
+    {
+      "pregunta": "¿Qué país europeo da nombre a la bacteria Lactobacillus que convierte la leche en yogur?",
+      "respuesta": "Bulgaria",
+      "nivel": "facil",
+      "nota": "Lactobacillus bulgaricus."
+    },
+    {
+      "pregunta": "¿En qué isla mediterránea se dice que nació Afrodita, la diosa del amor, de la espuma del mar?",
+      "respuesta": "Chipre",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué país tuvo su propia zona horaria, media hora distinta a la de su vecino del sur, entre 2015 y 2018?",
+      "respuesta": "Corea del Norte",
+      "nivel": "dificil",
+      "nota": "UTC+8:30."
+    },
+    {
+      "pregunta": "¿Qué país europeo dio al mundo la corbata, inspirada en los mercenarios de la Francia de Luis XIV?",
+      "respuesta": "Croacia",
+      "nivel": "facil",
+      "nota": "Los «croatas» de la guardia real."
+    },
+    {
+      "pregunta": "¿En qué país gobernó Cleopatra, la seductora reina, que vivió más cerca en el tiempo de la llegada a la Luna que de la gran pirámide?",
+      "respuesta": "Egipto",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿En qué país se puede esquiar en pleno desierto, dentro de un centro comercial?",
+      "respuesta": "Emiratos Árabes Unidos",
+      "nivel": "facil",
+      "nota": "Ski Dubai."
+    },
+    {
+      "pregunta": "¿En qué país hay un pueblo que cambió su nombre por el de un concurso de televisión, «Verdad o consecuencias»?",
+      "respuesta": "Estados Unidos",
+      "nivel": "dificil",
+      "nota": "Truth or Consequences, Nuevo México, 1950."
+    },
+    {
+      "pregunta": "¿En qué país se produce el café kopi luwak, el más caro del mundo, cuyos granos pasan antes por el intestino de una civeta?",
+      "respuesta": "Indonesia",
+      "nivel": "facil",
+      "nota": "Civeta de las palmeras."
+    },
+    {
+      "pregunta": "¿Qué país tiene un desierto donde se han medido en la superficie temperaturas de unos 70 grados, según satélites?",
+      "respuesta": "Irán",
+      "nivel": "dificil",
+      "nota": "Dasht-e Lut."
+    },
+    {
+      "pregunta": "¿Qué país oceánico usaba mapas de palos y conchas para navegar entre sus atolones?",
+      "respuesta": "Islas Marshall",
+      "nivel": "dificil",
+      "nota": "Mapas de palo."
+    },
+    {
+      "pregunta": "¿Qué país europeo ordena su guía telefónica por nombre de pila, porque sus apellidos cambian cada generación?",
+      "respuesta": "Islandia",
+      "nivel": "medio",
+      "nota": "Apellidos patronímicos."
+    },
+    {
+      "pregunta": "¿Qué país celebró en 2009 un consejo de ministros bajo el agua, con buzos, para llamar la atención sobre el clima?",
+      "respuesta": "Maldivas",
+      "nivel": "facil",
+      "nota": "Gabinete submarino."
+    },
+    {
+      "pregunta": "¿Qué país africano fue hogar de Mansa Musa, al que muchos consideran la persona más rica de la historia?",
+      "respuesta": "Malí",
+      "nivel": "medio",
+      "nota": "Riqueza estimada en el siglo XIV."
+    },
+    {
+      "pregunta": "¿En qué país africano las cabras trepan a los árboles para comer el fruto del argán?",
+      "respuesta": "Marruecos",
+      "nivel": "facil",
+      "nota": "Cabras trepadoras del suroeste."
+    },
+    {
+      "pregunta": "¿Qué país tiene un desierto que ha servido de escenario para películas como Lawrence de Arabia y Marte?",
+      "respuesta": "Jordania",
+      "nivel": "medio",
+      "nota": "Wadi Rum."
+    },
+    {
+      "pregunta": "¿En qué isla del Índico vivió el dodo, un ave que se extinguió a finales del siglo XVII?",
+      "respuesta": "Mauricio",
+      "nivel": "facil",
+      "nota": "Extinto hacia 1681."
+    },
+    {
+      "pregunta": "¿Qué país africano tiene una isla donde no circulan coches y el transporte se hace a lomos de burros?",
+      "respuesta": "Kenia",
+      "nivel": "facil",
+      "nota": "Isla de Lamu."
+    },
+    {
+      "pregunta": "¿En qué país asiático empieza la temporada navideña en septiembre?",
+      "respuesta": "Filipinas",
+      "nivel": "facil",
+      "nota": "Los «ber months»."
+    },
+    {
+      "pregunta": "¿Qué país tiene un barrio de Vilna que se proclamó república independiente en 1997, con constitución propia?",
+      "respuesta": "Lituania",
+      "nivel": "medio",
+      "nota": "Uzupis."
+    }
   ]
 }

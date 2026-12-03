@@ -74,12 +74,6 @@
       "nota": "Templo de Dendur, donado en 1965 por la presa de Asuán."
     },
     {
-      "pregunta": "¿Qué monte carioca, con teleférico desde 1912, debe su nombre a los antiguos pilones de sacarosa?",
-      "respuesta": "Pan de Azúcar",
-      "nivel": "dificil",
-      "nota": "Nombre por la forma de los pilones de azúcar; teleférico desde 1912."
-    },
-    {
       "pregunta": "¿Qué escultura de Dakota del Sur esconde en su interior una sala de granito, la Cámara de los Registros, que nunca se terminó?",
       "respuesta": "Monte Rushmore",
       "nivel": "dificil",
@@ -140,28 +134,10 @@
       "nota": "En quechua, Qosqo."
     },
     {
-      "pregunta": "¿Qué metrópolis latinoamericana, levantada sobre un antiguo lago, se hunde varios centímetros al año en algunas zonas?",
-      "respuesta": "Ciudad de México",
-      "nivel": "dificil",
-      "nota": "Se asienta sobre el antiguo lago de Texcoco."
-    },
-    {
       "pregunta": "¿Qué capital europea tiene un balneario donde se juega al ajedrez con tableros flotantes dentro del agua?",
       "respuesta": "Budapest",
       "nivel": "facil",
       "nota": "Baños Széchenyi."
-    },
-    {
-      "pregunta": "¿En qué capital alemana hay más puentes que en Venecia, la ciudad de los canales?",
-      "respuesta": "Berlín",
-      "nivel": "dificil",
-      "nota": "Se suele citar unos 1.700 puentes frente a unos 400 en Venecia (cifras aproximadas)."
-    },
-    {
-      "pregunta": "¿En qué capital holandesa muchas casas estrechas se inclinan hacia delante, como si quisieran besar a quien pasa?",
-      "respuesta": "Ámsterdam",
-      "nivel": "facil",
-      "nota": "picante"
     },
     {
       "pregunta": "¿Qué capital rusa tiene un metro tan lujoso que se le ha llamado «palacio del pueblo»?",
@@ -194,58 +170,16 @@
       "nota": "Crianza en Vila Nova de Gaia."
     },
     {
-      "pregunta": "¿Qué metrópolis brasileña tiene dentro de sus límites una selva que se suele considerar una de las mayores selvas urbanas del mundo?",
-      "respuesta": "Río de Janeiro",
-      "nivel": "facil",
-      "nota": "Bosque de Tijuca."
-    },
-    {
-      "pregunta": "¿En qué urbe sudafricana una montaña plana se cubre a veces con una nube llamada «mantel»?",
-      "respuesta": "Ciudad del Cabo",
-      "nivel": "medio",
-      "nota": "Nube «mantel» sobre Table Mountain."
-    },
-    {
-      "pregunta": "¿Qué monolito australiano dejó de poder escalarse en 2019 por respeto a los anangu, su pueblo originario?",
-      "respuesta": "Uluru",
-      "nivel": "medio",
-      "nota": "Cerrado a la escalada desde el 26 de octubre de 2019."
-    },
-    {
       "pregunta": "¿En qué espacio madrileño se celebraron autos de fe y corridas de toros, con público asomado a los balcones?",
       "respuesta": "Plaza Mayor",
       "nivel": "medio",
       "nota": "Siglos XVII a XIX; cerca, la Casa de la Panadería."
     },
     {
-      "pregunta": "¿En qué residencia madrileña hay unas 3.400 habitaciones, aunque la familia real vive en otro sitio?",
-      "respuesta": "Palacio Real de Madrid",
-      "nivel": "dificil",
-      "nota": "Unas 3.400 estancias; la familia vive en La Zarzuela."
-    },
-    {
-      "pregunta": "¿En qué pulmón verde madrileño hay un ángel rebelde que se dice es la única estatua pública de Lucifer del mundo?",
-      "respuesta": "Parque del Retiro",
-      "nivel": "dificil",
-      "nota": "El Ángel Caído (1880); «única» es lo que se suele afirmar."
-    },
-    {
       "pregunta": "¿Qué pinacoteca madrileña se diseñó en el siglo XVIII para albergar un gabinete de historia natural?",
       "respuesta": "Museo del Prado",
       "nivel": "dificil",
       "nota": "Proyecto de Villanueva para Carlos III."
-    },
-    {
-      "pregunta": "¿En qué museo madrileño cuelga el Guernica, que Picasso quiso que no volviera a España hasta la llegada de la democracia?",
-      "respuesta": "Reina Sofía",
-      "nivel": "medio",
-      "nota": "Llegó al Reina Sofía en 1992."
-    },
-    {
-      "pregunta": "¿En qué edificio cordobés hay un bosque de columnas con arcos rojos y blancos, con una iglesia renacentista metida en su centro?",
-      "respuesta": "Mezquita-Catedral de Córdoba",
-      "nivel": "medio",
-      "nota": "La iglesia renacentista data del siglo XVI."
     },
     {
       "pregunta": "¿Qué torre sevillana, según la leyenda, tiene rampas en vez de escaleras para que el almuédano subiera a caballo?",
@@ -260,18 +194,6 @@
       "nota": "La identidad de los restos de Colón es discutida."
     },
     {
-      "pregunta": "¿En qué espacio sevillano hay un banco de azulejos por cada provincia española?",
-      "respuesta": "Plaza de España",
-      "nivel": "facil",
-      "nota": "Construida para la Exposición de 1929."
-    },
-    {
-      "pregunta": "¿Qué obra romana segoviana se sostiene sin mortero, solo por el peso y el encaje de sus piedras?",
-      "respuesta": "Acueducto de Segovia",
-      "nivel": "dificil",
-      "nota": "Granito sin mortero; siglos I-II."
-    },
-    {
       "pregunta": "¿En qué templo castellano un muñeco mecánico llamado Papamoscas abre la boca cada hora?",
       "respuesta": "Catedral de Burgos",
       "nivel": "facil",
@@ -282,114 +204,6 @@
       "respuesta": "Muralla de Ávila",
       "nivel": "medio",
       "nota": "Unos 88 cubos y 2,5 km de perímetro."
-    },
-    {
-      "pregunta": "¿Qué incensario de más de 50 kilos se balancea sobre la nave de un templo gallego?",
-      "respuesta": "Catedral de Santiago de Compostela",
-      "nivel": "dificil",
-      "nota": "Botafumeiro: unos 53 kg; comprobar la cifra."
-    },
-    {
-      "pregunta": "¿Qué volcán canario, medido desde su base en el fondo del mar, está entre los más altos del mundo?",
-      "respuesta": "Teide",
-      "nivel": "medio",
-      "nota": "Se cita como tercer volcán más alto desde su base."
-    },
-    {
-      "pregunta": "¿Qué espacio andaluz es refugio del lince ibérico y tiene marismas que se inundan en invierno?",
-      "respuesta": "Parque Nacional de Doñana",
-      "nivel": "facil",
-      "nota": "Hábitat del lince ibérico."
-    },
-    {
-      "pregunta": "¿Qué complejo valenciano tiene un edificio con forma de ojo gigante cuyo párpado se abre y se cierra?",
-      "respuesta": "Ciudad de las Artes y las Ciencias",
-      "nivel": "medio",
-      "nota": "El Hemisfèric, con párpado móvil."
-    },
-    {
-      "pregunta": "¿Qué edificio gótico valenciano, antigua sede de contratación de mercaderes, tiene columnas retorcidas en espiral?",
-      "respuesta": "La Lonja de la Seda",
-      "nivel": "medio",
-      "nota": "Columnas salomónicas, siglo XV."
-    },
-    {
-      "pregunta": "¿En qué cordillera del sur peninsular está el Mulhacén, el pico más alto de la península?",
-      "respuesta": "Sierra Nevada",
-      "nivel": "medio",
-      "nota": "Mulhacén: 3.479 m."
-    },
-    {
-      "pregunta": "¿Qué ciudad extremeña se fundó como Emerita Augusta para veteranos romanos jubilados?",
-      "respuesta": "Mérida",
-      "nivel": "medio",
-      "nota": "Fundada hacia el 25 a. C."
-    },
-    {
-      "pregunta": "¿Qué ciudad catalana fue capital de la provincia romana Hispania Citerior?",
-      "respuesta": "Tarragona",
-      "nivel": "medio",
-      "nota": "Tarraco."
-    },
-    {
-      "pregunta": "¿Qué vía logroñesa concentra decenas de bares de pinchos en apenas unos cientos de metros?",
-      "respuesta": "Calle del Laurel",
-      "nivel": "facil",
-      "nota": "Famosa calle de pinchos del casco antiguo."
-    },
-    {
-      "pregunta": "¿En qué monasterio riojano se conservan las glosas que se consideran los primeros textos escritos en castellano?",
-      "respuesta": "San Millán de la Cogolla",
-      "nivel": "dificil",
-      "nota": "Glosas emilianenses, siglo X."
-    },
-    {
-      "pregunta": "¿En qué localidad riojana una catedral mantiene vivos un gallo y una gallina blancos por un milagro medieval?",
-      "respuesta": "Santo Domingo de la Calzada",
-      "nivel": "facil",
-      "nota": "Leyenda del peregrino salvado de la horca."
-    },
-    {
-      "pregunta": "¿En qué localidad riojana se fabrica buena parte del calzado de la comunidad?",
-      "respuesta": "Arnedo",
-      "nivel": "facil",
-      "nota": "Conocida como capital del calzado riojano."
-    },
-    {
-      "pregunta": "¿En qué localidad riojana nació el pintor apodado «El Mudo», que quedó sordo y mudo de niño?",
-      "respuesta": "Navarrete",
-      "nivel": "dificil",
-      "nota": "Juan Fernández de Navarrete, siglo XVI."
-    },
-    {
-      "pregunta": "¿Qué santo patrón de Pamplona fue decapitado según la tradición en Amiens?",
-      "respuesta": "San Fermín",
-      "nivel": "medio",
-      "nota": "Tradición del martirio en Amiens."
-    },
-    {
-      "pregunta": "¿En qué ciudad navarra nació el viajero judío medieval Benjamín, autor de un famoso relato de sus viajes?",
-      "respuesta": "Tudela",
-      "nivel": "medio",
-      "nota": "Benjamín de Tudela, siglo XII."
-    },
-    {
-      "pregunta": "¿Qué puerto pirenaico es, según la épica medieval, escenario de la muerte del paladín Roldán?",
-      "respuesta": "Roncesvalles",
-      "nivel": "medio",
-      "nota": "Cantar de Roldán."
-    },
-    {
-      "pregunta": "¿En qué comarca navarra se ambienta la trilogía de novelas de Dolores Redondo protagonizada por la inspectora Amaia Salazar?",
-      "respuesta": "Valle de Baztán",
-      "nivel": "facil",
-      "nota": "Trilogía del Baztán."
-    },
-    {
-      "pregunta": "¿Qué cenobio navarro fue durante siglos panteón de los reyes de Pamplona?",
-      "respuesta": "Monasterio de Leyre",
-      "nivel": "dificil",
-      "nota": "Panteón real de Navarra."
     },
     {
       "pregunta": "¿Qué fenómeno luminoso de Laponia debe su color verde al oxígeno de la alta atmósfera?",

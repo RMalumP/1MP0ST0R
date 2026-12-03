@@ -1,0 +1,271 @@
+{
+  "id": "PERSONAJES_FICCION",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué detective de ficción, hermana pequeña de Sherlock, se llama como la palabra «alone» escrita al revés?",
+      "respuesta": "Enola Holmes",
+      "nivel": "facil",
+      "nota": "Enola es «alone» al revés. Protagonista de las novelas de Nancy Springer."
+    },
+    {
+      "pregunta": "¿Qué matemático villano, al que Sherlock Holmes llamaba «el Napoleón del crimen», desapareció con él en las cataratas de Reichenbach?",
+      "respuesta": "Profesor Moriarty",
+      "nivel": "medio",
+      "nota": "Holmes lo llama así en «El problema final» (1893)."
+    },
+    {
+      "pregunta": "¿Qué escudero gobernó la ínsula Barataria durante unos diez días, una isla que en realidad era una broma?",
+      "respuesta": "Sancho Panza",
+      "nivel": "facil",
+      "nota": "Segunda parte de la novela; la ínsula era una broma de los duques."
+    },
+    {
+      "pregunta": "¿Qué ser omnipotente del Continuo, interpretado por John de Lancie, se dedicaba a poner a prueba a la humanidad en Star Trek: La nueva generación?",
+      "respuesta": "Q",
+      "nivel": "dificil",
+      "nota": "Juzga a la humanidad en el episodio piloto."
+    },
+    {
+      "pregunta": "¿Qué amigo de Harry Potter tenía una rata llamada Scabbers que en realidad era un traidor disfrazado?",
+      "respuesta": "Ron Weasley",
+      "nivel": "medio",
+      "nota": "Scabbers era Peter Pettigrew, animago."
+    },
+    {
+      "pregunta": "¿Qué perro de Disney debutó en 1930, el mismo año en que se descubrió el planeta que lleva su nombre?",
+      "respuesta": "Pluto",
+      "nivel": "medio",
+      "nota": "Debutó en «The Chain Gang» (1930)."
+    },
+    {
+      "pregunta": "¿Qué heroína de Suzanne Collins debe su nombre a una planta acuática de hojas con forma de punta de flecha?",
+      "respuesta": "Katniss Everdeen",
+      "palabra": "Katniss Everdeeen",
+      "nivel": "dificil",
+      "nota": "La planta katniss es la sagitaria (Sagittaria latifolia)."
+    },
+    {
+      "pregunta": "¿Qué líder de la Enterprise pedía su té Earl Grey «caliente» al ordenador de la nave?",
+      "respuesta": "Capitán Picard",
+      "palabra": "Capitan Picard",
+      "nivel": "medio",
+      "nota": "«Tea, Earl Grey, hot»."
+    },
+    {
+      "pregunta": "¿Qué detective de Death Note, que come dulces sin parar y se sienta en cuclillas, se hace llamar Ryuzaki?",
+      "respuesta": "L",
+      "nivel": "dificil",
+      "nota": "Su nombre real es L Lawliet."
+    },
+    {
+      "pregunta": "¿Qué caballero andante, cuyo verdadero nombre era Alonso Quijano, tenía como caballo a Rocinante?",
+      "respuesta": "Don Quijote",
+      "nivel": "facil",
+      "nota": "Alonso Quijano, hidalgo de La Mancha, según Cervantes."
+    },
+    {
+      "pregunta": "¿Qué protagonista de película vive sin saberlo en un plató gigante, en el pueblo de Seahaven, que en realidad es Seaside, en Florida?",
+      "respuesta": "Truman",
+      "nivel": "medio",
+      "nota": "La película se rodó en Seaside (Florida)."
+    },
+    {
+      "pregunta": "¿Qué náufrago de novela, inspirado en el escocés Alexander Selkirk, dio su nombre a una isla chilena?",
+      "respuesta": "Robinson Crusoe",
+      "nivel": "facil",
+      "nota": "La isla Más a Tierra se llama así desde 1966."
+    },
+    {
+      "pregunta": "¿Qué científico de la novela gótica de 1818 se llama Víctor de nombre, aunque todo el mundo le ponga su apellido a la criatura?",
+      "respuesta": "Dr. Frankenstein",
+      "nivel": "dificil",
+      "nota": "En la novela, la criatura nunca recibe nombre."
+    },
+    {
+      "pregunta": "¿Qué joven de la única novela de Oscar Wilde conserva su belleza mientras un retrato suyo envejece y se llena de vicios?",
+      "respuesta": "Dorian Gray",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué tacaño de la «Canción de Navidad» de Dickens ha dado nombre en inglés a cualquier avaro?",
+      "respuesta": "Ebenezer Scrooge",
+      "nivel": "dificil",
+      "nota": "«Scrooge» es sustantivo común en inglés para referirse a un avaro."
+    },
+    {
+      "pregunta": "¿Qué comandante del Nautilus, creado por Julio Verne, tiene un nombre que en latín significa «nadie»?",
+      "respuesta": "Capitán Nemo",
+      "nivel": "dificil",
+      "nota": "Nemo es «nadie» en latín."
+    },
+    {
+      "pregunta": "¿Qué marino de Dumas pasa catorce años encarcelado en el castillo de If antes de vengarse de quienes lo traicionaron?",
+      "respuesta": "Edmond Dantés",
+      "nivel": "dificil",
+      "nota": "Catorce años en el Château d'If."
+    },
+    {
+      "pregunta": "¿Qué heroína de Shakespeare, que aún no ha cumplido catorce años, se enamora de un Montesco en una fiesta?",
+      "respuesta": "Julieta Capuleto",
+      "nivel": "facil",
+      "nota": "Su padre dice que no ha visto «el cambio de catorce años»."
+    },
+    {
+      "pregunta": "¿Qué príncipe de Dinamarca protagoniza la tragedia más larga de Shakespeare y se pregunta si ser o no ser?",
+      "respuesta": "Hamlet",
+      "nivel": "facil",
+      "nota": "Es la obra más larga de Shakespeare."
+    },
+    {
+      "pregunta": "¿Qué justiciero de Gotham debutó en 1939 en Detective Comics, aunque durante décadas solo se reconoció como creador a Bob Kane?",
+      "respuesta": "Batman",
+      "nivel": "facil",
+      "nota": "Bill Finger, co-creador sin crédito hasta 2015."
+    },
+    {
+      "pregunta": "¿Qué superheroína, creada por un psicólogo que ayudó a inventar el detector de mentiras, usa un lazo que obliga a decir la verdad?",
+      "respuesta": "Wonder Woman",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué héroe de Marvel construyó su primera armadura en una cueva, con una caja de retales, mientras estaba secuestrado?",
+      "respuesta": "Iron Man",
+      "nivel": "facil",
+      "nota": "Así aparece en la película de 2008."
+    },
+    {
+      "pregunta": "¿Qué mago británico de cómic, con gabardina y pitillo en la boca, se inspiró en el cantante de The Police?",
+      "respuesta": "John Constantine",
+      "nivel": "medio",
+      "nota": "Su aspecto se basó en Sting."
+    },
+    {
+      "pregunta": "¿Qué anarquista enmascarado de Alan Moore lleva la cara de un conspirador de 1605?",
+      "respuesta": "V",
+      "nivel": "dificil",
+      "nota": "Guy Fawkes. La máscara fue diseñada por David Lloyd."
+    },
+    {
+      "pregunta": "¿Qué galo repartidor de menhires cayó de pequeño en la marmita de la poción mágica?",
+      "respuesta": "Obelix",
+      "nivel": "facil",
+      "nota": "Cayó de pequeño."
+    },
+    {
+      "pregunta": "¿Qué beagle de cómic se imagina as de la aviación de la Primera Guerra Mundial, peleando contra el Barón Rojo desde su caseta?",
+      "respuesta": "Snoopy",
+      "nivel": "medio",
+      "nota": "Se cree piloto de un Sopwith Camel."
+    },
+    {
+      "pregunta": "¿Qué fontanero de Nintendo debe su nombre al casero del almacén de Nintendo de EE. UU.?",
+      "respuesta": "Mario",
+      "nivel": "medio",
+      "nota": "Anécdota muy citada sobre el casero Mario Segale."
+    },
+    {
+      "pregunta": "¿Qué soberana del Reino Champiñón podía flotar con el vestido en Super Mario Bros. 2?",
+      "respuesta": "Princesa Peach",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué tortuga villana de Nintendo tiene siete hijos llamados Koopalings?",
+      "respuesta": "Bowser",
+      "nivel": "facil",
+      "nota": "Larry, Morton, Wendy, Iggy, Roy, Lemmy y Ludwig."
+    },
+    {
+      "pregunta": "¿Qué princesa de Hyrule lleva el nombre de la esposa de un novelista estadounidense de los años veinte?",
+      "respuesta": "Zelda",
+      "nivel": "medio",
+      "nota": "Zelda Fitzgerald, esposa de F. Scott Fitzgerald (según Miyamoto)."
+    },
+    {
+      "pregunta": "¿Qué cazarrecompensas espacial, que en el juego original de 1986 parecía un hombre, resulta ser mujer al final?",
+      "respuesta": "Samus Aran",
+      "nivel": "dificil",
+      "nota": "Se revela al terminar el primer Metroid."
+    },
+    {
+      "pregunta": "¿Qué comandante de la Enterprise original, con segundo nombre Tiberius, tenía fama de seducir a casi cualquier alienígena?",
+      "respuesta": "Capitán Kirk",
+      "palabra": "Capitan Kirk",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué erizo azul de Sega iba a llamarse «Mister Needlemouse» en sus primeros bocetos?",
+      "respuesta": "Sonic the Hedgehog",
+      "nivel": "dificil",
+      "nota": "«Mr. Needlemouse» fue su nombre en los primeros bocetos."
+    },
+    {
+      "pregunta": "¿Qué espartano, que se vengó de los dioses del Olimpo, tiene un nombre griego que significa «fuerza»?",
+      "respuesta": "Kratos",
+      "nivel": "dificil",
+      "nota": "Del griego «κράτος», poder."
+    },
+    {
+      "pregunta": "¿Qué espía de Metal Gear se inspiró en el personaje que Kurt Russell interpretó en «Escape from New York»?",
+      "respuesta": "Solid Snake",
+      "nivel": "medio",
+      "nota": "Hideo Kojima se inspiró en Snake Plissken."
+    },
+    {
+      "pregunta": "¿Qué veterano de Metal Gear es el original cuyo genoma se usó para clonar a sus hijos, entre ellos Solid?",
+      "respuesta": "Big Boss",
+      "nivel": "dificil",
+      "nota": "Los clones forman Les Enfants Terribles."
+    },
+    {
+      "pregunta": "¿Qué físico de Half-Life, que trabaja en Black Mesa, nunca abre la boca durante el juego?",
+      "respuesta": "Gordon Freeman",
+      "nivel": "facil",
+      "nota": "No tiene diálogos."
+    },
+    {
+      "pregunta": "¿Qué niño que no quiere crecer tiene derechos cedidos por J. M. Barrie a un hospital infantil de Londres?",
+      "respuesta": "Peter Pan",
+      "nivel": "medio",
+      "nota": "Great Ormond Street Hospital, 1929."
+    },
+    {
+      "pregunta": "¿Qué pirata de Neverland tiene un gancho en lugar de mano y pánico a un cocodrilo que se tragó un reloj?",
+      "respuesta": "Capitán Garfio",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué pequeño visitante de Saint-Exupéry vive en el asteroide B-612, con tres volcanes y una rosa?",
+      "respuesta": "El Principito",
+      "nivel": "facil",
+      "nota": "Obra publicada en 1943."
+    },
+    {
+      "pregunta": "¿Qué novela infantil de Roald Dahl, de 1964, reparte cinco boletos dorados para visitar la factoría de un excéntrico confitero?",
+      "respuesta": "Charlie y la fábrica de chocolate",
+      "palabra": "Charlie y la fabrica de chocolate",
+      "nivel": "facil",
+      "nota": "Hay cinco boletos dorados."
+    },
+    {
+      "pregunta": "¿Qué viajero británico de la BBC, desde 1963, pilota una cabina azul que es más grande por dentro?",
+      "respuesta": "Dr. Who",
+      "nivel": "dificil",
+      "nota": "La cabina es el TARDIS."
+    },
+    {
+      "pregunta": "¿Qué protagonista muda de Portal, que se pasa el juego haciendo pruebas para una IA llamada GLaDOS?",
+      "respuesta": "Chell",
+      "nivel": "medio",
+      "nota": "No habla en ninguno de los dos juegos."
+    },
+    {
+      "pregunta": "¿Qué mercenario de Final Fantasy VII blande una espada gigantesca llamada Buster Sword?",
+      "respuesta": "Cloud Strife",
+      "nivel": "facil"
+    }
+  ]
+}
