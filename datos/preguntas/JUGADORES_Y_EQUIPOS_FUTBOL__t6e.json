@@ -2,89 +2,93 @@
   "id": "JUGADORES_Y_EQUIPOS_FUTBOL",
   "preguntas": [
     {
-      "pregunta": "¿Qué futbolista argentino, apodado «La Pulga», acumula ocho Balones de Oro?",
+      "pregunta": "¿Qué futbolista argentino, apodado «La Pulga», necesitó ocho estanterías para sus Balones de Oro, más que nadie en la historia?",
       "respuesta": "Lionel Messi",
       "nivel": "facil",
       "nota": "Balones de Oro: 2009, 2010, 2011, 2012, 2015, 2019, 2021 y 2023."
     },
     {
-      "pregunta": "¿Qué futbolista portugués tiene un museo dedicado a su figura en Funchal, la ciudad donde nació?",
+      "pregunta": "¿Qué futbolista portugués tiene en su ciudad natal, Funchal, un museo con sus trofeos y hasta una estatua de él mismo en la puerta?",
       "respuesta": "Cristiano Ronaldo",
       "nivel": "facil",
-      "nota": "Museu CR7, inaugurado en 2013."
+      "nota": "Museu CR7, inaugurado en 2013; estatua de bronce a la entrada."
     },
     {
-      "pregunta": "¿Qué futbolista argentino marcó dos goles a Inglaterra en el mismo partido del Mundial 1986, uno de ellos con la mano?",
+      "pregunta": "¿Qué futbolista batió el récord mundial de traspaso dos veces seguidas, con el Barça en 1982 y con el Nápoles en 1984?",
       "respuesta": "Diego Maradona",
-      "nivel": "facil",
-      "nota": "Cuartos de final, 22 de junio de 1986: el gol de la «mano de Dios» y el gol del siglo."
+      "nivel": "dificil",
+      "nota": "Boca-Barça (1982) y Barça-Nápoles (1984), ambos récords del momento."
     },
     {
-      "pregunta": "¿Qué futbolista neerlandés dio nombre a un regate que consiste en fingir un pase y girar de golpe con el balón?",
+      "pregunta": "¿Qué futbolista neerlandés engañó tanto a un defensor sueco en 1974 que su finta, fingir un pase y girar, acabó llevando su apellido?",
       "respuesta": "Johan Cruyff",
-      "nivel": "medio"
+      "nivel": "medio",
+      "nota": "Mundial 1974, contra Suecia (Jan Olsson)."
     },
     {
-      "pregunta": "¿Qué futbolista francés fue expulsado en la final del Mundial 2006 tras darle un cabezazo en el pecho a un defensor italiano?",
+      "pregunta": "¿Qué futbolista francés se despidió del fútbol con un cabezazo en el pecho a un rival en la final del Mundial 2006, y se fue a la ducha antes de tiempo?",
       "respuesta": "Zinedine Zidane",
       "nivel": "facil",
-      "nota": "Italia ganó la tanda de penaltis y el Mundial."
+      "nota": "Final del Mundial 2006, expulsado por agredir a Materazzi; Italia ganó en los penaltis."
     },
     {
-      "pregunta": "¿Qué delantero brasileño marcó los dos goles con los que Brasil ganó a Alemania en la final del Mundial 2002?",
+      "pregunta": "¿Qué delantero brasileño, tras una lesión que casi le retira, marcó los dos goles de la final del Mundial 2002 con un corte de pelo muy discutido?",
       "respuesta": "Ronaldo Nazário",
       "nivel": "dificil",
-      "nota": "Se llevó también la Bota de Oro de ese Mundial."
+      "nota": "Brasil 2-0 Alemania; lució un mechón en la frente. Bota de Oro con 8 goles."
     },
     {
-      "pregunta": "¿Qué futbolista brasileño ganó el Balón de Oro de 2005 jugando en el Barcelona?",
+      "pregunta": "¿Qué futbolista brasileño ganó el Balón de Oro de 2005 y el aplauso del Bernabéu, una ovación muy rara para un jugador del Barça?",
       "respuesta": "Ronaldinho",
-      "nivel": "facil"
+      "nivel": "facil",
+      "nota": "Noviembre de 2005: ovación del Bernabéu tras sus dos goles (0-3)."
     },
     {
-      "pregunta": "¿Qué delantero francés, compañero de Cristiano en el Madrid, ganó el Balón de Oro de 2022?",
+      "pregunta": "¿Qué delantero francés, que fue durante años el escudero de Cristiano en el Madrid, ganó el Balón de Oro de 2022?",
       "respuesta": "Karim Benzema",
       "nivel": "medio"
     },
     {
-      "pregunta": "¿Qué delantero uruguayo paró con la mano un gol casi seguro en la línea en el Mundial 2010, fue expulsado y aun así Uruguay ganó en la tanda?",
+      "pregunta": "¿Qué delantero uruguayo hizo de portero improvisado con las manos en la línea de gol en el Mundial 2010 y aun así salió celebrando como un héroe?",
       "respuesta": "Luis Suárez",
       "nivel": "medio",
-      "nota": "Cuartos de final contra Ghana."
+      "nota": "Cuartos de final contra Ghana: expulsado, Gyan falló el penalti y Uruguay ganó en la tanda."
     },
     {
-      "pregunta": "¿Qué futbolista brasileño costó 222 millones de euros al PSG en 2017, el traspaso más caro de la historia?",
+      "pregunta": "¿Qué futbolista brasileño costó 222 millones de euros al PSG en 2017, tanto que la cláusula de rescisión parecía un número de teléfono?",
       "respuesta": "Neymar Jr.",
       "nivel": "dificil",
-      "nota": "Traspaso del Barcelona al PSG en 2017."
+      "nota": "Traspaso del Barcelona al PSG en 2017, la cláusula de 222 M€."
     },
     {
-      "pregunta": "¿Qué futbolista francés se llevó la Bota de Oro del Mundial de Catar 2022 con ocho goles?",
+      "pregunta": "¿Qué futbolista francés se llevó la Bota de Oro del Mundial de Catar 2022 con ocho goles, incluido un triplete en una final que perdió?",
       "respuesta": "Kylian Mbappé",
-      "nivel": "medio"
+      "nivel": "medio",
+      "nota": "Final contra Argentina: 3-3, perdió en penaltis; 8 goles."
     },
     {
-      "pregunta": "¿Qué delantero noruego marcó 36 goles en una temporada de la Premier League con el Manchester City, récord de la competición?",
+      "pregunta": "¿Qué delantero noruego, hijo de un exjugador del City, marcó 36 goles en una sola Premier League, récord para una temporada de 38 jornadas?",
       "respuesta": "Erling Haaland",
       "nivel": "dificil",
-      "nota": "Temporada 2022-23."
+      "nota": "Temporada 2022-23; su padre, Alf-Inge Haaland, jugó en el City."
     },
     {
       "pregunta": "¿Qué delantero polaco batió en 2021 el récord de goles en una temporada de la Bundesliga?",
       "respuesta": "Robert Lewandowski",
       "nivel": "dificil",
-      "nota": "41 goles en la temporada 2020-21, por delante de los 40 de Gerd Müller en 1971-72."
+      "nota": "41 goles en 2020-21, superando los 40 de Gerd Müller en 1971-72 (récord de 49 años)."
     },
     {
-      "pregunta": "¿Qué delantero inglés ganó la Bota de Oro del Mundial de Rusia 2018?",
+      "pregunta": "¿Qué delantero inglés ganó la Bota de Oro del Mundial de Rusia 2018, con goles hasta de rebote y un triplete a Panamá?",
       "respuesta": "Harry Kane",
       "nivel": "facil",
-      "nota": "Seis goles."
+      "nota": "Seis goles; tres de penalti (dos a Panamá y uno a Colombia)."
     },
     {
-      "pregunta": "¿Qué centrocampista croata ganó en 2018 el Balón de Oro cortando la racha de Messi y Cristiano?",
+      "pregunta": "¿Qué centrocampista croata, que de niño huyó de la guerra viviendo en un hotel, cortó en 2018 diez años de reinado de Messi y Cristiano?",
       "respuesta": "Luka Modrić",
-      "nivel": "medio"
+      "nivel": "medio",
+      "nota": "Balón de Oro 2018; creció refugiado en un hotel de Zadar durante la guerra."
     },
     {
       "pregunta": "¿Qué futbolista español marcó en la prórroga de la final del Mundial 2010, en el minuto 116, el gol del título?",
@@ -92,10 +96,10 @@
       "nivel": "facil"
     },
     {
-      "pregunta": "¿Qué capitán español marcó de cabeza el gol que eliminó a Alemania en las semifinales del Mundial 2010?",
+      "pregunta": "¿Qué defensa español, famoso por su melena rizada, marcó de cabeza el único gol de la semifinal del Mundial 2010 contra Alemania?",
       "respuesta": "Carles Puyol",
       "nivel": "medio",
-      "nota": "Gol único de la semifinal de Durban."
+      "nota": "Semifinal en Durban, 1-0 de córner."
     },
     {
       "pregunta": "¿Qué exdefensa del Barça cofundó la Kings League, una competición de fútbol pensada para el espectáculo en internet?",
@@ -104,22 +108,22 @@
       "nota": "Creada en 2023 junto a Ibai Llanos."
     },
     {
-      "pregunta": "¿Qué centrocampista español, nacido en 2004, debutó con el primer equipo del Barça con solo 17 años?",
+      "pregunta": "¿Qué centrocampista español, nacido en 2004, debutó con el primer equipo del Barça con solo 17 años, edad en que muchos aún sacan el carné?",
       "respuesta": "Gavi",
       "nivel": "medio",
-      "nota": "Debut en abril de 2021."
+      "nota": "Debut en agosto de 2021, con 17 años; nació en agosto de 2004."
     },
     {
-      "pregunta": "¿Qué portero español acumula tres Champions League con el Real Madrid?",
+      "pregunta": "¿Qué portero español, apodado «San Iker», acumula tres Champions League con el Real Madrid?",
       "respuesta": "Iker Casillas",
       "nivel": "medio",
       "nota": "Las de 2000, 2002 y 2014."
     },
     {
-      "pregunta": "¿Qué lateral argentino acumula más partidos con la camiseta del Inter que nadie en la historia del club?",
+      "pregunta": "¿Qué argentino, que jugó de lateral y centrocampista, acumula 858 partidos con el Inter y nadie ha vestido más veces su camiseta?",
       "respuesta": "Javier Zanetti",
       "nivel": "dificil",
-      "nota": "Unos 858 partidos con el Inter."
+      "nota": "858 partidos oficiales con el Inter (1995-2014), récord del club."
     },
     {
       "pregunta": "¿Qué defensa italiano pasó toda su carrera de 25 temporadas en un solo club, el Milan?",
@@ -128,14 +132,15 @@
       "nota": "Desde 1985 hasta 2009."
     },
     {
-      "pregunta": "¿Qué futbolista italiano metió un penalti picado en la tanda contra Inglaterra de la Eurocopa 2012?",
+      "pregunta": "¿Qué futbolista italiano, con tanta calma que parecía de pausa, picó el penalti a Joe Hart en la tanda de la Eurocopa 2012?",
       "respuesta": "Andrea Pirlo",
-      "nivel": "medio"
+      "nivel": "medio",
+      "nota": "Cuartos de final: Italia 0-0 Inglaterra, ganó en los penaltis."
     },
     {
-      "pregunta": "¿Qué delantero argentino marcó en el Mundial 1990 el gol que eliminó a Brasil?",
+      "pregunta": "¿Qué delantero argentino de melena rubia marcó en 1990 el gol que eliminó a Brasil en el Mundial?",
       "respuesta": "Claudio Caniggia",
-      "nivel": "facil",
+      "nivel": "medio",
       "nota": "Argentina ganó 1-0 en Turín."
     },
     {
@@ -144,10 +149,10 @@
       "nivel": "facil"
     },
     {
-      "pregunta": "¿Qué delantero argentino marcó en el último minuto de la temporada 2011-12 el gol que dio la Premier League al City?",
+      "pregunta": "¿Qué delantero argentino marcó en el minuto 93 de la última jornada el gol que dio al City su primera Premier League tras 44 años?",
       "respuesta": "Sergio Agüero",
       "nivel": "dificil",
-      "nota": "Gol contra el QPR en el minuto 93 de la última jornada."
+      "nota": "QPR 2-3 City, 13 de mayo de 2012, minuto 93:20."
     },
     {
       "pregunta": "¿Qué delantero argentino fue máximo goleador del Mundial 1978, que su país ganó en casa?",
@@ -156,10 +161,10 @@
       "nota": "Seis goles en ese Mundial."
     },
     {
-      "pregunta": "¿Qué futbolista portugués, al fichar por el Real Madrid, recibió en el Camp Nou una cabeza de cerdo lanzada por aficionados?",
+      "pregunta": "¿Qué futbolista portugués, dos años después de fichar por el Real Madrid, tuvo que esquivar una cabeza de cerdo en el Camp Nou?",
       "respuesta": "Luis Figo",
       "nivel": "dificil",
-      "nota": "Lanzamiento durante un partido del Barça contra el Real Madrid tras su traspaso."
+      "nota": "Noviembre de 2002, Barça-Madrid; se la lanzaron al ir a sacar un córner."
     },
     {
       "pregunta": "¿Qué futbolista portugués fue máximo goleador del Mundial de Inglaterra 1966 con nueve goles?",
@@ -168,7 +173,7 @@
       "nota": "Apodado la «Pantera Negra»."
     },
     {
-      "pregunta": "¿Qué futbolista inglés se hizo famoso también por posar en calzoncillos en campañas de ropa interior?",
+      "pregunta": "¿Qué futbolista inglés se pasó media carrera en calzoncillos, pero en campañas publicitarias de ropa interior?",
       "respuesta": "David Beckham",
       "nivel": "facil",
       "nota": "picante"
@@ -179,26 +184,27 @@
       "nivel": "facil"
     },
     {
-      "pregunta": "¿Qué futbolista inglés vio anulado en el Mundial 2010 un gol que había cruzado claramente la línea de meta?",
+      "pregunta": "¿Qué futbolista inglés vio anulado en 2010 un gol que botó medio metro dentro de la portería, y todos menos el árbitro lo vieron?",
       "respuesta": "Frank Lampard",
       "nivel": "medio",
-      "nota": "Contra Alemania, en octavos de final."
+      "nota": "Octavos del Mundial 2010: Alemania 4-1 Inglaterra; el 2-2 no subió al marcador."
     },
     {
-      "pregunta": "¿Qué delantero inglés, máximo goleador del Mundial 1986, nunca fue amonestado con tarjeta en toda su carrera?",
+      "pregunta": "¿Qué delantero inglés, Bota de Oro del Mundial 1986, presume de no haber visto nunca una tarjeta amarilla en toda su carrera?",
       "respuesta": "Gary Lineker",
       "nivel": "dificil",
-      "nota": "Dato muy citado; comprobar antes de usar."
+      "nota": "Él mismo lo afirma: ni amonestado ni expulsado en toda su carrera."
     },
     {
-      "pregunta": "¿Qué delantero inglés, con 18 años, marcó a Argentina en el Mundial 1998 un golazo que se recuerda entre los mejores de la historia?",
+      "pregunta": "¿Qué delantero inglés tenía solo 18 años cuando dejó sentados a medio equipo argentino con un golazo en el Mundial de Francia 1998?",
       "respuesta": "Michael Owen",
-      "nivel": "medio"
+      "nivel": "medio",
+      "nota": "Octavos, 30-6-1998; nació el 14-12-1979."
     },
     {
-      "pregunta": "¿Qué portero inglés paró un cabezazo de Pelé en el Mundial 1970, considerada la mejor parada de la historia?",
+      "pregunta": "¿Qué portero inglés paró un cabezazo de Pelé en 1970 con una estirada tan increíble que se llama «la parada del siglo»?",
       "respuesta": "Gordon Banks",
-      "nivel": "facil"
+      "nivel": "medio"
     },
     {
       "pregunta": "¿Qué delantero italiano volvió tras una suspensión por un escándalo de apuestas y fue máximo goleador del Mundial 1982?",
@@ -207,10 +213,10 @@
       "nota": "Seis goles en España 82."
     },
     {
-      "pregunta": "¿Qué futbolista italiano falló el penalti decisivo de la final del Mundial 1994, lanzándolo por encima del larguero?",
+      "pregunta": "¿Qué futbolista italiano, famoso por su coleta, mandó a las nubes el penalti decisivo de la final del Mundial 1994?",
       "respuesta": "Roberto Baggio",
       "nivel": "medio",
-      "nota": "Final en Pasadena contra Brasil."
+      "nota": "Final en Pasadena contra Brasil, 0-0 y penaltis."
     },
     {
       "pregunta": "¿Qué defensa italiano ganó el Balón de Oro de 2006, el año en que Italia levantó el Mundial?",
@@ -218,9 +224,10 @@
       "nivel": "medio"
     },
     {
-      "pregunta": "¿Qué delantero italiano, apodado «Superpippo», se hizo famoso por sus goles en posición de fuera de juego?",
+      "pregunta": "¿Qué delantero italiano, apodado «Superpippo», parecía tener un imán para la posición adelantada y se hizo famoso por rondar el área sin que nadie le viera?",
       "respuesta": "Filippo Inzaghi",
-      "nivel": "facil"
+      "nivel": "medio",
+      "nota": "picante"
     },
     {
       "pregunta": "¿Qué delantero polaco fue máximo goleador del Mundial 1974 con siete goles?",

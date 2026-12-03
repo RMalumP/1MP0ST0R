@@ -1,0 +1,215 @@
+{
+  "id": "EL_SEÑOR_DE_LOS_ANILLOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué hobbit celebró su cumpleaños número 111 con una fiesta de las mías y acto seguido se esfumó sin dejar rastro?",
+      "respuesta": "Bilbo Bolsón",
+      "nivel": "facil",
+      "nota": "Desapareció en su propia fiesta de cumpleaños."
+    },
+    {
+      "pregunta": "¿Qué jardinero hobbit lleva un apellido tomado de un vendaje quirúrgico de algodón?",
+      "respuesta": "Samwise Gamgee",
+      "nivel": "dificil",
+      "nota": "El apellido viene del vendaje Gamgee tissue, del cirujano Joseph Sampson Gamgee."
+    },
+    {
+      "pregunta": "¿Cómo se llama la criatura cuyo nombre imita el ruido que hace su garganta al tragar?",
+      "respuesta": "Gollum",
+      "nivel": "facil",
+      "nota": "Tolkien explicó que el nombre imita el sonido de su garganta."
+    },
+    {
+      "pregunta": "¿Qué mago aparece en la lista de enanos de la Völuspá, la antigua épica nórdica que inspiró a Tolkien?",
+      "respuesta": "Gandalf el Gris",
+      "nivel": "medio",
+      "nota": "Gandálfr figura en el Dvergatal de la Völuspá."
+    },
+    {
+      "pregunta": "¿Qué elfo que en el libro rescata a Frodo en el vado hacia Rivendel fue sustituido en la película por Arwen?",
+      "respuesta": "Glorfindel",
+      "nivel": "medio",
+      "nota": "En el libro, en el vado del Bruinen."
+    },
+    {
+      "pregunta": "¿Qué ser misterioso del Bosque Viejo, que canta sin parar, no aparece en ninguna película de Peter Jackson?",
+      "respuesta": "Tom Bombadil",
+      "nivel": "facil",
+      "nota": "Peter Jackson lo eliminó de la adaptación."
+    },
+    {
+      "pregunta": "¿Qué mago de la naturaleza, en las películas de El Hobbit, se desplaza en un trineo tirado por conejos?",
+      "respuesta": "Radagast el Pardo",
+      "nivel": "medio",
+      "nota": "El trineo de conejos es invención de la película de Jackson."
+    },
+    {
+      "pregunta": "¿Qué guerrera de Rohan se hizo pasar por un soldado llamado Dernhelm para plantarle cara al Rey Brujo?",
+      "respuesta": "Éowyn",
+      "nivel": "medio",
+      "nota": "Mató al Rey Brujo de Angmar."
+    },
+    {
+      "pregunta": "¿Qué heredero de Isildur recibe de Galadriel una piedra élfica llamada Elessar?",
+      "respuesta": "Aragorn",
+      "nivel": "medio",
+      "nota": "Elessar: piedra élfica regalada por Galadriel."
+    },
+    {
+      "pregunta": "¿Qué hijo de Elendil cortó con la espada Narsil el dedo de Sauron para quedarse con el anillo?",
+      "respuesta": "Isildur",
+      "nivel": "facil",
+      "nota": "Narsil cortó el Anillo de la mano de Sauron."
+    },
+    {
+      "pregunta": "¿Qué curandera de Minas Tirith, muy cotilla, suelta que las manos del rey son las de un sanador?",
+      "respuesta": "Ioreth",
+      "nivel": "dificil",
+      "nota": "Frase de El retorno del rey."
+    },
+    {
+      "pregunta": "¿Qué posadero de Bree, muy despistado, tuvo guardada durante mucho tiempo una carta de Gandalf?",
+      "respuesta": "Barliman Butterbur",
+      "nivel": "medio",
+      "nota": "Se olvidó de enviar la carta de Gandalf."
+    },
+    {
+      "pregunta": "¿Qué mago, al que en La Comarca llaman con un apodo que suena a pez, acabó traicionando a los suyos?",
+      "respuesta": "Saruman el Blanco",
+      "nivel": "dificil",
+      "nota": "Lo llaman Sharkey en La Comarca."
+    },
+    {
+      "pregunta": "¿Qué señor de Rivendel tenía un gemelo que decidió que prefería ser mortal?",
+      "respuesta": "Elrond",
+      "nivel": "medio",
+      "nota": "Su gemelo fue Elros."
+    },
+    {
+      "pregunta": "¿Qué elfo de los Puertos Grises entregó a Gandalf el anillo de fuego?",
+      "respuesta": "Círdan el carpintero de barcos",
+      "nivel": "dificil",
+      "nota": "Entregó Narya a Gandalf."
+    },
+    {
+      "pregunta": "¿Qué corcel, el más soberbio de la Tierra Media, monta Gandalf?",
+      "respuesta": "Caballo Sombragrís",
+      "nivel": "facil",
+      "nota": "Sombragrís es uno de los mearas, caballos de Rohan."
+    },
+    {
+      "pregunta": "¿Qué gigantones de El Hobbit se convierten en roca al recibir la luz del sol?",
+      "respuesta": "Trolls de piedra",
+      "nivel": "dificil",
+      "nota": "Tres trolls que Bilbo y los enanos encuentran."
+    },
+    {
+      "pregunta": "¿Qué pan élfico, según los que lo probaron, basta con un solo bocado para dejarte bien satisfecho?",
+      "respuesta": "Lembas",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué arma élfica de Bilbo, que luego hereda Frodo, brilla con luz azul cuando hay orcos cerca?",
+      "respuesta": "Sting",
+      "nivel": "dificil",
+      "nota": "Sting brilla al acercarse orcos."
+    },
+    {
+      "pregunta": "¿Qué arma, reforjada con los fragmentos de Narsil, lleva Aragorn?",
+      "respuesta": "Espada Andúril",
+      "nivel": "facil",
+      "nota": "Reforjada de Narsil."
+    },
+    {
+      "pregunta": "¿Qué libro de leyendas de la Primera Edad, en el que Tolkien trabajó décadas, publicó su hijo Christopher tras su muerte?",
+      "respuesta": "El Silmarillion",
+      "nivel": "medio",
+      "nota": "Publicado en 1977, editado por Christopher Tolkien."
+    },
+    {
+      "pregunta": "¿Qué libro de Tolkien nació de una frase sobre un agujero en el suelo que escribió en la hoja en blanco de un examen que estaba corrigiendo?",
+      "respuesta": "El Hobbit",
+      "nivel": "medio",
+      "nota": "Tolkien escribió la primera frase en un examen."
+    },
+    {
+      "pregunta": "¿Qué espectros, antiguos reyes humanos que recibieron nueve anillos, cabalgan con capas negras?",
+      "respuesta": "Los Nazgûl",
+      "nivel": "dificil",
+      "nota": "Los nueve anillos de los hombres."
+    },
+    {
+      "pregunta": "¿Qué demonio de fuego y sombra, enemigo de Gandalf, habita las profundidades de Moria?",
+      "respuesta": "El Balrog",
+      "nivel": "facil",
+      "nota": "Demonio de fuego y sombra de Moria."
+    },
+    {
+      "pregunta": "¿Qué pastores de árboles son tan lentos para tomar decisiones que tardan muchísimo en unirse a la guerra?",
+      "respuesta": "Ents",
+      "nivel": "facil",
+      "nota": "Asamblea de los ents: el Entmoot."
+    },
+    {
+      "pregunta": "¿Qué región de los hobbits, con sus casas-agujero, se rodó en una granja de Matamata, en Nueva Zelanda?",
+      "respuesta": "La Comarca",
+      "nivel": "facil",
+      "nota": "Hobbiton, en la granja de la familia Alexander."
+    },
+    {
+      "pregunta": "¿Qué capital de Rohan se levantó como decorado en la cima del monte Sunday, en Nueva Zelanda?",
+      "respuesta": "Edoras",
+      "nivel": "medio",
+      "nota": "Monte Sunday (Te Kohi)."
+    },
+    {
+      "pregunta": "¿Cómo se llama en la Tierra Media el volcán que en las películas es el Ngauruhoe?",
+      "respuesta": "El Monte del Destino",
+      "nivel": "facil",
+      "nota": "Mount Doom en la película, Ngauruhoe en Nueva Zelanda."
+    },
+    {
+      "pregunta": "¿Qué objeto forjado por Sauron lleva una inscripción en lengua negra que habla de dominar a los demás?",
+      "respuesta": "El Anillo Único",
+      "nivel": "facil",
+      "nota": "Un anillo para gobernarlos a todos."
+    },
+    {
+      "pregunta": "¿Qué pueblo de jinetes habla una lengua basada en el inglés antiguo?",
+      "respuesta": "Rohan",
+      "nivel": "medio",
+      "nota": "La lengua rohírrica es inglés antiguo en la traducción de Tolkien."
+    },
+    {
+      "pregunta": "¿Qué fortaleza, antes llamada Ithil, fue corrompida para ser bastión del Rey Brujo?",
+      "respuesta": "Minas Morgul",
+      "nivel": "dificil",
+      "nota": "Antes se llamaba Minas Ithil."
+    },
+    {
+      "pregunta": "¿Qué entrada de los enanos, junto a un lago, vigila desde el agua una criatura con tentáculos?",
+      "respuesta": "Las Minas de Moria",
+      "nivel": "dificil",
+      "nota": "El Vigilante del agua."
+    },
+    {
+      "pregunta": "¿En qué paso de Moria cae Gandalf al vacío durante una lucha?",
+      "respuesta": "El Puente de Khazad-dûm",
+      "nivel": "facil",
+      "nota": "Donde Gandalf cae con el Balrog."
+    },
+    {
+      "pregunta": "¿En qué colina, cuyo nombre significa «de la vista», muere Boromir?",
+      "respuesta": "Amon Hen",
+      "nivel": "dificil",
+      "nota": "Amon Hen significa Colina de la Visión."
+    },
+    {
+      "pregunta": "¿Cómo se llaman las esferas de cristal que sirven para ver a distancia y que usa Saruman?",
+      "respuesta": "Las Palantíri",
+      "nivel": "dificil",
+      "nota": "Plural de palantir."
+    }
+  ]
+}
