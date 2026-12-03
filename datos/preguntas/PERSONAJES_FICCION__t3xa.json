@@ -136,12 +136,6 @@
       "nota": "Así aparece en la película de 2008."
     },
     {
-      "pregunta": "¿Qué mago británico de cómic, con gabardina y pitillo en la boca, se inspiró en el cantante de The Police?",
-      "respuesta": "John Constantine",
-      "nivel": "medio",
-      "nota": "Su aspecto se basó en Sting."
-    },
-    {
       "pregunta": "¿Qué anarquista enmascarado de Alan Moore lleva la cara de un conspirador de 1605?",
       "respuesta": "V",
       "nivel": "dificil",
@@ -233,11 +227,6 @@
       "nota": "Great Ormond Street Hospital, 1929."
     },
     {
-      "pregunta": "¿Qué pirata de Neverland tiene un gancho en lugar de mano y pánico a un cocodrilo que se tragó un reloj?",
-      "respuesta": "Capitán Garfio",
-      "nivel": "facil"
-    },
-    {
       "pregunta": "¿Qué pequeño visitante de Saint-Exupéry vive en el asteroide B-612, con tres volcanes y una rosa?",
       "respuesta": "El Principito",
       "nivel": "facil",
@@ -255,17 +244,6 @@
       "respuesta": "Dr. Who",
       "nivel": "dificil",
       "nota": "La cabina es el TARDIS."
-    },
-    {
-      "pregunta": "¿Qué protagonista muda de Portal, que se pasa el juego haciendo pruebas para una IA llamada GLaDOS?",
-      "respuesta": "Chell",
-      "nivel": "medio",
-      "nota": "No habla en ninguno de los dos juegos."
-    },
-    {
-      "pregunta": "¿Qué mercenario de Final Fantasy VII blande una espada gigantesca llamada Buster Sword?",
-      "respuesta": "Cloud Strife",
-      "nivel": "facil"
     }
   ]
 }
