@@ -2,40 +2,52 @@
   "id": "PROGRAMAS_TV_Y_SERIES_ESPAÑOLAS",
   "preguntas": [
     {
-      "pregunta": "¿Qué serie de RTVE, en emisión desde 2001, sigue a la familia Alcántara por la historia reciente de España?",
+      "pregunta": "¿Qué serie de RTVE, en emisión desde 2001, sigue a una familia madrileña de San Genaro que crece, discute y vota al ritmo de la historia reciente de España?",
       "respuesta": "Cuéntame cómo pasó",
       "nivel": "facil",
-      "nota": "Serie histórica de TVE con la familia Alcántara como hilo."
+      "nota": "Serie de TVE desde 2001; familia Alcántara."
     },
     {
       "pregunta": "¿Qué atraco televisivo, conocido fuera como «Money Heist», viste a sus ladrones con monos rojos y máscaras de Salvador Dalí?",
       "respuesta": "La casa de papel",
       "nivel": "facil",
-      "nota": "Título original La casa de papel; las máscaras son de Dalí."
+      "nota": "Estrenada en Antena 3 en 2017; máscaras de Dalí."
     },
     {
-      "pregunta": "¿Qué serie de Netflix adapta las novelas de Elísabet Benavent sobre una treintañera escritora que le cuenta todo a sus tres amigas?",
+      "pregunta": "¿Qué serie de Netflix, basada en las novelas de Elísabet Benavent, sigue a una escritora en plena crisis de pareja que se desahoga con tres amigas?",
       "respuesta": "Valeria",
       "nivel": "facil",
-      "nota": "Protagonista: Valeria, escritora; amigas Lola, Carmen y Victoria."
+      "nota": "Basada en la saga de Elísabet Benavent; Netflix."
     },
     {
-      "pregunta": "¿Qué serie de Netflix ambienta sus crímenes y líos amorosos en el colegio privado Las Encinas?",
+      "pregunta": "¿Qué serie de Netflix mezcla crímenes, fiestas y líos amorosos en un colegio privado de lujo llamado Las Encinas?",
       "respuesta": "Élite",
       "nivel": "facil",
-      "nota": "Las Encinas es un colegio ficticio de Madrid."
+      "nota": "Las Encinas es un colegio ficticio."
     },
     {
-      "pregunta": "¿Qué comedia de Telecinco es derivada de la comedia de vecinos «Aquí no hay quien viva»?",
+      "pregunta": "¿Qué comedia de Telecinco, estrenada en 2007, transcurre en la urbanización Mirador de Montepinar, donde convivir es un deporte de riesgo?",
       "respuesta": "La que se avecina",
       "nivel": "facil",
-      "nota": "Spin-off de Aquí no hay quien viva (Antena 3)."
+      "nota": "Telecinco 2007; urbanización Mirador de Montepinar."
+    },
+    {
+      "pregunta": "¿Qué comedia de Antena 3 estrenada en 2003 metía a unos vecinos imposibles en un edificio de la calle Desengaño, número 21?",
+      "respuesta": "Aquí no hay quien viva",
+      "nivel": "facil",
+      "nota": "Antena 3, 2003-2006; edificio de Desengaño 21."
     },
     {
       "pregunta": "¿Qué serie histórica de TVE, protagonizada por Michelle Jenner, retrata a la reina que apoyó el viaje de Colón?",
       "respuesta": "Isabel",
       "nivel": "medio",
       "nota": "Michelle Jenner interpreta a Isabel la Católica."
+    },
+    {
+      "pregunta": "¿Qué serie de TVE, continuación de «Isabel», cuenta cómo un nieto de los Reyes Católicos criado en Flandes llegó a España casi sin hablar castellano?",
+      "respuesta": "Carlos, rey emperador",
+      "nivel": "medio",
+      "nota": "TVE 2015; Carlos I llegó en 1517 hablando sobre todo francés."
     },
     {
       "pregunta": "¿Qué serie basada en la novela de Ildefonso Falcones muestra a los bastaixos cargando piedras para levantar una iglesia en la Ribera barcelonesa?",
@@ -50,46 +62,166 @@
       "nota": "Adaptación de la novela de Fernando Aramburu."
     },
     {
-      "pregunta": "¿Qué serie de TVE, basada en la novela de María Dueñas, sigue a una modista que acaba espiando en plena posguerra?",
+      "pregunta": "¿Qué serie de Antena 3, basada en la novela de María Dueñas, sigue a una modista que acaba espiando en plena posguerra?",
       "respuesta": "El tiempo entre costuras",
       "nivel": "medio",
-      "nota": "Novela de María Dueñas; protagonista Sira Quiroga."
+      "nota": "Antena 3, 2013; protagonista Sira Quiroga."
     },
     {
-      "pregunta": "¿Qué serie policiaca lleva el nombre de la isla canaria más occidental del archipiélago?",
+      "pregunta": "¿Qué serie de Movistar+ con Candela Peña de jueza se rueda en la isla que durante siglos marcó el meridiano cero y el fin del mundo conocido?",
       "respuesta": "Hierro",
-      "nivel": "medio",
-      "nota": "El Hierro es la isla más occidental de Canarias."
+      "nivel": "dificil",
+      "nota": "Meridiano de El Hierro, referencia hasta 1884; isla más occidental de Canarias."
     },
     {
-      "pregunta": "¿Qué serie gallega sobre narcotráfico, basada en el libro de Nacho Carretero, toma su título de la jerga local para la cocaína?",
+      "pregunta": "¿Qué serie gallega sobre narcotráfico, basada en el libro de Nacho Carretero, toma su título de la palabra gallega para «harina», usada como jerga para la cocaína?",
       "respuesta": "Fariña",
       "nivel": "dificil",
-      "nota": "«Farinha» significa harina; es jerga para la cocaína."
+      "nota": "«Fariña» es harina en gallego; libro de Nacho Carretero."
     },
     {
-      "pregunta": "¿Qué concurso de TVE de cálculo y vocabulario copia el formato del programa francés «Des chiffres et des lettres»?",
+      "pregunta": "¿Qué concurso español de cálculo y vocabulario es adaptación de «Des chiffres et des lettres», un clásico de la televisión francesa?",
       "respuesta": "Cifras y letras",
       "nivel": "dificil",
-      "nota": "Formato francés «Des chiffres et des lettres» (1972)."
+      "nota": "Formato francés «Des chiffres et des lettres»."
     },
     {
-      "pregunta": "¿Qué antología de terror creada por Narciso Ibáñez Serrador para TVE se volvió a hacer décadas después?",
+      "pregunta": "¿Qué antología de terror creada por Narciso Ibáñez Serrador se estrenó en TVE en 1966 y avisaba desde el título de que mejor no ponerse a dormir después?",
       "respuesta": "Historias para no dormir",
       "nivel": "dificil",
-      "nota": "Original emitido desde 1966."
+      "nota": "Original de TVE emitido desde 1966."
     },
     {
-      "pregunta": "¿Qué serie histórica se ambienta en la Sevilla del siglo XVII, asolada por una epidemia que arrasó la ciudad?",
+      "pregunta": "¿Qué serie de Movistar+ de Alberto Rodríguez retrata la Sevilla de finales del siglo XVI con una epidemia que mata más que cualquier inquisidor?",
       "respuesta": "La peste",
       "nivel": "dificil",
-      "nota": "Serie de época de Sevilla, con la epidemia como eje."
+      "nota": "Serie de Alberto Rodríguez ambientada en 1597."
     },
     {
-      "pregunta": "¿Qué serie policiaca, rodada entre invernaderos de Almería, alude en su título a sus cubiertas agrícolas?",
+      "pregunta": "¿Qué serie policiaca de Antena 3 se rueda en Almería, donde los invernaderos se ven desde el espacio, y toma el nombre de ese paisaje?",
       "respuesta": "Mar de plástico",
       "nivel": "dificil",
-      "nota": "Se rueda en los invernaderos de Almería."
+      "nota": "Se rueda en el Poniente almeriense; invernaderos."
+    },
+    {
+      "pregunta": "¿Qué serie carcelaria de mujeres toma su título de la visita en la que los presos pueden, con suerte, quedarse a solas con su pareja?",
+      "respuesta": "Vis a vis",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué serie, primera producción original española de Netflix, estrenada en 2017, cuenta cómo cuatro jóvenes cambian el destino en una compañía telefónica de los años veinte?",
+      "respuesta": "Las chicas del cable",
+      "nivel": "dificil",
+      "nota": "Primera ficción española original de Netflix (2017); Madrid, 1928."
+    },
+    {
+      "pregunta": "¿Qué comedia de Telecinco, adaptada de una serie francesa de 2001, contaba la vida de una oficina mirando por una cámara fija junto a la máquina de bebidas calientes?",
+      "respuesta": "Camera Café",
+      "nivel": "dificil",
+      "nota": "Original francés «Caméra Café» (M6, 2001)."
+    },
+    {
+      "pregunta": "¿Qué serie de Telecinco de 2008, adaptada de una novela colombiana de Gustavo Bolívar, sugiere en su título que sin cierto atributo físico ni se pisa el cielo?",
+      "respuesta": "Sin tetas no hay paraíso",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué serie de Telecinco debe su título a un conflictivo barrio de Ceuta, el mismo donde trabaja un policía infiltrado?",
+      "respuesta": "El Príncipe",
+      "nivel": "dificil",
+      "nota": "Barrio Príncipe Alfonso de Ceuta; Telecinco 2014."
+    },
+    {
+      "pregunta": "¿Qué miniserie de Movistar+ de Rodrigo Sorogoyen e Isabel Peña arranca con un desahucio que sale muy mal para unos agentes de élite?",
+      "respuesta": "Antidisturbios",
+      "nivel": "dificil",
+      "nota": "Movistar+ 2020; Sorogoyen e Isabel Peña."
+    },
+    {
+      "pregunta": "¿Qué serie de TVE, creada por los hermanos Javier y Pablo Olivares, manda a una patrulla por puertas que llevan a cualquier siglo para que nadie cambie la historia?",
+      "respuesta": "El ministerio del tiempo",
+      "nivel": "medio",
+      "nota": "TVE 2015; hermanos Olivares."
+    },
+    {
+      "pregunta": "¿Qué serie de Movistar+ con Javier Cámara y Malena Alterio hace comedia con ese calor que sube a las mejillas cuando haces el ridículo?",
+      "respuesta": "Vergüenza",
+      "nivel": "medio",
+      "nota": "Movistar+; Javier Cámara y Malena Alterio."
+    },
+    {
+      "pregunta": "¿Qué serie de Paco León, rodada en blanco y negro, mete a Ava Gardner en la capital española de los años sesenta, para desesperación de sus vecinos?",
+      "respuesta": "Arde Madrid",
+      "nivel": "dificil",
+      "nota": "Movistar+ 2018; Debi Mazar es Ava Gardner; blanco y negro."
+    },
+    {
+      "pregunta": "¿Qué concurso de cocina de TVE tiene como jurado a Pepe Rodríguez, Jordi Cruz y Samantha Vallejo-Nágera, y reparte delantales como quien reparte carnés?",
+      "respuesta": "MasterChef España",
+      "nivel": "facil",
+      "nota": "Jurado de TVE: Pepe Rodríguez, Jordi Cruz y Samantha Vallejo-Nágera."
+    },
+    {
+      "pregunta": "¿Qué talent show de 2001 de TVE mandó a Eurovisión 2002 a su ganadora, Rosa López, que quedó séptima?",
+      "respuesta": "Operación Triunfo",
+      "nivel": "dificil",
+      "nota": "Rosa López: «Europe's Living a Celebration», 7.ª en 2002."
+    },
+    {
+      "pregunta": "¿Qué reality de convivencia que llegó a España en 2000 había nacido un año antes en los Países Bajos de la mano de John de Mol?",
+      "respuesta": "Gran Hermano",
+      "nivel": "medio",
+      "nota": "«Big Brother» nació en 1999 en los Países Bajos."
+    },
+    {
+      "pregunta": "¿Qué reality de Cuatro, presentado por Sandra Barneda, manda a parejas a villas separadas para ver cuánto aguanta la fidelidad entre tanto pretendiente?",
+      "respuesta": "La isla de las tentaciones",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué programa de Cuatro, con Carlos Sobera de anfitrión, junta a desconocidos en un restaurante por si hay química antes del postre?",
+      "respuesta": "First Dates",
+      "nivel": "medio",
+      "nota": "Cuatro; presenta Carlos Sobera."
+    },
+    {
+      "pregunta": "¿Qué espacio estrenado en Cuatro en 2006 tiene como mascotas a dos bichos de peluche llamados Trancas y Barrancas?",
+      "respuesta": "El hormiguero",
+      "nivel": "facil",
+      "nota": "Pablo Motos; Trancas y Barrancas."
+    },
+    {
+      "pregunta": "¿Qué concurso cultural de La 2, presentado desde 1997 por Jordi Hurtado, tiene fama de que su presentador no cumple años?",
+      "respuesta": "Saber y ganar",
+      "nivel": "facil",
+      "nota": "La 2; Jordi Hurtado desde 1997."
+    },
+    {
+      "pregunta": "¿Qué concurso de Antena 3, presentado por Arturo Valls, manda a quien pierde un duelo por una trampilla?",
+      "respuesta": "Ahora caigo",
+      "nivel": "facil",
+      "nota": "Presentador: Arturo Valls; trampilla."
+    },
+    {
+      "pregunta": "¿Qué concurso de letras, presentado en Antena 3 por Jorge Fernández, permite pagar por una vocal como quien compra una barra de pan?",
+      "respuesta": "La ruleta de la suerte",
+      "nivel": "facil",
+      "nota": "Jorge Fernández; se compran vocales."
+    },
+    {
+      "pregunta": "¿Qué mítico concurso de TVE, estrenado en 1972 por su creador, el mismo de «Historias para no dormir», pedía en el título contar hasta tres y repetir?",
+      "respuesta": "Un, dos, tres... responda otra vez",
+      "nivel": "medio",
+      "nota": "Creado por Chicho Ibáñez Serrador; 1972."
+    },
+    {
+      "pregunta": "¿Qué dúo cómico de Josema Yuste y Millán Salcedo debe su nombre al día de la semana que trae mala suerte en España?",
+      "respuesta": "Martes y trece",
+      "nivel": "medio",
+      "nota": "Josema Yuste y Millán Salcedo; en España el martes 13 es día de mala suerte."
     }
   ]
 }

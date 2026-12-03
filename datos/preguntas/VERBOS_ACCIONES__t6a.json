@@ -1,0 +1,161 @@
+{
+  "id": "VERBOS_ACCIONES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué acción, muy contagiosa, ya practican los fetos dentro del útero, mucho antes de ver la luz?",
+      "respuesta": "Bostezar",
+      "nivel": "facil",
+      "nota": "Se ha observado en ecografías desde alrededor de la semana 11 de gestación."
+    },
+    {
+      "pregunta": "¿Qué reflejo sufre una parte notable de la población al pasar de un sitio oscuro a la luz del sol?",
+      "respuesta": "Estornudar",
+      "nivel": "facil",
+      "nota": "Síndrome ACHOO. Las estimaciones van del 17 % al 35 % según el estudio."
+    },
+    {
+      "pregunta": "¿Qué actividad tan humana comparten las ratas, que emiten chillidos ultrasónicos cuando les haces cosquillas?",
+      "respuesta": "Reír",
+      "nivel": "facil",
+      "nota": "Estudios de Jaak Panksepp sobre vocalizaciones de juego en ratas."
+    },
+    {
+      "pregunta": "¿Qué es capaz de hacer una pulga, con un impulso de más de 100 veces su propia longitud?",
+      "respuesta": "Saltar",
+      "nivel": "facil",
+      "nota": "Dato aproximado: varía según la especie."
+    },
+    {
+      "pregunta": "¿Qué hizo en 1926 la estadounidense Gertrude Ederle para ser la primera mujer en cruzar el Canal de la Mancha?",
+      "respuesta": "Nadar",
+      "nivel": "facil",
+      "nota": "Tardó unas 14 horas y media, batiendo el récord masculino de la travesía."
+    },
+    {
+      "pregunta": "¿Qué dejó de hacer durante 264 horas, en 1964, el adolescente Randy Gardner en un experimento?",
+      "respuesta": "Dormir",
+      "nivel": "facil",
+      "nota": "Once días sin dormir. Sigue citado como récord de privación voluntaria de sueño."
+    },
+    {
+      "pregunta": "¿Qué puede hacer un vencejo común durante meses seguidos sin posarse, según un estudio con geolocalizadores?",
+      "respuesta": "Volar",
+      "nivel": "facil",
+      "nota": "Hasta unos 200 días sin aterrizar, según el estudio con sensores en las aves."
+    },
+    {
+      "pregunta": "¿Qué hicieron los astronautas del Apolo en la Luna que podría dejar huellas durante millones de años?",
+      "respuesta": "Caminar",
+      "nivel": "facil",
+      "nota": "Sin viento ni lluvia, las huellas apenas se erosionan."
+    },
+    {
+      "pregunta": "¿Qué haces unas 20.000 veces al día gracias a unos pulmones con una superficie interior de unos 70 m²?",
+      "respuesta": "Respirar",
+      "nivel": "facil",
+      "nota": "Cifras habituales: unos 70 m² de alvéolos; algunas fuentes dan hasta 100 m²."
+    },
+    {
+      "pregunta": "¿Qué hacían sin parar en Estrasburgo, en 1518, cientos de personas durante semanas, hasta que algunas murieron de agotamiento?",
+      "respuesta": "Bailar",
+      "nivel": "medio",
+      "nota": "La llamada epidemia de baile de 1518. La causa exacta sigue sin estar clara."
+    },
+    {
+      "pregunta": "¿Qué acción impuso el médico Ignaz Semmelweis en el hospital de Viena en 1847 para frenar la fiebre puerperal?",
+      "respuesta": "Lavar",
+      "nivel": "medio",
+      "nota": "Se refería a lavarse las manos con cloruro de cal."
+    },
+    {
+      "pregunta": "¿Qué hace el agua en la cima del Everest, a unos 70 grados, por culpa de la baja presión del aire?",
+      "respuesta": "Hervir",
+      "nivel": "medio",
+      "nota": "A 8.849 metros, el agua hierve hacia los 70 °C."
+    },
+    {
+      "pregunta": "¿Qué hacía Leonardo da Vinci de derecha a izquierda, en espejo, en sus cuadernos?",
+      "respuesta": "Escribir",
+      "nivel": "medio",
+      "nota": "Escritura especular. Se debate si era por ser zurdo o por discreción."
+    },
+    {
+      "pregunta": "¿Qué hizo, según su propia anécdota, el químico Kekulé para ver la forma en anillo del benceno, con una serpiente que se mordía la cola?",
+      "respuesta": "Soñar",
+      "nivel": "medio",
+      "nota": "Kekulé lo contó en 1890; los historiadores matizan la anécdota."
+    },
+    {
+      "pregunta": "¿Qué verbo viene del latín 'tripalium', un aparato de tortura formado por tres palos?",
+      "respuesta": "Trabajar",
+      "nivel": "medio",
+      "nota": "Del latín tripaliare, derivado de tripalium."
+    },
+    {
+      "pregunta": "¿Qué se hace con la cerilla de fricción que inventó el químico John Walker en 1826 y que nunca patentó?",
+      "respuesta": "Encender",
+      "nivel": "medio",
+      "nota": "Walker no la patentó; la vendió en Inglaterra como un producto más."
+    },
+    {
+      "pregunta": "¿Qué hace la bacteria E. coli, en condiciones ideales, cada veinte minutos aproximadamente?",
+      "respuesta": "Dividir",
+      "nivel": "medio",
+      "nota": "Tiempo de duplicación de unos 20 minutos en condiciones óptimas."
+    },
+    {
+      "pregunta": "¿Qué verbo viene de la palabra latina para 'piedrecita', porque los romanos contaban con ellas?",
+      "respuesta": "Calcular",
+      "nivel": "medio",
+      "nota": "Del latín calculus. Los romanos usaban piedrecitas en el ábaco."
+    },
+    {
+      "pregunta": "¿Qué hizo el médico Duncan MacDougall en 1907 con enfermos agonizantes para intentar medir el peso del alma?",
+      "respuesta": "Pesar",
+      "nivel": "dificil",
+      "nota": "Concluyó que el alma pesaba 21 gramos. Es pseudociencia."
+    },
+    {
+      "pregunta": "¿Qué verbo viene del latín 'cor', corazón, porque antiguamente se creía que la memoria estaba en el corazón?",
+      "respuesta": "Recordar",
+      "nivel": "dificil",
+      "nota": "Del latín recordari: re- más cor, cordis."
+    },
+    {
+      "pregunta": "¿Qué verbo viene de un latín que significaba 'sopesar', como hacía el comerciante en su balanza?",
+      "respuesta": "Pensar",
+      "nivel": "dificil",
+      "nota": "Del latín pensare, pesar algo."
+    },
+    {
+      "pregunta": "¿Qué verbo viene del latín 'decidere', que significaba 'cortar'?",
+      "respuesta": "Decidir",
+      "nivel": "dificil",
+      "nota": "De de- más caedere, cortar. Decidir era, etimológicamente, cortar por lo sano."
+    },
+    {
+      "pregunta": "¿Qué verbo comparte raíz latina con 'leer', porque ambos vienen de 'legere', que significaba escoger o recoger?",
+      "respuesta": "Elegir",
+      "nivel": "dificil",
+      "nota": "Elegir es e- más legere. Leer también viene de legere."
+    },
+    {
+      "pregunta": "¿Qué hizo Eddie Hall en 2016 para convertirse en el primer hombre en un peso muerto de 500 kilos?",
+      "respuesta": "Levantar",
+      "nivel": "dificil",
+      "nota": "Peso muerto de 500 kg. Comprobar la fecha exacta antes de dar por buena la pregunta."
+    },
+    {
+      "pregunta": "¿Qué acción se creía limitada a unas 7 veces con papel normal, hasta que una estudiante la logró 12 veces en 2002?",
+      "respuesta": "Doblar",
+      "nivel": "dificil",
+      "nota": "Britney Gallivan, 2002, con un rollo de papel de unos 1,2 km."
+    },
+    {
+      "pregunta": "¿Qué actividad practicaban hace al menos 45.500 años en Sulawesi, con un cerdo verrugoso como una de las primeras obras?",
+      "respuesta": "Pintar",
+      "nivel": "dificil",
+      "nota": "Pintura rupestre de la cueva de Leang Tedongnge, datada en un estudio de 2024."
+    }
+  ]
+}

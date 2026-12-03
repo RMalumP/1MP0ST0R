@@ -1,0 +1,163 @@
+{
+  "id": "STAR_WARS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué héroe de la saga iba a llamarse «Starkiller» en los primeros borradores del guion?",
+      "respuesta": "Luke Skywalker",
+      "nivel": "medio",
+      "nota": "En los borradores de 1976 se llamaba Luke Starkiller."
+    },
+    {
+      "pregunta": "¿Qué maestro Jedi de orejas puntiagudas habla con la sintaxis al revés y tiene la voz del titiritero de Miss Piggy?",
+      "respuesta": "Yoda",
+      "nivel": "facil",
+      "nota": "Frank Oz, que también fue Miss Piggy."
+    },
+    {
+      "pregunta": "¿Qué peludo copiloto del Halcón tiene un rugido hecho con sonidos de oso, morsa y león?",
+      "respuesta": "Chewbacca",
+      "nivel": "medio",
+      "nota": "Ben Burtt mezcló esos animales para crear su voz."
+    },
+    {
+      "pregunta": "¿Qué ewok de Endor fue interpretado por el mismo actor que luego hizo de profesor Flitwick en Harry Potter?",
+      "respuesta": "Wicket W. Warrick",
+      "nivel": "facil",
+      "nota": "El actor es Warwick Davis."
+    },
+    {
+      "pregunta": "¿Qué gobernador imperial reapareció en Rogue One gracias a la CGI, aunque su intérprete original había muerto en 1994?",
+      "respuesta": "Grand Moff Tarkin",
+      "nivel": "medio",
+      "nota": "Peter Cushing murió en 1994; en Rogue One lo recrearon digitalmente con Guy Henry de actor."
+    },
+    {
+      "pregunta": "¿Qué gran almirante imperial nació en una novela de 1991 de Timothy Zahn y volvió décadas después en las series animadas?",
+      "respuesta": "Thrawn",
+      "nivel": "dificil",
+      "nota": "Apareció en Heir to the Empire (1991) y regresó en Star Wars Rebels."
+    },
+    {
+      "pregunta": "¿Qué planeta desértico tiene la casa de los Lars en un hotel de Túnez que de verdad existe?",
+      "respuesta": "Tatooine",
+      "nivel": "facil",
+      "nota": "Hotel Sidi Driss, en Matmata."
+    },
+    {
+      "pregunta": "¿Qué planeta helado, escenario del ataque de los AT-AT, se rodó en un glaciar de Noruega?",
+      "respuesta": "Hoth",
+      "nivel": "facil",
+      "nota": "Escenas de El Imperio contraataca rodadas en Finse."
+    },
+    {
+      "pregunta": "¿En qué taberna de Tatooine toca la banda Figrin D'an y los Nodos Modales?",
+      "respuesta": "Cantina de Mos Eisley",
+      "nivel": "dificil",
+      "nota": "Banda de la película de 1977."
+    },
+    {
+      "pregunta": "¿Qué arma de los Jedi debe su zumbido a un micrófono acercado a un proyector de cine?",
+      "respuesta": "Sable de luz",
+      "nivel": "medio",
+      "nota": "Ben Burtt lo grabó con el zumbido de un proyector."
+    },
+    {
+      "pregunta": "¿Qué caza imperial debe su nombre a sus dos motores iónicos gemelos?",
+      "respuesta": "TIE Fighter",
+      "nivel": "facil",
+      "nota": "TIE son las siglas de Twin Ion Engine."
+    },
+    {
+      "pregunta": "¿Qué nave presume su piloto de haber hecho la Ruta de Kessel en menos de doce parsecs, que es una unidad de distancia?",
+      "respuesta": "El Halcón Milenario",
+      "nivel": "facil",
+      "nota": "Frase de Han Solo en la película de 1977; el parsec mide distancia, no tiempo."
+    },
+    {
+      "pregunta": "¿Qué líder supremo de la Primera Orden, interpretado con captura de movimiento por Andy Serkis, muere en El último Jedi?",
+      "respuesta": "Snoke",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué Sith de Episodio II fue interpretado por un actor que era esgrimista experto y grabó discos de heavy metal?",
+      "respuesta": "Conde Dooku",
+      "nivel": "dificil",
+      "nota": "El actor es Christopher Lee."
+    },
+    {
+      "pregunta": "En Knights of the Old Republic, ¿qué Sith famoso es el protagonista sin saberlo, porque tiene la memoria borrada?",
+      "respuesta": "Darth Revan",
+      "nivel": "dificil",
+      "nota": "El jugador encarna a Revan, que ha perdido la memoria."
+    },
+    {
+      "pregunta": "¿Qué droide asesino de The Mandalorian tiene la voz del director de Thor: Ragnarok?",
+      "respuesta": "IG-11",
+      "nivel": "dificil",
+      "nota": "Le pone la voz Taika Waititi."
+    },
+    {
+      "pregunta": "¿Qué ex stormtrooper tenía el número de serie FN-2187 antes de unirse a la Resistencia?",
+      "respuesta": "Finn",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué protagonista de la trilogía de 2015 resulta ser nieta del emperador Palpatine en la última entrega?",
+      "respuesta": "Rey",
+      "nivel": "medio",
+      "nota": "Revelado en El ascenso de Skywalker (2019)."
+    },
+    {
+      "pregunta": "¿Qué cazarrecompensas acabó dentro de un Sarlacc después de que fallara su propulsor?",
+      "respuesta": "Boba Fett",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cazarrecompensas sirvió de molde genético para el ejército de clones de la República?",
+      "respuesta": "Jango Fett",
+      "nivel": "facil",
+      "nota": "Padre de Boba Fett."
+    },
+    {
+      "pregunta": "¿Qué princesa, cautiva de un gángster gigante, luce un biquini de metal dorado que ya es icono del cine?",
+      "respuesta": "Leia Organa",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué película de la saga tiene la frase «Luke, yo soy tu padre», que en realidad nunca se dice así?",
+      "respuesta": "Star Wars: Episodio V",
+      "nivel": "medio",
+      "nota": "La frase real es «No, yo soy tu padre»."
+    },
+    {
+      "pregunta": "¿Qué película de la saga iba a llamarse «La venganza de los Jedi» hasta que Lucas cambió el título?",
+      "respuesta": "Star Wars: Episodio VI",
+      "nivel": "medio",
+      "nota": "El título original era Revenge of the Jedi."
+    },
+    {
+      "pregunta": "¿Qué película de la saga sobre un contrabandista joven terminó dirigida por Ron Howard tras despedir a sus directores?",
+      "respuesta": "Solo",
+      "nivel": "dificil",
+      "nota": "Lord y Miller fueron despedidos en 2017."
+    },
+    {
+      "pregunta": "¿Qué antología de 2021 reúne cortos animados hechos por estudios de anime japoneses?",
+      "respuesta": "Star Wars: Visions",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿En qué serie apareció por primera vez un bebé de la misma especie que Yoda, conocido como «Baby Yoda»?",
+      "respuesta": "Star Wars: The Mandalorian",
+      "nivel": "dificil",
+      "nota": "El bebé se llama Grogu."
+    },
+    {
+      "pregunta": "¿Qué anciana contrabandista de El despertar de la Fuerza regenta una taberna en un castillo de Takodana?",
+      "respuesta": "Maz Kanata",
+      "nivel": "dificil",
+      "nota": "Su intérprete, Lupita Nyong'o, la interpretó con captura de movimiento."
+    }
+  ]
+}
