@@ -32,22 +32,22 @@
       "nota": "Scabbers era Peter Pettigrew, animago."
     },
     {
-      "pregunta": "¿Qué perro de Disney debutó en 1930, el mismo año en que se descubrió el planeta que lleva su nombre?",
+      "pregunta": "¿Qué perro de Disney comparte nombre con un planeta enano descubierto en 1930, el mismo año en que el perro debutó, aunque entonces sin nombre?",
       "respuesta": "Pluto",
       "nivel": "medio",
-      "nota": "Debutó en «The Chain Gang» (1930)."
+      "nota": "Debutó sin nombre en «The Chain Gang» (1930); se llamó Pluto en 1931. Planeta hallado en 1930."
     },
     {
       "pregunta": "¿Qué heroína de Suzanne Collins debe su nombre a una planta acuática de hojas con forma de punta de flecha?",
       "respuesta": "Katniss Everdeen",
-      "palabra": "Katniss Everdeeen",
+      "palabra": "Katniss Everdeen (Los Juegos del Hambre)",
       "nivel": "dificil",
       "nota": "La planta katniss es la sagitaria (Sagittaria latifolia)."
     },
     {
-      "pregunta": "¿Qué líder de la Enterprise pedía su té Earl Grey «caliente» al ordenador de la nave?",
+      "pregunta": "¿Qué líder de la Enterprise-D pedía su té Earl Grey «caliente» al replicador de la nave?",
       "respuesta": "Capitán Picard",
-      "palabra": "Capitan Picard",
+      "palabra": "Capitán Picard (Star Trek: Nueva generación)",
       "nivel": "medio",
       "nota": "«Tea, Earl Grey, hot»."
     },
@@ -58,10 +58,10 @@
       "nota": "Su nombre real es L Lawliet."
     },
     {
-      "pregunta": "¿Qué caballero andante, cuyo verdadero nombre era Alonso Quijano, tenía como caballo a Rocinante?",
+      "pregunta": "¿Qué hidalgo manchego tardó cuatro días en decidir cómo llamar a su flaco rocín antes de quedarse con «Rocinante»?",
       "respuesta": "Don Quijote",
-      "nivel": "facil",
-      "nota": "Alonso Quijano, hidalgo de La Mancha, según Cervantes."
+      "nivel": "medio",
+      "nota": "Quijote, I, cap. 1: «cuatro días se le pasaron en imaginar qué nombre le pondría»."
     },
     {
       "pregunta": "¿Qué protagonista de película vive sin saberlo en un plató gigante, en el pueblo de Seahaven, que en realidad es Seaside, en Florida?",
@@ -70,7 +70,7 @@
       "nota": "La película se rodó en Seaside (Florida)."
     },
     {
-      "pregunta": "¿Qué náufrago de novela, inspirado en el escocés Alexander Selkirk, dio su nombre a una isla chilena?",
+      "pregunta": "¿Qué náufrago de novela, inspirado según se cree en el escocés Alexander Selkirk, dio su nombre a una isla chilena?",
       "respuesta": "Robinson Crusoe",
       "nivel": "facil",
       "nota": "La isla Más a Tierra se llama así desde 1966."
@@ -78,7 +78,7 @@
     {
       "pregunta": "¿Qué científico de la novela gótica de 1818 se llama Víctor de nombre, aunque todo el mundo le ponga su apellido a la criatura?",
       "respuesta": "Dr. Frankenstein",
-      "nivel": "dificil",
+      "nivel": "medio",
       "nota": "En la novela, la criatura nunca recibe nombre."
     },
     {
@@ -90,13 +90,13 @@
     {
       "pregunta": "¿Qué tacaño de la «Canción de Navidad» de Dickens ha dado nombre en inglés a cualquier avaro?",
       "respuesta": "Ebenezer Scrooge",
-      "nivel": "dificil",
+      "nivel": "facil",
       "nota": "«Scrooge» es sustantivo común en inglés para referirse a un avaro."
     },
     {
       "pregunta": "¿Qué comandante del Nautilus, creado por Julio Verne, tiene un nombre que en latín significa «nadie»?",
       "respuesta": "Capitán Nemo",
-      "nivel": "dificil",
+      "nivel": "medio",
       "nota": "Nemo es «nadie» en latín."
     },
     {
@@ -124,7 +124,7 @@
       "nota": "Bill Finger, co-creador sin crédito hasta 2015."
     },
     {
-      "pregunta": "¿Qué superheroína, creada por un psicólogo que ayudó a inventar el detector de mentiras, usa un lazo que obliga a decir la verdad?",
+      "pregunta": "¿Qué superheroína, creada en 1941 por un psicólogo que convivía con su esposa y con otra mujer bajo el mismo techo, usa un lazo que obliga a decir la verdad?",
       "respuesta": "Wonder Woman",
       "nivel": "medio",
       "nota": "picante"
@@ -154,22 +154,22 @@
       "nota": "Se cree piloto de un Sopwith Camel."
     },
     {
-      "pregunta": "¿Qué fontanero de Nintendo debe su nombre al casero del almacén de Nintendo de EE. UU.?",
+      "pregunta": "¿Qué fontanero de Nintendo cambió de voz en 2023, tras casi treinta años con Charles Martinet, que pasó a ser su «embajador»?",
       "respuesta": "Mario",
-      "nivel": "medio",
-      "nota": "Anécdota muy citada sobre el casero Mario Segale."
+      "nivel": "dificil",
+      "nota": "Martinet pasó a «Mario Ambassador» en 2023."
     },
     {
-      "pregunta": "¿Qué soberana del Reino Champiñón podía flotar con el vestido en Super Mario Bros. 2?",
+      "pregunta": "¿Qué soberana del Reino Champiñón, siempre secuestrada, se hizo jugable y capaz de flotar unos segundos en Super Mario Bros. 2 (versión de EE. UU.)?",
       "respuesta": "Princesa Peach",
       "nivel": "dificil",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué tortuga villana de Nintendo tiene siete hijos llamados Koopalings?",
+      "pregunta": "¿Qué villano de Nintendo, que Miyamoto imaginó en un principio como un buey, acabó siendo una tortuga con pinchos?",
       "respuesta": "Bowser",
-      "nivel": "facil",
-      "nota": "Larry, Morton, Wendy, Iggy, Roy, Lemmy y Ludwig."
+      "nivel": "medio",
+      "nota": "Según Miyamoto, fue concebido como un buey; el ilustrador lo dibujó con aspecto de tortuga."
     },
     {
       "pregunta": "¿Qué princesa de Hyrule lleva el nombre de la esposa de un novelista estadounidense de los años veinte?",
@@ -184,22 +184,22 @@
       "nota": "Se revela al terminar el primer Metroid."
     },
     {
-      "pregunta": "¿Qué comandante de la Enterprise original, con segundo nombre Tiberius, tenía fama de seducir a casi cualquier alienígena?",
+      "pregunta": "¿Qué comandante de la Enterprise original, con segundo nombre Tiberius, tenía fama de seducir a casi cualquier alienígena que se cruzara?",
       "respuesta": "Capitán Kirk",
-      "palabra": "Capitan Kirk",
+      "palabra": "Capitán Kirk (Star Trek: serie original)",
       "nivel": "medio",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué erizo azul de Sega iba a llamarse «Mister Needlemouse» en sus primeros bocetos?",
+      "pregunta": "¿Qué erizo azul de Sega tiene el azul del logo de la compañía y unas zapatillas inspiradas en las botas de Michael Jackson?",
       "respuesta": "Sonic the Hedgehog",
       "nivel": "dificil",
-      "nota": "«Mr. Needlemouse» fue su nombre en los primeros bocetos."
+      "nota": "Naoto Ohshima, su diseñador, citó las botas de Michael Jackson (portada de «Bad») y a Santa Claus."
     },
     {
       "pregunta": "¿Qué espartano, que se vengó de los dioses del Olimpo, tiene un nombre griego que significa «fuerza»?",
       "respuesta": "Kratos",
-      "nivel": "dificil",
+      "nivel": "medio",
       "nota": "Del griego «κράτος», poder."
     },
     {
@@ -215,10 +215,10 @@
       "nota": "Los clones forman Les Enfants Terribles."
     },
     {
-      "pregunta": "¿Qué físico de Half-Life, que trabaja en Black Mesa, nunca abre la boca durante el juego?",
+      "pregunta": "¿Qué doctor en física teórica por el MIT planta cara a aliens en Black Mesa usando una palanca como arma insignia?",
       "respuesta": "Gordon Freeman",
       "nivel": "facil",
-      "nota": "No tiene diálogos."
+      "nota": "Doctorado en el MIT; la palanca es su arma icónica."
     },
     {
       "pregunta": "¿Qué niño que no quiere crecer tiene derechos cedidos por J. M. Barrie a un hospital infantil de Londres?",
@@ -235,15 +235,21 @@
     {
       "pregunta": "¿Qué novela infantil de Roald Dahl, de 1964, reparte cinco boletos dorados para visitar la factoría de un excéntrico confitero?",
       "respuesta": "Charlie y la fábrica de chocolate",
-      "palabra": "Charlie y la fabrica de chocolate",
+      "palabra": "Charlie y la fábrica de chocolate",
       "nivel": "facil",
       "nota": "Hay cinco boletos dorados."
     },
     {
-      "pregunta": "¿Qué viajero británico de la BBC, desde 1963, pilota una cabina azul que es más grande por dentro?",
+      "pregunta": "¿Qué viajero del tiempo de la BBC, desde 1963, pilota una cabina de policía azul que es más grande por dentro?",
       "respuesta": "Dr. Who",
-      "nivel": "dificil",
+      "nivel": "medio",
       "nota": "La cabina es el TARDIS."
+    },
+    {
+      "pregunta": "¿Qué osito literario se llama como una osa canadiense del zoo de Londres, comprada en Winnipeg por un veterinario militar en 1914?",
+      "respuesta": "Winnie the Pooh",
+      "nivel": "dificil",
+      "nota": "Winnipeg (Winnie), osa de Harry Colebourn; hijo de Milne, Christopher Robin, la veía en el zoo."
     }
   ]
 }

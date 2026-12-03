@@ -1,0 +1,118 @@
+{
+  "id": "DEPORTISTAS_Y_REGLAS_FAMOSAS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué velocista jamaicano empezó a celebrar antes de cruzar la meta en la final de 100 metros de Pekín 2008 y aun así batió el récord mundial?",
+      "respuesta": "Usain Bolt",
+      "nivel": "facil",
+      "nota": "Marca de 9,69 s; se dio golpes en el pecho antes de llegar a la meta."
+    },
+    {
+      "pregunta": "¿Qué estrella de la NBA jugó al béisbol profesional en 1994, en los Birmingham Barons, con una media de bateo de .202?",
+      "respuesta": "Michael Jordan",
+      "nivel": "dificil",
+      "nota": "Lo hizo en ligas menores, tras dejar el baloncesto un tiempo."
+    },
+    {
+      "pregunta": "¿Qué futbolista marcó 91 goles en un solo año natural, en 2012, récord que recoge el Libro Guinness?",
+      "respuesta": "Lionel Messi",
+      "nivel": "medio",
+      "nota": "Contando club y selección en el mismo año natural."
+    },
+    {
+      "pregunta": "¿Qué boxeador de Louisville empezó a entrenar a los 12 años porque, tras robarle la bicicleta, quería darle una paliza al ladrón?",
+      "respuesta": "Muhammad Ali",
+      "nivel": "medio",
+      "nota": "Entonces se llamaba Cassius Clay; el agente Joe Martin le recomendó el boxeo."
+    },
+    {
+      "pregunta": "¿Qué nadador estadounidense, con 23 oros olímpicos, dice que llegó a comer unas 12.000 calorías al día durante los entrenamientos?",
+      "respuesta": "Michael Phelps",
+      "nivel": "facil",
+      "nota": "Cifra que él mismo ha contado en entrevistas."
+    },
+    {
+      "pregunta": "¿Qué futbolista, con su visita a Lagos en 1969, provocó una tregua de 48 horas en plena guerra de Biafra?",
+      "respuesta": "Pelé",
+      "nivel": "dificil",
+      "nota": "Visita de su Santos a Lagos; la tregua se pactó durante la guerra de Biafra."
+    },
+    {
+      "pregunta": "¿Qué golfista debe su apodo a un militar vietnamita, Vuong Dang Phong, amigo de su padre?",
+      "respuesta": "Tiger Woods",
+      "nivel": "medio",
+      "nota": "Su padre, Earl Woods, había servido en Vietnam."
+    },
+    {
+      "pregunta": "¿Qué tenista serbio, número uno del mundo durante años, eliminó el gluten de su dieta y dice que así mejoró su resistencia?",
+      "respuesta": "Novak Djokovic",
+      "nivel": "medio",
+      "nota": "Lo ha contado en entrevistas."
+    },
+    {
+      "pregunta": "¿Qué jugador de baloncesto, con 17 años, salió en portada de Sports Illustrated bajo el titular «The Chosen One»?",
+      "respuesta": "LeBron James",
+      "nivel": "medio",
+      "nota": "Portada de 2002, cuando jugaba en el instituto St. Vincent-St. Mary de Akron."
+    },
+    {
+      "pregunta": "¿Qué mariscal de campo fue elegido en el puesto 199 del draft de 2000 y acabó ganando siete Super Bowls?",
+      "respuesta": "Tom Brady",
+      "nivel": "dificil",
+      "nota": "Séptima ronda, puesto 199; lo eligieron los Patriots."
+    },
+    {
+      "pregunta": "¿Qué tenista juega zurdo pero escribe y hace casi todo lo demás con la mano derecha?",
+      "respuesta": "Rafael Nadal",
+      "nivel": "facil",
+      "nota": "Juega zurdo y escribe con la derecha."
+    },
+    {
+      "pregunta": "¿Qué luchador irlandés de MMA hizo de aprendiz de fontanero antes de ser famoso?",
+      "respuesta": "Conor McGregor",
+      "nivel": "facil",
+      "nota": "Se formó como fontanero y gasista antes de entrar en las artes marciales mixtas."
+    },
+    {
+      "pregunta": "¿Qué tenista ganó el Abierto de Australia de 2017 estando embarazada de unas ocho semanas?",
+      "respuesta": "Serena Williams",
+      "nivel": "medio",
+      "nota": "Lo reveló después del torneo."
+    },
+    {
+      "pregunta": "¿En qué Mundial de fútbol se usó por primera vez la revisión por vídeo de las jugadas?",
+      "respuesta": "Rusia 2018",
+      "palabra": "Regla del VAR (fútbol, asistentes de video para revisar jugadas)",
+      "nivel": "medio",
+      "nota": "Primer Mundial con revisión por vídeo; fue en Rusia en 2018."
+    },
+    {
+      "pregunta": "¿Qué sistema de prórroga, ya extinto, daba la victoria al primer tanto del tiempo extra?",
+      "respuesta": "Gol de oro",
+      "palabra": "Regla del gol de oro (extinto, el primer gol en prórroga ganaba el partido)",
+      "nivel": "dificil",
+      "nota": "Eurocopa 1996; lo marcó Oliver Bierhoff en la final."
+    },
+    {
+      "pregunta": "¿Qué lanzamiento de 11 metros, propuesto por el irlandés William McCrum, se aprobó en 1891?",
+      "respuesta": "Penalti",
+      "palabra": "Regla del penalti (fútbol, falta dentro del área se sanciona con tiro directo)",
+      "nivel": "dificil",
+      "nota": "Lo adoptó el órgano de reglas del fútbol (IFAB) en 1891."
+    },
+    {
+      "pregunta": "¿Cuántos segundos tenía el ataque para lanzar a canasta según el reloj que ideó en 1954 Danny Biasone?",
+      "respuesta": "24 segundos",
+      "palabra": "Regla del reloj de tiro (baloncesto, 24 segundos para lanzar a canasta)",
+      "nivel": "dificil",
+      "nota": "Biasone era dueño de los Syracuse Nationals."
+    },
+    {
+      "pregunta": "¿En qué año se redujo de tres a dos el número de defensores necesarios para evitar un fuera de juego?",
+      "respuesta": "1925",
+      "palabra": "Regla del fuera de juego (offside, regla fundamental del fútbol)",
+      "nivel": "medio",
+      "nota": "Cambio de regla en 1925."
+    }
+  ]
+}

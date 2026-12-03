@@ -1,0 +1,245 @@
+{
+  "id": "SERIES_INTERNACIONALES",
+  "preguntas": [
+    {
+      "pregunta": "¿En qué serie de Disney+ el bebé verde que los fans llaman «Baby Yoda» tiene de nombre oficial Grogu?",
+      "respuesta": "The Mandalorian",
+      "nivel": "facil",
+      "nota": "«Baby Yoda» es un apodo de los fans; en la serie se llama Grogu."
+    },
+    {
+      "pregunta": "¿En qué sitcom aparece un paraguas amarillo que se ha convertido en objeto de culto?",
+      "respuesta": "How I Met Your Mother",
+      "nivel": "facil",
+      "nota": "El paraguas amarillo es un símbolo recurrente de la serie."
+    },
+    {
+      "pregunta": "¿En qué serie de ciencia ficción el agente Mulder tiene en su despacho un cartel de un ovni con la frase «Quiero creer»?",
+      "respuesta": "The X-Files",
+      "nivel": "facil",
+      "nota": "Póster con la frase «I Want to Believe»."
+    },
+    {
+      "pregunta": "¿En qué animación familiar el pequeño Bart escribe frases de castigo en una pizarra al empezar cada capítulo?",
+      "respuesta": "The Simpsons",
+      "nivel": "facil",
+      "nota": "Se llama «chalkboard gag»."
+    },
+    {
+      "pregunta": "¿En qué animación satírica muere casi siempre el personaje Kenny, y casi nadie parece darse cuenta?",
+      "respuesta": "South Park",
+      "nivel": "facil",
+      "nota": "Kenny muere en casi todos los episodios."
+    },
+    {
+      "pregunta": "¿En qué animación el protagonista se congela el 31 de diciembre de 1999 y despierta mil años después?",
+      "respuesta": "Futurama",
+      "nivel": "facil",
+      "nota": "Fry, criogenizado en 1999 y despierto en 2999."
+    },
+    {
+      "pregunta": "¿En qué serie de Netflix sobre cárteles colombianos se repite la frase «plata o plomo»?",
+      "respuesta": "Narcos",
+      "nivel": "facil",
+      "nota": "«Plata o plomo»: dinero o balas."
+    },
+    {
+      "pregunta": "¿Qué miniserie de Netflix sobre ajedrez disparó las ventas de tableros y las partidas en línea?",
+      "respuesta": "The Queen's Gambit",
+      "nivel": "facil",
+      "nota": "Repunte del interés por el ajedrez tras su estreno en 2020."
+    },
+    {
+      "pregunta": "¿Qué drama de época inglés se graba en el castillo de Highclere?",
+      "respuesta": "Downton Abbey",
+      "nivel": "facil",
+      "nota": "Highclere Castle, en Hampshire, es la casa de la serie."
+    },
+    {
+      "pregunta": "¿En qué producción de Netflix el malvado conde Olaf lo interpreta Neil Patrick Harris?",
+      "respuesta": "A Series of Unfortunate Events",
+      "nivel": "facil",
+      "nota": "Olaf persigue a los tres huérfanos Baudelaire."
+    },
+    {
+      "pregunta": "¿Qué drama político fue una de las primeras grandes apuestas de Netflix, con un protagonista que habla directamente a cámara?",
+      "respuesta": "House of Cards",
+      "nivel": "facil",
+      "nota": "Frank Underwood rompe la cuarta pared."
+    },
+    {
+      "pregunta": "¿Qué sitcom neoyorquina tiene la sintonía «I'll Be There for You», de The Rembrandts?",
+      "respuesta": "Friends",
+      "nivel": "facil",
+      "nota": "La sintonía es de The Rembrandts."
+    },
+    {
+      "pregunta": "¿Qué miniserie sobre un desastre nuclear soviético se rodó sobre todo en Lituania?",
+      "respuesta": "Chernobyl",
+      "nivel": "facil",
+      "nota": "Rodaje principal en Lituania."
+    },
+    {
+      "pregunta": "¿Qué adaptación estadounidense de la comedia británica de Ricky Gervais se ambienta en Scranton, Pensilvania?",
+      "respuesta": "The Office",
+      "nivel": "medio",
+      "nota": "Se ambienta en Scranton (Pensilvania)."
+    },
+    {
+      "pregunta": "¿En qué sitcom de científicos la actriz que hace de Amy tiene un doctorado en neurociencia de verdad?",
+      "respuesta": "The Big Bang Theory",
+      "nivel": "medio",
+      "nota": "Mayim Bialik, doctorada en neurociencia."
+    },
+    {
+      "pregunta": "¿En qué serie médica el protagonista, gruñón y con bastón, lo interpreta un actor que también ha grabado discos de blues?",
+      "respuesta": "House",
+      "nivel": "medio",
+      "nota": "Hugh Laurie ha grabado discos de blues y jazz."
+    },
+    {
+      "pregunta": "¿En qué serie de David Lynch el agente Dale Cooper se obsesiona con la tarta de cerezas y el café?",
+      "respuesta": "Twin Peaks",
+      "nivel": "medio",
+      "nota": "Cooper alaba el «damn fine coffee» y la tarta de cerezas."
+    },
+    {
+      "pregunta": "¿Qué animación para adultos obligó a McDonald's a volver a vender su salsa Szechuan en 2017?",
+      "respuesta": "Rick and Morty",
+      "nivel": "medio",
+      "nota": "Vinculado al episodio «Rickshank Redemption»."
+    },
+    {
+      "pregunta": "¿En qué comedia británica el «cura guapo» que descoloca a la protagonista lo interpreta Andrew Scott?",
+      "respuesta": "Fleabag",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué serie de espías soviéticos ambientada en los 80 tiene como tapadera una agencia de viajes?",
+      "respuesta": "The Americans",
+      "nivel": "medio",
+      "nota": "La tapadera de los protagonistas es una agencia de viajes."
+    },
+    {
+      "pregunta": "¿En qué serie de Aaron Sorkin se popularizó el «walk and talk», diálogos mientras los personajes caminan por pasillos?",
+      "respuesta": "The West Wing",
+      "nivel": "medio",
+      "nota": "Sorkin lo convirtió en seña de identidad de la serie."
+    },
+    {
+      "pregunta": "¿En qué serie de gladiadores interpreta Lucy Lawless, la de Xena, a una mujer llamada Lucrecia?",
+      "respuesta": "Spartacus",
+      "nivel": "medio",
+      "nota": "Lucy Lawless interpreta a Lucrecia."
+    },
+    {
+      "pregunta": "¿Qué serie de HBO, sobre una funeraria, abre casi cada capítulo con la muerte de alguien?",
+      "respuesta": "Six Feet Under",
+      "nivel": "medio",
+      "nota": "Casi cada episodio empieza con una muerte."
+    },
+    {
+      "pregunta": "¿En qué comedia de Michael Schur la asistente Janet resulta ser un ser con todo el conocimiento del universo?",
+      "respuesta": "The Good Place",
+      "nivel": "medio",
+      "nota": "Janet es una entidad con toda la información."
+    },
+    {
+      "pregunta": "¿Qué comedia policial fue cancelada por una cadena y rescatada por otra tras la presión de sus fans?",
+      "respuesta": "Brooklyn Nine-Nine",
+      "nivel": "medio",
+      "nota": "Fox la canceló en 2018; la recogió NBC."
+    },
+    {
+      "pregunta": "¿En qué animación para adultos el caballo protagonista fue estrella en los 90 de la sitcom «Horsin' Around»?",
+      "respuesta": "BoJack Horseman",
+      "nivel": "medio",
+      "nota": "«Horsin' Around» es una sitcom ficticia dentro de la serie."
+    },
+    {
+      "pregunta": "¿Qué drama médico estadounidense toma su nombre de un manual de anatomía publicado en 1858?",
+      "respuesta": "Grey's Anatomy",
+      "nivel": "dificil",
+      "nota": "Henry Gray, «Anatomy of the Human Body» (1858)."
+    },
+    {
+      "pregunta": "¿En qué serie de acción cada temporada transcurre en un único día, con el agente Jack Bauer?",
+      "respuesta": "24",
+      "nivel": "dificil",
+      "nota": "Cada temporada cubre un solo día."
+    },
+    {
+      "pregunta": "¿En qué serie de ciencia ficción la estación espacial fue antes la base minera cardasiana Terok Nor?",
+      "respuesta": "Star Trek: Deep Space Nine",
+      "nivel": "dificil",
+      "nota": "Antes era la estación minera cardasiana Terok Nor."
+    },
+    {
+      "pregunta": "¿En qué serie de ciencia ficción la nave de la Flota Estelar queda atrapada a unos 70 000 años luz de casa?",
+      "respuesta": "Star Trek: Voyager",
+      "nivel": "dificil",
+      "nota": "Unos 70 000 años luz de la Tierra."
+    },
+    {
+      "pregunta": "¿Qué space western de Joss Whedon se canceló tras emitirse solo 11 de sus 14 episodios?",
+      "respuesta": "Firefly",
+      "nivel": "dificil",
+      "nota": "Se produjeron 14 episodios; la cadena emitió 11."
+    },
+    {
+      "pregunta": "¿En qué serie de supervivencia se repiten los números 4, 8, 15, 16, 23 y 42 en la trama?",
+      "respuesta": "Lost",
+      "nivel": "dificil",
+      "nota": "Son los «Números» que aparecen en la escotilla."
+    },
+    {
+      "pregunta": "¿Qué antología de suspense abre con una sintonía basada en la «Marcha fúnebre de una marioneta» de Gounod?",
+      "respuesta": "Alfred Hitchcock Presents",
+      "nivel": "dificil",
+      "nota": "Gounod, «Marche funèbre d'une marionnette»."
+    },
+    {
+      "pregunta": "¿Qué programa infantil estrenado en 1969 tiene a Oscar el Gruñón viviendo en un cubo de basura?",
+      "respuesta": "Sesame Street",
+      "nivel": "dificil",
+      "nota": "Estreno: 10 de noviembre de 1969."
+    },
+    {
+      "pregunta": "¿En qué serie de espionaje la asesina protagonista se llama como una forma poética de diecinueve versos?",
+      "respuesta": "Killing Eve",
+      "nivel": "dificil",
+      "nota": "Villanelle: forma poética de 19 versos."
+    },
+    {
+      "pregunta": "¿Cómo se titula en inglés la serie española de atracos con máscaras de Dalí?",
+      "respuesta": "Money Heist",
+      "nivel": "dificil",
+      "nota": "En España se llama «La casa de papel»."
+    },
+    {
+      "pregunta": "¿Qué serie de crimen toma el nombre de una película de los Coen que abre con el rótulo de «historia real»?",
+      "respuesta": "Fargo",
+      "nivel": "dificil",
+      "nota": "La película se anuncia como «historia real» y es ficción."
+    },
+    {
+      "pregunta": "¿Qué serie alemana de viajes en el tiempo transcurre en un pueblo ficticio llamado Winden?",
+      "respuesta": "Dark",
+      "nivel": "dificil",
+      "nota": "Winden es un pueblo ficticio."
+    },
+    {
+      "pregunta": "¿Qué serie francesa de Netflix sigue a un ladrón de guante blanco inspirado en un personaje de Maurice Leblanc?",
+      "respuesta": "Lupin",
+      "nivel": "dificil",
+      "nota": "Inspirada en Arsène Lupin, de Maurice Leblanc."
+    },
+    {
+      "pregunta": "¿Qué serie nórdica arranca con un cadáver hallado justo sobre la línea fronteriza entre dos países?",
+      "respuesta": "The Bridge",
+      "nivel": "dificil",
+      "nota": "Frontera entre Suecia y Dinamarca."
+    }
+  ]
+}

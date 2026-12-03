@@ -1,0 +1,95 @@
+{
+  "id": "PROGRAMAS_TV_Y_SERIES_ESPAÑOLAS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué serie de RTVE, en emisión desde 2001, sigue a la familia Alcántara por la historia reciente de España?",
+      "respuesta": "Cuéntame cómo pasó",
+      "nivel": "facil",
+      "nota": "Serie histórica de TVE con la familia Alcántara como hilo."
+    },
+    {
+      "pregunta": "¿Qué atraco televisivo, conocido fuera como «Money Heist», viste a sus ladrones con monos rojos y máscaras de Salvador Dalí?",
+      "respuesta": "La casa de papel",
+      "nivel": "facil",
+      "nota": "Título original La casa de papel; las máscaras son de Dalí."
+    },
+    {
+      "pregunta": "¿Qué serie de Netflix adapta las novelas de Elísabet Benavent sobre una treintañera escritora que le cuenta todo a sus tres amigas?",
+      "respuesta": "Valeria",
+      "nivel": "facil",
+      "nota": "Protagonista: Valeria, escritora; amigas Lola, Carmen y Victoria."
+    },
+    {
+      "pregunta": "¿Qué serie de Netflix ambienta sus crímenes y líos amorosos en el colegio privado Las Encinas?",
+      "respuesta": "Élite",
+      "nivel": "facil",
+      "nota": "Las Encinas es un colegio ficticio de Madrid."
+    },
+    {
+      "pregunta": "¿Qué comedia de Telecinco es derivada de la comedia de vecinos «Aquí no hay quien viva»?",
+      "respuesta": "La que se avecina",
+      "nivel": "facil",
+      "nota": "Spin-off de Aquí no hay quien viva (Antena 3)."
+    },
+    {
+      "pregunta": "¿Qué serie histórica de TVE, protagonizada por Michelle Jenner, retrata a la reina que apoyó el viaje de Colón?",
+      "respuesta": "Isabel",
+      "nivel": "medio",
+      "nota": "Michelle Jenner interpreta a Isabel la Católica."
+    },
+    {
+      "pregunta": "¿Qué serie basada en la novela de Ildefonso Falcones muestra a los bastaixos cargando piedras para levantar una iglesia en la Ribera barcelonesa?",
+      "respuesta": "La catedral del mar",
+      "nivel": "medio",
+      "nota": "Santa Maria del Mar se levantó con piedra acarreada por los bastaixos."
+    },
+    {
+      "pregunta": "¿Qué serie de HBO adapta la novela de Fernando Aramburu sobre dos familias vascas rotas por el terrorismo de ETA?",
+      "respuesta": "Patria",
+      "nivel": "medio",
+      "nota": "Adaptación de la novela de Fernando Aramburu."
+    },
+    {
+      "pregunta": "¿Qué serie de TVE, basada en la novela de María Dueñas, sigue a una modista que acaba espiando en plena posguerra?",
+      "respuesta": "El tiempo entre costuras",
+      "nivel": "medio",
+      "nota": "Novela de María Dueñas; protagonista Sira Quiroga."
+    },
+    {
+      "pregunta": "¿Qué serie policiaca lleva el nombre de la isla canaria más occidental del archipiélago?",
+      "respuesta": "Hierro",
+      "nivel": "medio",
+      "nota": "El Hierro es la isla más occidental de Canarias."
+    },
+    {
+      "pregunta": "¿Qué serie gallega sobre narcotráfico, basada en el libro de Nacho Carretero, toma su título de la jerga local para la cocaína?",
+      "respuesta": "Fariña",
+      "nivel": "dificil",
+      "nota": "«Farinha» significa harina; es jerga para la cocaína."
+    },
+    {
+      "pregunta": "¿Qué concurso de TVE de cálculo y vocabulario copia el formato del programa francés «Des chiffres et des lettres»?",
+      "respuesta": "Cifras y letras",
+      "nivel": "dificil",
+      "nota": "Formato francés «Des chiffres et des lettres» (1972)."
+    },
+    {
+      "pregunta": "¿Qué antología de terror creada por Narciso Ibáñez Serrador para TVE se volvió a hacer décadas después?",
+      "respuesta": "Historias para no dormir",
+      "nivel": "dificil",
+      "nota": "Original emitido desde 1966."
+    },
+    {
+      "pregunta": "¿Qué serie histórica se ambienta en la Sevilla del siglo XVII, asolada por una epidemia que arrasó la ciudad?",
+      "respuesta": "La peste",
+      "nivel": "dificil",
+      "nota": "Serie de época de Sevilla, con la epidemia como eje."
+    },
+    {
+      "pregunta": "¿Qué serie policiaca, rodada entre invernaderos de Almería, alude en su título a sus cubiertas agrícolas?",
+      "respuesta": "Mar de plástico",
+      "nivel": "dificil",
+      "nota": "Se rueda en los invernaderos de Almería."
+    }
+  ]
+}

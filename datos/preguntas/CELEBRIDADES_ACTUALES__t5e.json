@@ -1,0 +1,205 @@
+{
+  "id": "CELEBRIDADES_ACTUALES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué cantante estadounidense tiene tres gatos llamados Meredith Grey, Olivia Benson y Benjamin Button?",
+      "respuesta": "Taylor Swift",
+      "nivel": "facil",
+      "nota": "Los nombres salen de Grey's Anatomy, Ley y orden: UVE y El curioso caso de Benjamin Button."
+    },
+    {
+      "pregunta": "¿Qué cantante se llama igual que el apellido de soltera de su madre, pero con una letra distinta?",
+      "respuesta": "Beyoncé",
+      "nivel": "medio",
+      "nota": "Su madre, Tina Knowles, era de apellido Beyincé."
+    },
+    {
+      "pregunta": "¿Qué rapero canadiense interpretó en su adolescencia a Jimmy Brooks en la serie Degrassi?",
+      "respuesta": "Drake",
+      "nivel": "medio",
+      "nota": "Degrassi: The Next Generation."
+    },
+    {
+      "pregunta": "¿Qué cantante, a los 18 años, se convirtió en la más joven en ganar las cuatro categorías principales de los Grammy?",
+      "respuesta": "Billie Eilish",
+      "nivel": "medio",
+      "nota": "Grammy 2020: grabación, álbum, canción del año y artista revelación."
+    },
+    {
+      "pregunta": "¿Qué cantante interpretó a Cat Valentine en la serie de Nickelodeon Victorious?",
+      "respuesta": "Ariana Grande",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué exintegrante de One Direction posó con un vestido en la portada de Vogue en 2020?",
+      "respuesta": "Harry Styles",
+      "nivel": "medio",
+      "nota": "Portada de Vogue de diciembre de 2020, con un vestido de Gucci."
+    },
+    {
+      "pregunta": "¿Qué cantante colombiana lanzó en 2006 «Hips Don't Lie», junto a Wyclef Jean?",
+      "respuesta": "Shakira",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué cantante lanzó en 2017 una marca de maquillaje que salió con 40 tonos de base?",
+      "respuesta": "Rihanna",
+      "nivel": "dificil",
+      "nota": "Fenty Beauty, en su lanzamiento."
+    },
+    {
+      "pregunta": "¿Qué rapero, nacido como Marshall Mathers, se llevó en 2003 el Óscar a la mejor canción original?",
+      "respuesta": "Eminem",
+      "nivel": "medio",
+      "nota": "Con «Lose Yourself», de la película 8 Mile."
+    },
+    {
+      "pregunta": "¿Qué cantante británica tituló su segundo álbum con la edad que tenía al escribirlo?",
+      "respuesta": "Adele",
+      "nivel": "facil",
+      "nota": "Álbum 21."
+    },
+    {
+      "pregunta": "¿Qué grupo surcoreano tiene un nombre original que significa «boy scouts a prueba de balas»?",
+      "respuesta": "BTS",
+      "palabra": "BTS (grupo)",
+      "nivel": "dificil",
+      "nota": "Bangtan Sonyeondan (방탄소년단)."
+    },
+    {
+      "pregunta": "¿Qué futbolista firmó su primer contrato con el Barça escrito en una servilleta?",
+      "respuesta": "Lionel Messi",
+      "nivel": "medio",
+      "nota": "Año 2000, con Carles Rexach como director deportivo del Barça."
+    },
+    {
+      "pregunta": "¿Qué futbolista, con 19 años, fue el segundo más joven en marcar en una final de Mundial, solo por detrás de Pelé?",
+      "respuesta": "Kylian Mbappé",
+      "nivel": "dificil",
+      "nota": "Final del Mundial de 2018."
+    },
+    {
+      "pregunta": "¿Qué jugador de baloncesto salió en la portada de Sports Illustrated siendo todavía estudiante de instituto?",
+      "respuesta": "LeBron James",
+      "nivel": "medio",
+      "nota": "Portada de 2002, como «The Chosen One»."
+    },
+    {
+      "pregunta": "¿Qué base fue el primer MVP de la NBA elegido por unanimidad?",
+      "respuesta": "Stephen Curry",
+      "nivel": "dificil",
+      "nota": "Temporada 2015-16."
+    },
+    {
+      "pregunta": "¿Qué tenista ganó 23 torneos de Grand Slam individuales en la era Open?",
+      "respuesta": "Serena Williams",
+      "nivel": "dificil",
+      "nota": "Récord de la era Open."
+    },
+    {
+      "pregunta": "¿Qué tenista ganó catorce veces el torneo de Roland Garros?",
+      "respuesta": "Rafael Nadal",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué tenista, con 19 años, se convirtió en el número uno más joven de la historia de la ATP?",
+      "respuesta": "Carlos Alcaraz",
+      "nivel": "dificil",
+      "nota": "Llegó al número 1 en septiembre de 2022."
+    },
+    {
+      "pregunta": "¿Qué gimnasta tiene un elemento de suelo que lleva su propio apellido?",
+      "respuesta": "Simone Biles",
+      "nivel": "facil",
+      "nota": "El elemento «Biles II»."
+    },
+    {
+      "pregunta": "¿Qué nadador estadounidense acumula 23 medallas de oro olímpicas, más que nadie?",
+      "respuesta": "Michael Phelps",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué quarterback fue elegido en el puesto 199 del draft de la NFL de 2000?",
+      "respuesta": "Tom Brady",
+      "nivel": "dificil",
+      "nota": "Sexta ronda del draft de 2000."
+    },
+    {
+      "pregunta": "¿Qué velocista quiso ser futbolista de joven y llegó a entrenar con el Borussia Dortmund?",
+      "respuesta": "Usain Bolt",
+      "nivel": "dificil",
+      "nota": "Entrenamientos con el Dortmund en 2018."
+    },
+    {
+      "pregunta": "¿Qué actor compró junto a Rob McElhenney un club de fútbol galés?",
+      "respuesta": "Ryan Reynolds",
+      "nivel": "medio",
+      "nota": "Wrexham AFC."
+    },
+    {
+      "pregunta": "¿Qué actor ganó el primer Grammy al mejor rap, con DJ Jazzy Jeff, por «Parents Just Don't Understand»?",
+      "respuesta": "Will Smith",
+      "nivel": "dificil",
+      "nota": "Premio de 1989."
+    },
+    {
+      "pregunta": "¿Qué actor, antes de ser Thor, interpretó a Kim Hyde en la serie australiana Home and Away?",
+      "respuesta": "Chris Hemsworth",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué actor interpretó al príncipe Oberyn Martell en Juego de tronos?",
+      "respuesta": "Pedro Pascal",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cantante empezó de niña en la serie educativa Barney y sus amigos?",
+      "respuesta": "Selena Gomez",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cantante fue una de las «Fly Girls» de la serie de humor In Living Color?",
+      "respuesta": "Jennifer Lopez",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué empresario quiso llamar «Cadabra» a su tienda online, hasta que un abogado la oyó como «cadáver»?",
+      "respuesta": "Jeff Bezos",
+      "nivel": "dificil",
+      "nota": "Amazon se llamó Cadabra al principio."
+    },
+    {
+      "pregunta": "¿Qué persona es la más joven en haber recibido el Premio Nobel de la Paz?",
+      "respuesta": "Malala Yousafzai",
+      "nivel": "dificil",
+      "nota": "Lo recibió con 17 años, en 2014."
+    },
+    {
+      "pregunta": "¿Qué cantante canadiense fue descubierto gracias a sus vídeos cortos en la red social Vine?",
+      "respuesta": "Shawn Mendes",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué cantante toca la flauta travesera en sus conciertos?",
+      "respuesta": "Lizzo",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué productor musical dirige desde 2023 la línea de moda masculina de Louis Vuitton?",
+      "respuesta": "Pharrell Williams",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué actriz aprendió ajedrez para interpretar a una prodigio de este juego en una serie de Netflix?",
+      "respuesta": "Anya Taylor-Joy",
+      "nivel": "dificil",
+      "nota": "The Queen's Gambit (Gambito de dama)."
+    },
+    {
+      "pregunta": "¿Qué actor, nacido como Mark Sinclair, pone la voz a Groot en las películas de Marvel?",
+      "respuesta": "Vin Diesel",
+      "nivel": "facil"
+    }
+  ]
+}

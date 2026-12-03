@@ -1,0 +1,202 @@
+{
+  "id": "PERSONAJES_PELICULAS_SERIES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué arqueólogo de cine debe su nombre a un perro malamute que tenía George Lucas, llamado como un estado de EE. UU.?",
+      "respuesta": "Indiana Jones",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué contrabandista de la galaxia disparaba primero a Greedo en la versión original de 1977, hasta que Lucas retocó la escena en 1997?",
+      "respuesta": "Han Solo",
+      "nivel": "medio",
+      "nota": "En la edición especial de 1997, Greedo dispara primero."
+    },
+    {
+      "pregunta": "¿Qué oficial de la nave Nostromo tiene un gato naranja llamado Jones que sobrevive hasta el final de Alien?",
+      "respuesta": "Ellen Ripley",
+      "nivel": "facil",
+      "nota": "El gato sale con Ripley en la lanzadera."
+    },
+    {
+      "pregunta": "¿Qué asesino de Halloween llevaba una máscara que era en origen la de un capitán de la Enterprise, pintada de blanco?",
+      "respuesta": "Michael Myers",
+      "nivel": "medio",
+      "nota": "Máscara de William Shatner (Capitán Kirk), pintada de blanco."
+    },
+    {
+      "pregunta": "¿Qué villano de pesadillas tuvo como víctima en su película debut a Johnny Depp, en 1984?",
+      "respuesta": "Freddy Krueger",
+      "nivel": "medio",
+      "nota": "Depp debutó en el cine como Glen Lantz en Pesadilla en Elm Street."
+    },
+    {
+      "pregunta": "¿Qué asesino de campamento llevó en la segunda entrega un saco de arpillera en la cabeza, antes de estrenar su máscara de hockey?",
+      "respuesta": "Jason Voorhees",
+      "nivel": "medio",
+      "nota": "Segunda película (1981). La máscara de hockey llegó en la tercera (1982)."
+    },
+    {
+      "pregunta": "¿Qué patriarca mafioso de cine tenía el rostro hinchado porque su intérprete se metía algodón en las mejillas?",
+      "respuesta": "Don Vito Corleone",
+      "nivel": "medio",
+      "nota": "Marlon Brando usó algodón en las mejillas para cambiar su aspecto."
+    },
+    {
+      "pregunta": "¿Qué heredero de una familia mafiosa neoyorquina estuvo a punto de ir a otro actor, porque la productora no quería a Al Pacino?",
+      "respuesta": "Michael Corleone",
+      "nivel": "dificil",
+      "nota": "Paramount se opuso a Pacino; Coppola lo impuso."
+    },
+    {
+      "pregunta": "¿Qué héroe escocés de Mel Gibson luce falda en la pantalla, algo que seguramente no existía en su época?",
+      "respuesta": "William Wallace",
+      "nivel": "facil",
+      "nota": "El kilt moderno no existía en el siglo XIII; Wallace murió en 1305."
+    },
+    {
+      "pregunta": "¿Qué delincuente de Kubrick canta «Cantando bajo la lluvia» mientras golpea a un escritor en su casa?",
+      "respuesta": "Alex DeLarge",
+      "nivel": "medio",
+      "nota": "Canta «Singin' in the Rain» durante la agresión."
+    },
+    {
+      "pregunta": "¿Qué personaje de Kubrick, al romper una puerta a hachazos, imita la frase de un famoso presentador de televisión?",
+      "respuesta": "Jack Torrance",
+      "nivel": "medio",
+      "nota": "«Aquí está Johnny», como Johnny Carson; improvisación de Nicholson."
+    },
+    {
+      "pregunta": "¿Qué protagonista de un libro infantil es el de una historia que doce editoriales rechazaron antes de publicarse?",
+      "respuesta": "Harry Potter",
+      "nivel": "facil",
+      "nota": "Bloomsbury la publicó; la hija de 8 años del presidente pidió más."
+    },
+    {
+      "pregunta": "¿Qué villano mágico, nacido como Tom Marvolo Riddle, adoptó un nombre que sale de reordenar las letras de su nombre de nacimiento?",
+      "respuesta": "Lord Voldemort",
+      "nivel": "dificil",
+      "nota": "Tom Marvolo Riddle reordenado da «I am Lord Voldemort»."
+    },
+    {
+      "pregunta": "¿Qué protagonista humana de Crepúsculo nació de un sueño de su autora, en el que un vampiro brillaba en un prado?",
+      "respuesta": "Bella Swan",
+      "nivel": "medio",
+      "nota": "Stephenie Meyer lo soñó en 2003."
+    },
+    {
+      "pregunta": "¿Qué mago de Tolkien toma su nombre de una lista de enanos de un poema nórdico antiguo?",
+      "respuesta": "Gandalf",
+      "nivel": "dificil",
+      "nota": "Aparece en la Völuspá, de la Edda poética."
+    },
+    {
+      "pregunta": "¿Qué criatura de Tolkien debe su nombre al ruido que hace al tragar saliva?",
+      "respuesta": "Gollum",
+      "nivel": "facil",
+      "nota": "Su nombre original es Sméagol."
+    },
+    {
+      "pregunta": "¿Qué detective famoso se asocia con una gorra de cazador que popularizaron las ilustraciones de Sidney Paget?",
+      "respuesta": "Sherlock Holmes",
+      "nivel": "facil",
+      "nota": "Las ilustraciones de Paget en The Strand la hicieron famosa."
+    },
+    {
+      "pregunta": "¿Qué espía de Ian Fleming debe su nombre a un ornitólogo autor de una guía sobre las aves de las Antillas?",
+      "respuesta": "James Bond",
+      "nivel": "medio",
+      "nota": "Fleming tomó el nombre del ornitólogo, autor de «Birds of the West Indies»."
+    },
+    {
+      "pregunta": "¿Qué pirata de Disney se inspiró, según su intérprete, en un guitarrista de los Rolling Stones y en un zorrillo de dibujos?",
+      "respuesta": "Jack Sparrow",
+      "nivel": "facil",
+      "nota": "Johnny Depp: Keith Richards y Pepé Le Pew."
+    },
+    {
+      "pregunta": "¿Qué villano de Star Wars tiene la voz de un actor que no se acreditó en la película original de 1977?",
+      "respuesta": "Darth Vader",
+      "nivel": "facil",
+      "nota": "La voz es de James Earl Jones."
+    },
+    {
+      "pregunta": "¿Qué boxeador de cine, famoso por beberse huevos crudos, se inspiró en un púgil que aguantó 15 asaltos ante Ali?",
+      "respuesta": "Rocky Balboa",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué policía de un rascacielos de Los Ángeles se inspira en una novela de 1979 de Roderick Thorp titulada «Nothing Lasts Forever»?",
+      "respuesta": "John McClane",
+      "nivel": "dificil",
+      "nota": "En la novela, el protagonista se llama Joe Leland."
+    },
+    {
+      "pregunta": "¿Qué psiquiatra caníbal, con apenas unos 16 minutos en pantalla, valió un Óscar a su actor?",
+      "respuesta": "Hannibal Lecter",
+      "nivel": "medio",
+      "nota": "Anthony Hopkins: unos 16 minutos y el Óscar a mejor actor."
+    },
+    {
+      "pregunta": "¿Qué elegido de Matrix tiene un nombre que, reordenado, da la palabra inglesa para el número uno?",
+      "respuesta": "Neo",
+      "nivel": "facil",
+      "nota": "Neo reordenado da «One»."
+    },
+    {
+      "pregunta": "¿Qué protagonista de Brad Pitt nace con aspecto de anciano y rejuvenece con los años, idea de un cuento de F. Scott Fitzgerald?",
+      "respuesta": "Benjamin Button",
+      "nivel": "medio",
+      "nota": "El cuento es de 1922."
+    },
+    {
+      "pregunta": "¿Qué ogro verde nació en un libro infantil de William Steig publicado en 1990?",
+      "respuesta": "Shrek",
+      "nivel": "facil",
+      "nota": "Libro «Shrek!» (1990)."
+    },
+    {
+      "pregunta": "¿Qué villano de Nolan, interpretado por Heath Ledger, se encerró unas seis semanas en un hotel de Londres para prepararse?",
+      "respuesta": "El Joker",
+      "nivel": "medio",
+      "nota": "Llevó un diario del personaje mientras se aislaba."
+    },
+    {
+      "pregunta": "¿Qué publicitario de Nueva York es en realidad un veterano que robó la identidad de un teniente muerto en Corea?",
+      "respuesta": "Don Draper",
+      "nivel": "dificil",
+      "nota": "Su nombre real es Dick Whitman."
+    },
+    {
+      "pregunta": "¿Qué columnista de Nueva York escribe cada semana sobre el sexo en la ciudad, y vive en la calle Perry número 66?",
+      "respuesta": "Carrie Bradshaw",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué padre de dibujos animados lleva el nombre del padre de su creador?",
+      "respuesta": "Homer Simpson",
+      "nivel": "facil",
+      "nota": "Matt Groening lo nombró por su padre, Homer."
+    },
+    {
+      "pregunta": "¿Qué hijo de dibujos animados tiene un nombre que es anagrama de la palabra inglesa para «mocoso»?",
+      "respuesta": "Bart Simpson",
+      "nivel": "medio",
+      "nota": "Anagrama de «brat»."
+    },
+    {
+      "pregunta": "¿Qué repartidor de pizzas se congela la víspera de Año Nuevo de 1999 y despierta mil años después?",
+      "respuesta": "Philip J. Fry",
+      "nivel": "facil",
+      "nota": "Congelado el 31-12-1999; despierta en el año 3000."
+    },
+    {
+      "pregunta": "¿Qué sicario de Pulp Fiction recita un versículo de Ezequiel que no existe en la Biblia?",
+      "respuesta": "Jules Winnfield",
+      "nivel": "medio",
+      "nota": "El texto es una mezcla inventada por Tarantino."
+    }
+  ]
+}
