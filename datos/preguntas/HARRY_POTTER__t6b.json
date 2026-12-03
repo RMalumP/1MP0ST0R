@@ -1,0 +1,236 @@
+{
+  "id": "HARRY_POTTER",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué mago huérfano comparte con su autora, J. K. Rowling, el día de cumpleaños: el 31 de julio?",
+      "respuesta": "Harry Potter",
+      "nivel": "medio",
+      "nota": "Rowling nació el 31/7/1965; Harry, el 31/7/1980."
+    },
+    {
+      "pregunta": "¿Qué bruja, hija de dos dentistas muggles, dejó que la enfermera le encogiera los dientes más de lo normal tras un maleficio de Malfoy?",
+      "respuesta": "Hermione Granger",
+      "nivel": "medio",
+      "nota": "El cáliz de fuego."
+    },
+    {
+      "pregunta": "¿Qué dragón noruego nació en la cabaña de Hagrid, que había ganado el huevo jugando a las cartas con un desconocido en una taberna?",
+      "respuesta": "Norberto",
+      "nivel": "medio",
+      "nota": "La piedra filosofal."
+    },
+    {
+      "pregunta": "¿Qué profesor de Pociones, huraño y de mirada gélida, conjura un patronus con forma de cierva, igual que el de su amor de la infancia?",
+      "respuesta": "Severus Snape",
+      "nivel": "dificil",
+      "nota": "Las reliquias de la muerte: el patronus de Lily también era una cierva."
+    },
+    {
+      "pregunta": "¿Qué villano tiene una varita de tejo cuya pluma de fénix procede del mismo pájaro, Fawkes, que la del héroe al que persigue?",
+      "respuesta": "Lord Voldemort",
+      "nivel": "medio",
+      "nota": "Varitas gemelas: núcleo de pluma de Fawkes (El cáliz de fuego)."
+    },
+    {
+      "pregunta": "¿Qué despistado de Gryffindor, siempre buscando a su sapo Trevor, acabó decapitando a la serpiente de Voldemort con la espada de Gryffindor?",
+      "respuesta": "Neville Longbottom",
+      "nivel": "facil",
+      "nota": "Las reliquias de la muerte."
+    },
+    {
+      "pregunta": "¿Qué estudiante de Ravenclaw se ponía rábanos como pendientes para ir a clase?",
+      "respuesta": "Luna Lovegood",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué madre de siete hijos, experta en tejer jerséis, derrotó a Bellatrix Lestrange en la batalla final de Hogwarts?",
+      "respuesta": "Molly Weasley",
+      "nivel": "medio",
+      "nota": "Las reliquias de la muerte."
+    },
+    {
+      "pregunta": "¿Qué profesora de Defensa, siempre vestida de rosa, adornaba su despacho con platos llenos de gatitos?",
+      "respuesta": "Dolores Umbridge",
+      "nivel": "facil",
+      "nota": "La Orden del Fénix."
+    },
+    {
+      "pregunta": "¿Qué conserje de Hogwarts, que odia a los alumnos, es un squib, es decir, nacido de magos pero sin poderes?",
+      "respuesta": "Argus Filch",
+      "nivel": "dificil",
+      "nota": "Su gata se llama señora Norris."
+    },
+    {
+      "pregunta": "¿Qué profesor de Defensa intentó borrar la memoria de Harry y Ron con una varita rota y acabó olvidándolo todo él mismo?",
+      "respuesta": "Gilderoy Lockhart",
+      "nivel": "medio",
+      "nota": "La cámara de los secretos: el hechizo rebotó."
+    },
+    {
+      "pregunta": "¿Qué profesor de Defensa llevaba siempre turbante, que olía a ajo, para tapar la cara de Voldemort que tenía en la nuca?",
+      "respuesta": "Quirinus Quirrell",
+      "nivel": "facil",
+      "nota": "La piedra filosofal."
+    },
+    {
+      "pregunta": "¿Qué traidor recibió de Voldemort una mano de plata que acabó estrangulándolo cuando dudó en salvar a Harry?",
+      "respuesta": "Peter Pettigrew",
+      "nivel": "dificil",
+      "nota": "Las reliquias de la muerte."
+    },
+    {
+      "pregunta": "¿Qué pelirroja confió sus secretos a un diario que guardaba un fragmento del alma de Tom Riddle?",
+      "respuesta": "Ginny Weasley",
+      "nivel": "facil",
+      "nota": "La cámara de los secretos."
+    },
+    {
+      "pregunta": "¿A qué buscadora de Ravenclaw besó Harry bajo un muérdago, en un primer beso con más lágrimas que romanticismo?",
+      "respuesta": "Cho Chang",
+      "nivel": "medio",
+      "nota": "La Orden del Fénix (quinto libro)."
+    },
+    {
+      "pregunta": "¿Qué campeona de Beauxbatons usa una varita cuyo núcleo es un pelo de su abuela veela?",
+      "respuesta": "Fleur Delacour",
+      "nivel": "dificil",
+      "nota": "El cáliz de fuego: Ollivander lo dice al pesar las varitas."
+    },
+    {
+      "pregunta": "¿En qué deporte de escobas se cometieron, en un solo Mundial de 1473, las setecientas faltas conocidas del reglamento?",
+      "respuesta": "Quidditch",
+      "nivel": "medio",
+      "nota": "Quidditch a través de los tiempos: final de 1473, Transilvania contra Flandes"
+    },
+    {
+      "pregunta": "¿Qué criatura de sangre plateada te mantiene con vida, pero maldito, si la bebes?",
+      "respuesta": "Unicornio",
+      "nivel": "facil",
+      "nota": "Quirrell bebió su sangre en La piedra filosofal."
+    },
+    {
+      "pregunta": "¿Qué caballo alado y esquelético solo pueden ver quienes han presenciado una muerte?",
+      "respuesta": "Thestral",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿En qué casa, con fama de ser la más embrujada de Gran Bretaña, se transformaba Lupin las noches de luna llena?",
+      "respuesta": "Casa de los gritos",
+      "nivel": "dificil",
+      "nota": "Los ruidos eran en realidad los del hombre lobo."
+    },
+    {
+      "pregunta": "¿Qué pueblo británico, junto a un colegio mágico, es el único habitado solo por magos?",
+      "respuesta": "Hogsmeade",
+      "nivel": "dificil",
+      "nota": "El prisionero de Azkaban: único asentamiento íntegramente no muggle de Gran Bretaña."
+    },
+    {
+      "pregunta": "¿En qué prisión de una isla del Mar del Norte pasó Sirius Black doce años por un crimen que no cometió?",
+      "respuesta": "Azkaban",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué espejo muestra a quien se mira su deseo más profundo, y su nombre es «deseo» escrito al revés?",
+      "respuesta": "Espejo de Oesed",
+      "nivel": "dificil",
+      "nota": "En inglés, Erised es «desire» al revés."
+    },
+    {
+      "pregunta": "¿Qué artefacto de Hogwarts diseñaron Lunático, Colagusano, Canuto y Cornamenta, cuatro amigos algo traviesos?",
+      "respuesta": "Mapa del Merodeador",
+      "nivel": "dificil",
+      "nota": "Lupin, Pettigrew, Sirius y James."
+    },
+    {
+      "pregunta": "¿Qué institución mágica británica se entra por una cabina telefónica roja y estropeada?",
+      "respuesta": "El Ministerio de Magia",
+      "nivel": "facil",
+      "nota": "La Orden del Fénix."
+    },
+    {
+      "pregunta": "¿Qué comedor del castillo tiene un techo encantado que copia el cielo de fuera, lluvia incluida?",
+      "respuesta": "Gran Salón de Hogwarts",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué serpiente gigante nace, según Newt Scamander, de un huevo de gallina empollado por un sapo?",
+      "respuesta": "Basilisco",
+      "nivel": "medio",
+      "nota": "Animales fantásticos y dónde encontrarlos."
+    },
+    {
+      "pregunta": "¿Qué profesor engreído ganó cinco veces el premio a la sonrisa más encantadora de la revista «Corazón de Bruja»?",
+      "respuesta": "Gilderoy Lockhart",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué araña gigante, como Aragog, escondió Hagrid de adolescente en un armario del castillo?",
+      "respuesta": "Acromántula",
+      "nivel": "facil",
+      "nota": "La cámara de los secretos."
+    },
+    {
+      "pregunta": "¿Qué semigigante lució un traje marrón peludo en el Baile de Navidad y sacó a bailar a Madame Maxime?",
+      "respuesta": "Rubeus Hagrid",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué tienda de varitas del Callejón Diagon dice estar abierta desde el año 382 a. C.?",
+      "respuesta": "Tienda de varitas de Ollivanders",
+      "nivel": "dificil",
+      "nota": "Cartel de la tienda en La piedra filosofal."
+    },
+    {
+      "pregunta": "¿Qué poción dejó a Hermione con bigotes, cola y orejas de gato tras un error de ingredientes?",
+      "respuesta": "Poción multijugos",
+      "nivel": "facil",
+      "nota": "La cámara de los secretos: usó un pelo de gato."
+    },
+    {
+      "pregunta": "¿Qué hechizo de levitación pronunció Ron con tanto brío que Hermione tuvo que corregirle cómo se dice?",
+      "respuesta": "Wingardium Leviosa",
+      "nivel": "dificil",
+      "palabra": "Hechizo Wingardium Leviosa (hace flotar objetos)",
+      "nota": "La piedra filosofal."
+    },
+    {
+      "pregunta": "¿Qué hechizo, según Rowling, viene del arameo y significa algo así como «que desaparezca la cosa»?",
+      "respuesta": "Avada Kedavra",
+      "nivel": "dificil",
+      "palabra": "Hechizo Avada Kedavra (maldición asesina)",
+      "nota": "Rowling lo relacionó con «abracadabra»."
+    },
+    {
+      "pregunta": "¿Qué escoba de competición llegó a Harry de forma anónima por Navidad y la envió su padrino?",
+      "respuesta": "Escoba Firebolt",
+      "nivel": "dificil",
+      "nota": "Sirius la envió (El prisionero de Azkaban)."
+    },
+    {
+      "pregunta": "¿Qué hipogrifo de Hagrid fue condenado a muerte por rasguñar a un Malfoy muy dramático?",
+      "respuesta": "Buckbeak",
+      "nivel": "medio",
+      "nota": "Harry y Hermione lo salvan con el giratiempo."
+    },
+    {
+      "pregunta": "¿Qué director de Hogwarts se hizo en 1945 con la varita de saúco al vencer a Grindelwald?",
+      "respuesta": "Albus Dumbledore",
+      "nivel": "medio",
+      "nota": "Las reliquias de la muerte."
+    },
+    {
+      "pregunta": "¿En qué bosque con centauros y arañas gigantes cumplían castigo los alumnos junto a Hagrid y su perro cobarde, Fang?",
+      "respuesta": "Bosque Prohibido",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué criatura se transformó en Snape con el vestido y el sombrero de buitre de la abuela de Neville?",
+      "respuesta": "Boggart",
+      "nivel": "facil",
+      "nota": "Lupin lo enseña en El prisionero de Azkaban."
+    }
+  ]
+}

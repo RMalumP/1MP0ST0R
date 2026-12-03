@@ -1,0 +1,251 @@
+{
+  "id": "EL_SEÑOR_DE_LOS_ANILLOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué hobbit montó una fiesta por su cumpleaños número 111 y se esfumó ante todos los invitados sin ni despedirse?",
+      "respuesta": "Bilbo Bolsón",
+      "nivel": "facil",
+      "nota": "Desapareció con el Anillo en su fiesta de cumpleaños."
+    },
+    {
+      "pregunta": "¿Qué jardinero hobbit comparte apellido con un apósito de algodón para heridas que inventó un cirujano de Birmingham, la ciudad de Tolkien?",
+      "respuesta": "Samwise Gamgee",
+      "nivel": "medio",
+      "nota": "Gamgee tissue, de Joseph Sampson Gamgee, cirujano de Birmingham; Tolkien conocía la coincidencia."
+    },
+    {
+      "pregunta": "¿Qué criatura tiene un nombre que suena a tos de atragantado porque imita el ruido que hace su garganta?",
+      "respuesta": "Gollum",
+      "nivel": "facil",
+      "nota": "Tolkien: el nombre imita el sonido de su garganta."
+    },
+    {
+      "pregunta": "¿Qué mago de Tolkien heredó su nombre de un enano de la Völuspá, el antiguo poema nórdico, y de enano no tiene ni la estatura?",
+      "respuesta": "Gandalf el Gris",
+      "nivel": "dificil",
+      "nota": "Gandálfr figura en el Dvergatal (lista de enanos) de la Völuspá."
+    },
+    {
+      "pregunta": "¿A qué elfo le quitó Arwen en las películas la escena del vado, dejándolo sin cabalgada ni gloria?",
+      "respuesta": "Glorfindel",
+      "nivel": "medio",
+      "nota": "En el libro es Glorfindel quien lleva a Frodo a Rivendel hasta el vado del Bruinen."
+    },
+    {
+      "pregunta": "¿Qué ser que canta sin parar en el Bosque Viejo es tan poderoso que el Anillo ni le afecta, pero Peter Jackson lo dejó fuera de las películas?",
+      "respuesta": "Tom Bombadil",
+      "nivel": "facil",
+      "nota": "Ausente de las películas de Jackson; el Anillo no tiene poder sobre él."
+    },
+    {
+      "pregunta": "¿Qué mago de El Hobbit de Jackson va en un trineo de conejos y lleva caca de pájaro en el pelo?",
+      "respuesta": "Radagast el Pardo",
+      "nivel": "medio",
+      "nota": "El trineo de conejos y la caca de pájaro son de las películas."
+    },
+    {
+      "pregunta": "¿Qué dama de Rohan se coló en la guerra como «Dernhelm» y se cargó al Rey Brujo, que presumía de que ningún hombre vivo podía matarlo?",
+      "respuesta": "Éowyn",
+      "nivel": "medio",
+      "nota": "Mató al Rey Brujo de Angmar con ayuda de Merry."
+    },
+    {
+      "pregunta": "¿Qué personaje tiene más alias que un espía: Trancos, Estel, Thorongil, Elessar o Telcontar?",
+      "respuesta": "Aragorn",
+      "nivel": "facil",
+      "nota": "Todos son nombres o apodos de Aragorn."
+    },
+    {
+      "pregunta": "¿Qué hombre usó el filo roto de la espada de su padre para cortarle el dedo a Sauron y luego no quiso tirar el botín a un volcán?",
+      "respuesta": "Isildur",
+      "nivel": "facil",
+      "nota": "Isildur, hijo de Elendil, cortó el Anillo con un trozo de Narsil."
+    },
+    {
+      "pregunta": "¿Qué curandera de Minas Tirith, incapaz de callarse, dijo que «las manos del rey son manos de sanador» y así se reconoció a Aragorn?",
+      "respuesta": "Ioreth",
+      "nivel": "dificil",
+      "nota": "Dice la frase en la Casa de los Curandos (El retorno del rey)."
+    },
+    {
+      "pregunta": "¿Qué posadero de Bree olvidó durante meses entregar una carta de Gandalf y casi lo paga la Comunidad por culpa de su memoria?",
+      "respuesta": "Barliman Butterbur",
+      "nivel": "dificil",
+      "nota": "Se olvidó de enviar la carta de Gandalf a Frodo."
+    },
+    {
+      "pregunta": "¿Qué mago acabó de matón de La Comarca bajo el alias de «Sharkey», que en lengua orca significa «viejo»?",
+      "respuesta": "Saruman el Blanco",
+      "nivel": "dificil",
+      "nota": "Sharkey viene del orco sharkû, «viejo»."
+    },
+    {
+      "pregunta": "¿Qué señor de Rivendel tuvo un hermano gemelo que, en vez de vivir eternamente, prefirió envejecer y ser rey de Númenor?",
+      "respuesta": "Elrond",
+      "nivel": "medio",
+      "nota": "Su gemelo Elros fue el primer rey de Númenor."
+    },
+    {
+      "pregunta": "¿Qué elfo con barba, señor de los Puertos Grises, le regaló a Gandalf el anillo de fuego Narya, sin ticket de regalo?",
+      "respuesta": "Círdan el carpintero de barcos",
+      "nivel": "dificil",
+      "nota": "Círdan entregó Narya a Gandalf; es de los pocos elfos con barba."
+    },
+    {
+      "pregunta": "¿Qué corcel, jefe de los mearas y el más veloz de Rohan, hace de taxi a Gandalf cuando este tiene prisa?",
+      "respuesta": "Caballo Sombragrís",
+      "nivel": "facil",
+      "nota": "Sombragrís (Shadowfax), señor de los mearas."
+    },
+    {
+      "pregunta": "¿Qué trío de comilones de El Hobbit, Tom, Bert y Bill, quedó petrificado por discutir hasta el amanecer cómo cocinar a los enanos?",
+      "respuesta": "Trolls de piedra",
+      "nivel": "medio",
+      "nota": "Gandalf imitó voces para alargar la discusión hasta el sol."
+    },
+    {
+      "pregunta": "¿Qué tentación élfica, envuelta en hojas como un regalo, deja bien satisfecho a quien la prueba tras un solo bocado, sin necesidad de repetir?",
+      "respuesta": "Lembas",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué espada, hallada en un cubil de trolls y bautizada con nombre de picadura, hace de alarma antiorcos?",
+      "respuesta": "Sting",
+      "nivel": "facil",
+      "nota": "Sting brilla con luz azul cuando hay orcos cerca."
+    },
+    {
+      "pregunta": "¿Qué arma de nombre «Llama del Oeste» pasó unos tres mil años rota, criando polvo en Rivendel, antes de ser reforjada?",
+      "respuesta": "Espada Andúril",
+      "nivel": "medio",
+      "nota": "Reforjada de los fragmentos de Narsil."
+    },
+    {
+      "pregunta": "¿Qué libro dejó Tolkien sin terminar tras más de medio siglo de trabajo, y su hijo Christopher editó con ayuda del escritor Guy Gavriel Kay?",
+      "respuesta": "El Silmarillion",
+      "nivel": "medio",
+      "nota": "Publicado en 1977; Kay ayudó a Christopher Tolkien."
+    },
+    {
+      "pregunta": "¿Qué novela de Tolkien empezó cuando, aburrido corrigiendo exámenes, escribió en una hoja en blanco una frase sobre un agujero en el suelo?",
+      "respuesta": "El Hobbit",
+      "nivel": "facil",
+      "nota": "Primera frase escrita en un examen que corregía."
+    },
+    {
+      "pregunta": "¿Qué nueve reyes humanos acabaron esclavos de sus anillos y convertidos en espectros de capa negra y muy mal humor?",
+      "respuesta": "Los Nazgûl",
+      "nivel": "medio",
+      "nota": "Los nueve anillos de los hombres."
+    },
+    {
+      "pregunta": "¿Qué monstruo de Moria despertaron los enanos por cavar demasiado hondo buscando mithril?",
+      "respuesta": "El Balrog",
+      "nivel": "facil",
+      "nota": "Durin's Bane, despertado por los mineros enanos."
+    },
+    {
+      "pregunta": "¿Qué pastores de árboles tardaron tres días de asamblea, sin prisa alguna, en decidir si entraban en guerra?",
+      "respuesta": "Ents",
+      "nivel": "facil",
+      "nota": "Entmoot de tres días."
+    },
+    {
+      "pregunta": "¿Qué región de casas-agujero y ovejas encontró Peter Jackson desde un helicóptero en una granja de Matamata, en Nueva Zelanda?",
+      "respuesta": "La Comarca",
+      "nivel": "facil",
+      "nota": "Hobbiton, en la granja de la familia Alexander."
+    },
+    {
+      "pregunta": "¿Qué capital de Rohan se levantó como decorado en la cima del monte Sunday, en Nueva Zelanda, y se desmontó tras el rodaje sin dejar ni una teja?",
+      "respuesta": "Edoras",
+      "nivel": "dificil",
+      "nota": "Mount Sunday, valle del Rangitata (Canterbury)."
+    },
+    {
+      "pregunta": "¿Qué volcán de Mordor, llamado Orodruin en élfico, fue interpretado en las películas por el Ngauruhoe neozelandés?",
+      "respuesta": "El Monte del Destino",
+      "nivel": "facil",
+      "nota": "Ngauruhoe, en el Parque Nacional de Tongariro."
+    },
+    {
+      "pregunta": "¿Qué joya esconde su inscripción en lengua negra y solo la muestra, como una tinta invisible, si se la echa al fuego?",
+      "respuesta": "El Anillo Único",
+      "nivel": "medio",
+      "nota": "Las letras aparecen al calentarlo."
+    },
+    {
+      "pregunta": "¿Qué reino de jinetes habla un idioma que Tolkien disfrazó de inglés antiguo, el del «Beowulf», que casi nadie entiende sin traducción?",
+      "respuesta": "Rohan",
+      "nivel": "medio",
+      "nota": "Rohírrico representado con inglés antiguo."
+    },
+    {
+      "pregunta": "¿Qué fortaleza de Gondor, antes «Torre de la Luna», cambió luna por luz fantasmal tras ser conquistada por los Nazgûl?",
+      "respuesta": "Minas Morgul",
+      "nivel": "dificil",
+      "nota": "Antes Minas Ithil, tomada por los Nazgûl en 2002 de la Tercera Edad."
+    },
+    {
+      "pregunta": "¿Qué antiguo reino enano esconde junto a su puerta oeste un lago con un monstruo de tentáculos que atrapó a Frodo?",
+      "respuesta": "Las Minas de Moria",
+      "nivel": "medio",
+      "nota": "El Vigilante del agua agarró a Frodo por el tobillo."
+    },
+    {
+      "pregunta": "¿Qué puente sin barandillas, tan estrecho que se cruza de uno en uno, es el escenario del «¡No puedes pasar!» de Gandalf?",
+      "respuesta": "El Puente de Khazad-dûm",
+      "nivel": "facil",
+      "nota": "Donde Gandalf cae con el Balrog."
+    },
+    {
+      "pregunta": "¿En qué colina de «la Vista», con un asiento desde el que se ve medio mundo, murió Boromir a flechazos?",
+      "respuesta": "Amon Hen",
+      "nivel": "dificil",
+      "nota": "Amon Hen: Colina de la Vista."
+    },
+    {
+      "pregunta": "¿Qué piedras de cristal, a modo de videollamada de la Tierra Media, usaban Saruman y Denethor hasta que Sauron las espió?",
+      "respuesta": "Las Palantíri",
+      "nivel": "medio",
+      "nota": "Palantír: «el que ve de lejos»."
+    },
+    {
+      "pregunta": "¿Qué torre tiene un nombre con doble sentido: «Monte Colmillo» en élfico y «ingenio astuto» en la lengua de Rohan?",
+      "respuesta": "Orthanc",
+      "nivel": "dificil",
+      "nota": "Tolkien: élfico Orthanc = Monte Colmillo; inglés antiguo orþanc = astucia."
+    },
+    {
+      "pregunta": "¿Qué metal de Moria, que Gandalf valoró en más que toda La Comarca con todo lo que hay dentro, forma la cota que Bilbo regala a Frodo?",
+      "respuesta": "El mithril",
+      "nivel": "dificil",
+      "nota": "Gandalf, en Moria: la cota valía más que toda la Comarca."
+    },
+    {
+      "pregunta": "¿Qué soldado de Minas Tirith abandonó su puesto y mató a compañeros para salvar a Faramir de su propio padre, y acabó perdonado por el rey?",
+      "respuesta": "Beregond",
+      "nivel": "dificil",
+      "nota": "Salvó a Faramir de la pira de Denethor; Aragorn lo perdonó."
+    },
+    {
+      "pregunta": "¿Qué espada de Gandalf, forjada en Gondolin y hallada en el botín de unos trolls, es el «Martillo de enemigos» (los trasgos la llamaban Golpeadora)?",
+      "respuesta": "Glamdring",
+      "nivel": "dificil",
+      "nota": "Glamdring, Foe-hammer; los trasgos la llamaban Beater."
+    },
+    {
+      "pregunta": "¿Qué espada de Thorin, hallada en el botín de unos trolls, significa «Hendedora de Trasgos» y acabó sobre su tumba?",
+      "respuesta": "Orcrist",
+      "nivel": "medio",
+      "nota": "Orcrist, Goblin-cleaver; los elfos la dejaron en la tumba de Thorin."
+    },
+    {
+      "pregunta": "¿Qué pastores de árboles perdieron a sus esposas, aficionadas a la jardinería, y llevan milenios sin saber dónde andan?",
+      "respuesta": "Ents",
+      "nivel": "medio",
+      "nota": "picante"
+    }
+  ]
+}

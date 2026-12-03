@@ -1,0 +1,215 @@
+{
+  "id": "LUGARES_EMBLEMATICOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué edificio australiano, proyectado por un arquitecto danés que dimitió en 1966, costó más de catorce veces lo presupuestado?",
+      "respuesta": "Ópera de Sídney",
+      "nivel": "medio",
+      "nota": "Utzon se fue en 1966; presupuesto 7 M AUD, coste final unos 102 M; abierto en 1973."
+    },
+    {
+      "pregunta": "¿De qué recinto sagrado griego arrancó Lord Elgin a principios del siglo XIX buena parte de sus relieves de mármol, hoy en Londres?",
+      "respuesta": "Acrópolis de Atenas",
+      "nivel": "dificil",
+      "nota": "Mármoles Elgin, en el Museo Británico desde 1816."
+    },
+    {
+      "pregunta": "¿Qué obra barcelonesa quedó sin su arquitecto en 1926, cuando este, atropellado por un tranvía, fue tomado por un mendigo y tardó en recibir ayuda?",
+      "respuesta": "Sagrada Familia",
+      "nivel": "facil",
+      "nota": "Gaudí murió tres días después del atropello (7-10 junio 1926); anécdota muy difundida."
+    },
+    {
+      "pregunta": "¿Qué palacio pekinés, que según la leyenda tenía 9.999 cuartos para no igualar al cielo, vedaba dormir de noche a todo hombre salvo al emperador y sus eunucos?",
+      "respuesta": "Ciudad Prohibida",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué templo del Vaticano, pese a su fama, no es la catedral de Roma, título que ostenta otra iglesia?",
+      "respuesta": "Basílica de San Pedro",
+      "nivel": "medio",
+      "nota": "La catedral de Roma es San Juan de Letrán."
+    },
+    {
+      "pregunta": "¿Qué puente quiso la Marina pintar con rayas negras y amarillas, hasta que su arquitecto impuso un naranja que se viera entre la niebla?",
+      "respuesta": "Puente Golden Gate",
+      "nivel": "facil",
+      "nota": "Irving Morrow eligió el «naranja internacional»; la Marina proponía rayas negras y amarillas."
+    },
+    {
+      "pregunta": "¿Qué edificio de Nueva Delhi con forma de flor pertenece a una religión que no tiene clero?",
+      "respuesta": "Templo del Loto",
+      "nivel": "dificil",
+      "nota": "Casa de Culto Bahá'í, inaugurada en 1986."
+    },
+    {
+      "pregunta": "¿Qué torre de arenisca roja de Delhi tiene junto a sí un pilar de hierro que lleva siglos casi sin oxidarse?",
+      "respuesta": "Qutub Minar",
+      "nivel": "dificil",
+      "nota": "El pilar de hierro tiene más de mil años."
+    },
+    {
+      "pregunta": "¿En qué residencia real francesa, según relatos de la época, muchos cortesanos aliviaban sus necesidades en pasillos y rincones por falta de retretes?",
+      "respuesta": "Palacio de Versalles",
+      "nivel": "facil",
+      "nota": "Según relatos de la época; el palacio tuvo pocos retretes."
+    },
+    {
+      "pregunta": "¿En qué museo parisino un obrero italiano pasó la noche en un armario de limpieza, en 1911, para llevarse un retrato que Napoleón había colgado en su dormitorio?",
+      "respuesta": "Museo del Louvre",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué institución londinense guarda la piedra de Rosetta y abrió en 1759 como una de las primeras colecciones públicas del mundo?",
+      "respuesta": "Museo Británico",
+      "nivel": "dificil",
+      "nota": "Abrió sus puertas en 1759."
+    },
+    {
+      "pregunta": "¿En qué museo neoyorquino se alza un templo egipcio que Egipto donó a EE.UU. para salvarlo de las aguas de una presa?",
+      "respuesta": "Metropolitan Museum of Art",
+      "nivel": "dificil",
+      "nota": "Templo de Dendur, donado en 1965 por la presa de Asuán."
+    },
+    {
+      "pregunta": "¿Qué escultura de Dakota del Sur tiene tras ella, excavada en la roca, una sala de granito, la Cámara de los Registros, que nunca se terminó?",
+      "respuesta": "Monte Rushmore",
+      "nivel": "dificil",
+      "nota": "La Cámara de los Registros quedó sin terminar."
+    },
+    {
+      "pregunta": "¿Qué gran extensión arenosa africana hace de jardinero involuntario de la selva amazónica, a la que abona con su polvo?",
+      "respuesta": "Desierto del Sahara",
+      "nivel": "medio",
+      "nota": "El polvo procede sobre todo de la depresión de Bodélé (Chad)."
+    },
+    {
+      "pregunta": "¿Qué selva sudamericana produce los llamados «ríos voladores», corrientes de vapor de agua que viajan por el aire?",
+      "respuesta": "Amazonas",
+      "nivel": "dificil",
+      "nota": "Los ríos voladores transportan vapor de agua por el viento."
+    },
+    {
+      "pregunta": "¿Qué isla griega de casas blancas y cúpulas azules es lo que queda de un volcán que reventó hacia 1600 a. C. y que algunos relacionan con la Atlántida?",
+      "respuesta": "Isla de Santorini",
+      "nivel": "medio",
+      "nota": "Erupción minoica (hacia 1600 a. C.); la Atlántida es una hipótesis."
+    },
+    {
+      "pregunta": "¿En qué ciudad italiana un gran duque echó en 1593 a los carniceros de su puente más famoso, por el hedor, y lo llenó de joyeros?",
+      "respuesta": "Florencia",
+      "nivel": "medio",
+      "nota": "Ponte Vecchio; Fernando I de Médici, 1593."
+    },
+    {
+      "pregunta": "¿En qué ciudad hay un muro de Montmartre con «te quiero» escrito en más de 300 idiomas?",
+      "respuesta": "París",
+      "nivel": "facil",
+      "nota": "Le Mur des je t'aime, con 311 idiomas."
+    },
+    {
+      "pregunta": "¿En qué capital asiática está la estación con más viajeros del mundo según Guinness, con más de 200 salidas?",
+      "respuesta": "Tokio",
+      "nivel": "facil",
+      "nota": "Estación de Shinjuku."
+    },
+    {
+      "pregunta": "¿Qué ciudad japonesa se libró de la bomba atómica porque Stimson la conocía de visitas anteriores y, según una versión discutida, de su luna de miel?",
+      "respuesta": "Kioto",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿En qué metrópolis turca la basílica de Santa Sofía ha sido iglesia, mezquita, museo y de nuevo mezquita?",
+      "respuesta": "Estambul",
+      "nivel": "medio",
+      "nota": "Fue museo entre 1934 y 2020."
+    },
+    {
+      "pregunta": "¿Qué ciudad andina llamaban los incas «el ombligo del mundo»?",
+      "respuesta": "Cuzco",
+      "nivel": "facil",
+      "nota": "En quechua, Qosqo."
+    },
+    {
+      "pregunta": "¿Qué capital europea tiene un balneario donde se juega al ajedrez con tableros flotantes dentro del agua?",
+      "respuesta": "Budapest",
+      "nivel": "facil",
+      "nota": "Baños Széchenyi."
+    },
+    {
+      "pregunta": "¿Qué capital tiene un metro de arañas de cristal, mosaicos y estatuas, apodado «palacios del pueblo» por su lujo?",
+      "respuesta": "Moscú",
+      "nivel": "medio",
+      "nota": "Metro inaugurado en 1935; apodo de la época soviética."
+    },
+    {
+      "pregunta": "¿Qué ciudad rusa levanta sus puentes de madrugada, dejando a los noctámbulos varados a un lado del río?",
+      "respuesta": "San Petersburgo",
+      "nivel": "facil",
+      "nota": "Puentes levadizos sobre el Neva."
+    },
+    {
+      "pregunta": "¿Qué ciudad amurallada croata se disfrazó de Desembarco del Rey, capital de los Siete Reinos, en una famosa serie de dragones?",
+      "respuesta": "Dubrovnik",
+      "nivel": "facil",
+      "nota": "Desembarco del Rey, en Juego de Tronos."
+    },
+    {
+      "pregunta": "¿Qué capital europea tiene un ascensor neogótico de hierro del siglo XIX que sube hasta el barrio del Carmo?",
+      "respuesta": "Lisboa",
+      "nivel": "facil",
+      "nota": "Elevador de Santa Justa, de 1902."
+    },
+    {
+      "pregunta": "¿En qué ciudad portuguesa hay una librería neogótica que cobra entrada, descontable si compras un libro, por la cantidad de visitantes?",
+      "respuesta": "Oporto",
+      "nivel": "medio",
+      "nota": "Livraria Lello: entrada de pago, descontable de la compra."
+    },
+    {
+      "pregunta": "¿En qué espacio madrileño se celebraron autos de fe y corridas de toros, con público asomado a los balcones?",
+      "respuesta": "Plaza Mayor",
+      "nivel": "medio",
+      "nota": "Siglos XVII a XIX; cerca, la Casa de la Panadería."
+    },
+    {
+      "pregunta": "¿Qué pinacoteca madrileña se diseñó en el siglo XVIII para albergar un gabinete de historia natural?",
+      "respuesta": "Museo del Prado",
+      "nivel": "dificil",
+      "nota": "Proyecto de Villanueva para Carlos III."
+    },
+    {
+      "pregunta": "¿Qué torre sevillana, según la leyenda, tiene rampas en vez de escaleras para que el almuédano subiera a caballo?",
+      "respuesta": "Giralda",
+      "nivel": "medio",
+      "nota": "Leyenda; la torre fue alminar almohade."
+    },
+    {
+      "pregunta": "¿En qué templo andaluz cuatro reyes de piedra cargan a hombros la tumba que se atribuye a Colón?",
+      "respuesta": "Catedral de Sevilla",
+      "nivel": "medio",
+      "nota": "La identidad de los restos de Colón es discutida."
+    },
+    {
+      "pregunta": "¿En qué templo castellano un muñeco mecánico llamado Papamoscas abre la boca cada hora?",
+      "respuesta": "Catedral de Burgos",
+      "nivel": "medio",
+      "nota": "El Papamoscas de su reloj."
+    },
+    {
+      "pregunta": "¿Qué recinto fortificado de Castilla, de unos 2,5 km, presume de 88 torreones, nueve puertas y de ser de los mejor conservados de Europa?",
+      "respuesta": "Muralla de Ávila",
+      "nivel": "dificil",
+      "nota": "Unos 88 cubos y 2,5 km de perímetro."
+    },
+    {
+      "pregunta": "¿Qué espectáculo de Laponia debe su color verde a átomos de oxígeno que se iluminan a unos 100 km de altura?",
+      "respuesta": "Aurora Boreal",
+      "nivel": "facil",
+      "nota": "El verde procede del oxígeno atómico a ~100-150 km de altitud."
+    }
+  ]
+}

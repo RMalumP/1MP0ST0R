@@ -1,0 +1,156 @@
+{
+  "id": "PAISES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué país tuvo una ley con un nombre que ocupaba media línea, sobre el etiquetado de la carne de vacuno?",
+      "respuesta": "Alemania",
+      "nivel": "dificil",
+      "nota": "Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz; derogada."
+    },
+    {
+      "pregunta": "¿Qué pequeño país pirenaico no tiene aeropuerto comercial ni ferrocarril?",
+      "respuesta": "Andorra",
+      "nivel": "medio",
+      "nota": "Solo tiene helipuerto."
+    },
+    {
+      "pregunta": "¿Qué país de Oriente Medio no tuvo salas de cine comerciales hasta 2018?",
+      "respuesta": "Arabia Saudita",
+      "nivel": "medio",
+      "nota": "Reabrieron los cines en abril de 2018."
+    },
+    {
+      "pregunta": "¿Qué país del golfo Pérsico tiene un árbol de unos 400 años que, según se cuenta, sobrevive en pleno desierto sin fuente de agua visible?",
+      "respuesta": "Baréin",
+      "nivel": "dificil",
+      "nota": "Árbol de la Vida, desierto de Sajir (Bahréin)."
+    },
+    {
+      "pregunta": "¿Qué país tardó 541 días en formar gobierno tras las elecciones de 2010 y, aun así, siguió funcionando con normalidad?",
+      "respuesta": "Bélgica",
+      "nivel": "dificil",
+      "nota": "541 días con gobierno en funciones (2010-2011)."
+    },
+    {
+      "pregunta": "¿Qué país asiático trasladó su capital en 2005 a una ciudad con autopistas de veinte carriles casi vacías?",
+      "respuesta": "Birmania",
+      "palabra": "Birmania (Myanmar)",
+      "nivel": "medio",
+      "nota": "Naipyidó."
+    },
+    {
+      "pregunta": "¿Qué país europeo da nombre a la bacteria Lactobacillus que convierte la leche en yogur?",
+      "respuesta": "Bulgaria",
+      "nivel": "facil",
+      "nota": "Lactobacillus bulgaricus."
+    },
+    {
+      "pregunta": "¿En qué isla mediterránea se dice que nació Afrodita, la diosa del amor, de la espuma del mar?",
+      "respuesta": "Chipre",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué país tuvo su propia zona horaria, media hora distinta a la de su vecino del sur, entre 2015 y 2018?",
+      "respuesta": "Corea del Norte",
+      "nivel": "dificil",
+      "nota": "UTC+8:30."
+    },
+    {
+      "pregunta": "¿Qué país europeo dio al mundo la corbata, inspirada en los mercenarios de la Francia de Luis XIV?",
+      "respuesta": "Croacia",
+      "nivel": "facil",
+      "nota": "Los «croatas» de la guardia real."
+    },
+    {
+      "pregunta": "¿En qué país reinó la seductora Cleopatra, que vivió más cerca en el tiempo de la llegada del ser humano a la Luna que de la construcción de la Gran Pirámide?",
+      "respuesta": "Egipto",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿En qué país se puede esquiar en pleno desierto, dentro de un centro comercial?",
+      "respuesta": "Emiratos Árabes Unidos",
+      "nivel": "facil",
+      "nota": "Ski Dubai."
+    },
+    {
+      "pregunta": "¿En qué país un pueblo se rebautizó en 1950 con el nombre de un famoso programa concurso, «Verdad o consecuencias»?",
+      "respuesta": "Estados Unidos",
+      "nivel": "dificil",
+      "nota": "Truth or Consequences, Nuevo México, 1950; el programa era de radio y TV."
+    },
+    {
+      "pregunta": "¿En qué país se produce el kopi luwak, uno de los cafés más caros del mundo, cuyos granos pasan antes por el aparato digestivo de una civeta?",
+      "respuesta": "Indonesia",
+      "nivel": "facil",
+      "nota": "Civeta de las palmeras."
+    },
+    {
+      "pregunta": "¿Qué país tiene un desierto donde los satélites midieron en el suelo unos 70 grados, uno de los puntos más calientes del planeta?",
+      "respuesta": "Irán",
+      "nivel": "dificil",
+      "nota": "Dasht-e Lut; 70,7 °C (MODIS, 2003-2009)."
+    },
+    {
+      "pregunta": "¿Qué país oceánico usaba mapas de palos y conchas para navegar entre sus atolones?",
+      "respuesta": "Islas Marshall",
+      "nivel": "dificil",
+      "nota": "Mapas de palo."
+    },
+    {
+      "pregunta": "¿Qué país europeo ordena su guía telefónica por nombre de pila, porque sus apellidos cambian cada generación?",
+      "respuesta": "Islandia",
+      "nivel": "medio",
+      "nota": "Apellidos patronímicos."
+    },
+    {
+      "pregunta": "¿Qué país celebró en 2009 un consejo de ministros bajo el agua, con buzos, para llamar la atención sobre el clima?",
+      "respuesta": "Maldivas",
+      "nivel": "medio",
+      "nota": "Gabinete submarino."
+    },
+    {
+      "pregunta": "¿Qué país africano fue el reino de Mansa Musa, cuyo viaje a La Meca en 1324 repartió tanto oro que, según las crónicas, hundió su precio en El Cairo durante años?",
+      "respuesta": "Malí",
+      "nivel": "medio",
+      "nota": "Mansa Musa, siglo XIV; relato de cronistas árabes."
+    },
+    {
+      "pregunta": "¿En qué país africano las cabras trepan a los árboles para comer el fruto del argán?",
+      "respuesta": "Marruecos",
+      "nivel": "facil",
+      "nota": "Cabras trepadoras del suroeste."
+    },
+    {
+      "pregunta": "¿Qué país tiene un desierto que ha servido de escenario para películas como Lawrence de Arabia y Marte?",
+      "respuesta": "Jordania",
+      "nivel": "medio",
+      "nota": "Wadi Rum."
+    },
+    {
+      "pregunta": "¿En qué isla del Índico vivió el dodo, un ave que se extinguió a finales del siglo XVII?",
+      "respuesta": "Mauricio",
+      "nivel": "facil",
+      "nota": "Extinto hacia 1681."
+    },
+    {
+      "pregunta": "¿Qué país africano tiene una isla donde casi no circulan coches y el transporte se hace a lomos de burro?",
+      "respuesta": "Kenia",
+      "nivel": "facil",
+      "nota": "Isla de Lamu."
+    },
+    {
+      "pregunta": "¿En qué país asiático empieza la temporada navideña en septiembre?",
+      "respuesta": "Filipinas",
+      "nivel": "facil",
+      "nota": "Los «ber months»."
+    },
+    {
+      "pregunta": "¿Qué país tiene un barrio de Vilna que se proclamó república independiente en 1997, con constitución propia?",
+      "respuesta": "Lituania",
+      "nivel": "medio",
+      "nota": "Uzupis."
+    }
+  ]
+}

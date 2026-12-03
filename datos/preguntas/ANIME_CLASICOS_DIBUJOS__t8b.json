@@ -1,0 +1,225 @@
+{
+  "id": "ANIME_CLASICOS_DIBUJOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué gato robot, capaz de sacar cualquier invento del futuro de su bolsillo, pierde la cabeza por los dorayaki, unos bollos rellenos de judía roja?",
+      "respuesta": "Doraemon",
+      "nivel": "facil",
+      "nota": "Nace en el siglo XXII; dorayaki: dos tortitas con pasta de judía roja (anko)."
+    },
+    {
+      "pregunta": "¿Qué robot gigante creado por Go Nagai en 1972 fue de los primeros que se pilotaban desde dentro, aparcando una nave diminuta en su propia cabeza?",
+      "respuesta": "Mazinger Z",
+      "nivel": "facil",
+      "nota": "El piloto entra con la nave Hover Pilder, que se acopla a la cabeza. Dato cambiado: el del casco samurái no era seguro."
+    },
+    {
+      "pregunta": "¿Qué héroe de Eternia, que va por ahí en taparrabos de cuero, se transforma gritando «¡Por el poder de Grayskull!» y luego presume de que «tiene el poder»?",
+      "respuesta": "He-Man",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "Peyo, comiendo con su colega Franquin, pidió que le pasaran el «schtroumpf» porque no le salía «salero». ¿A qué seres azules dio nombre aquello?",
+      "respuesta": "Los Pitufos",
+      "nivel": "facil",
+      "nota": "Anécdota de origen (Peyo y Franquin, 1957); en francés «schtroumpf»."
+    },
+    {
+      "pregunta": "¿Qué niña de Quino, a quien la sopa le cae peor que una guerra, empezó a preocuparse por el mundo en la prensa argentina en 1964?",
+      "respuesta": "Mafalda",
+      "nivel": "facil",
+      "nota": "Tira publicada entre 1964 y 1973."
+    },
+    {
+      "pregunta": "¿Qué vaquero, que dispara más rápido que su propia sombra, acaba cada tomo cabalgando al atardecer y cantando que es un pobre cowboy solitario?",
+      "respuesta": "Lucky Luke",
+      "nivel": "facil",
+      "nota": "Creado por Morris en 1946; final clásico con «I'm a poor lonesome cowboy»."
+    },
+    {
+      "pregunta": "¿Qué familia de Hanna-Barbera vive en el año 2062 en casas sobre columnas, con una criada robot y con el tráfico por el aire?",
+      "respuesta": "Los Supersónicos",
+      "nivel": "facil",
+      "nota": "Estreno en 1962, ambientada cien años después."
+    },
+    {
+      "pregunta": "¿Qué minino de Perrault convierte a un molinero pobre en «marqués de Carabás» solo con un saco, unas botas y mucha cara dura?",
+      "respuesta": "Gato con botas",
+      "nivel": "facil",
+      "nota": "Cuento de Charles Perrault (1697)."
+    },
+    {
+      "pregunta": "¿Qué niña rica de Fráncfort, amiga de Heidi, se harta de la silla de ruedas y acaba echando a andar gracias al aire de los Alpes?",
+      "respuesta": "Clara",
+      "nivel": "facil",
+      "nota": "Clara Sesemann."
+    },
+    {
+      "pregunta": "¿Con qué título conocimos en España la serie de fútbol cuyos campos parecen medir kilómetros y que en Latinoamérica se llamó «Supercampeones»?",
+      "respuesta": "Oliver y Benji",
+      "nivel": "facil",
+      "nota": "Original: Captain Tsubasa, de Yoichi Takahashi."
+    },
+    {
+      "pregunta": "¿Qué villano de Eternia, con cabeza de calavera y piel azul, pierde cada día contra un rubio en taparrabos y aun así vuelve a su guarida a planear lo mismo?",
+      "respuesta": "Skeletor",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué matón de barrio, que sostiene que «lo tuyo es mío y lo mío también», cree ser un gran cantante mientras sus recitales hacen huir a todos?",
+      "respuesta": "Takeshi Goda",
+      "nivel": "facil",
+      "nota": "Gian; su frase: «lo mío es mío, lo tuyo es mío»."
+    },
+    {
+      "pregunta": "¿Cómo se llamaba en España el futbolista japonés Tsubasa Ozora, cuyos partidos duraban varios capítulos y cuyos balones parecían tener motor propio?",
+      "respuesta": "Oliver Atom",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Cómo se llamaba en España el portero Genzo Wakabayashi, que se pasaba la serie parando misiles sin quitarse la gorra?",
+      "respuesta": "Benji Price",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué serie japonesa de 1974 sobre una niña suiza y sus cabras tenía a Isao Takahata de director y a un joven Hayao Miyazaki en el equipo?",
+      "respuesta": "Heidi",
+      "nivel": "medio",
+      "nota": "Miyazaki hizo la composición de escenas (layout). Producida por Zuiyo."
+    },
+    {
+      "pregunta": "¿Qué niño genovés protagoniza la serie japonesa cuyo título original significa «Tres mil leguas en busca de mamá»?",
+      "respuesta": "Marco",
+      "nivel": "medio",
+      "nota": "Haha o tazunete sanzenri (1976), basada en «De los Apeninos a los Andes» de «Corazón» (De Amicis)."
+    },
+    {
+      "pregunta": "¿Qué heroína de Eternia, hermana gemela del Príncipe Adam, se transforma con una espada y tiene un caballo parlanchín que se vuelve unicornio alado?",
+      "respuesta": "She-Ra",
+      "nivel": "medio",
+      "nota": "Swift Wind."
+    },
+    {
+      "pregunta": "¿Qué guerrera, capitana de la guardia real de Eternia, fue criada como hija adoptiva de Man-At-Arms, el maestro de armas que fabrica los cachivaches de He-Man?",
+      "respuesta": "Teela",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué huérfana rubia, de pecas y coletas, criada en el Hogar de Pony, perdió a su primer amor, Anthony, tras una caída de caballo?",
+      "respuesta": "Candy Candy",
+      "nivel": "medio",
+      "nota": "Manga de Kyoko Mizuki y Yumiko Igarashi. Corregido: Candy es rubia, no pelirroja."
+    },
+    {
+      "pregunta": "¿Qué cuatro hermanos forajidos, ordenados de más bajo a más alto como tubos de órgano, se llaman Joe, William, Jack y Averell?",
+      "respuesta": "Los Dalton",
+      "nivel": "medio",
+      "nota": "Averell es el más alto y el más simple."
+    },
+    {
+      "pregunta": "¿A qué niño de gafas envió su propio bisnieto un gato robot desde el futuro para arreglarle la vida y, de paso, la herencia familiar?",
+      "respuesta": "Nobita Nobi",
+      "nivel": "medio",
+      "nota": "Sewashi, descendiente de Nobita, envía a Doraemon."
+    },
+    {
+      "pregunta": "¿Qué delantero de Oliver y Benji, apodado «el Tigre», convierte cada tiro a puerta en una película de acción con efectos especiales?",
+      "respuesta": "Steve Hyuga",
+      "nivel": "medio",
+      "nota": "Kojiro Hyuga en japonés."
+    },
+    {
+      "pregunta": "¿Qué malvado hechicero, cuyo nombre recuerda a un personaje de Rabelais, persigue a bichos azules para fabricar oro con ellos y siempre se queda con las manos vacías?",
+      "respuesta": "Gargamel",
+      "nivel": "medio",
+      "nota": "Gargamelle es la madre de Gargantúa en Rabelais."
+    },
+    {
+      "pregunta": "¿Qué jefe de policía, que entrega a Gadget cada misión en un mensaje autodestructivo, suele acabar chamuscado por la explosión?",
+      "respuesta": "Chief Quimby",
+      "nivel": "medio"
+    },
+    {
+      "pregunta": "¿Qué aldea azul vivió años con decenas de varones y una sola hembra, que encima fabricó un hechicero con arcilla para fastidiarlos?",
+      "respuesta": "Los Pitufos",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué niña traviesa nació en 1935 en una viñeta de The Saturday Evening Post, dibujada por una estadounidense que firmaba «Marge»?",
+      "respuesta": "La pequeña Lulú",
+      "nivel": "dificil",
+      "nota": "Marjorie Henderson Buell; primera aparición en 1935."
+    },
+    {
+      "pregunta": "¿Qué niño de la pandilla de Mafalda, hijo de un tendero gallego, ya apunta maneras de millonario y solo piensa en el almacén familiar?",
+      "respuesta": "Manolito",
+      "nivel": "dificil",
+      "nota": "Manolito Goreiro."
+    },
+    {
+      "pregunta": "¿Qué perro, rescatado en 1918 en Francia por el soldado Lee Duncan en un criadero bombardeado, debe su nombre a unos muñequitos de la suerte?",
+      "respuesta": "Rintintín",
+      "nivel": "dificil",
+      "nota": "Muñecos Rintintin y Nénette; Duncan lo halló en septiembre de 1918."
+    },
+    {
+      "pregunta": "¿Qué pequeño vikingo, nacido en las novelas del sueco Runer Jonsson, resuelve los apuros frotándose la nariz con el dedo y gritando que ya tiene la idea?",
+      "respuesta": "Vickie el vikingo",
+      "nivel": "dificil",
+      "nota": "Vicke Viking, 1963."
+    },
+    {
+      "pregunta": "¿Qué león inglés de una serie española de 1981 da la vuelta al mundo en 80 días por una apuesta de 20.000 libras, con un gato francés de criado?",
+      "respuesta": "Willy Fog",
+      "nivel": "dificil",
+      "nota": "En la novela de Verne se llama Phileas Fogg; en la serie, Rigodón es el criado."
+    },
+    {
+      "pregunta": "¿Qué gato callejero, jefe de una pandilla que vive entre cubos de basura, nació como versión animada del sargento Bilko, un famoso timador de la tele?",
+      "respuesta": "Don Gato",
+      "nivel": "dificil",
+      "nota": "Top Cat (1961); Bilko, de Phil Silvers."
+    },
+    {
+      "pregunta": "¿Qué familia de la Edad de Piedra fue la primera comedia de situación animada en horario de máxima audiencia, en 1960, en la cadena ABC?",
+      "respuesta": "Los Picapiedra",
+      "nivel": "dificil",
+      "nota": "The Flintstones, 30 septiembre 1960."
+    },
+    {
+      "pregunta": "¿Qué sobrina de un detective ciborg torpe es la que de verdad resuelve los casos, con ayuda de un perro llamado Brain que va disfrazado?",
+      "respuesta": "Penny",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué gato de Gargamel, tan antipático con los pitufos como su amo, lleva el nombre del ángel de la muerte de la tradición judía e islámica?",
+      "respuesta": "Azrael",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué futbolista talentoso de Oliver y Benji tiene el corazón tan delicado que debe jugar por ratos y, aun así, es de los mejores?",
+      "respuesta": "Julian Ross",
+      "nivel": "dificil",
+      "nota": "Jun Misugi en japonés."
+    },
+    {
+      "pregunta": "¿Qué piloto de Mazinger Z tiene un apellido que en japonés significa «casco» de samurái?",
+      "respuesta": "Koji Kabuto",
+      "nivel": "dificil",
+      "nota": "Kabuto = casco."
+    },
+    {
+      "pregunta": "¿Qué villano de Gadget, del que jamás vemos la cara, solo unas manos enguantadas acariciando a su gato M.A.D., es el eterno cerebro del mal?",
+      "respuesta": "Dr. Claw",
+      "nivel": "dificil"
+    },
+    {
+      "pregunta": "¿Qué obrero prehistórico grita «¡Yabba Dabba Doo!» porque su actor de doblaje improvisó, ya que el guion decía solo «Yahoo»?",
+      "respuesta": "Pedro Picapiedra",
+      "nivel": "dificil",
+      "nota": "Alan Reed, voz original de Fred Flintstone."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "DEPORTISTAS_Y_REGLAS_FAMOSAS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué velocista jamaicano empezó a celebrar antes de cruzar la meta en la final de 100 m de Pekín 2008, con un cordón desatado, y aun así batió el récord?",
+      "respuesta": "Usain Bolt",
+      "nivel": "facil",
+      "nota": "9,69 s en Pekín 2008; se golpeó el pecho antes de la meta."
+    },
+    {
+      "pregunta": "¿Qué estrella de la NBA se pasó al béisbol en 1994 y bateó un modesto .202 con los Birmingham Barons antes de volver a su sitio?",
+      "respuesta": "Michael Jordan",
+      "nivel": "facil",
+      "nota": "Ligas menores, 1994, media de .202."
+    },
+    {
+      "pregunta": "¿Qué futbolista metió 91 goles en el año natural 2012, tantos que el Libro Guinness se quedó sin adjetivos?",
+      "respuesta": "Lionel Messi",
+      "nivel": "medio",
+      "nota": "Club y selección en 2012; récord Guinness."
+    },
+    {
+      "pregunta": "¿Qué boxeador empezó a pelear a los 12 años porque, tras robarle la bici, quería zurrar al ladrón?",
+      "respuesta": "Muhammad Ali",
+      "nivel": "medio",
+      "nota": "Entonces Cassius Clay; el policía Joe Martin le recomendó el boxeo."
+    },
+    {
+      "pregunta": "¿Qué nadador ganó en Pekín 2008 los 100 m mariposa por una centésima, tan poco que el serbio Čavić pidió revisar la foto?",
+      "respuesta": "Michael Phelps",
+      "nivel": "facil",
+      "nota": "Ganó por 0,01 s a Milorad Čavić; Serbia protestó y se rechazó."
+    },
+    {
+      "pregunta": "Según la leyenda, ¿qué futbolista logró que una guerra civil africana se pausara unas 48 horas en 1969 para verle jugar en Lagos?",
+      "respuesta": "Pelé",
+      "nivel": "dificil",
+      "nota": "Historia discutida: visita del Santos a Lagos durante la guerra de Biafra."
+    },
+    {
+      "pregunta": "¿Qué golfista se llama «Tiger» por un amigo de su padre, un oficial vietnamita apodado así, y no por su swing?",
+      "respuesta": "Tiger Woods",
+      "nivel": "medio",
+      "nota": "Vuong Dang Phong, compañero de Earl Woods en Vietnam."
+    },
+    {
+      "pregunta": "¿Qué tenista serbio atribuyó su salto de nivel a descubrir que el gluten le sentaba fatal y a dejar pan y pasta?",
+      "respuesta": "Novak Djokovic",
+      "nivel": "medio",
+      "nota": "Lo cuenta en su libro «Serve to Win» (2013)."
+    },
+    {
+      "pregunta": "¿Qué tenista juega zurdo solo porque su tío se lo propuso de niño, ya que de natural es diestro?",
+      "respuesta": "Rafael Nadal",
+      "nivel": "facil",
+      "nota": "Escribe con la derecha; Toni Nadal le hizo jugar zurdo."
+    },
+    {
+      "pregunta": "¿Qué luchador cambió las llaves inglesas por las llaves de lucha y antes de ser estrella del UFC era aprendiz de fontanero?",
+      "respuesta": "Conor McGregor",
+      "nivel": "facil",
+      "nota": "Aprendiz de fontanero antes de las MMA."
+    },
+    {
+      "pregunta": "¿En qué Mundial se estrenó el VAR, para que los árbitros pudieran por fin ver la tele como el resto del mundo?",
+      "respuesta": "Rusia 2018",
+      "nivel": "medio",
+      "nota": "Primer Mundial con revisión por vídeo.",
+      "palabra": "Regla del VAR (fútbol, asistentes de video para revisar jugadas)"
+    },
+    {
+      "pregunta": "¿Qué regla acababa el partido en cuanto alguien marcaba en la prórroga, como una muerte súbita con nombre de joya?",
+      "respuesta": "Gol de oro",
+      "nivel": "dificil",
+      "nota": "Eurocopa 1996: Bierhoff, final Alemania-Chequia.",
+      "palabra": "Regla del gol de oro (extinto, el primer gol en prórroga ganaba el partido)"
+    },
+    {
+      "pregunta": "¿Qué castigo propuso en 1890 el portero irlandés William McCrum, para espanto de sus colegas de guantes, y se aprobó en 1891?",
+      "respuesta": "Penalti",
+      "nivel": "dificil",
+      "nota": "IFAB lo adoptó en 1891.",
+      "palabra": "Regla del penalti (fútbol, falta dentro del área se sanciona con tiro directo)"
+    },
+    {
+      "pregunta": "¿Cuántos segundos de posesión fijó en 1954 Danny Biasone tras echar cuentas: 2.880 segundos de partido entre unos 120 tiros?",
+      "respuesta": "24 segundos",
+      "nivel": "dificil",
+      "nota": "Biasone, dueño de los Syracuse Nationals; 2.880/120 = 24.",
+      "palabra": "Regla del reloj de tiro (baloncesto, 24 segundos para lanzar a canasta)"
+    },
+    {
+      "pregunta": "¿En qué año se pasó de tres a dos los defensores necesarios para no estar en fuera de juego, y los goles se dispararon?",
+      "respuesta": "1925",
+      "nivel": "medio",
+      "nota": "Cambio IFAB 1925, efecto en la temporada 1925-26.",
+      "palabra": "Regla del fuera de juego (offside, regla fundamental del fútbol)"
+    },
+    {
+      "pregunta": "¿Qué tenista suizo pasó de recoger pelotas en el torneo de Basilea a que se las recogieran a él, ganándolo después muchas veces?",
+      "respuesta": "Roger Federer",
+      "nivel": "medio",
+      "nota": "De niño fue recogepelotas en el Swiss Indoors de Basilea."
+    },
+    {
+      "pregunta": "¿Qué futbolista de 1,65 m «superó» en 1986 a un portero inglés veinte centímetros más alto, y el árbitro no vio la mano?",
+      "respuesta": "Diego Maradona",
+      "nivel": "medio",
+      "nota": "Shilton, 1,85 m; México 1986, cuartos."
+    },
+    {
+      "pregunta": "¿Qué futbolista debe su segundo nombre a un actor que llegó a presidente de EE. UU. y era el favorito de su padre?",
+      "respuesta": "Cristiano Ronaldo",
+      "nivel": "facil",
+      "nota": "Ronaldo por Ronald Reagan."
+    },
+    {
+      "pregunta": "¿Qué piloto de F1 lleva el nombre de pila de un campeón olímpico de atletismo al que admiraba su padre?",
+      "respuesta": "Lewis Hamilton",
+      "nivel": "facil",
+      "nota": "Nombrado por Carl Lewis, según se ha contado."
+    },
+    {
+      "pregunta": "¿Qué piloto de motos compite con el 46 porque era el dorsal de su padre, Graziano, que también corría?",
+      "respuesta": "Valentino Rossi",
+      "nivel": "medio",
+      "nota": "Graziano Rossi corrió con el 46 en los 70."
+    },
+    {
+      "pregunta": "¿Qué boxeador, famoso por su 50-0, nació con el apellido Sinclair y acabó llevando el de su padre?",
+      "respuesta": "Floyd Mayweather",
+      "nivel": "dificil",
+      "nota": "Nació Floyd Joy Sinclair."
+    },
+    {
+      "pregunta": "¿Qué piloto debutó en la F1 en 1991 en Spa, clasificó séptimo con un Jordan y abandonó en la primera vuelta por el embrague?",
+      "respuesta": "Michael Schumacher",
+      "nivel": "dificil",
+      "nota": "Spa 1991, debut con Jordan."
+    },
+    {
+      "pregunta": "¿Cómo se llama en béisbol la «trampa» del lanzador que finge lanzar y obliga a todos los corredores a avanzar una base?",
+      "respuesta": "Balk",
+      "nivel": "facil",
+      "nota": "En las Grandes Ligas el balk adelanta una base a los corredores.",
+      "palabra": "Regla del balk (béisbol, movimiento ilegal del lanzador)"
+    },
+    {
+      "pregunta": "¿A cuántos asaltos recortó el CMB los combates por el título mundial en 1982, tras la muerte de Duk Koo Kim, en vez de los 15 de antes?",
+      "respuesta": "12",
+      "nivel": "dificil",
+      "nota": "El CMB pasó de 15 a 12 en 1982.",
+      "palabra": "Regla del número de asaltos (boxeo profesional actualmente 12 asaltos)"
+    },
+    {
+      "pregunta": "¿Qué nombre inglés recibe el abrazo prolongado entre boxeadores que el árbitro corta con un «break» cuando el cariño se alarga?",
+      "respuesta": "Clinch",
+      "nivel": "facil",
+      "nota": "picante",
+      "palabra": "Regla del clinch (boxeo y artes marciales, agarre prolongado para evitar golpes)"
+    },
+    {
+      "pregunta": "¿Qué deporte acuático tiene fama de que lo importante ocurre bajo la superficie, entre tirones de bañador y agarrones que el árbitro no ve?",
+      "respuesta": "Waterpolo",
+      "nivel": "facil",
+      "nota": "picante",
+      "palabra": "Regla del apretón (waterpolo, falta por agarrar o hundir al rival)"
+    },
+    {
+      "pregunta": "¿Con cuántas manos puede tocar la pelota un jugador de campo de waterpolo, porque pelear con el agua ya cuesta bastante?",
+      "respuesta": "Una sola",
+      "nivel": "facil",
+      "nota": "Solo el portero usa las dos manos.",
+      "palabra": "Regla de la mano en el waterpolo (solo el portero puede tocar el balón con dos manos)"
+    }
+  ]
+}

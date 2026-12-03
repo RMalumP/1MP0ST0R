@@ -1,0 +1,215 @@
+{
+  "id": "ANIMALES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué gigante tiene dos «deditos» en la punta de la trompa, como pinzas para pellizcar cacahuetes, mientras que su primo asiático solo tiene uno?",
+      "respuesta": "Elefante africano",
+      "nivel": "medio",
+      "nota": "El elefante asiático tiene un único dedo en la trompa."
+    },
+    {
+      "pregunta": "¿Qué animal tiene un cuello de casi dos metros y, aun así, las mismas siete vértebras cervicales que tú?",
+      "respuesta": "Jirafa",
+      "nivel": "medio",
+      "nota": "Siete vértebras cervicales, como los humanos."
+    },
+    {
+      "pregunta": "¿Qué animal lleva un pijama de rayas tan único que cada individuo tiene el suyo, como una huella dactilar?",
+      "respuesta": "Cebra",
+      "nivel": "facil",
+      "nota": "Cada cebra tiene un patrón de rayas propio."
+    },
+    {
+      "pregunta": "¿Qué primate africano, de lomo plateado en los machos maduros, monta un nido nuevo cada noche, como quien hace la cama a diario?",
+      "respuesta": "Gorila",
+      "nivel": "medio",
+      "nota": "Los gorilas hacen nidos cada noche."
+    },
+    {
+      "pregunta": "¿Qué primate africano se fabrica lanzas de madera afiladas y las usa para cazar pequeños galagos escondidos en los troncos?",
+      "respuesta": "Chimpancé",
+      "nivel": "facil",
+      "nota": "Observado en Fongoli, Senegal."
+    },
+    {
+      "pregunta": "¿Qué gran simio asiático, cuyo nombre malayo significa «persona del bosque», pasa casi toda su vida en los árboles?",
+      "respuesta": "Orangután",
+      "nivel": "medio",
+      "nota": "Del malayo orang hutan."
+    },
+    {
+      "pregunta": "¿Qué cánido se lanza de cabeza como un clavadista sobre la nieve para atrapar ratones que oye bajo el manto blanco?",
+      "respuesta": "Zorro rojo",
+      "nivel": "facil",
+      "nota": "Técnica de caza llamada «mousing»."
+    },
+    {
+      "pregunta": "¿Qué úrsido se echa meses de siesta sin comer, beber ni orinar, porque recicla su propia urea por dentro?",
+      "respuesta": "Oso pardo",
+      "nivel": "dificil",
+      "nota": "Durante la hibernación recicla la urea y apenas orina."
+    },
+    {
+      "pregunta": "¿Qué úrsido chino tiene un «pulgar» de mentira, en realidad un hueso alargado de la muñeca, para agarrar el bambú?",
+      "respuesta": "Panda gigante",
+      "nivel": "dificil",
+      "nota": "Sesamoideo radial hipertrofiado."
+    },
+    {
+      "pregunta": "¿Qué mamífero del desierto tiene glóbulos rojos ovalados, y no redondos, para que su sangre siga fluyendo aunque esté deshidratado?",
+      "respuesta": "Camello",
+      "nivel": "dificil",
+      "nota": "Hematíes elípticos, que resisten la deshidratación y la súbita rehidratación."
+    },
+    {
+      "pregunta": "¿Qué animal africano de «risa» famosa vive en clanes donde mandan las hembras, más grandes que los machos, que hacen cola para comer los últimos?",
+      "respuesta": "Hiena",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué felino africano no puede rugir, pero ronronea, y luce dos rayas negras bajo los ojos como si se le hubiera corrido el rímel?",
+      "respuesta": "Guepardo",
+      "nivel": "facil",
+      "nota": "Las rayas faciales reducen el reflejo del sol."
+    },
+    {
+      "pregunta": "¿Qué felino manchado sube la cena a las ramas para que leones y hienas no se la roben?",
+      "respuesta": "Leopardo",
+      "nivel": "medio",
+      "nota": "Sube presas a las ramas, a veces a más de 3 metros."
+    },
+    {
+      "pregunta": "¿Qué ave nocturna de cara en forma de corazón puede cazar a oscuras sin ver nada, guiándose solo por el oído?",
+      "respuesta": "Lechuza",
+      "nivel": "facil",
+      "nota": "Oído muy sensible y asimétrico."
+    },
+    {
+      "pregunta": "¿Qué ave antártica, la mayor de su grupo, hace que el macho incube el huevo sobre sus pies, sin comer más de dos meses, mientras ella se va de pesca?",
+      "respuesta": "Pingüino emperador",
+      "nivel": "dificil",
+      "nota": "El macho ayuna unos dos a cuatro meses durante la incubación."
+    },
+    {
+      "pregunta": "¿Qué ave que no vuela pone el huevo más grande de todas las aves, de hasta 1,5 kilos: una tortilla para toda la familia?",
+      "respuesta": "Avestruz",
+      "nivel": "facil",
+      "nota": "Equivale a unos 25 huevos de gallina."
+    },
+    {
+      "pregunta": "¿Qué ave de cuello largo, si nadie la ha marcado, es propiedad de la Corona británica en aguas abiertas?",
+      "respuesta": "Cisne",
+      "nivel": "medio",
+      "nota": "Cisnes mudos sin marcar en aguas abiertas."
+    },
+    {
+      "pregunta": "¿Qué ave asiática se pasea con una cola llena de «ojos» para ligar, mientras la hembra, de plumaje discreto, decide si le impresiona?",
+      "respuesta": "Pavo real",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué gigante marino, el mayor animal que ha existido, puede tener un corazón que late solo unas dos veces por minuto cuando bucea?",
+      "respuesta": "Ballena azul",
+      "nivel": "dificil",
+      "nota": "Goldbogen et al., 2019: mínimo de unas 2 pulsaciones por minuto en inmersión."
+    },
+    {
+      "pregunta": "¿Qué cefalópodo de ocho brazos usa uno de ellos, especializado, para depositar el «paquete» de esperma en la hembra?",
+      "respuesta": "Pulpo común",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué cefalópodo de aguas profundas tiene los ojos entre los más grandes del reino animal, de unos 27 centímetros de diámetro?",
+      "respuesta": "Calamar gigante",
+      "nivel": "dificil",
+      "nota": "Ojos de unos 27 cm."
+    },
+    {
+      "pregunta": "¿Qué quelonio marino, el mayor del mundo, puede bucear más de mil metros de profundidad?",
+      "respuesta": "Tortuga laúd",
+      "nivel": "dificil",
+      "nota": "Registro de unos 1.280 m."
+    },
+    {
+      "pregunta": "¿Qué reptil cambia de color más para «hablar» con los suyos y para calentarse o enfriarse que para esconderse, aunque la fama diga otra cosa?",
+      "respuesta": "Camaleón",
+      "nivel": "medio",
+      "nota": "Comunicación y termorregulación."
+    },
+    {
+      "pregunta": "¿Qué serpiente sudamericana espía asomando solo los ojos y las fosas nasales, en lo alto de la cabeza, como un submarino con periscopio?",
+      "respuesta": "Anaconda",
+      "nivel": "facil",
+      "nota": "Ojos y narinas en lo alto del hocico."
+    },
+    {
+      "pregunta": "¿Qué elápido asiático, la serpiente venenosa más larga del mundo, tiene un nombre científico que significa «comedora de serpientes»?",
+      "respuesta": "Cobra real",
+      "nivel": "dificil",
+      "nota": "Ophiophagus hannah."
+    },
+    {
+      "pregunta": "¿Qué anfibio de piel verrugosa carga con la injusta fama de contagiar verrugas, cuando en realidad no las transmite?",
+      "respuesta": "Sapo común",
+      "nivel": "facil",
+      "nota": "Mito popular: las verrugas no se contagian."
+    },
+    {
+      "pregunta": "¿Qué insecto de alas transparentes forma un corazón con su cuerpo mientras se aparea?",
+      "respuesta": "Libélula",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué equinodermo puede perder un brazo y regenerarlo, y en algunas especies hasta recomponer un cuerpo entero a partir de él?",
+      "respuesta": "Estrella de mar",
+      "nivel": "medio",
+      "nota": "Algunas especies regeneran un individuo entero desde un brazo."
+    },
+    {
+      "pregunta": "¿Qué equinodermo masca algas con cinco dientes, montados en una boca bautizada «linterna de Aristóteles»?",
+      "respuesta": "Erizo de mar",
+      "nivel": "dificil",
+      "nota": "Linterna de Aristóteles."
+    },
+    {
+      "pregunta": "¿Qué animal de granja lanudo recuerda las caras de unas 50 compañeras durante años, sin necesidad de redes sociales?",
+      "respuesta": "Oveja",
+      "nivel": "facil",
+      "nota": "Reconocen unas 50 caras durante al menos dos años."
+    },
+    {
+      "pregunta": "¿Qué ave de corral dio nombre al «orden de picoteo», la jerarquía donde cada una sabe a quién puede picotear?",
+      "respuesta": "Gallina",
+      "nivel": "medio",
+      "nota": "Schjelderup-Ebbe, años 20."
+    },
+    {
+      "pregunta": "¿Qué animal doméstico fue Chaser, famosa por aprenderse los nombres de más de mil juguetes?",
+      "respuesta": "Perro",
+      "nivel": "dificil",
+      "nota": "Chaser, border collie: 1.022 nombres de objetos (Pilley, 2013)."
+    },
+    {
+      "pregunta": "¿Qué lagomorfo doméstico se come sus propias heces blandas para aprovechar mejor los nutrientes: reciclaje total?",
+      "respuesta": "Conejo",
+      "nivel": "medio",
+      "nota": "Cecotrofia."
+    },
+    {
+      "pregunta": "¿Qué animal de acuario tiene fama de olvidarlo todo en tres segundos, aunque en realidad recuerda durante meses?",
+      "respuesta": "Pez dorado",
+      "nivel": "facil",
+      "nota": "Mito: retiene recuerdos durante meses."
+    },
+    {
+      "pregunta": "¿Qué roedor se ríe en ultrasonidos, que solo oímos con micrófono, cuando le hacen cosquillas?",
+      "respuesta": "Rata",
+      "nivel": "medio",
+      "nota": "Estudios de Jaak Panksepp."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "PAISES",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué país europeo tiene una región separatista, Transnistria, que emite sus propias monedas de plástico?",
+      "respuesta": "Moldavia",
+      "nivel": "dificil",
+      "nota": "Monedas de plástico de Transnistria, 2014; región no reconocida."
+    },
+    {
+      "pregunta": "¿Qué país tiene la capital nacional más fría del mundo, donde los inviernos bajan con frecuencia de los -30 ºC?",
+      "respuesta": "Mongolia",
+      "nivel": "facil",
+      "nota": "Ulán Bator, la capital nacional más fría."
+    },
+    {
+      "pregunta": "¿Qué país tiene en su bandera un fusil AK-47 cruzado con una azada y un libro?",
+      "respuesta": "Mozambique",
+      "nivel": "dificil",
+      "nota": "Bandera adoptada en 1983."
+    },
+    {
+      "pregunta": "¿Qué país insular de unos 21 km² quedó en buena parte destrozado por décadas de minería de fosfato procedente del guano de aves?",
+      "respuesta": "Nauru",
+      "nivel": "dificil",
+      "nota": "Cerca del 80 % de la isla quedó minada."
+    },
+    {
+      "pregunta": "¿Qué país tiene la única bandera nacional del mundo que no es un rectángulo?",
+      "respuesta": "Nepal",
+      "nivel": "facil",
+      "nota": "Está formada por dos triángulos superpuestos."
+    },
+    {
+      "pregunta": "¿Qué país tiene un lago de medusas que, sin depredadores, han perdido casi por completo la capacidad de picar?",
+      "respuesta": "Palaos",
+      "nivel": "medio",
+      "nota": "Jellyfish Lake, en la isla de Eil Malk."
+    },
+    {
+      "pregunta": "¿Qué país da nombre a un sombrero que en realidad se tejía sobre todo en Ecuador?",
+      "respuesta": "Panamá",
+      "nivel": "medio",
+      "nota": "Sombrero de paja toquilla."
+    },
+    {
+      "pregunta": "¿Qué país, con unos 10 millones de habitantes, tiene unas 840 lenguas, más que ningún otro del mundo?",
+      "respuesta": "Papúa Nueva Guinea",
+      "nivel": "dificil",
+      "nota": "Unas 840 lenguas vivas, según Ethnologue."
+    },
+    {
+      "pregunta": "¿Qué país tiene la única bandera nacional con un emblema distinto en cada cara, uno en el anverso y otro en el reverso?",
+      "respuesta": "Paraguay",
+      "nivel": "medio",
+      "nota": "Escudo en el anverso y sello del Tesoro en el reverso."
+    },
+    {
+      "pregunta": "¿Qué país tiene un castillo de Bran que atrae turistas por Drácula, aunque Bram Stoker nunca lo pisó?",
+      "respuesta": "Rumanía",
+      "nivel": "medio",
+      "nota": "Bram Stoker nunca visitó el país."
+    },
+    {
+      "pregunta": "¿Qué país decora una capilla de Kutná Hora con decenas de miles de huesos humanos?",
+      "respuesta": "República Checa",
+      "nivel": "medio",
+      "nota": "Osario de Sedlec."
+    },
+    {
+      "pregunta": "¿Qué país del Pacífico se saltó entero el 30 de diciembre de 2011 al cambiar de lado de la línea de cambio de fecha?",
+      "respuesta": "Samoa",
+      "nivel": "dificil",
+      "nota": "Pasó del 29 de diciembre al 31."
+    },
+    {
+      "pregunta": "¿Qué país tiene la semilla más grande del mundo, un coco doble de forma muy sugerente que solo crece en sus islas?",
+      "respuesta": "Seychelles",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué país prohibió el chicle en 1992 tras encontrarlo pegado donde no debía, como en las puertas del metro?",
+      "respuesta": "Singapur",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué país africano, independizado en 2011, es uno de los más jóvenes del mundo?",
+      "respuesta": "Sudán del Sur",
+      "nivel": "facil",
+      "nota": "Independiente desde el 9 de julio de 2011."
+    },
+    {
+      "pregunta": "¿Qué país cambió de lado de la circulación un domingo de 1967, en un día llamado «Dagen H»?",
+      "respuesta": "Suecia",
+      "nivel": "dificil",
+      "nota": "3 de septiembre de 1967."
+    },
+    {
+      "pregunta": "¿Qué país da origen a un chocolate triangular cuyo logo esconde un oso, en alusión a su ciudad de origen?",
+      "respuesta": "Suiza",
+      "nivel": "facil",
+      "nota": "Toblerone, de Berna."
+    },
+    {
+      "pregunta": "¿Qué país africano fue el escenario del planeta Tatooine en La guerra de las galaxias?",
+      "respuesta": "Túnez",
+      "nivel": "facil",
+      "nota": "Rodaje en Matmata, en 1976."
+    },
+    {
+      "pregunta": "¿Qué país tiene un cráter de gas natural que arde, según se cuenta, desde los años setenta y se apoda la Puerta del Infierno?",
+      "respuesta": "Turkmenistán",
+      "nivel": "dificil",
+      "nota": "Cráter de Darvaza."
+    },
+    {
+      "pregunta": "¿En qué país está el palacio de Topkapi, cuyo harén, con unas 400 estancias, estaba custodiado por eunucos?",
+      "respuesta": "Turquía",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué país de unos 26 km² ingresa dinero gracias a su dominio de internet .tv?",
+      "respuesta": "Tuvalu",
+      "nivel": "facil",
+      "nota": "Contrato del dominio .tv, muy lucrativo."
+    },
+    {
+      "pregunta": "¿Qué país sudamericano tiene unas tres vacas por cada habitante?",
+      "respuesta": "Uruguay",
+      "nivel": "facil",
+      "nota": "Más vacas que personas."
+    },
+    {
+      "pregunta": "¿Qué país del Pacífico, con sus saltos desde torres de madera atados a lianas, inspiró el puenting moderno?",
+      "respuesta": "Vanuatu",
+      "nivel": "medio",
+      "nota": "Naghol: land diving en la isla de Pentecostés."
+    },
+    {
+      "pregunta": "¿Qué país tiene la cascada más alta del mundo, de 979 metros, que honra con su nombre a un piloto estadounidense llamado Jimmie Angel?",
+      "respuesta": "Venezuela",
+      "nivel": "medio",
+      "nota": "Salto Ángel, 979 m; Jimmie Angel la dio a conocer en 1933."
+    },
+    {
+      "pregunta": "¿Qué país africano tiene el punto más bajo del continente, a unos 155 metros bajo el nivel del mar?",
+      "respuesta": "Yibuti",
+      "nivel": "dificil",
+      "nota": "Lago Assal."
+    }
+  ]
+}

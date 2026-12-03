@@ -1,0 +1,185 @@
+{
+  "id": "DOCTOR_WHO",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué Doctor, desterrado en la Tierra, se desplazaba en un descapotable amarillo llamado Bessie en vez de en su nave?",
+      "respuesta": "Tercer Doctor",
+      "nivel": "medio",
+      "nota": "Jon Pertwee; Bessie, roadster Edwardian amarillo."
+    },
+    {
+      "pregunta": "¿Qué Doctor ofrecía gominolas con forma de bebé hasta a sus enemigos, con una bufanda tan larga que daba para tropezar con ella?",
+      "respuesta": "Cuarto Doctor",
+      "nivel": "facil",
+      "nota": "Tom Baker; le ofrece un «jelly baby» incluso a Davros."
+    },
+    {
+      "pregunta": "¿Qué Doctor interpretó antes al veterinario Tristan Farnon, más aficionado a ligar que a curar vacas, en «Todas las criaturas grandes y pequeñas»?",
+      "respuesta": "Quinto Doctor",
+      "nivel": "dificil",
+      "nota": "Peter Davison; Tristan Farnon."
+    },
+    {
+      "pregunta": "¿Qué Doctor, antes de serlo, metía un hurón en sus pantalones como número cómico en espectáculos callejeros y teatrales?",
+      "respuesta": "Séptimo Doctor",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué Doctor, elegido con solo 26 años, es el más joven de la historia y proclamó que las pajaritas son geniales?",
+      "respuesta": "Undécimo Doctor",
+      "nivel": "dificil",
+      "nota": "Matt Smith, anunciado en 2009 con 26 años."
+    },
+    {
+      "pregunta": "¿Qué Doctor rompió en 2018 una tradición de 55 años y se convirtió en la primera mujer en el papel?",
+      "respuesta": "Decimotercer Doctor",
+      "nivel": "facil",
+      "nota": "Jodie Whittaker."
+    },
+    {
+      "pregunta": "¿Qué Doctor tomó prestado del francés el grito de «¡Allons-y!» para lanzarse a cada aventura?",
+      "respuesta": "Décimo Doctor",
+      "nivel": "facil",
+      "nota": "David Tennant."
+    },
+    {
+      "pregunta": "¿Qué nieta del Primer Doctor se quedó en la Tierra del año 2164 porque su abuelo, por su bien, la dejó fuera y cerró la puerta de la TARDIS?",
+      "respuesta": "Susan Foreman",
+      "nivel": "medio",
+      "nota": "The Dalek Invasion of Earth: él la deja y cierra la puerta."
+    },
+    {
+      "pregunta": "¿Qué dependienta de los almacenes Henrik's conoció al Doctor cuando los maniquíes del sótano cobraron vida?",
+      "respuesta": "Rose Tyler",
+      "nivel": "facil",
+      "nota": "Rose (2005): los autones; Henrik's."
+    },
+    {
+      "pregunta": "¿Qué arqueóloga, esposa del Doctor, nació como Melody Pond y lleva un diario con citas que él aún no ha vivido?",
+      "respuesta": "River Song",
+      "nivel": "medio",
+      "nota": "Hija de Amy Pond y Rory Williams."
+    },
+    {
+      "pregunta": "¿Qué compañero del Decimotercer Doctor, con dispraxia (un trastorno de la coordinación), pasa su primera aventura intentando aprender a montar en bici?",
+      "respuesta": "Ryan Sinclair",
+      "nivel": "medio",
+      "nota": "Ryan tiene dispraxia, tratada con naturalidad."
+    },
+    {
+      "pregunta": "¿Qué enfermero apodado «el Último Centurión», convertido en autón romano, hizo guardia casi 2.000 años junto a la Pandórica y ni así pidió una baja?",
+      "respuesta": "Rory Williams",
+      "nivel": "medio",
+      "nota": "Casi 2.000 años custodiando la Pandórica."
+    },
+    {
+      "pregunta": "¿Qué capitán inmortal, que flirtea con humanos, alienígenas y casi cualquier cosa que se mueva, conoció al Doctor en el Londres de 1941?",
+      "respuesta": "Capitán Jack Harkness",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué organización militar, que pasó de ser «de las Naciones Unidas» a «Unificada», combate amenazas alienígenas bajo las órdenes de un brigadier?",
+      "respuesta": "Unidad",
+      "nivel": "medio",
+      "nota": "UNIT: United Nations Intelligence Taskforce, luego Unified Intelligence Taskforce."
+    },
+    {
+      "pregunta": "¿Qué nave, cuyas siglas bautizó su nieta Susan, se quedó atascada con forma de cabina de policía y es más grande por dentro?",
+      "respuesta": "TARDIS",
+      "nivel": "facil",
+      "nota": "Circuito camaleón averiado; «Time And Relative Dimension In Space»."
+    },
+    {
+      "pregunta": "¿Qué perro robot, con un láser en el hocico y un nombre que suena a «canine», ladra poco y dispara mucho?",
+      "respuesta": "K-9",
+      "nivel": "facil",
+      "nota": "K9 suena a «canine»; debuta en 1977."
+    },
+    {
+      "pregunta": "¿En qué planeta dormían la siesta, durante siglos y en tumbas heladas, los Cybermen de una historia de 1967?",
+      "respuesta": "Telos",
+      "nivel": "medio",
+      "nota": "The Tomb of the Cybermen (1967)."
+    },
+    {
+      "pregunta": "¿Qué «gemelo» perdido de la Tierra, de donde salieron los Cybermen, reapareció en 1966 chupando la energía de nuestro mundo?",
+      "respuesta": "Mondas",
+      "nivel": "dificil",
+      "nota": "The Tenth Planet (1966)."
+    },
+    {
+      "pregunta": "¿En qué planeta se regeneró el Quinto Doctor, tras envenenarse con spectrox, cuyo remedio era leche de murciélago de la reina?",
+      "respuesta": "Androzani",
+      "nivel": "dificil",
+      "nota": "The Caves of Androzani (1984); Androzani Minor."
+    },
+    {
+      "pregunta": "¿Qué mutantes, dentro de una carcasa que diseñó Raymond Cusick (dicen que inspirado en un pimentero), gritan «¡Exterminad!»?",
+      "respuesta": "Los Daleks",
+      "nivel": "facil",
+      "nota": "Creados por Terry Nation en 1963."
+    },
+    {
+      "pregunta": "¿Qué enemigos metálicos, que cambiaron sus órganos por piezas y ya ni ligan ni se sonrojan, llevaban la cara tapada con tela en su debut?",
+      "respuesta": "Los Cybermen",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué reptiles inteligentes, bautizados con el nombre de un periodo geológico que el propio Doctor admite que no les corresponde, despertaron tras hibernar?",
+      "respuesta": "Los Silurianos",
+      "nivel": "medio",
+      "nota": "Doctor Who and the Silurians (1970): «misnomer»."
+    },
+    {
+      "pregunta": "¿Qué cambiaformas, que ocultaban su nave bajo el lago Ness con un monstruo de mascota, aparecieron en una historia de 1975 con Tom Baker?",
+      "respuesta": "Los Zygons",
+      "nivel": "dificil",
+      "nota": "Terror of the Zygons (1975); el Skarasen."
+    },
+    {
+      "pregunta": "¿Qué policías intergalácticos con cabeza de rinoceronte trasladaron un hospital entero a la Luna en 2007?",
+      "respuesta": "Los Judoon",
+      "nivel": "medio",
+      "nota": "«Smith and Jones» (2007)."
+    },
+    {
+      "pregunta": "¿Qué criaturas, fabricadas con grasa humana y vendidas como adorables «bebés» por una empresa de adelgazamiento, aparecieron en 2008?",
+      "respuesta": "Los Adipose",
+      "nivel": "facil",
+      "nota": "Adipose Industries; «Partners in Crime»."
+    },
+    {
+      "pregunta": "¿Qué cangrejos gigantes, que tenían a una colonia humana hipnotizada con eslóganes alegres, aparecen en una historia de 1967 con los episodios originales perdidos?",
+      "respuesta": "Los Macra",
+      "nivel": "dificil",
+      "nota": "The Macra Terror (1967)."
+    },
+    {
+      "pregunta": "¿Qué guerreros clónicos con cabeza de patata tienen su punto débil en un orificio de la nuca, por el que se «alimentan», y debutaron en 1973-74?",
+      "respuesta": "Los Sontaranes",
+      "nivel": "dificil",
+      "nota": "Probic vent; debut en The Time Warrior (1973-74)."
+    },
+    {
+      "pregunta": "¿Qué archienemigo del Doctor se regeneró en mujer y pasó a llamarse Missy, diminutivo de «Mistress» (maldad con encanto)?",
+      "respuesta": "El Amo",
+      "nivel": "dificil",
+      "nota": "Michelle Gomez, 2014."
+    },
+    {
+      "pregunta": "¿Qué truco, que en 1966 aún no tenía nombre y se bautizó como tal en 1974, permite a los Señores del Tiempo cambiar de cuerpo en lugar de morirse?",
+      "respuesta": "Regeneración",
+      "nivel": "dificil",
+      "nota": "Primera vez en The Tenth Planet (1966); término en Planet of the Spiders (1974)."
+    },
+    {
+      "pregunta": "¿Qué planeta, que los Doctores escondieron en un cuadro dentro de un universo de bolsillo, se salvó de la Guerra del Tiempo en 2013?",
+      "respuesta": "Gallifrey",
+      "nivel": "dificil",
+      "nota": "«El día del Doctor» (2013)."
+    }
+  ]
+}

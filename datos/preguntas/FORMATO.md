@@ -2,6 +2,7 @@
 
 Cada archivo `datos/preguntas/<ID>.json` contiene las preguntas de **una** categoría ya existente en `index.html`
 (el `id` debe coincidir con el de la categoría, p. ej. `ANIMALES`).
+Una categoría puede repartirse en varios archivos (`ANIMALES.json`, `ANIMALES__t3a.json`…): la herramienta los suma en orden y comprueba los repetidos entre todos.
 
 ```json
 {

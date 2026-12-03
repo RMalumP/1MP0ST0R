@@ -1,0 +1,215 @@
+{
+  "id": "ELEMENTOS_NATURALES_QUIMICOS_Y_ACCIDENTES_GEOGRAFICOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué gas llenaba el Hindenburg, el dirigible que acabó hecho una antorcha en 1937?",
+      "respuesta": "Hidrógeno",
+      "nivel": "facil",
+      "nota": "Accidente de Lakehurst (Nueva Jersey), 1937; el dirigible iba lleno de hidrógeno."
+    },
+    {
+      "pregunta": "¿Qué gas ocupa casi el 78 % del aire que respiramos y, aun así, no sirve para respirar?",
+      "respuesta": "Nitrógeno",
+      "nivel": "facil",
+      "nota": "Unos 78 % del aire seco, en volumen."
+    },
+    {
+      "pregunta": "¿Qué metal estalla al tocar el agua y, en pareja con el cloro, acaba espolvoreado en tu ensalada?",
+      "respuesta": "Sodio",
+      "nivel": "facil",
+      "nota": "Reacciona violentamente con el agua; el NaCl es la sal común."
+    },
+    {
+      "pregunta": "¿Qué elemento forma la mina de los lápices «de plomo», que en realidad no llevan ni una gota de ese metal?",
+      "respuesta": "Carbono",
+      "nivel": "facil",
+      "nota": "La mina es grafito, una forma de carbono. No lleva plomo."
+    },
+    {
+      "pregunta": "¿Qué elemento guarda cerca del 99 % de su cantidad corporal en huesos y dientes?",
+      "respuesta": "Calcio",
+      "nivel": "facil",
+      "nota": "Aprox. 99 % del calcio corporal está en huesos y dientes."
+    },
+    {
+      "pregunta": "¿Qué elemento, con símbolo Fe, es el más abundante de la Tierra en masa, sobre todo en el núcleo?",
+      "respuesta": "Hierro",
+      "nivel": "facil",
+      "nota": "Gran parte del hierro terrestre está en el núcleo."
+    },
+    {
+      "pregunta": "¿Qué metal de pendientes, hebillas y botones de vaqueros es el alérgeno de contacto más común y deja la piel picando?",
+      "respuesta": "Níquel",
+      "nivel": "facil",
+      "nota": "Es la alergia de contacto más común en la piel."
+    },
+    {
+      "pregunta": "¿Qué metal se derrite si lo sostienes en la palma de la mano, con un punto de fusión de unos 30 °C?",
+      "respuesta": "Galio",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué volcán, en pleno Atlántico, es la cima más alta de España?",
+      "respuesta": "Monte Teide",
+      "nivel": "facil",
+      "nota": "3.715 m según el IGN, en Tenerife (Canarias)."
+    },
+    {
+      "pregunta": "¿Qué corriente, la más larga de la península ibérica, desemboca junto a Lisboa?",
+      "respuesta": "Río Tajo",
+      "nivel": "facil",
+      "nota": "En Portugal se llama Tejo."
+    },
+    {
+      "pregunta": "¿Qué corriente valenciana, desviada tras la riada de 1957, es hoy un gran parque urbano?",
+      "respuesta": "Río Turia",
+      "nivel": "facil",
+      "nota": "Jardín del Turia; nuevo cauce tras la riada de 1957."
+    },
+    {
+      "pregunta": "¿Qué corriente lleva más agua que ninguna otra de España y forma un delta en Tarragona?",
+      "respuesta": "Río Ebro",
+      "nivel": "facil",
+      "nota": "Delta del Ebro, en Tarragona."
+    },
+    {
+      "pregunta": "¿Qué gas, hoy imprescindible para respirar, fue la primera gran contaminación de la Tierra y envenenó a muchos organismos hace unos 2.400 millones de años?",
+      "respuesta": "Oxígeno",
+      "nivel": "medio",
+      "nota": "Gran Oxidación, hace unos 2.400 millones de años."
+    },
+    {
+      "pregunta": "¿Qué metal debe su nombre al alemán Kobold, «duende», porque los mineros culpaban a los duendes del mineral?",
+      "respuesta": "Cobalto",
+      "nivel": "medio",
+      "nota": "Los mineros culpaban a los duendes de un mineral que no daba cobre."
+    },
+    {
+      "pregunta": "¿Qué metal precioso da nombre al rubio casi blanco con el que Jean Harlow conquistó Hollywood a comienzos de los años treinta?",
+      "respuesta": "Platino",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué metal da nombre en inglés a la fontanería, «plumbing», por su uso en las cañerías romanas?",
+      "respuesta": "Plomo",
+      "nivel": "medio",
+      "nota": "Del latín plumbum; Pb es su símbolo."
+    },
+    {
+      "pregunta": "¿Qué elemento debe su nombre al dios nórdico del trueno y se propone como combustible nuclear alternativo?",
+      "respuesta": "Torio",
+      "nivel": "medio",
+      "nota": "Berzelius, 1828, en honor a Thor."
+    },
+    {
+      "pregunta": "¿Qué macizo de Asturias, Cantabria y León fue el primer parque nacional de España, en 1918?",
+      "respuesta": "Picos de Europa",
+      "nivel": "medio",
+      "nota": "Entonces se llamaba Montaña de Covadonga."
+    },
+    {
+      "pregunta": "¿Qué cabo gallego, donde muchos peregrinos queman sus botas, se creía el fin del mundo conocido?",
+      "respuesta": "Cabo de Finisterre",
+      "nivel": "medio",
+      "nota": "Del latín finis terrae."
+    },
+    {
+      "pregunta": "¿Qué corriente andaluza tiene un nombre árabe que significa «la gran corriente» y baña Córdoba y Sevilla?",
+      "respuesta": "Río Guadalquivir",
+      "nivel": "medio",
+      "nota": "Del árabe al-wadi al-kabir."
+    },
+    {
+      "pregunta": "¿Qué elemento es el principio activo del famoso antidiarreico rosa que se toma a cucharadas?",
+      "respuesta": "Bismuto",
+      "nivel": "medio",
+      "nota": "Subsalicilato de bismuto."
+    },
+    {
+      "pregunta": "¿Qué metal, que da punta a muchas plumas estilográficas de calidad, debe su nombre a la diosa del arcoíris?",
+      "respuesta": "Iridio",
+      "nivel": "medio",
+      "nota": "Nombrado por Iris por sus sales de colores variados."
+    },
+    {
+      "pregunta": "¿Qué elemento está en el centro de la clorofila, la molécula que pone verdes las hojas?",
+      "respuesta": "Magnesio",
+      "nivel": "medio",
+      "nota": "Es el átomo central de la clorofila."
+    },
+    {
+      "pregunta": "¿Qué gas noble, cuyo nombre griego significa «oculto», sirvió para definir el metro entre 1960 y 1983?",
+      "respuesta": "Criptón",
+      "nivel": "dificil",
+      "nota": "El krypton-86 definió el metro de 1960 a 1983."
+    },
+    {
+      "pregunta": "¿Qué semiconductor de los primeros transistores toma su nombre de la patria de su descubridor?",
+      "respuesta": "Germanio",
+      "nivel": "dificil",
+      "nota": "Winkler, 1886; el primer transistor (1947) era de germanio."
+    },
+    {
+      "pregunta": "¿Qué elemento, descubierto por Berzelius en 1817, toma su nombre de la diosa griega de la Luna?",
+      "respuesta": "Selenio",
+      "nivel": "dificil",
+      "nota": "Selene, la diosa de la Luna."
+    },
+    {
+      "pregunta": "¿Qué elemento sirve desde 1967 para definir el segundo del Sistema Internacional de unidades?",
+      "respuesta": "Cesio",
+      "nivel": "dificil",
+      "nota": "Cesio-133; el segundo se define así desde 1967."
+    },
+    {
+      "pregunta": "¿Qué metal, de los más densos de la naturaleza, debe su nombre al griego «olor» porque su óxido huele que apesta?",
+      "respuesta": "Osmio",
+      "nivel": "dificil",
+      "nota": "Del griego osme; sus óxidos huelen fuerte."
+    },
+    {
+      "pregunta": "¿Qué metal debe su nombre al griego «plomo», porque se confundía con el mineral de ese metal?",
+      "respuesta": "Molibdeno",
+      "nivel": "dificil",
+      "nota": "Del griego molybdos. Se confundía con la galena."
+    },
+    {
+      "pregunta": "¿Qué elemento fue el primero fabricado artificialmente por el ser humano, en 1937, a partir de una lámina de molibdeno?",
+      "respuesta": "Tecnecio",
+      "nivel": "dificil",
+      "nota": "Perrier y Segrè lo identificaron en Palermo (1937) en molibdeno irradiado en el ciclotrón de Berkeley."
+    },
+    {
+      "pregunta": "¿Qué elemento lleva el nombre de un mito condenado a tener la tentación a un palmo sin alcanzarla, pues no se deja seducir por los ácidos?",
+      "respuesta": "Tantalio",
+      "nivel": "dificil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué elemento, descubierto por los Curie en 1898, brillaba en las esferas de los relojes en la oscuridad?",
+      "respuesta": "Radio",
+      "nivel": "dificil",
+      "nota": "Radium Girls (EE. UU., años 1910-20): pintoras de esferas luminosas con radio."
+    },
+    {
+      "pregunta": "¿Qué elemento se bautizó en 1789 con el nombre de un planeta descubierto ocho años antes?",
+      "respuesta": "Uranio",
+      "nivel": "dificil",
+      "nota": "Klaproth, en honor a Urano (descubierto en 1781)."
+    },
+    {
+      "pregunta": "¿Qué elemento, que da el rojo a los fuegos artificiales, toma su nombre de un pueblo de Escocia?",
+      "respuesta": "Estroncio",
+      "nivel": "dificil",
+      "nota": "Del pueblo escocés de Strontian."
+    },
+    {
+      "pregunta": "¿Qué elemento, cuyo nombre viene del griego «violeta», tiñe de marrón la piel en su versión antiséptica?",
+      "respuesta": "Yodo",
+      "nivel": "dificil",
+      "nota": "Del griego iodes; su vapor es violeta."
+    }
+  ]
+}

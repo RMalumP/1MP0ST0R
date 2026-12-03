@@ -1,0 +1,214 @@
+{
+  "id": "COMIDAS_BEBIDAS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué comida con salchicha tiene un concurso anual en Coney Island cada 4 de julio, donde el récord en 10 minutos supera los 70 ejemplares sin que nadie pida un respiro?",
+      "respuesta": "Hot dog",
+      "nivel": "facil",
+      "nota": "Concurso de Nathan's; récord de 76 en 10 min (2021). La leyenda de 1916 del concurso no está documentada; no se usa."
+    },
+    {
+      "pregunta": "¿Qué plato suizo de queso fundido obliga, según la tradición, a pagar prenda (a veces un beso al vecino) a quien pierde el pan en el caquelón?",
+      "respuesta": "Fondue",
+      "nivel": "facil",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué plato peruano de pescado crudo se considera «cocinado» solo por el ácido del limón, sin fuego de por medio?",
+      "respuesta": "Ceviche",
+      "nivel": "facil",
+      "nota": "Se 'cocina' con ácido, no con calor."
+    },
+    {
+      "pregunta": "¿Qué plato quebequés de patatas fritas, salsa y queso en grano chirría en la boca cuando el queso está fresco?",
+      "respuesta": "Poutine",
+      "nivel": "facil",
+      "nota": "El queso en grano chirría al morderlo cuando está fresco."
+    },
+    {
+      "pregunta": "¿Qué postre belga de masa aireada y cuadriculada se hizo famoso en EE. UU. en la Feria Mundial de Nueva York de 1964, servido con nata y fresas?",
+      "respuesta": "Waffle",
+      "nivel": "facil",
+      "nota": "Feria Mundial de Nueva York de 1964."
+    },
+    {
+      "pregunta": "¿Qué helado italiano, más denso y con menos aire que el americano, tiene una leyenda según la cual Marco Polo lo trajo de China, aunque nadie lo pueda probar?",
+      "respuesta": "Gelato",
+      "nivel": "facil",
+      "nota": "Menos aire (overrun) que el helado industrial. La leyenda de Marco Polo no tiene base."
+    },
+    {
+      "pregunta": "¿Qué crema fría cordobesa se corona tradicionalmente con huevo cocido picado y taquitos de jamón?",
+      "respuesta": "Salmorejo",
+      "nivel": "facil"
+    },
+    {
+      "pregunta": "¿Qué plato británico quedó fuera del racionamiento en la Segunda Guerra Mundial y, según se cuenta, Churchill llamó «los buenos compañeros»?",
+      "respuesta": "Fish and chips",
+      "nivel": "facil",
+      "nota": "Pescado y patatas no se racionaron; la frase se atribuye a Churchill sin certeza."
+    },
+    {
+      "pregunta": "¿Qué sopa vietnamita de fideos de arroz, según una teoría, se inspira en el pot-au-feu que dejaron los franceses durante la época colonial?",
+      "respuesta": "Pho",
+      "nivel": "facil",
+      "nota": "Origen según teoría de la influencia colonial francesa."
+    },
+    {
+      "pregunta": "¿Qué sémola de trigo norteafricana fue declarada en 2020 Patrimonio Inmaterial de la Humanidad a propuesta de cuatro países?",
+      "respuesta": "Couscous",
+      "nivel": "facil",
+      "nota": "UNESCO 2020: Argelia, Mauritania, Marruecos y Túnez."
+    },
+    {
+      "pregunta": "¿Qué barra de pan francesa tiene desde 1993 una norma legal que solo permite llamar «de tradición» a la que no lleva aditivos?",
+      "respuesta": "Baguette",
+      "nivel": "medio",
+      "nota": "Décret pain de 1993."
+    },
+    {
+      "pregunta": "¿Qué pollo marinado en yogur y especias, cocinado en un horno de arcilla en forma de tinaja, popularizó en Delhi, desde 1947, el restaurante Moti Mahal?",
+      "respuesta": "Tandoori chicken",
+      "nivel": "medio",
+      "nota": "Kundan Lal Gujral, Moti Mahal (Peshawar, luego Delhi 1947). Autoría exacta disputada."
+    },
+    {
+      "pregunta": "¿Qué plato coreano, cuyo nombre significa «arroz mezclado», se sirve a veces en un cuenco de piedra hirviendo que tuesta el arroz del fondo?",
+      "respuesta": "Bibimbap",
+      "nivel": "medio",
+      "nota": "Versión dolsot: el arroz se tuesta en el cuenco."
+    },
+    {
+      "pregunta": "¿Qué plato de fideos tailandés se impulsó oficialmente durante la Segunda Guerra Mundial para crear identidad nacional y que la gente comiera menos arroz?",
+      "respuesta": "Pad Thai",
+      "nivel": "medio",
+      "nota": "Campaña del primer ministro Plaek Phibunsongkhram."
+    },
+    {
+      "pregunta": "¿Qué ave asada de Pekín se infla con aire bajo la piel para que la grasa se separe y la piel quede crujiente?",
+      "respuesta": "Pato laqueado",
+      "nivel": "medio",
+      "nota": "Técnica tradicional de inflado."
+    },
+    {
+      "pregunta": "¿Qué salsa mexicana de chiles y chocolate inventaron, según la leyenda, unas monjas dominicas para agasajar a un alto prelado que las visitaba sin avisar?",
+      "respuesta": "Mole poblano",
+      "nivel": "medio",
+      "nota": "Leyenda del convento de Santa Rosa (Puebla); origen disputado."
+    },
+    {
+      "pregunta": "¿Qué sopa marroquí de garbanzos, lentejas y tomate se toma tradicionalmente para romper el ayuno del Ramadán?",
+      "respuesta": "Harira",
+      "nivel": "medio",
+      "nota": "Suele acompañarse de dátiles."
+    },
+    {
+      "pregunta": "¿Qué arroz guisado de tomate y pimientos, cuyo nombre se atribuye al pueblo wolof, ha desatado una rivalidad gastronómica entre Nigeria y Ghana?",
+      "respuesta": "Jollof rice",
+      "nivel": "medio",
+      "nota": "Origen del nombre probable; disputa entre Nigeria y Ghana."
+    },
+    {
+      "pregunta": "¿Qué bollo enrollado de Suecia, cubierto de azúcar perlado, tiene su propio día nacional cada 4 de octubre, por si hacía falta otra excusa?",
+      "respuesta": "Cinnamon roll",
+      "nivel": "dificil",
+      "nota": "Kanelbullens dag, 4 de octubre."
+    },
+    {
+      "pregunta": "¿Qué plato de espaguetis con huevo, queso y cerdo curado se popularizó en Roma, según una teoría, con las raciones de huevo y beicon de los soldados estadounidenses en 1944?",
+      "respuesta": "Pasta carbonara",
+      "nivel": "medio",
+      "nota": "Teoría de la Segunda Guerra Mundial; origen disputado."
+    },
+    {
+      "pregunta": "¿Qué arroz milanés teñido de amarillo nació, según la leyenda, cuando un aprendiz de vidriero de la catedral echó en un banquete de boda el azafrán con que teñía vidrieras?",
+      "respuesta": "Risotto",
+      "nivel": "medio",
+      "nota": "Leyenda del Duomo (siglo XVI); no confirmada."
+    },
+    {
+      "pregunta": "¿Qué guiso de judías blancas del norte de España, con compango de chorizo y morcilla, usa una legumbre con indicación geográfica protegida y pide siesta obligatoria después?",
+      "respuesta": "Fabada asturiana",
+      "nivel": "facil",
+      "nota": "Faba Asturiana, IGP."
+    },
+    {
+      "pregunta": "¿Qué guiso de Madrid se sirve en tres «vuelcos», de modo que quien llega con prisa se queda con la sopa y mucha envidia?",
+      "respuesta": "Cocido madrileño",
+      "nivel": "medio",
+      "nota": "Vuelcos: sopa, garbanzos con verduras y carnes."
+    },
+    {
+      "pregunta": "¿Qué plato gallego se prepara tras darle al protagonista, cefalópodo, una buena paliza contra las rocas para que quede tierno?",
+      "respuesta": "Pulpo a la gallega",
+      "nivel": "medio",
+      "nota": "Golpear el pulpo para ablandarlo es tradición gallega."
+    },
+    {
+      "pregunta": "¿Qué postre italiano de café y mascarpone significa «levántame» y tiene fama, según la leyenda, de reanimar a los enamorados?",
+      "respuesta": "Tiramisú",
+      "nivel": "medio",
+      "nota": "picante"
+    },
+    {
+      "pregunta": "¿Qué rebozado japonés debe su nombre, según una teoría muy repetida, a las «témporas» cristianas, días en que los misioneros portugueses del siglo XVI evitaban la carne?",
+      "respuesta": "Tempura",
+      "nivel": "dificil",
+      "nota": "Origen portugués probable (Nagasaki, siglo XVI); la etimología es teoría."
+    },
+    {
+      "pregunta": "¿Qué comida china, cuyo nombre significa literalmente «tocar el corazón», se sirve en pequeños platos en las casas de té?",
+      "respuesta": "Dim sum",
+      "nivel": "dificil",
+      "nota": "Caracteres 點心 (diǎnxīn)."
+    },
+    {
+      "pregunta": "¿Qué salsa griega de yogur, pepino y ajo tiene un nombre que viene del turco «cacık»?",
+      "respuesta": "Tzatziki",
+      "nivel": "dificil",
+      "nota": "Del turco cacık."
+    },
+    {
+      "pregunta": "¿Qué pastel sudafricano de carne picada, frutos secos y una capa de huevo horneado tiene influencia de la cocina malaya del Cabo?",
+      "respuesta": "Bobotie",
+      "nivel": "dificil",
+      "nota": "Influencia de la comunidad malaya del Cabo."
+    },
+    {
+      "pregunta": "¿Qué sopa japonesa de fideos se hizo instantánea en 1958 cuando Momofuku Ando, el fundador de Nissin, quiso acabar con las colas del mercado negro?",
+      "respuesta": "Ramen",
+      "nivel": "dificil",
+      "nota": "Chicken Ramen, Nissin, 1958."
+    },
+    {
+      "pregunta": "¿Qué bebida de cacao, endulzada y especiada, se cuenta que España se guardó para sí durante décadas antes de que triunfara en toda Europa?",
+      "respuesta": "Chocolate caliente",
+      "nivel": "dificil",
+      "nota": "Se dice que España guardó la receta hasta el siglo XVII; dato popular, no exacto."
+    },
+    {
+      "pregunta": "¿Qué bombón brasileño de leche condensada debe su nombre a un militar que se presentó a la presidencia de Brasil?",
+      "respuesta": "Brigadeiro",
+      "nivel": "dificil",
+      "nota": "Eduardo Gomes, brigadier y candidato presidencial."
+    },
+    {
+      "pregunta": "¿Qué bebida valenciana, que se sirve helada, se hace con un tubérculo —no un fruto seco— cuya especie ya se encontró en tumbas del antiguo Egipto?",
+      "respuesta": "Horchata",
+      "nivel": "dificil",
+      "nota": "Chufa (Cyperus esculentus); D.O. Chufa de Valencia. No repite la leyenda de Jaime I de VERANO."
+    },
+    {
+      "pregunta": "¿Qué salchicha alemana, tan pequeña que se pide por docenas, tiene protección europea si es de Núremberg y está asada a la parrilla?",
+      "respuesta": "Bratwurst",
+      "nivel": "dificil",
+      "nota": "Nürnberger Rostbratwurst, IGP."
+    },
+    {
+      "pregunta": "¿Qué filete empanado solo puede llamarse «vienés» en Austria si es de ternera, y si es de cerdo tiene que confesarlo en la carta?",
+      "respuesta": "Schnitzel",
+      "nivel": "dificil",
+      "nota": "Código alimentario austriaco (Lebensmittelbuch)."
+    }
+  ]
+}
