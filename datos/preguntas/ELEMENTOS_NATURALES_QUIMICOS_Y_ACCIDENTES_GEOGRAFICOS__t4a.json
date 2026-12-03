@@ -8,19 +8,19 @@
       "nota": "Accidente de Lakehurst (Nueva Jersey), 1937; el dirigible iba lleno de hidrógeno."
     },
     {
-      "pregunta": "¿Qué gas ocupa cerca del 78 % del aire que respiramos, aunque casi nadie lo usa para respirar?",
+      "pregunta": "¿Qué gas ocupa casi el 78 % del aire que respiramos y, aun así, no sirve para respirar?",
       "respuesta": "Nitrógeno",
       "nivel": "facil",
       "nota": "Unos 78 % del aire seco, en volumen."
     },
     {
-      "pregunta": "¿Qué metal estalla en cuanto toca el agua y, unido al cloro, acaba en la sal de la cocina?",
+      "pregunta": "¿Qué metal estalla al tocar el agua y, en pareja con el cloro, acaba espolvoreado en tu ensalada?",
       "respuesta": "Sodio",
       "nivel": "facil",
       "nota": "Reacciona violentamente con el agua; el NaCl es la sal común."
     },
     {
-      "pregunta": "¿Qué elemento hay en la mina de los lápices, aunque se les llame «de plomo»?",
+      "pregunta": "¿Qué elemento forma la mina de los lápices «de plomo», que en realidad no llevan ni una gota de ese metal?",
       "respuesta": "Carbono",
       "nivel": "facil",
       "nota": "La mina es grafito, una forma de carbono. No lleva plomo."
@@ -38,7 +38,7 @@
       "nota": "Gran parte del hierro terrestre está en el núcleo."
     },
     {
-      "pregunta": "¿Qué metal es el alérgeno de contacto más frecuente, presente en muchos pendientes y en algunas monedas?",
+      "pregunta": "¿Qué metal de pendientes, hebillas y botones de vaqueros es el alérgeno de contacto más común y deja la piel picando?",
       "respuesta": "Níquel",
       "nivel": "facil",
       "nota": "Es la alergia de contacto más común en la piel."
@@ -53,7 +53,7 @@
       "pregunta": "¿Qué volcán, en pleno Atlántico, es la cima más alta de España?",
       "respuesta": "Monte Teide",
       "nivel": "facil",
-      "nota": "Unos 3.700 m, en Tenerife."
+      "nota": "3.715 m según el IGN, en Tenerife (Canarias)."
     },
     {
       "pregunta": "¿Qué corriente, la más larga de la península ibérica, desemboca junto a Lisboa?",
@@ -74,7 +74,7 @@
       "nota": "Delta del Ebro, en Tarragona."
     },
     {
-      "pregunta": "¿Qué gas, hoy imprescindible para vivir, fue veneno para muchos organismos primitivos al acumularse en el aire?",
+      "pregunta": "¿Qué gas, hoy imprescindible para respirar, fue la primera gran contaminación de la Tierra y envenenó a muchos organismos hace unos 2.400 millones de años?",
       "respuesta": "Oxígeno",
       "nivel": "medio",
       "nota": "Gran Oxidación, hace unos 2.400 millones de años."
@@ -86,7 +86,7 @@
       "nota": "Los mineros culpaban a los duendes de un mineral que no daba cobre."
     },
     {
-      "pregunta": "¿Qué metal precioso da nombre al tono de rubia que puso de moda Jean Harlow?",
+      "pregunta": "¿Qué metal precioso da nombre al rubio casi blanco con el que Jean Harlow conquistó Hollywood a comienzos de los años treinta?",
       "respuesta": "Platino",
       "nivel": "medio",
       "nota": "picante"
@@ -164,7 +164,7 @@
       "nota": "Cesio-133; el segundo se define así desde 1967."
     },
     {
-      "pregunta": "¿Qué metal, uno de los más densos de la naturaleza, debe su nombre al griego «olor»?",
+      "pregunta": "¿Qué metal, de los más densos de la naturaleza, debe su nombre al griego «olor» porque su óxido huele que apesta?",
       "respuesta": "Osmio",
       "nivel": "dificil",
       "nota": "Del griego osme; sus óxidos huelen fuerte."
@@ -179,10 +179,10 @@
       "pregunta": "¿Qué elemento fue el primero fabricado artificialmente por el ser humano, en 1937, a partir de una lámina de molibdeno?",
       "respuesta": "Tecnecio",
       "nivel": "dificil",
-      "nota": "Perrier y Segrè, 1937, en Berkeley."
+      "nota": "Perrier y Segrè lo identificaron en Palermo (1937) en molibdeno irradiado en el ciclotrón de Berkeley."
     },
     {
-      "pregunta": "¿Qué elemento toma su nombre de un castigado a sed eterna, por lo poco que reacciona con los ácidos?",
+      "pregunta": "¿Qué elemento lleva el nombre de un mito condenado a tener la tentación a un palmo sin alcanzarla, pues no se deja seducir por los ácidos?",
       "respuesta": "Tantalio",
       "nivel": "dificil",
       "nota": "picante"
@@ -191,7 +191,7 @@
       "pregunta": "¿Qué elemento, descubierto por los Curie en 1898, brillaba en las esferas de los relojes en la oscuridad?",
       "respuesta": "Radio",
       "nivel": "dificil",
-      "nota": "Las pintoras de esferas sufrieron graves daños por la exposición."
+      "nota": "Radium Girls (EE. UU., años 1910-20): pintoras de esferas luminosas con radio."
     },
     {
       "pregunta": "¿Qué elemento se bautizó en 1789 con el nombre de un planeta descubierto ocho años antes?",

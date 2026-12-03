@@ -2,31 +2,31 @@
   "id": "ANIMALES",
   "preguntas": [
     {
-      "pregunta": "¿Qué proboscídeo tiene dos «dedos» en la punta de la trompa, mientras que su primo asiático solo tiene uno?",
+      "pregunta": "¿Qué gigante tiene dos «deditos» en la punta de la trompa, como pinzas para pellizcar cacahuetes, mientras que su primo asiático solo tiene uno?",
       "respuesta": "Elefante africano",
-      "nivel": "dificil",
+      "nivel": "medio",
       "nota": "El elefante asiático tiene un único dedo en la trompa."
     },
     {
-      "pregunta": "¿Qué animal tiene siete vértebras en el cuello, las mismas que nosotros, aunque su cuello mide casi dos metros?",
+      "pregunta": "¿Qué animal tiene un cuello de casi dos metros y, aun así, las mismas siete vértebras cervicales que tú?",
       "respuesta": "Jirafa",
-      "nivel": "dificil",
+      "nivel": "medio",
       "nota": "Siete vértebras cervicales, como los humanos."
     },
     {
-      "pregunta": "¿Qué animal tiene un patrón de rayas tan único que sirve para identificar a cada individuo, como una huella dactilar?",
+      "pregunta": "¿Qué animal lleva un pijama de rayas tan único que cada individuo tiene el suyo, como una huella dactilar?",
       "respuesta": "Cebra",
       "nivel": "facil",
       "nota": "Cada cebra tiene un patrón de rayas propio."
     },
     {
-      "pregunta": "¿Qué primate africano, cuyos machos maduros tienen el lomo plateado, se construye un nido nuevo cada noche entre las hojas?",
+      "pregunta": "¿Qué primate africano, de lomo plateado en los machos maduros, monta un nido nuevo cada noche, como quien hace la cama a diario?",
       "respuesta": "Gorila",
       "nivel": "medio",
       "nota": "Los gorilas hacen nidos cada noche."
     },
     {
-      "pregunta": "¿Qué primate africano fabrica lanzas de madera afiladas para cazar pequeños galagos?",
+      "pregunta": "¿Qué primate africano se fabrica lanzas de madera afiladas y las usa para cazar pequeños galagos escondidos en los troncos?",
       "respuesta": "Chimpancé",
       "nivel": "facil",
       "nota": "Observado en Fongoli, Senegal."
@@ -38,91 +38,91 @@
       "nota": "Del malayo orang hutan."
     },
     {
-      "pregunta": "¿Qué cánido salta de cabeza sobre la nieve para cazar ratones que oye bajo el manto blanco?",
+      "pregunta": "¿Qué cánido se lanza de cabeza como un clavadista sobre la nieve para atrapar ratones que oye bajo el manto blanco?",
       "respuesta": "Zorro rojo",
       "nivel": "facil",
       "nota": "Técnica de caza llamada «mousing»."
     },
     {
-      "pregunta": "¿Qué úrsido de Eurasia y Norteamérica puede pasar meses sin comer, beber ni orinar durante su hibernación?",
+      "pregunta": "¿Qué úrsido se echa meses de siesta sin comer, beber ni orinar, porque recicla su propia urea por dentro?",
       "respuesta": "Oso pardo",
-      "nivel": "medio",
-      "nota": "Recicla la urea durante la hibernación."
+      "nivel": "dificil",
+      "nota": "Durante la hibernación recicla la urea y apenas orina."
     },
     {
-      "pregunta": "¿Qué úrsido chino tiene un «pulgar» falso, en realidad un hueso alargado de la muñeca, para agarrar el bambú?",
+      "pregunta": "¿Qué úrsido chino tiene un «pulgar» de mentira, en realidad un hueso alargado de la muñeca, para agarrar el bambú?",
       "respuesta": "Panda gigante",
       "nivel": "dificil",
       "nota": "Sesamoideo radial hipertrofiado."
     },
     {
-      "pregunta": "¿Qué mamífero del desierto puede beber más de 100 litros de agua en unos diez minutos?",
+      "pregunta": "¿Qué mamífero del desierto tiene glóbulos rojos ovalados, y no redondos, para que su sangre siga fluyendo aunque esté deshidratado?",
       "respuesta": "Camello",
       "nivel": "dificil",
-      "nota": "Hasta unos 100-135 litros en unos 10 minutos."
+      "nota": "Hematíes elípticos, que resisten la deshidratación y la súbita rehidratación."
     },
     {
-      "pregunta": "¿En qué carroñero africano mandan las hembras, con genitales tan parecidos a los masculinos que confunden hasta a los veterinarios?",
+      "pregunta": "¿Qué animal africano de «risa» famosa vive en clanes donde mandan las hembras, más grandes que los machos, que hacen cola para comer los últimos?",
       "respuesta": "Hiena",
       "nivel": "medio",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué felino africano no puede rugir, pero sí ronronear, y tiene dos rayas negras bajo los ojos que parecen lágrimas?",
+      "pregunta": "¿Qué felino africano no puede rugir, pero ronronea, y luce dos rayas negras bajo los ojos como si se le hubiera corrido el rímel?",
       "respuesta": "Guepardo",
       "nivel": "facil",
-      "nota": "Las rayas negras faciales no son lágrimas, pero lo parecen."
+      "nota": "Las rayas faciales reducen el reflejo del sol."
     },
     {
-      "pregunta": "¿Qué felino manchado sube a los árboles con sus presas, para que leones y hienas no se las quiten?",
+      "pregunta": "¿Qué felino manchado sube la cena a las ramas para que leones y hienas no se la roben?",
       "respuesta": "Leopardo",
       "nivel": "medio",
       "nota": "Sube presas a las ramas, a veces a más de 3 metros."
     },
     {
-      "pregunta": "¿Qué ave nocturna de cara acorazonada localiza a sus presas en total oscuridad solo con el oído?",
+      "pregunta": "¿Qué ave nocturna de cara en forma de corazón puede cazar a oscuras sin ver nada, guiándose solo por el oído?",
       "respuesta": "Lechuza",
       "nivel": "facil",
       "nota": "Oído muy sensible y asimétrico."
     },
     {
-      "pregunta": "¿Qué ave antártica, la mayor de su grupo, incuba el huevo sobre sus patas en pleno invierno, y el macho pasa más de dos meses sin comer?",
+      "pregunta": "¿Qué ave antártica, la mayor de su grupo, hace que el macho incube el huevo sobre sus pies, sin comer más de dos meses, mientras ella se va de pesca?",
       "respuesta": "Pingüino emperador",
       "nivel": "dificil",
-      "nota": "El macho ayuna unos cuatro meses durante la incubación."
+      "nota": "El macho ayuna unos dos a cuatro meses durante la incubación."
     },
     {
-      "pregunta": "¿Qué ave africana no vuela, pero pone los huevos más grandes de todas las aves, de hasta 1,5 kilos?",
+      "pregunta": "¿Qué ave que no vuela pone el huevo más grande de todas las aves, de hasta 1,5 kilos: una tortilla para toda la familia?",
       "respuesta": "Avestruz",
       "nivel": "facil",
       "nota": "Equivale a unos 25 huevos de gallina."
     },
     {
-      "pregunta": "¿Qué ave de cuello largo es propiedad legal de la Corona británica en aguas abiertas?",
+      "pregunta": "¿Qué ave de cuello largo, si nadie la ha marcado, es propiedad de la Corona británica en aguas abiertas?",
       "respuesta": "Cisne",
       "nivel": "medio",
       "nota": "Cisnes mudos sin marcar en aguas abiertas."
     },
     {
-      "pregunta": "¿Qué ave asiática despliega una cola llena de «ojos» para seducir a la hembra, que apenas luce colores?",
+      "pregunta": "¿Qué ave asiática se pasea con una cola llena de «ojos» para ligar, mientras la hembra, de plumaje discreto, decide si le impresiona?",
       "respuesta": "Pavo real",
       "nivel": "medio",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué animal marino tiene un corazón de unos 180 kilos y es el mayor animal que se conoce que haya existido?",
+      "pregunta": "¿Qué gigante marino, el mayor animal que ha existido, puede tener un corazón que late solo unas dos veces por minuto cuando bucea?",
       "respuesta": "Ballena azul",
       "nivel": "dificil",
-      "nota": "Corazón de unos 180 kg."
+      "nota": "Goldbogen et al., 2019: mínimo de unas 2 pulsaciones por minuto en inmersión."
     },
     {
-      "pregunta": "¿Qué cefalópodo de ocho brazos usa uno de ellos como «regalo» para entregar el paquete a la hembra?",
+      "pregunta": "¿Qué cefalópodo de ocho brazos usa uno de ellos, especializado, para depositar el «paquete» de esperma en la hembra?",
       "respuesta": "Pulpo común",
       "nivel": "dificil",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué cefalópodo de aguas profundas tiene los ojos más grandes del reino animal, de unos 27 centímetros de diámetro?",
+      "pregunta": "¿Qué cefalópodo de aguas profundas tiene los ojos entre los más grandes del reino animal, de unos 27 centímetros de diámetro?",
       "respuesta": "Calamar gigante",
       "nivel": "dificil",
       "nota": "Ojos de unos 27 cm."
@@ -134,13 +134,13 @@
       "nota": "Registro de unos 1.280 m."
     },
     {
-      "pregunta": "¿Qué reptil cambia de color sobre todo para comunicarse y regular su temperatura, más que para esconderse?",
+      "pregunta": "¿Qué reptil cambia de color más para «hablar» con los suyos y para calentarse o enfriarse que para esconderse, aunque la fama diga otra cosa?",
       "respuesta": "Camaleón",
       "nivel": "medio",
       "nota": "Comunicación y termorregulación."
     },
     {
-      "pregunta": "¿Qué serpiente sudamericana tiene los ojos y las fosas nasales en lo alto de la cabeza, para asomar sin ser vista?",
+      "pregunta": "¿Qué serpiente sudamericana espía asomando solo los ojos y las fosas nasales, en lo alto de la cabeza, como un submarino con periscopio?",
       "respuesta": "Anaconda",
       "nivel": "facil",
       "nota": "Ojos y narinas en lo alto del hocico."
@@ -152,7 +152,7 @@
       "nota": "Ophiophagus hannah."
     },
     {
-      "pregunta": "¿Qué anfibio de piel verrugosa, injustamente acusado de contagiar verrugas, en realidad no las transmite?",
+      "pregunta": "¿Qué anfibio de piel verrugosa carga con la injusta fama de contagiar verrugas, cuando en realidad no las transmite?",
       "respuesta": "Sapo común",
       "nivel": "facil",
       "nota": "Mito popular: las verrugas no se contagian."
@@ -164,37 +164,37 @@
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué equinodermo puede regenerar un brazo perdido, y algunas especies incluso crean un individuo entero a partir de uno?",
+      "pregunta": "¿Qué equinodermo puede perder un brazo y regenerarlo, y en algunas especies hasta recomponer un cuerpo entero a partir de él?",
       "respuesta": "Estrella de mar",
       "nivel": "medio",
       "nota": "Algunas especies regeneran un individuo entero desde un brazo."
     },
     {
-      "pregunta": "¿Qué equinodermo masticador tiene una boca con cinco dientes llamada «linterna de Aristóteles»?",
+      "pregunta": "¿Qué equinodermo masca algas con cinco dientes, montados en una boca bautizada «linterna de Aristóteles»?",
       "respuesta": "Erizo de mar",
       "nivel": "dificil",
       "nota": "Linterna de Aristóteles."
     },
     {
-      "pregunta": "¿Qué animal de granja lanudo recuerda las caras de unas 50 compañeras durante años?",
+      "pregunta": "¿Qué animal de granja lanudo recuerda las caras de unas 50 compañeras durante años, sin necesidad de redes sociales?",
       "respuesta": "Oveja",
       "nivel": "facil",
       "nota": "Reconocen unas 50 caras durante al menos dos años."
     },
     {
-      "pregunta": "¿Qué ave doméstica dio nombre a la jerarquía social conocida como «orden de picoteo»?",
+      "pregunta": "¿Qué ave de corral dio nombre al «orden de picoteo», la jerarquía donde cada una sabe a quién puede picotear?",
       "respuesta": "Gallina",
       "nivel": "medio",
-      "nota": "Orden de picoteo, estudiado en los años 20."
+      "nota": "Schjelderup-Ebbe, años 20."
     },
     {
-      "pregunta": "¿Qué animal doméstico, el border collie Chaser, llegó a conocer más de mil nombres de objetos?",
+      "pregunta": "¿Qué animal doméstico fue Chaser, famosa por aprenderse los nombres de más de mil juguetes?",
       "respuesta": "Perro",
       "nivel": "dificil",
-      "nota": "Chaser conocía unas 1.000 palabras (Pilley)."
+      "nota": "Chaser, border collie: 1.022 nombres de objetos (Pilley, 2013)."
     },
     {
-      "pregunta": "¿Qué lagomorfo doméstico se come sus propias heces blandas para aprovechar mejor los nutrientes?",
+      "pregunta": "¿Qué lagomorfo doméstico se come sus propias heces blandas para aprovechar mejor los nutrientes: reciclaje total?",
       "respuesta": "Conejo",
       "nivel": "medio",
       "nota": "Cecotrofia."
@@ -206,7 +206,7 @@
       "nota": "Mito: retiene recuerdos durante meses."
     },
     {
-      "pregunta": "¿Qué roedor emite ultrasonidos parecidos a risas cuando le hacen cosquillas?",
+      "pregunta": "¿Qué roedor se ríe en ultrasonidos, que solo oímos con micrófono, cuando le hacen cosquillas?",
       "respuesta": "Rata",
       "nivel": "medio",
       "nota": "Estudios de Jaak Panksepp."
