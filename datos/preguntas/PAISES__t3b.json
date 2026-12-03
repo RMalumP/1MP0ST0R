@@ -2,16 +2,16 @@
   "id": "PAISES",
   "preguntas": [
     {
-      "pregunta": "¿Qué país guarda en Milestii Mici la mayor colección de vino del mundo, repartida en galerías subterráneas con más de un millón de botellas?",
+      "pregunta": "¿Qué país europeo tiene una región separatista, Transnistria, que emite sus propias monedas de plástico?",
       "respuesta": "Moldavia",
-      "nivel": "medio",
-      "nota": "Récord Guinness: unas 1,5 millones de botellas."
+      "nivel": "dificil",
+      "nota": "Monedas de plástico de Transnistria, 2014; región no reconocida."
     },
     {
-      "pregunta": "¿Qué país tiene la capital más fría del mundo, donde los inviernos bajan con frecuencia de los -30 ºC?",
+      "pregunta": "¿Qué país tiene la capital nacional más fría del mundo, donde los inviernos bajan con frecuencia de los -30 ºC?",
       "respuesta": "Mongolia",
       "nivel": "facil",
-      "nota": "Ulán Bator, a menudo citada como la capital más fría."
+      "nota": "Ulán Bator, la capital nacional más fría."
     },
     {
       "pregunta": "¿Qué país tiene en su bandera un fusil AK-47 cruzado con una azada y un libro?",
@@ -44,13 +44,13 @@
       "nota": "Sombrero de paja toquilla."
     },
     {
-      "pregunta": "¿Qué país tiene más de 800 lenguas vivas en un territorio no muy grande?",
+      "pregunta": "¿Qué país, con unos 10 millones de habitantes, tiene unas 840 lenguas, más que ningún otro del mundo?",
       "respuesta": "Papúa Nueva Guinea",
       "nivel": "dificil",
-      "nota": "Unas 840 lenguas, según Ethnologue."
+      "nota": "Unas 840 lenguas vivas, según Ethnologue."
     },
     {
-      "pregunta": "¿Qué país tiene una bandera con un emblema distinto en cada cara, uno en el anverso y otro en el reverso?",
+      "pregunta": "¿Qué país tiene la única bandera nacional con un emblema distinto en cada cara, uno en el anverso y otro en el reverso?",
       "respuesta": "Paraguay",
       "nivel": "medio",
       "nota": "Escudo en el anverso y sello del Tesoro en el reverso."
@@ -80,7 +80,7 @@
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué país prohíbe vender chicle desde 1992, por si se pegaba donde no debía?",
+      "pregunta": "¿Qué país prohibió el chicle en 1992 tras encontrarlo pegado donde no debía, como en las puertas del metro?",
       "respuesta": "Singapur",
       "nivel": "medio",
       "nota": "picante"
@@ -110,13 +110,13 @@
       "nota": "Rodaje en Matmata, en 1976."
     },
     {
-      "pregunta": "¿Qué país tiene un cráter de gas natural que arde desde 1971, apodado la Puerta del Infierno?",
+      "pregunta": "¿Qué país tiene un cráter de gas natural que arde, según se cuenta, desde los años setenta y se apoda la Puerta del Infierno?",
       "respuesta": "Turkmenistán",
       "nivel": "dificil",
       "nota": "Cráter de Darvaza."
     },
     {
-      "pregunta": "¿Qué país alberga el palacio de Topkapi, con un harén de cientos de estancias para las concubinas del sultán?",
+      "pregunta": "¿En qué país está el palacio de Topkapi, cuyo harén, con unas 400 estancias, estaba custodiado por eunucos?",
       "respuesta": "Turquía",
       "nivel": "medio",
       "nota": "picante"
@@ -140,10 +140,10 @@
       "nota": "Naghol: land diving en la isla de Pentecostés."
     },
     {
-      "pregunta": "¿Qué país tiene la cascada ininterrumpida más alta del mundo, de casi 1.000 metros?",
+      "pregunta": "¿Qué país tiene la cascada más alta del mundo, de 979 metros, que honra con su nombre a un piloto estadounidense llamado Jimmie Angel?",
       "respuesta": "Venezuela",
-      "nivel": "facil",
-      "nota": "Salto Ángel, unos 979 m."
+      "nivel": "medio",
+      "nota": "Salto Ángel, 979 m; Jimmie Angel la dio a conocer en 1933."
     },
     {
       "pregunta": "¿Qué país africano tiene el punto más bajo del continente, a unos 155 metros bajo el nivel del mar?",

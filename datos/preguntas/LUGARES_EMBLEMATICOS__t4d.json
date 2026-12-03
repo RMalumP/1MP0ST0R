@@ -2,10 +2,10 @@
   "id": "LUGARES_EMBLEMATICOS",
   "preguntas": [
     {
-      "pregunta": "¿Qué edificio australiano diseñó un arquitecto danés que abandonó la obra en 1966 tras años de pelea con el gobierno?",
+      "pregunta": "¿Qué edificio australiano, proyectado por un arquitecto danés que dimitió en 1966, costó más de catorce veces lo presupuestado?",
       "respuesta": "Ópera de Sídney",
       "nivel": "medio",
-      "nota": "Jørn Utzon dejó el proyecto en 1966; se inauguró en 1973."
+      "nota": "Utzon se fue en 1966; presupuesto 7 M AUD, coste final unos 102 M; abierto en 1973."
     },
     {
       "pregunta": "¿De qué recinto sagrado griego arrancó Lord Elgin a principios del siglo XIX buena parte de sus relieves de mármol, hoy en Londres?",
@@ -14,13 +14,13 @@
       "nota": "Mármoles Elgin, en el Museo Británico desde 1816."
     },
     {
-      "pregunta": "¿Qué templo barcelonés estuvo a punto de quedarse sin arquitecto cuando un tranvía atropelló a su creador en 1926?",
+      "pregunta": "¿Qué obra barcelonesa quedó sin su arquitecto en 1926, cuando este, atropellado por un tranvía, fue tomado por un mendigo y tardó en recibir ayuda?",
       "respuesta": "Sagrada Familia",
       "nivel": "facil",
-      "nota": "Gaudí murió tres días después; lo tomaron por un mendigo."
+      "nota": "Gaudí murió tres días después del atropello (7-10 junio 1926); anécdota muy difundida."
     },
     {
-      "pregunta": "¿Qué palacio pekinés, según la leyenda, tiene 9.999 habitaciones, aunque los censos modernos cuentan unas 8.700?",
+      "pregunta": "¿Qué palacio pekinés, que según la leyenda tenía 9.999 cuartos para no igualar al cielo, vedaba dormir de noche a todo hombre salvo al emperador y sus eunucos?",
       "respuesta": "Ciudad Prohibida",
       "nivel": "dificil",
       "nota": "picante"
@@ -32,10 +32,10 @@
       "nota": "La catedral de Roma es San Juan de Letrán."
     },
     {
-      "pregunta": "¿Qué obra de San Francisco está pintada de un naranja que su diseñador eligió para destacar entre la niebla?",
+      "pregunta": "¿Qué puente quiso la Marina pintar con rayas negras y amarillas, hasta que su arquitecto impuso un naranja que se viera entre la niebla?",
       "respuesta": "Puente Golden Gate",
       "nivel": "facil",
-      "nota": "Color «naranja internacional», elegido por su visibilidad."
+      "nota": "Irving Morrow eligió el «naranja internacional»; la Marina proponía rayas negras y amarillas."
     },
     {
       "pregunta": "¿Qué edificio de Nueva Delhi con forma de flor pertenece a una religión que no tiene clero?",
@@ -50,13 +50,13 @@
       "nota": "El pilar de hierro tiene más de mil años."
     },
     {
-      "pregunta": "¿En qué residencia real francesa, pese a su lujo, muchos cortesanos aliviaban sus necesidades en los rincones porque apenas había retretes?",
+      "pregunta": "¿En qué residencia real francesa, según relatos de la época, muchos cortesanos aliviaban sus necesidades en pasillos y rincones por falta de retretes?",
       "respuesta": "Palacio de Versalles",
       "nivel": "facil",
       "nota": "Según relatos de la época; el palacio tuvo pocos retretes."
     },
     {
-      "pregunta": "¿En qué templo del arte parisino un obrero italiano se escondió en 1911 en un armario de limpieza para robar un retrato famoso?",
+      "pregunta": "¿En qué museo parisino un obrero italiano pasó la noche en un armario de limpieza, en 1911, para llevarse un retrato que Napoleón había colgado en su dormitorio?",
       "respuesta": "Museo del Louvre",
       "nivel": "medio",
       "nota": "picante"
@@ -74,13 +74,13 @@
       "nota": "Templo de Dendur, donado en 1965 por la presa de Asuán."
     },
     {
-      "pregunta": "¿Qué escultura de Dakota del Sur esconde en su interior una sala de granito, la Cámara de los Registros, que nunca se terminó?",
+      "pregunta": "¿Qué escultura de Dakota del Sur tiene tras ella, excavada en la roca, una sala de granito, la Cámara de los Registros, que nunca se terminó?",
       "respuesta": "Monte Rushmore",
       "nivel": "dificil",
       "nota": "La Cámara de los Registros quedó sin terminar."
     },
     {
-      "pregunta": "¿Qué gran extensión arenosa africana envía polvo tan fértil que abona la selva amazónica?",
+      "pregunta": "¿Qué gran extensión arenosa africana hace de jardinero involuntario de la selva amazónica, a la que abona con su polvo?",
       "respuesta": "Desierto del Sahara",
       "nivel": "medio",
       "nota": "El polvo procede sobre todo de la depresión de Bodélé (Chad)."
@@ -92,16 +92,16 @@
       "nota": "Los ríos voladores transportan vapor de agua por el viento."
     },
     {
-      "pregunta": "¿Qué enclave griego de casas blancas y cúpulas azules se formó tras una gran erupción que, según una teoría, inspiró la Atlántida?",
+      "pregunta": "¿Qué isla griega de casas blancas y cúpulas azules es lo que queda de un volcán que reventó hacia 1600 a. C. y que algunos relacionan con la Atlántida?",
       "respuesta": "Isla de Santorini",
       "nivel": "medio",
       "nota": "Erupción minoica (hacia 1600 a. C.); la Atlántida es una hipótesis."
     },
     {
-      "pregunta": "¿En qué ciudad italiana el puente más famoso estuvo ocupado por carniceros hasta que un gran duque lo llenó de joyeros?",
+      "pregunta": "¿En qué ciudad italiana un gran duque echó en 1593 a los carniceros de su puente más famoso, por el hedor, y lo llenó de joyeros?",
       "respuesta": "Florencia",
       "nivel": "medio",
-      "nota": "Ponte Vecchio; el cambio se hizo en 1593."
+      "nota": "Ponte Vecchio; Fernando I de Médici, 1593."
     },
     {
       "pregunta": "¿En qué ciudad hay un muro de Montmartre con «te quiero» escrito en más de 300 idiomas?",
@@ -110,13 +110,13 @@
       "nota": "Le Mur des je t'aime, con 311 idiomas."
     },
     {
-      "pregunta": "¿En qué capital japonesa está la estación de tren más concurrida del mundo, con millones de viajeros al día?",
+      "pregunta": "¿En qué capital asiática está la estación con más viajeros del mundo según Guinness, con más de 200 salidas?",
       "respuesta": "Tokio",
       "nivel": "facil",
-      "nota": "Estación de Shinjuku, citada por Guinness."
+      "nota": "Estación de Shinjuku."
     },
     {
-      "pregunta": "¿Qué ciudad japonesa, llena de templos, se libró de la bomba atómica en parte gracias a un secretario de Guerra que la conocía de su luna de miel?",
+      "pregunta": "¿Qué ciudad japonesa se libró de la bomba atómica porque Stimson la conocía de visitas anteriores y, según una versión discutida, de su luna de miel?",
       "respuesta": "Kioto",
       "nivel": "dificil",
       "nota": "picante"
@@ -124,7 +124,7 @@
     {
       "pregunta": "¿En qué metrópolis turca la basílica de Santa Sofía ha sido iglesia, mezquita, museo y de nuevo mezquita?",
       "respuesta": "Estambul",
-      "nivel": "dificil",
+      "nivel": "medio",
       "nota": "Fue museo entre 1934 y 2020."
     },
     {
@@ -140,19 +140,19 @@
       "nota": "Baños Széchenyi."
     },
     {
-      "pregunta": "¿Qué capital rusa tiene un metro tan lujoso que se le ha llamado «palacio del pueblo»?",
+      "pregunta": "¿Qué capital tiene un metro de arañas de cristal, mosaicos y estatuas, apodado «palacios del pueblo» por su lujo?",
       "respuesta": "Moscú",
       "nivel": "medio",
       "nota": "Metro inaugurado en 1935; apodo de la época soviética."
     },
     {
-      "pregunta": "¿Qué ciudad rusa tiene puentes que se levantan de noche para dejar pasar a los barcos?",
+      "pregunta": "¿Qué ciudad rusa levanta sus puentes de madrugada, dejando a los noctámbulos varados a un lado del río?",
       "respuesta": "San Petersburgo",
       "nivel": "facil",
       "nota": "Puentes levadizos sobre el Neva."
     },
     {
-      "pregunta": "¿Qué ciudad amurallada croata hace de capital ficticia en una famosa serie de dragones?",
+      "pregunta": "¿Qué ciudad amurallada croata se disfrazó de Desembarco del Rey, capital de los Siete Reinos, en una famosa serie de dragones?",
       "respuesta": "Dubrovnik",
       "nivel": "facil",
       "nota": "Desembarco del Rey, en Juego de Tronos."
@@ -164,10 +164,10 @@
       "nota": "Elevador de Santa Justa, de 1902."
     },
     {
-      "pregunta": "¿Qué ciudad portuguesa da nombre a un vino que madura en bodegas de la orilla de enfrente del río?",
+      "pregunta": "¿En qué ciudad portuguesa hay una librería neogótica que cobra entrada, descontable si compras un libro, por la cantidad de visitantes?",
       "respuesta": "Oporto",
       "nivel": "medio",
-      "nota": "Crianza en Vila Nova de Gaia."
+      "nota": "Livraria Lello: entrada de pago, descontable de la compra."
     },
     {
       "pregunta": "¿En qué espacio madrileño se celebraron autos de fe y corridas de toros, con público asomado a los balcones?",
@@ -188,7 +188,7 @@
       "nota": "Leyenda; la torre fue alminar almohade."
     },
     {
-      "pregunta": "¿En qué templo sevillano cuatro reyes de piedra cargan a hombros la tumba que se atribuye a Colón?",
+      "pregunta": "¿En qué templo andaluz cuatro reyes de piedra cargan a hombros la tumba que se atribuye a Colón?",
       "respuesta": "Catedral de Sevilla",
       "nivel": "medio",
       "nota": "La identidad de los restos de Colón es discutida."
@@ -196,20 +196,20 @@
     {
       "pregunta": "¿En qué templo castellano un muñeco mecánico llamado Papamoscas abre la boca cada hora?",
       "respuesta": "Catedral de Burgos",
-      "nivel": "facil",
+      "nivel": "medio",
       "nota": "El Papamoscas de su reloj."
     },
     {
-      "pregunta": "¿Qué conjunto defensivo de piedra abulense tiene unos 88 torreones?",
+      "pregunta": "¿Qué recinto fortificado de Castilla, de unos 2,5 km, presume de 88 torreones, nueve puertas y de ser de los mejor conservados de Europa?",
       "respuesta": "Muralla de Ávila",
-      "nivel": "medio",
+      "nivel": "dificil",
       "nota": "Unos 88 cubos y 2,5 km de perímetro."
     },
     {
-      "pregunta": "¿Qué fenómeno luminoso de Laponia debe su color verde al oxígeno de la alta atmósfera?",
+      "pregunta": "¿Qué espectáculo de Laponia debe su color verde a átomos de oxígeno que se iluminan a unos 100 km de altura?",
       "respuesta": "Aurora Boreal",
       "nivel": "facil",
-      "nota": "El verde lo produce el oxígeno a decenas de kilómetros de altura."
+      "nota": "El verde procede del oxígeno atómico a ~100-150 km de altitud."
     }
   ]
 }

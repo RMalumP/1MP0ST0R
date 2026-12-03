@@ -20,19 +20,19 @@
       "nota": "Reabrieron los cines en abril de 2018."
     },
     {
-      "pregunta": "¿Qué país del golfo Pérsico tiene un árbol de unos 400 años que sobrevive en pleno desierto sin fuente de agua visible?",
+      "pregunta": "¿Qué país del golfo Pérsico tiene un árbol de unos 400 años que, según se cuenta, sobrevive en pleno desierto sin fuente de agua visible?",
       "respuesta": "Baréin",
       "nivel": "dificil",
-      "nota": "Árbol de la Vida, en el desierto de Al-Hajar."
+      "nota": "Árbol de la Vida, desierto de Sajir (Bahréin)."
     },
     {
-      "pregunta": "¿Qué país batió el récord mundial de días sin gobierno, con 541, entre 2010 y 2011?",
+      "pregunta": "¿Qué país tardó 541 días en formar gobierno tras las elecciones de 2010 y, aun así, siguió funcionando con normalidad?",
       "respuesta": "Bélgica",
       "nivel": "dificil",
-      "nota": "541 días sin gobierno federal."
+      "nota": "541 días con gobierno en funciones (2010-2011)."
     },
     {
-      "pregunta": "¿Qué país asiático trasladó su capital en 2005 a una ciudad con una autopista de veinte carriles?",
+      "pregunta": "¿Qué país asiático trasladó su capital en 2005 a una ciudad con autopistas de veinte carriles casi vacías?",
       "respuesta": "Birmania",
       "palabra": "Birmania (Myanmar)",
       "nivel": "medio",
@@ -63,9 +63,9 @@
       "nota": "Los «croatas» de la guardia real."
     },
     {
-      "pregunta": "¿En qué país gobernó Cleopatra, la seductora reina, que vivió más cerca en el tiempo de la llegada a la Luna que de la gran pirámide?",
+      "pregunta": "¿En qué país reinó la seductora Cleopatra, que vivió más cerca en el tiempo de la llegada del ser humano a la Luna que de la construcción de la Gran Pirámide?",
       "respuesta": "Egipto",
-      "nivel": "dificil",
+      "nivel": "facil",
       "nota": "picante"
     },
     {
@@ -75,22 +75,22 @@
       "nota": "Ski Dubai."
     },
     {
-      "pregunta": "¿En qué país hay un pueblo que cambió su nombre por el de un concurso de televisión, «Verdad o consecuencias»?",
+      "pregunta": "¿En qué país un pueblo se rebautizó en 1950 con el nombre de un famoso programa concurso, «Verdad o consecuencias»?",
       "respuesta": "Estados Unidos",
       "nivel": "dificil",
-      "nota": "Truth or Consequences, Nuevo México, 1950."
+      "nota": "Truth or Consequences, Nuevo México, 1950; el programa era de radio y TV."
     },
     {
-      "pregunta": "¿En qué país se produce el café kopi luwak, el más caro del mundo, cuyos granos pasan antes por el intestino de una civeta?",
+      "pregunta": "¿En qué país se produce el kopi luwak, uno de los cafés más caros del mundo, cuyos granos pasan antes por el aparato digestivo de una civeta?",
       "respuesta": "Indonesia",
       "nivel": "facil",
       "nota": "Civeta de las palmeras."
     },
     {
-      "pregunta": "¿Qué país tiene un desierto donde se han medido en la superficie temperaturas de unos 70 grados, según satélites?",
+      "pregunta": "¿Qué país tiene un desierto donde los satélites midieron en el suelo unos 70 grados, uno de los puntos más calientes del planeta?",
       "respuesta": "Irán",
       "nivel": "dificil",
-      "nota": "Dasht-e Lut."
+      "nota": "Dasht-e Lut; 70,7 °C (MODIS, 2003-2009)."
     },
     {
       "pregunta": "¿Qué país oceánico usaba mapas de palos y conchas para navegar entre sus atolones?",
@@ -107,14 +107,14 @@
     {
       "pregunta": "¿Qué país celebró en 2009 un consejo de ministros bajo el agua, con buzos, para llamar la atención sobre el clima?",
       "respuesta": "Maldivas",
-      "nivel": "facil",
+      "nivel": "medio",
       "nota": "Gabinete submarino."
     },
     {
-      "pregunta": "¿Qué país africano fue hogar de Mansa Musa, al que muchos consideran la persona más rica de la historia?",
+      "pregunta": "¿Qué país africano fue el reino de Mansa Musa, cuyo viaje a La Meca en 1324 repartió tanto oro que, según las crónicas, hundió su precio en El Cairo durante años?",
       "respuesta": "Malí",
       "nivel": "medio",
-      "nota": "Riqueza estimada en el siglo XIV."
+      "nota": "Mansa Musa, siglo XIV; relato de cronistas árabes."
     },
     {
       "pregunta": "¿En qué país africano las cabras trepan a los árboles para comer el fruto del argán?",
@@ -135,7 +135,7 @@
       "nota": "Extinto hacia 1681."
     },
     {
-      "pregunta": "¿Qué país africano tiene una isla donde no circulan coches y el transporte se hace a lomos de burros?",
+      "pregunta": "¿Qué país africano tiene una isla donde casi no circulan coches y el transporte se hace a lomos de burro?",
       "respuesta": "Kenia",
       "nivel": "facil",
       "nota": "Isla de Lamu."
