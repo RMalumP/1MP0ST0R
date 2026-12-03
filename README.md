@@ -88,7 +88,7 @@ En secreto, uno (o los que elijas con el contador «Verdaderos») dice la respue
 - **Online**: el preguntador elimina o señala desde su móvil (o el anfitrión con «Eliminar»). No se combina con Personalizada, Traidor, misiones ni pistas.
 - **Imágenes**: si están activadas, los que ven la respuesta (verdaderos y faroleros) ven también su foto, con las mismas limitaciones que el modo normal (interruptor «Imágenes», categorías sin imágenes, filtro de contenido); el preguntador nunca la ve.
 
-Las preguntas van en el campo `"preguntas"` de cada categoría del bloque `palabras-json` (unas 1.470 de serie en 38 categorías; las respuestas son palabras de la lista).
+Las preguntas van en el campo `"preguntas"` de cada categoría del bloque `palabras-json` (cerca de 1.500 de serie en 38 categorías; las respuestas son palabras de la lista).
 Se añaden desde `datos/preguntas/<ID>.json` con `python3 tools/importar-preguntas.py datos/preguntas/*.json` (primero con `--solo-comprobar`; detalle en `datos/preguntas/FORMATO.md`).
 **Editor**: Editar listas → pestaña «🎤 Preguntas». Cada palabra puede tener **hasta tres preguntas, una por nivel** (las píldoras F · M · D indican cuáles tiene); también hay preguntas «sueltas» cuya respuesta no es una palabra de la lista. Al renombrar o mover una palabra, sus preguntas la acompañan.
 Guardar/Cargar las conserva; por QR solo viajan las preguntas propias (las de serie se completan al recibir una categoría). Las listas guardadas en el navegador antes de existir las preguntas las reciben al cargarse.
