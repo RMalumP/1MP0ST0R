@@ -1157,7 +1157,14 @@ if (ch) imgStoreSave();
 }
 const imgNorm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\([^)]*\)/g, ' ').toLowerCase().replace(/[^a-z0-9ñ]+/g, ' ').trim();
 let _imgNetErr = 0;   // fallos de red acumulados: distinguen «no hay imagen» de «no pude preguntar»
+// Wikimedia limita las peticiones (429, que el navegador ve como error de CORS). Tras un rechazo se deja de preguntar
+// un rato: insistir solo alarga el bloqueo. Los tiempos de espera (sin respuesta) sí se reintentan una vez.
+const WIKI_PAUSA_MS = 60000;
+let _wikiPausaHasta = 0;
+const wikiEnPausa = () => Date.now() < _wikiPausaHasta;
+function wikiRechazo(e) { if (!e || e.name !== 'AbortError') { _wikiPausaHasta = Date.now() + WIKI_PAUSA_MS; imgLog('Wikimedia rechaza: pausa', WIKI_PAUSA_MS); } }
 function wikiFetch(lang, params, reintento) {
+if (wikiEnPausa()) { _imgNetErr++; return Promise.resolve(null); }
 const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
 const t = setTimeout(() => { if (ctl) ctl.abort(); }, IMG_TIMEOUT_MS);
 const url = 'https://' + lang + '.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=pageimages|description|pageprops&ppprop=disambiguation&piprop=thumbnail&pithumbsize=300&pilicense=any&' + params;
@@ -1166,7 +1173,8 @@ return fetch(url, ctl ? { signal: ctl.signal } : undefined).then(r => { if (!r.o
 .then(d => { clearTimeout(t); return d; })
 .catch(e => {
 clearTimeout(t); imgLog('fallo de red', lang, e && e.message);
-if (!reintento) return new Promise(res => setTimeout(res, 700)).then(() => wikiFetch(lang, params, true));
+wikiRechazo(e);
+if (!reintento && !wikiEnPausa()) return new Promise(res => setTimeout(res, 700)).then(() => wikiFetch(lang, params, true));
 _imgNetErr++; return null;
 });
 }
@@ -1206,6 +1214,7 @@ return [...new Set((ctx ? base.map(w => w + ' (' + ctx + ')') : []).concat(base)
 // Último recurso: buscar el archivo directamente en Wikimedia Commons (el nombre del archivo debe contener la palabra).
 function commonsFile(query, cleanWord) { return commonsFiles(query, cleanWord).then(l => l[0] || null); }
 function commonsFiles(query, cleanWord) {
+if (wikiEnPausa()) { _imgNetErr++; return Promise.resolve([]); }
 const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
 const t = setTimeout(() => { if (ctl) ctl.abort(); }, IMG_TIMEOUT_MS);
 const url = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|mime&iiurlwidth=300&gsrsearch=' + encodeURIComponent(query + ' filetype:bitmap');
@@ -1221,7 +1230,7 @@ return want.length > 0 && want.every(w => nombre.split(' ').includes(w)) && !IMG
 });
 if (ps.length) imgLog('commons', query, '→', ps.map(p => p.title)); else imgLog('commons sin coincidencia', query);
 return ps.map(p => p.imageinfo[0].thumburl);
-}).catch(e => { clearTimeout(t); _imgNetErr++; imgLog('fallo commons', e && e.message); return []; });
+}).catch(e => { clearTimeout(t); _imgNetErr++; wikiRechazo(e); imgLog('fallo commons', e && e.message); return []; });
 }
 // Segunda opción (solo si Wikipedia y Commons no encuentran nada): Openverse, sin clave y con el contenido sensible excluido.
 // Se acepta un resultado cuyo título contenga todas las palabras buscadas, sin marcar como sensible y sin términos bloqueados.
@@ -1274,12 +1283,12 @@ return firstOf([exactTitle('es', ['Bandera de ' + cleanWord]), exactTitle('en', 
 }
 return findGeneral(cleanWord, ctx);
 }
-// Ronda 1: título exacto en es y en (en paralelo). Ronda 2: otros idiomas. Ronda 3: búsqueda por texto y archivo en Commons. Ronda 4: Openverse.
+// Ronda 1: título exacto en es y en (en paralelo). Ronda 2: búsqueda por texto y archivo en Commons. Ronda 3: Openverse.
+// (Pocas peticiones por palabra: Wikimedia bloquea a quien pregunta demasiado.)
 function findGeneral(cleanWord, ctx) {
 const titles = variantesTitulo(cleanWord, ctx);
 const q = ctx ? cleanWord + ' ' + ctx : cleanWord;
 return firstOf([exactTitle('es', titles), exactTitle('en', titles)])
-.then(src => src || firstOf(['fr', 'de', 'it', 'pt', 'ca'].map(l => exactTitle(l, titles))))
 .then(src => src || firstOf([searchTitle('es', q, cleanWord), searchTitle('en', q, cleanWord), commonsFile(cleanWord, cleanWord)]))
 .then(src => src || openverseImage(q, cleanWord));
 }
@@ -1311,7 +1320,9 @@ if (!imgPuedeBuscar(word, catName, online)) return;
 const cached = _imgCache[word.toLowerCase().trim().replace(/\s+/g, ' ')];
 if (!cached) container.innerHTML = '<div class="word-img-loading">🔍 Buscando imagen...</div>';
 resolveWordImage(word, catName).then(src => {
-if (src) carruselImagen(container, word, catName, src); else { imgLog('sin imagen', word); container.innerHTML = ''; }
+if (src) carruselImagen(container, word, catName, src);
+else if (wikiEnPausa()) container.innerHTML = '<div class="word-img-nota">📵 Wikipedia está limitando las búsquedas de fotos. Vuelve a probar en un minuto.</div>';
+else { imgLog('sin imagen', word); container.innerHTML = ''; }
 }).catch(() => { container.innerHTML = ''; });
 }
 // ---- Otras fotos de la palabra: si la imagen no es la buena, tocarla enseña la siguiente (y vuelve a la primera al final).

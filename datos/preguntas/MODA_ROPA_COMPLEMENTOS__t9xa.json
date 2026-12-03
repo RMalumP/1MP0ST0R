@@ -1,0 +1,102 @@
+{
+  "id": "MODA_ROPA_COMPLEMENTOS",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué prenda de punto se llama como una letra del abecedario, porque al extenderla sobre una mesa dibuja esa letra?",
+      "respuesta": "Camiseta",
+      "nivel": "facil",
+      "nota": "Su nombre viene de la forma de T al extenderla."
+    },
+    {
+      "pregunta": "¿Qué prenda de punto debe su nombre a una isla del canal de la Mancha, la misma que también dio nombre a una raza de vacas?",
+      "respuesta": "Jersey",
+      "nivel": "facil",
+      "nota": "La isla de Jersey da nombre a la raza de vacas jersey."
+    },
+    {
+      "pregunta": "¿Qué marca de Inditex lleva el nombre de un luthier de Cremona famoso por sus violines?",
+      "respuesta": "Stradivarius",
+      "nivel": "facil",
+      "nota": "Antonio Stradivari, constructor de violines."
+    },
+    {
+      "pregunta": "¿Qué zapatilla lleva el nombre de un jugador de baloncesto que, además, hacía de comercial de la marca?",
+      "respuesta": "Converse",
+      "nivel": "facil",
+      "nota": "Las All Star se llaman así por Chuck Taylor."
+    },
+    {
+      "pregunta": "¿Qué marca de vaqueros patentó en 1873, junto al sastre Jacob Davis, unos pantalones de trabajo reforzados con remaches?",
+      "respuesta": "Levi's",
+      "nivel": "facil",
+      "nota": "Patente de 1873 compartida con Jacob Davis."
+    },
+    {
+      "pregunta": "¿Qué marca deportiva nació de una suela que su cofundador creó en 1971 vertiendo caucho en la gofrera de su mujer?",
+      "respuesta": "Nike",
+      "nivel": "medio",
+      "nota": "Bill Bowerman, entrenador y cofundador, en 1971."
+    },
+    {
+      "pregunta": "¿Cómo se llama el impermeable tipo trench que Thomas Burberry diseñó para los oficiales británicos de la Primera Guerra Mundial?",
+      "respuesta": "Gabardina",
+      "nivel": "medio",
+      "nota": "Burberry: la gabardina es su tela impermeable."
+    },
+    {
+      "pregunta": "¿Qué calzado de suela de cámara de aire nació en 1945 cuando un médico alemán se lesionó esquiando y buscó algo cómodo?",
+      "respuesta": "Botas",
+      "nivel": "medio",
+      "nota": "Klaus Märtens; la marca es Dr. Martens."
+    },
+    {
+      "pregunta": "¿Qué casa de moda francesa lanzó un perfume con el número de la quinta muestra que eligió de las que le presentó su perfumista?",
+      "respuesta": "Chanel",
+      "nivel": "medio",
+      "nota": "Ernest Beaux presentó varias muestras; eligió la quinta."
+    },
+    {
+      "pregunta": "¿Qué tipo de moda nació en 1858 cuando un inglés instalado en París empezó a firmar sus vestidos con etiqueta propia?",
+      "respuesta": "Alta costura",
+      "nivel": "medio",
+      "nota": "Charles Frederick Worth, considerado el primer modisto de alta costura."
+    },
+    {
+      "pregunta": "¿Qué lentes inventó Benjamin Franklin en 1784 uniendo la mitad de dos cristales distintos, cansado de cambiarse de gafas?",
+      "respuesta": "Gafas bifocales",
+      "nivel": "medio",
+      "nota": "Franklin cortó dos pares de lentes y los pegó por la mitad.",
+      "palabra": "Gafas graduadas (para corregir la visión)"
+    },
+    {
+      "pregunta": "¿Qué fibra sintética de DuPont debutó en 1938 en cerdas de cepillo de dientes, antes que en medias?",
+      "respuesta": "Nailon",
+      "nivel": "dificil",
+      "nota": "Cepillo de dientes en 1938; medias en 1940."
+    },
+    {
+      "pregunta": "¿Qué fibra inventó DuPont en 1958 con el nombre comercial Lycra, la que hoy estira leotardos y vaqueros?",
+      "respuesta": "Elastano",
+      "nivel": "dificil",
+      "nota": "Lycra, DuPont, 1958."
+    },
+    {
+      "pregunta": "¿Qué tejido de malla fina y transparente debe su nombre a una ciudad francesa de la región del Limusín?",
+      "respuesta": "Tul",
+      "nivel": "dificil",
+      "nota": "Tulle, en el departamento de Corrèze."
+    },
+    {
+      "pregunta": "¿Qué modisto nacido en Getaria, pueblo pesquero de Guipúzcoa, fue llamado «maestro de todos nosotros» por Christian Dior?",
+      "respuesta": "Balenciaga",
+      "nivel": "dificil",
+      "nota": "Cristóbal Balenciaga, nacido en 1895."
+    },
+    {
+      "pregunta": "¿Qué casa francesa lanzó en 1947 una cintura tan marcada que hacía suspirar a media Europa, y una editora la bautizó «New Look»?",
+      "respuesta": "Dior",
+      "nivel": "dificil",
+      "nota": "picante"
+    }
+  ]
+}
