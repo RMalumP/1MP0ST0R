@@ -2,7 +2,7 @@
   "id": "PERSONAJES_HISTORICOS_REALES",
   "preguntas": [
     {
-      "pregunta": "¿Qué emperador francés pidió por carta a Josefina que no se lavara antes de su regreso en tres días?",
+      "pregunta": "¿Qué emperador francés, según una carta que se le atribuye, rogó a Josefina que no se lavara antes de su regreso?",
       "respuesta": "Napoleón Bonaparte",
       "nivel": "medio",
       "nota": "picante"
@@ -14,10 +14,10 @@
       "nota": "Bucefalia, junto al río Hidaspes."
     },
     {
-      "pregunta": "¿Qué escultor renacentista grabó su nombre en la banda que cruza el pecho de la Virgen de su Piedad, tras oír que la atribuían a otro?",
+      "pregunta": "¿Qué escultor renacentista, según Vasari, grabó su nombre en la banda del pecho de la Virgen de su Piedad tras oír que la atribuían a otro?",
       "respuesta": "Miguel Ángel",
       "nivel": "medio",
-      "nota": "Única obra que firmó; basílica de San Pedro, Vaticano."
+      "nota": "Única obra que firmó; San Pedro, Vaticano."
     },
     {
       "pregunta": "¿Qué dramaturgo inglés dejó a su mujer en el testamento la «segunda mejor cama»?",
@@ -26,25 +26,25 @@
       "nota": "Testamento de 1616, a Anne Hathaway."
     },
     {
-      "pregunta": "¿Qué compositor barroco alemán tuvo unos veinte hijos entre sus dos matrimonios?",
+      "pregunta": "¿Qué compositor barroco alemán, tan prolífico en partituras como en la cuna, tuvo veinte hijos entre sus dos matrimonios?",
       "respuesta": "Johann Sebastian Bach",
       "nivel": "medio",
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué filósofo alemán se derrumbó en Turín abrazando a un caballo que estaban azotando?",
+      "pregunta": "¿Qué filósofo alemán se derrumbó en Turín, según el relato más extendido, abrazando a un caballo que estaban azotando?",
       "respuesta": "Friedrich Nietzsche",
       "nivel": "facil",
-      "nota": "Enero de 1889, en Turín."
+      "nota": "Enero de 1889, Turín; relato tradicional."
     },
     {
-      "pregunta": "¿Qué filósofo griego abandonó Atenas para que los atenienses no pecaran dos veces contra la filosofía?",
+      "pregunta": "¿Qué filósofo griego abandonó Atenas, según la tradición, para que los atenienses no pecaran dos veces contra la filosofía?",
       "respuesta": "Aristóteles",
       "nivel": "medio",
       "nota": "Se refugió en Calcis en 323 a. C."
     },
     {
-      "pregunta": "¿Qué sabio chino escribió que la madera podrida no se puede tallar?",
+      "pregunta": "¿Qué sabio chino regañó a un alumno que dormía de día diciendo que la madera podrida no se puede tallar?",
       "respuesta": "Confucio",
       "nivel": "dificil",
       "nota": "Analectas 5.10, sobre Zai Yu."
@@ -56,13 +56,13 @@
       "nota": "Pietermaritzburg, 1893."
     },
     {
-      "pregunta": "¿Qué activista estadounidense fue el más joven en recibir el Nobel de la Paz, con 35 años?",
+      "pregunta": "¿Qué activista estadounidense recibió el Nobel de la Paz de 1964, con 35 años, el más joven hasta entonces?",
       "respuesta": "Martin Luther King Jr.",
       "nivel": "medio",
       "nota": "Premio concedido en 1964."
     },
     {
-      "pregunta": "¿Qué primer ministro británico ganó el Nobel de Literatura en 1953 por su oratoria y sus escritos históricos?",
+      "pregunta": "¿Qué primer ministro británico ganó el Nobel de Literatura en 1953 por sus libros de historia y sus discursos, sin ser novelista?",
       "respuesta": "Winston Churchill",
       "nivel": "medio",
       "nota": "Nobel de Literatura 1953."
@@ -74,10 +74,10 @@
       "nota": "Patente nº 6469, de 1849."
     },
     {
-      "pregunta": "¿Qué navegante fue devuelto a España encadenado en 1500, tras las denuncias de Francisco de Bobadilla?",
+      "pregunta": "¿Qué navegante, devuelto a España encadenado en 1500, conservó los grilletes en casa y quiso que lo enterraran con ellos?",
       "respuesta": "Cristóbal Colón",
       "nivel": "medio",
-      "nota": "Bobadilla lo envió de vuelta en 1500."
+      "nota": "Según su hijo Fernando Colón; Bobadilla lo envió en 1500."
     },
     {
       "pregunta": "¿Qué viajero veneciano dictó sus memorias mientras estaba preso en Génova?",
@@ -86,7 +86,7 @@
       "nota": "Dictado a Rustichello de Pisa, hacia 1298."
     },
     {
-      "pregunta": "¿Qué conquistador del Perú cuidó cerdos de joven en su Extremadura natal?",
+      "pregunta": "¿Qué conquistador del Perú, según la tradición, cuidó cerdos de joven en su Extremadura natal?",
       "respuesta": "Francisco Pizarro",
       "nivel": "facil",
       "nota": "Nacido en Trujillo (Cáceres)."
@@ -116,16 +116,16 @@
       "nota": "Mutual Film, 1914."
     },
     {
-      "pregunta": "¿Qué médico argentino, con asma, recorrió Sudamérica en moto con un amigo a los 23 años?",
+      "pregunta": "¿Qué argentino, estudiante de medicina y con asma, recorrió Sudamérica en moto con un amigo a los 23 años?",
       "respuesta": "Che Guevara",
       "nivel": "facil",
       "nota": "Viaje de 1951-1952 con Alberto Granado."
     },
     {
-      "pregunta": "¿Qué primera ministra británica trabajó como química en una empresa de alimentación, investigando helados?",
+      "pregunta": "¿Qué primera ministra británica fue química investigadora en la empresa J. Lyons, la de las famosas casas de té, antes de dedicarse a la política?",
       "respuesta": "Margaret Thatcher",
       "nivel": "medio",
-      "nota": "Trabajó en J. Lyons & Co."
+      "nota": "J. Lyons & Co., años 1949-1951."
     },
     {
       "pregunta": "¿Qué presidente de EE. UU. ganó un Pulitzer con un libro sobre senadores que arriesgaron su carrera por una causa?",
@@ -134,10 +134,10 @@
       "nota": "Profiles in Courage, Pulitzer de 1957."
     },
     {
-      "pregunta": "¿Qué inventor serbio sentía, según sus biógrafos, pánico a las perlas?",
+      "pregunta": "¿Qué inventor serbio, según sus biógrafos, no soportaba ver perlas en las mujeres de su entorno?",
       "respuesta": "Nikola Tesla",
       "nivel": "dificil",
-      "nota": "Margaritofobia."
+      "nota": "Biografía de Margaret Cheney, «Tesla: Man Out of Time»."
     },
     {
       "pregunta": "¿Qué astrónomo polaco, según la tradición, vio la primera copia de su libro en su lecho de muerte?",
@@ -158,13 +158,13 @@
       "nota": "Sentido y sensibilidad, 1811, «By a Lady»."
     },
     {
-      "pregunta": "¿Qué pintor neerlandés vendió, según la versión más extendida, un solo cuadro en vida?",
+      "pregunta": "¿Qué pintor neerlandés pintó sus girasoles para decorar la habitación de un colega, Gauguin, que iba a vivir con él en Arlés?",
       "respuesta": "Vincent van Gogh",
-      "nivel": "dificil",
-      "nota": "Se suele citar «La viña roja»."
+      "nivel": "medio",
+      "nota": "Casa Amarilla, Arlés, 1888."
     },
     {
-      "pregunta": "¿Qué pintor surrealista paseaba por París con un ocelote atado con correa?",
+      "pregunta": "¿Qué pintor surrealista solía pasear con un ocelote atado con correa?",
       "respuesta": "Salvador Dalí",
       "nivel": "facil",
       "nota": "El ocelote se llamaba Babou."
@@ -201,7 +201,7 @@
       "nota": "Le diagnosticaron cáncer de mandíbula en 1923."
     },
     {
-      "pregunta": "¿Qué faraón tuvo, según se calcula, unos cien hijos y mandó tallar su nombre en templos por todo Egipto?",
+      "pregunta": "¿Qué faraón, poco amigo de perder el tiempo en palacio, tuvo más de cien hijos y mandó tallar su nombre en templos por todo Egipto?",
       "respuesta": "Ramsés II",
       "nivel": "facil",
       "nota": "picante"
@@ -210,7 +210,7 @@
       "pregunta": "¿Qué rey de Babilonia mandó grabar en una estela un código de 282 leyes?",
       "respuesta": "Hammurabi",
       "nivel": "dificil",
-      "nota": "Estela de basalto, hacia 1750 a. C."
+      "nota": "Estela de basalto, siglo XVIII a. C.; 282 leyes según el recuento habitual."
     }
   ]
 }
