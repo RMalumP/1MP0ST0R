@@ -57,6 +57,6 @@ El preguntador elige desde su móvil (mensaje `pregunta` al anfitrión); el anfi
 
 - **Niveles**: miden lo difícil que es colar un farol. «Progresivo» = fácil → medio → difícil y vuelve a empezar.
 - **Sin repetir**: no se repite pregunta en la sesión hasta agotar las del nivel elegido.
-- **No se combina** con Personalizada (Alcalde), Traidor, pistas ni imágenes.
+- **No se combina** con Personalizada (Alcalde), Traidor ni pistas. (Las imágenes sí: quien conoce la respuesta ve su foto; el preguntador, nunca.)
 - **QR**: las preguntas son de serie y no viajan por QR; al recibir una categoría nueva se completan con las de serie.
 - Pendiente (no se hace ahora): pregunta propia escrita por el anfitrión, editar preguntas en el editor y un rol con nombre propio en las reglas.

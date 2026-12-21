@@ -1,6 +1,6 @@
 {
   "id": "PERSONAJES_FICCION",
-  "name": "PERSONAJES FICCION",
+  "name": "PERSONAJES_FICCION",
   "words": [
     {
       "word": "Enola Holmes",
@@ -11,9 +11,9 @@
       ]
     },
     {
-      "word": "Profesor Moriarty (Serlock Holmes)",
+      "word": "Profesor Moriarty (Sherlock Holmes)",
       "hints": [
-        "Profesor Moriarty, el némesis de Sherlock Holmes.",
+        "El gran enemigo de Sherlock Holmes.",
         "Genio criminal que cae con su rival por las cataratas de Reichenbach en 'El problema final'.",
         "Lo llaman 'el Napoleón del crimen' y escribió un tratado sobre el teorema del binomio."
       ]
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "word": "Katniss Everdeeen (Los Juegos del Hambre)",
+      "word": "Katniss Everdeen (Los Juegos del Hambre)",
       "hints": [
         "Protagonista de Los juegos del hambre, interpretada por Jennifer Lawrence.",
         "Arquera del Distrito 12 que se ofrece voluntaria para salvar a su hermana Prim.",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "word": "Capitan Picard (Star Trek:Nueva generacion)",
+      "word": "Capitán Picard (Star Trek: Nueva generación)",
       "hints": [
         "Capitán de la Enterprise-D, interpretado por Patrick Stewart.",
         "Calvo, francés y amante del té Earl Grey; ordena 'Engage' y 'Make it so'.",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "word": "Presidente Snow (Los juegos del hambre)",
+      "word": "Presidente Snow (Los juegos del Hambre)",
       "hints": [
         "Tirano de Panem en Los juegos del hambre.",
         "Dictador de Panem que lleva una rosa blanca en la solapa y huele a sangre.",
@@ -109,7 +109,7 @@
     {
       "word": "Truman (Show de Truman)",
       "hints": [
-        "Protagonista de 'El show de Truman', interpretado por Jim Carrey.",
+        "Vive en un programa de televisión sin saberlo; lo interpretó Jim Carrey.",
         "Vive sin saberlo en un plató gigante donde cada instante se emite por televisión.",
         "Vive en Seahaven, su apellido es Burbank y teme el mar desde que murió su padre."
       ]
@@ -499,7 +499,7 @@
       ]
     },
     {
-      "word": "Capitan Kirk (Star Trek: Original)",
+      "word": "Capitán Kirk (Star Trek: serie original)",
       "hints": [
         "Capitán de la Enterprise original, con Spock y McCoy.",
         "Su primer oficial es un vulcaniano de orejas puntiagudas; su médico es McCoy.",
@@ -731,7 +731,7 @@
       ]
     },
     {
-      "word": "Charlie y la fabrica de chocolate",
+      "word": "Charlie y la fábrica de chocolate",
       "hints": [
         "Niño pobre que gana un billete dorado de Willy Wonka.",
         "Vive en una casa humilde con cuatro abuelos que comparten una sola cama.",

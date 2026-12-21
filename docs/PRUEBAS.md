@@ -2,10 +2,14 @@
 
 Usa al menos un móvil con **datos móviles** y otro con wifi. Online solo funciona desde `https` (GitHub Pages), no con doble clic.
 
+## Pruebas automáticas
+
+`node tests/pruebas.js` abre el juego en un navegador real y comprueba el modo local, la lista de palabras, el modo online **con una sala simulada** y que nada se salga por los lados (instrucciones en la cabecera del archivo). En GitHub se ejecutan solas con cada cambio. No sustituyen a las de abajo: Firebase, PeerJS, la cámara, el sonido y el bloqueo de pantalla solo se prueban con móviles.
+
 ## Lista de pruebas
 
 1. **Local (`file://`)**: abre `index.html` con doble clic; la lista de serie carga, el modo local funciona y «Jugar online» no rompe nada.
-2. **Editar la lista**: cambia una palabra en el bloque `palabras-json` de `index.html`, súbela y comprueba que aparece.
+2. **Editar la lista**: cambia una palabra en `js/palabras.js`, súbela y comprueba que aparece.
 3. **Guardar / Cargar**: Archivo de palabras → Guardar (descarga `palabras.json`); cárgalo; prueba un JSON mal formado (mensaje de error en español, la lista no cambia) y uno con palabras repetidas (aviso, sin duplicar). «Restaurar lista de serie» vuelve a la original.
 4. **Crear sala** en el móvil A; la pantalla muestra el transporte (🔥 Firebase).
 5. **Contraseña incorrecta** en el móvil B → «Sala no encontrada o contraseña incorrecta».
@@ -13,11 +17,11 @@ Usa al menos un móvil con **datos móviles** y otro con wifi. Online solo funci
 7. **Repartir roles**: cada móvil ve solo su tarjeta. Prueba los modos **Normal**, **Múltiple** (8+ jugadores), **Escondite** y **Alcalde** (y Alcalde + Escondite: el primer impostor escribe la clave y le llega a sus aliados).
 7b. **Espera inicial**: tras repartir, cada móvil ve su tarjeta y un botón «Comenzar»; el anfitrión tiene además «Comenzar para todos». Cuando todos los conectados pulsan (o el anfitrión fuerza), aparece la pantalla de partida y los roles siguen visibles tocando la tarjeta.
 7c. **Alcalde**: en modo Normal/Escondite, si el Alcalde escribe varias palabras se elige UNA al azar (con su pista); los grupos solo existen en Múltiple. Online: el anfitrión elige «Aleatorio» o «Siempre el anfitrión» (en ese caso nunca es impostor).
-7d. **Móvil compartido**: en el lobby, el anfitrión pulsa «👥 +1» junto a un jugador y escribe el nombre del segundo; ese móvil muestra la tarjeta oculta con el nombre y un botón «Pasar el móvil a …». ✏️ cambia nombres; «Quitar» elimina al invitado. Máx. 1 invitado por móvil.
+7d. **Móvil compartido**: en el lobby, el anfitrión pulsa «⋯» → «👥 Añadir jugador» en un jugador y escribe el nombre del segundo; ese móvil muestra la tarjeta oculta con el nombre y un botón «Pasar el móvil a …». ✏️ cambia nombres; «Quitar» elimina al invitado. Máx. 1 invitado por móvil.
 7e. **Relevo de anfitrión (solo Firebase)**: cierra la pestaña del anfitrión; el anfitrión puede pasar hasta 10 minutos con la pantalla bloqueada o la pestaña en segundo plano sin perder la sala. Si lleva más de 10 minutos sin conexión, pasa solo al siguiente jugador conectado de la lista (a los 2 minutos más aparece el botón manual); recupera los roles y sigue la partida. En PeerJS no existe: sin anfitrión no hay sala.
 7f. **Jugadores fantasma**: quien lleva 10 min sin conexión en el lobby se quita solo (el anfitrión ve un aviso).
 7g. **Votación integrada** (opción en Opciones, solo anfitrión online): «Iniciar votación», cada móvil vota (un voto por jugador, también por cada invitado), se cierra sola cuando votan todos o el anfitrión la cierra; el anfitrión confirma «Eliminar al más votado» (empate: nadie).
-7h. **Varios invitados y orden**: hasta 2 invitados por móvil; ▲▼ reordenan a todos.
+7h. **Varios invitados y orden**: hasta 2 invitados por móvil; «⋯» → ▲▼ reordenan a todos.
 7i. **Palabras propuestas**: un jugador envía una palabra en el lobby; el anfitrión la añade (categoría «Propuestas») o la descarta.
 7j. **Resumen final**: al ganar un bando, todos los móviles ven la tabla de roles y palabras.
 7k. **Compartir sala**: «📨 Compartir sala» envía un enlace; al abrirlo se rellenan nombre y contraseña.
@@ -43,11 +47,11 @@ Usa al menos un móvil con **datos móviles** y otro con wifi. Online solo funci
    - **Estadísticas** (Inicio → 📊): rondas, victorias por bando, veces como impostor/civil/traidor, rondas ganadas por ti; se guardan en el navegador.
    - **Lista por QR** (Palabras → «📱 Compartir QR» / «📷 Escanear QR»): comparte categorías por QR o enlace y las importa con la cámara (o con una foto del QR). Un QR admite unas ~200 palabras; más → comparte menos categorías.
    - **Salas abandonadas**: al volver a abrir el juego se borran las salas que creaste y dejaste abandonadas más de 10 minutos (no hay servidor que lo haga por nosotros).
-8. **Eliminar / resultados**: «Ver rol» y resultados solo en el anfitrión; el aviso de eliminado sale en todos; la victoria se calcula bien.
+8. **Eliminar / resultados**: «Ver rol» y resultados solo en el anfitrión, y ambos preguntan antes (se puede cancelar); el aviso de eliminado sale en todos; la victoria se calcula bien.
 9. **Cronómetro**: lo controla el anfitrión; todos lo ven.
-10. **Recargar y reconectar**: recarga B en plena partida → vuelve a la sala y recupera su rol. Recarga también el anfitrión.
+10. **Recargar y reconectar**: recarga B en plena partida → vuelve a la sala y recupera su rol. Recarga también el anfitrión: siguen los mismos ajustes, y si había una votación abierta, los votos ya recibidos.
 11. **Nueva ronda** sin recrear la sala.
-12. **Expulsar**: en el lobby, el anfitrión pulsa «Expulsar» en un jugador → ese móvil sale con aviso y desaparece de la lista.
+12. **Expulsar**: en el lobby, el anfitrión pulsa «⋯» → «Expulsar» en un jugador → ese móvil sale con aviso y desaparece de la lista.
 13. **Sala vacía**: salen todos, espera >10 min: otra persona puede crear una sala con el mismo nombre y contraseña.
 14. **Forzar PeerJS**: bloquea Firebase (p. ej. en el navegador, DevTools → Network → bloquear `firebaseio.com` y `googleapis.com`, o deja `PEGA_AQUI` en una copia) y crea sala: debe usar «🔗 PeerJS (respaldo)» y avisar de por qué. Comprueba en Network que se pide el TURN al Worker solo en este caso.
 15. **Imágenes** (título exacto en español e inglés, imágenes con licencia no libre de la Wikipedia y búsqueda de archivos en Commons; prueba «Sancho Panza»): activa imágenes y prueba palabras con paréntesis («Mercurio (planeta)»), países (bandera), una palabra rara (sin imagen: la tarjeta queda igual, sin hueco). Si Wikimedia limita las peticiones (429), el juego deja de preguntar un minuto y la tarjeta lo avisa. Cambia `IMG_DEBUG` a `true` en `js/script.js` para ver en consola la consulta, la página elegida y el motivo del fallo.
@@ -77,7 +81,7 @@ Usa al menos un móvil con **datos móviles** y otro con wifi. Online solo funci
 - **PeerJS**: el móvil del anfitrión conoce todos los roles y es el servidor; si cierra la pestaña o se bloquea la pantalla, la sala se pierde (si recarga, se recupera en ~20 s). Depende del servidor público de PeerJS, de los STUN de Google/Cloudflare y del TURN de Metered.
 - **TURN visible**: las credenciales TURN se ven en las herramientas de red de cada jugador aunque no estén en el repo; alguien que falsee la cabecera `Origin` fuera de un navegador podría pedirlas. Conviene un límite de peticiones en Cloudflare.
 - **Historial de impostores** (`_impostorHistory`): vive en la memoria del anfitrión; se pierde si recarga.
-- Si el anfitrión recarga mientras el Alcalde escribe, la ronda vuelve al lobby.
+- Si la sala **cambia de anfitrión** a mitad de una votación, hay que repetirla (los votos estaban en el móvil del anterior); si el Alcalde estaba escribiendo, la ronda vuelve al lobby; y en Escondite con Alcalde, si aún no se había escrito la clave, conviene empezar otra ronda. Si solo recarga la página, no se pierde nada.
 - Si un jugador borra los datos del navegador, pierde su identidad en la sala.
 - Un jugador que cierra la pestaña sin pulsar «Salir» sigue en la lista como «sin conexión» (en el lobby se quita solo a los 10 min) y entra en el reparto; el anfitrión puede **expulsarlo** desde el lobby.
 - Un jugador expulsado puede volver a entrar si conoce nombre y contraseña (mientras la partida esté en el lobby).

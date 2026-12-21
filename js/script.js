@@ -26,7 +26,6 @@ words: [], // array de palabras asignadas (modo múltiple)
 playerWordIdx: {}, // jugador → índice de su palabra (modo múltiple)
 esconditeKey: null, // palabra secreta de reconocimiento (modo escondite)
 customOn: false, // modo personalizada activado
-alcaldeWord: null, // palabra elegida por el alcalde
 alcaldePlayer: null, // jugador elegido como alcalde (1-based)
 alcaldeNumWords: 1, // nº de palabras definidas por el alcalde
 alcaldeHints: [], // pistas por palabra (alcalde)
@@ -285,6 +284,40 @@ return cat;
 }
 function vibrate(ms) { if (state.vibrateOn && navigator.vibrate) { try { navigator.vibrate(ms); } catch(e){} } }
 function $(id) { return document.getElementById(id); }
+function escapeHtml(s) { return String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch])); }
+// Hace accesible un elemento que no es un botón (interruptores, cabeceras plegables, tarjeta): foco con tabulador y activación con Enter o Espacio.
+function accesible(e, rol) {
+  if (!e || e.dataset.accesible) return e;
+  e.dataset.accesible = '1'; e.setAttribute('role', rol || 'button'); e.tabIndex = 0;
+  e.addEventListener('keydown', ev => { if (ev.target === e && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); e.click(); } });
+  return e;
+}
+// Pregunta antes de algo que no tiene vuelta atrás. Devuelve una promesa con true (seguir) o false (cancelar, tocar fuera o Escape).
+function preguntar(titulo, texto, si, no) {
+  return new Promise(ok => {
+    const antes = document.activeElement, ov = document.createElement('div'); ov.className = 'rol-overlay'; ov.dataset.dialog = 'preguntar'; ov.style.zIndex = 1150;
+    const card = document.createElement('div'); card.className = 'rol-card dlg-card'; card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true'); card.setAttribute('aria-label', titulo);
+    const add = (tag, cls, t) => { const e = document.createElement(tag); e.className = cls; e.textContent = t; card.appendChild(e); return e; };
+    add('div', 'dlg-title', titulo); if (texto) add('div', 'rol-sub', texto);
+    const fin = v => { document.removeEventListener('keydown', tecla); ov.remove(); if (antes && antes.focus) antes.focus({ preventScroll: true }); ok(v); };
+    const tecla = e => { if (e.key === 'Escape') fin(false); };
+    const bNo = document.createElement('button'), bSi = document.createElement('button');
+    bNo.type = bSi.type = 'button'; bNo.className = 'btn-secondary dlg-no'; bSi.className = 'btn-primary dlg-si'; bNo.textContent = no || 'Cancelar'; bSi.textContent = si;
+    bNo.addEventListener('click', () => fin(false)); bSi.addEventListener('click', () => fin(true));
+    card.append(bSi, bNo); ov.appendChild(card);
+    ov.addEventListener('click', e => { if (e.target === ov) fin(false); });
+    document.addEventListener('keydown', tecla); document.body.appendChild(ov); bNo.focus({ preventScroll: true });
+  });
+}
+// Pantalla encendida durante la partida en un solo móvil (si el navegador lo permite). El modo online tiene la suya.
+let _luz = null, _luzOn = false;
+function pantallaEncendida(on) {
+  _luzOn = on;
+  if (!on) { if (_luz) { _luz.release().catch(() => {}); _luz = null; } return; }
+  if (_luz || !navigator.wakeLock) return;
+  navigator.wakeLock.request('screen').then(l => { if (!_luzOn) { l.release().catch(() => {}); return; } _luz = l; l.addEventListener('release', () => { if (_luz === l) _luz = null; }); }).catch(() => { /* sin permiso o batería baja */ });
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { if (_luzOn) pantallaEncendida(true); if (state.timerRunning) tickLocal(); } });
 function fisherYates(arr) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
 // Sistema de historial para palabras y categorías
@@ -293,8 +326,6 @@ const _wordHistory = {
   usedCats: new Set(),        // categorías usadas recientemente
   lastWord: null,             // palabra de la ronda anterior
   lastCat: null,              // categoría de la ronda anterior
-  catQueue: [],               // cola de categorías pendientes (para equilibrio)
-  wordQueue: [],              // cola de palabras pendientes por categoría
 };
 
 // Elige una palabra equilibrada: rota categorías y evita repeticiones
@@ -416,13 +447,6 @@ function pickBalancedMultipleWords(pool, n) {
   return chosen;
 }
 
-// Reiniciar historial de palabras (al volver al setup)
-function resetWordHistory() {
-  _wordHistory.usedWords.clear();
-  _wordHistory.usedCats.clear();
-  _wordHistory.lastWord = null;
-  _wordHistory.lastCat = null;
-}
 // Historial por número de jugadores: clave = numPlayers, valor = {counts: {}, lastImpostors: Set}
 const _impostorHistory = {};
 
@@ -504,6 +528,7 @@ return set;
 function showScreen(id) {
 document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
 $(id).classList.add('active');
+pantallaEncendida(id === 'screen-turns' || id === 'screen-game' || id === 'screen-alcalde');
 window.scrollTo({ top: 0, behavior: 'instant' });
 const bi = document.getElementById('btn-info-toggle');
 if (bi) bi.style.display = id === 'screen-home' ? 'flex' : 'none';
@@ -521,12 +546,12 @@ playerNames.forEach((name, i) => {
 const tr = document.createElement('tr');
 tr.innerHTML =
 `<td class="td-num" style="color:var(--text-faded);font-size:0.8rem;font-weight:600;white-space:nowrap;padding-right:6px;width:70px;">Jugador ${i+1}</td>` +
-`<td class="td-inp"><input type="text" class="player-name-inp" placeholder="Nombre (opcional)" value="${name.replace(/"/g,'&quot;')}" data-idx="${i}" maxlength="24"></td>` +
+`<td class="td-inp"><input type="text" class="player-name-inp" placeholder="Nombre (opcional)" value="${escapeHtml(name)}" data-idx="${i}" maxlength="24"></td>` +
 `<td class="td-order" style="width:22px;">` +
-`<button class="btn-order btn-up" data-idx="${i}" title="Subir" ${i===0?'style="opacity:0.2;pointer-events:none;"':''}>▲</button>` +
-`<button class="btn-order btn-dn" data-idx="${i}" title="Bajar" ${i===n-1?'style="opacity:0.2;pointer-events:none;"':''}>▼</button>` +
+`<button class="btn-order btn-up" data-idx="${i}" title="Subir" aria-label="Subir jugador ${i+1}" ${i===0?'style="opacity:0.2;pointer-events:none;"':''}>▲</button>` +
+`<button class="btn-order btn-dn" data-idx="${i}" title="Bajar" aria-label="Bajar jugador ${i+1}" ${i===n-1?'style="opacity:0.2;pointer-events:none;"':''}>▼</button>` +
 `</td>` +
-`<td class="td-del"><button class="btn-del-player" data-idx="${i}" title="Eliminar">✕</button></td>`;
+`<td class="td-del"><button class="btn-del-player" data-idx="${i}" title="Eliminar" aria-label="Eliminar jugador ${i+1}">✕</button></td>`;
 tbody.appendChild(tr);
 });
 tbody.querySelectorAll('.player-name-inp').forEach(inp => {
@@ -561,6 +586,7 @@ buildPlayersTable(); vibrate(15);
 const addBtn = $('btn-add-player');
 if (addBtn) {
 addBtn.onclick = () => {
+if (playerNames.length >= MAX_JUGADORES) return;
 playerNames.push('');
 syncStepperToNames();
 buildPlayersTable();
@@ -576,8 +602,9 @@ $('inp-players').value = playerNames.length;
 updateImpostorCap();
 if (typeof updateModeUI === 'function') updateModeUI();
 }
+const MAX_JUGADORES = 50;
 function setPlayers(v) {
-v = Math.max(3, v || 3);
+v = Math.max(3, Math.min(MAX_JUGADORES, v || 3));
 // El historial se mantiene separado por nº de jugadores, no necesita reset
 while (playerNames.length < v) playerNames.push('');
 while (playerNames.length > v) playerNames.pop();
@@ -595,7 +622,22 @@ $('names-collapsible-header').addEventListener('click', () => {
 $('names-collapsible').classList.toggle('names-collapsible-open');
 vibrate(10);
 });
-function topeImpostores() { const n = getNumPlayers(); return state.gameMode === 'bandos' ? Math.max(1, Math.floor((n - 1) / 2)) : state.gameMode === 'preguntas' ? Math.max(1, n - 2) : n; }
+// Máximo de impostores: siempre queda al menos un civil (en Múltiple, uno por palabra). En Bandos el B es minoría; en Preguntas son los verdaderos.
+function topeImpostores() {
+const n = getNumPlayers();
+if (state.gameMode === 'bandos') return Math.max(1, Math.floor((n - 1) / 2));
+if (state.gameMode === 'preguntas') return Math.max(1, n - 2);
+if (state.gameMode === 'multiple') return Math.max(1, n - Math.min(state.multiWordCount, maxPalabrasMultiple()));
+return Math.max(1, n - 1);
+}
+function maxPalabrasMultiple() { const n = getNumPlayers(); return n < 12 ? 2 : Math.min(5, 2 + Math.floor((n - 8) / 4)); }
+// Con tantos impostores como civiles la partida acaba en la primera eliminación (si no cae el último impostor): se avisa, no se prohíbe.
+function avisoImpostores() {
+const a = $('aviso-impostores'); if (!a) return;
+const n = getNumPlayers(), mal = !['bandos', 'preguntas'].includes(state.gameMode) && state.numImpostors * 2 >= n;
+a.style.display = mal ? 'block' : 'none';
+a.textContent = mal ? '⚠ Hay tantos impostores como civiles (o más): ganarán en cuanto se elimine a alguien.' : '';
+}
 function clampImpostors(v) { return Math.max(1, Math.min(topeImpostores(), v || 1)); }
 function updateImpostorCap() {
 const cap = topeImpostores();
@@ -626,7 +668,7 @@ bullets: ['Requiere 4+ jugadores', 'Los jugadores del bando B son siempre menos 
 preguntas: {
 title: 'Preguntas',
 text: 'Un preguntador lee una curiosidad poco conocida. Todos ven la respuesta menos él. En secreto, uno dice la verdad y los demás se tiran un farol.',
-bullets: ['Requiere 3+ jugadores', 'El contador de arriba es el nº de verdaderos (1 por defecto)', 'A · Eliminación: gana el preguntador si elimina a todos los faroleros; pierde si elimina a un verdadero', 'B · Adivinar: gana si señala a un verdadero a la primera', 'Sin pistas, imágenes, Traidor ni misiones']
+bullets: ['Requiere 3+ jugadores', 'El contador de arriba es el nº de verdaderos (1 por defecto)', 'A · Eliminación: gana el preguntador si elimina a todos los faroleros; pierde si elimina a un verdadero', 'B · Adivinar: gana si señala a un verdadero a la primera', 'Con «Imágenes» activadas, quien conoce la respuesta ve también su foto', 'Sin pistas, Traidor ni misiones']
 },
 escondite: {
 title: 'Escondite',
@@ -645,7 +687,7 @@ box.innerHTML = '<div class="mode-desc ' + cls + '"><div class="mode-desc-title"
 function updateModeUI() {
 if ((state.gameMode === 'bandos' || state.gameMode === 'preguntas') && state.customOn) setCustomOn(false);
 const lblImp = $('lbl-impostors'); if (lblImp) lblImp.textContent = state.gameMode === 'bandos' ? 'Jugadores del bando B (los menos)' : state.gameMode === 'preguntas' ? 'Verdaderos (dicen la respuesta real)' : 'Impostores';
-updatePreguntasCfg();
+updatePreguntasCfg(); avisoImpostores();
 const n = state.numPlayers;
 const imp = state.numImpostors;
 const canMultiple = n >= 8;
@@ -706,11 +748,16 @@ $('btn-impostors-minus').addEventListener('click', () => { setImpostors(state.nu
 $('btn-impostors-plus').addEventListener('click', () => { setImpostors(state.numImpostors + 1); vibrate(10); });
 $('inp-impostors').addEventListener('change', e => { setImpostors(parseInt(e.target.value)); });
 $('inp-impostors').addEventListener('blur', e => { setImpostors(parseInt(e.target.value)); });
+const _interruptores = [];
+function pintarInterruptor(e, on) { e.classList.toggle('on', !!on); e.setAttribute('aria-checked', on ? 'true' : 'false'); }
 function bindSwitch(elId, key, onChange) {
-const el = $(elId);
+const el = $(elId), rot = el.parentNode.querySelector('.toggle-label');
+_interruptores.push([el, key]);
+accesible(el, 'switch'); if (rot) el.setAttribute('aria-label', rot.firstChild.textContent.trim());
+pintarInterruptor(el, state[key]);
 el.addEventListener('click', () => {
 state[key] = !state[key];
-el.classList.toggle('on', state[key]);
+pintarInterruptor(el, state[key]);
 if (state[key]) vibrate(15);
 if (onChange) onChange(state[key]);
 });
@@ -738,7 +785,7 @@ document.querySelectorAll('[data-hl]').forEach(b => b.addEventListener('click', 
 document.querySelectorAll('[data-hw]').forEach(b => b.addEventListener('click', () => { state.hintWho = b.dataset.hw; updateHintUI(); vibrate(10); }));
 bindSwitch('sw-images', 'imagesOn');
 bindSwitch('sw-vibrate', 'vibrateOn');
-try { if (localStorage.getItem('impostor.sound') === '0') { state.soundOn = false; $('sw-sound').classList.remove('on'); } } catch (e) { /* nada */ }
+try { if (localStorage.getItem('impostor.sound') === '0') state.soundOn = false; } catch (e) { /* nada */ }
 bindSwitch('sw-sound', 'soundOn', on => { try { localStorage.setItem('impostor.sound', on ? '1' : '0'); } catch (e) { /* nada */ } if (on) sfx('reveal'); });
 bindSwitch('sw-vote', 'voteOn');
 bindSwitch('sw-traitor', 'traitorOn');
@@ -757,11 +804,9 @@ document.querySelectorAll('[data-mw]').forEach(b => b.classList.toggle('selected
 }
 document.querySelectorAll('[data-mw]').forEach(b => b.addEventListener('click', () => { state.missionWho = b.dataset.mw; updateMissionUI(); vibrate(10); }));
 bindSwitch('sw-timer', 'timerOn', on => { $('timer-config').style.display = on ? 'block' : 'none'; });
-$('inp-timer').addEventListener('input', e => {
-let v = parseInt(e.target.value) || 10;
-if (v < 10) v = 10; if (v > 3600) v = 3600;
-state.timerSeconds = v;
-});
+const limitarSegundos = v => Math.max(10, Math.min(3600, parseInt(v) || 10));
+$('inp-timer').addEventListener('input', e => { state.timerSeconds = limitarSegundos(e.target.value); });
+$('inp-timer').addEventListener('change', e => { e.target.value = state.timerSeconds; });
 $('mode-details-toggle').addEventListener('click', () => {
 const wrap = $('mode-details-wrap');
 wrap.classList.toggle('mode-details-open');
@@ -774,7 +819,8 @@ section.classList.toggle('collapsible-open');
 vibrate(10);
 });
 function renderMultiWordBtns() {
-const max = state.numPlayers < 12 ? 2 : Math.min(5, 2 + Math.floor((state.numPlayers - 8) / 4));
+const max = maxPalabrasMultiple();
+if (state.multiWordCount > max) state.multiWordCount = max;
 const container = $('multi-word-btns');
 container.innerHTML = '';
 for (let i = 2; i <= max; i++) {
@@ -785,11 +831,11 @@ btn.addEventListener('click', () => {
 state.multiWordCount = i;
 container.querySelectorAll('.multi-word-btn').forEach(b => b.classList.remove('selected'));
 btn.classList.add('selected');
+updateImpostorCap();
 vibrate(10);
 });
 container.appendChild(btn);
 }
-if (state.multiWordCount > max) state.multiWordCount = max;
 }
 document.querySelectorAll('.mode-btn').forEach(btn => {
 btn.addEventListener('click', () => {
@@ -802,6 +848,14 @@ vibrate(15);
 });
 });
 updateModeUI();
+// Pone toda la pantalla de ajustes de acuerdo con `state` (tras recuperar ajustes guardados o los de una sala).
+function sincronizarAjustes() {
+_interruptores.forEach(([e, k]) => pintarInterruptor(e, state[k]));
+$('timer-config').style.display = state.timerOn ? 'block' : 'none'; $('inp-timer').value = state.timerSeconds;
+$('inp-impostors').value = state.numImpostors;
+$('btn-custom').classList.toggle('active', state.customOn); $('cat-collapsible').style.display = state.customOn ? 'none' : 'block';
+updateMissionUI(); updateQuickUI(); updateModeUI(); updateImpostorCap(); buildCatGrid(); updateAllBtn();
+}
 function isCatBlocked(cat) { return !!cat.blocked; }
 // Categorías que se ven en el selector: en Preguntas, solo las que tienen preguntas.
 const catVisible = cat => !esPreguntas() || catTienePreguntas(cat);
@@ -843,7 +897,7 @@ $('btn-all').classList.toggle('active', allSelected && !state.customOn);
 }
 $('btn-all').addEventListener('click', () => {
 if (state.customOn) {
-setCustomOn(false);
+catsAntes = []; setCustomOn(false);
 const nonBlocked = CATEGORIES.filter(cat => !isCatBlocked(cat));
 nonBlocked.forEach(cat => state.selectedCats.add(cat.id));
 document.querySelectorAll('.cat-btn').forEach(b => {
@@ -869,7 +923,10 @@ if (cat && !isCatBlocked(cat)) b.classList.add('selected');
 updateAllBtn();
 vibrate(20);
 });
+let catsAntes = []; // categorías que estaban elegidas al activar «Personalizada»: vuelven al desactivarla
 function setCustomOn(on) {
+if (on && !state.customOn) catsAntes = [...state.selectedCats];
+if (!on && state.customOn && !state.selectedCats.size) CATEGORIES.forEach(c => { if (catsAntes.includes(c.id)) state.selectedCats.add(c.id); });
 state.customOn = on;
 $('btn-custom').classList.toggle('active', on);
 if (on) {
@@ -881,6 +938,7 @@ state.alcaldePlayer = null;
 } else {
 $('cat-collapsible').style.display = 'block';
 state.alcaldePlayer = null;
+buildCatGrid(); updateAllBtn();
 }
 updateModeUI();
 }
@@ -920,6 +978,15 @@ if (typeof Online !== 'undefined' && Online.active) { Online.dealRound(); return
 goToTurn();
 return;
 }
+updateImpostorCap(); // en online pueden haberse ido jugadores desde que se eligió
+const pool = [];
+if (!state.customOn) { // se comprueba antes de sortear: un intento fallido no cuenta para el reparto de impostores
+if (state.selectedCats.size === 0) { err.textContent = 'Selecciona al menos una categoría.'; return; }
+CATEGORIES.forEach(cat => { if (state.selectedCats.has(cat.id)) cat.words.forEach(w => pool.push({ word: w, category: cat.name })); });
+if (pool.length === 0) { err.textContent = 'Las categorías seleccionadas no tienen palabras.'; return; }
+const minimo = { bandos: 2, escondite: 2, multiple: state.multiWordCount }[state.gameMode] || 1;
+if (new Set(pool.map(p => imgNorm(p.word))).size < minimo) { err.textContent = 'Hacen falta al menos ' + minimo + ' palabras distintas para este modo: marca más categorías.'; return; }
+}
 state.impostorSet = pickImpostors(state.numPlayers, state.numImpostors);
 const alcaldeAnfitrion = state.customOn && state.alcaldeMode === 'host' && typeof Online !== 'undefined' && Online.active && Online.isHost;
 if (alcaldeAnfitrion) sacarDeImpostores(state.impostorSet, Online.hostSeat(), state.numPlayers);
@@ -930,7 +997,6 @@ state.alcaldePlayer = alcaldeAnfitrion ? Online.hostSeat() : elegirAlcalde(nonIm
 asignarTraidor(); asignarMisiones();
 state.word = null; state.category = 'Personalizada';
 state.words = []; state.playerWordIdx = {}; state.esconditeKey = null;
-state.alcaldeWord = null;
 state.currentPlayer = 1; state.revealed = false;
 for (let i = 1; i <= state.numPlayers; i++) { if (state.impostorSet.has(i)) { state.firstImpostor = i; break; } }
 state.esconditeKeyWritten = false; state.decoyDone = {};
@@ -939,7 +1005,7 @@ if (typeof Online !== 'undefined' && Online.active) { Online.onAlcaldeChosen(); 
 const alcNom = playerNames[state.alcaldePlayer - 1] || ('Jugador ' + state.alcaldePlayer);
 $('alcalde-who-name').textContent = alcNom;
 const alcNumW = (state.gameMode === 'multiple') ? state.multiWordCount : 1;
-state.alcaldeNumWords = alcNumW;
+state.alcaldeNumWords = alcNumW; state.alcaldePista = null;
 $('inp-alcalde-numwords').value = alcNumW;
 const stepperWrap = $('inp-alcalde-numwords').closest('.alcalde-num-words');
 if (stepperWrap) stepperWrap.style.display = (state.gameMode === 'multiple') ? 'none' : 'block';
@@ -947,10 +1013,6 @@ buildAlcaldeWordsList();
 showScreen('screen-alcalde');
 return;
 }
-if (state.selectedCats.size === 0) { err.textContent = 'Selecciona al menos una categoría.'; return; }
-const pool = [];
-CATEGORIES.forEach(cat => { if (state.selectedCats.has(cat.id)) cat.words.forEach(w => pool.push({ word: w, category: cat.name })); });
-if (pool.length === 0) { err.textContent = 'Las categorías seleccionadas no tienen palabras.'; return; }
 if (state.gameMode === 'normal') {
 const chosen = pickBalancedWord(pool);
 if (!chosen) { err.textContent = 'No se pudo elegir una palabra.'; return; }
@@ -985,8 +1047,7 @@ const mismas = remainingPool.filter(w => w.category === mainWord.category), otra
 const preferidas = state.keyCat === 'misma' ? mismas : otras;
 const keyWord = fisherYates(preferidas.length ? preferidas : remainingPool)[0];
 state.word = mainWord.word; state.category = mainWord.category;
-state.esconditeKey = state.customOn ? null : keyWord.word;
-state.esconditeKeyWritten = !state.customOn; state.decoyDone = {};
+state.esconditeKey = keyWord.word;
 state.words = []; state.playerWordIdx = {};
 }
 asignarTraidor(); asignarMisiones();
@@ -1025,7 +1086,7 @@ wordInp.addEventListener('click', e => e.stopPropagation());
 wordRow.appendChild(wordLbl);
 wordRow.appendChild(wordInp);
 group.appendChild(wordRow);
-if (state.hintOn) {
+if (state.alcaldePista == null ? state.hintOn : state.alcaldePista) { // online, el Alcalde sigue lo que diga la sala, no sus ajustes
 const hintRow = document.createElement('div');
 hintRow.className = 'alcalde-field-row';
 hintRow.style.marginTop = '8px';
@@ -1088,7 +1149,6 @@ const shuffled = fisherYates(nonImpostors);
 state.playerWordIdx = {};
 shuffled.forEach((p, i) => { state.playerWordIdx[p] = i % words.length; });
 }
-state.alcaldeWord = words.join(' / ');
 for (let i = 1; i <= state.numPlayers; i++) {
 if (state.impostorSet.has(i)) { state.firstImpostor = i; break; }
 }
@@ -1439,8 +1499,12 @@ $('player-of').textContent = (esPreguntas() && state.currentPlayer === state.pre
 : `${pos} de ${state.numPlayers}`);
 $('reveal-card').classList.remove('revealed');
 state.revealed = false; $('reveal-shown').innerHTML = '';
-if (pos === state.numPlayers) state.allSeen = true;
-$('btn-go-game').style.display = (pos === state.numPlayers || state.allSeen) ? 'block' : 'none';
+const ultimo = pos === state.numPlayers;
+if (ultimo) state.allSeen = true;
+$('btn-go-game').style.display = state.allSeen ? 'block' : 'none';
+// En el último jugador lo principal ya es empezar; «Siguiente» queda como repaso.
+$('btn-go-game').className = ultimo ? 'btn-primary' : 'btn-secondary'; $('btn-next').className = ultimo ? 'btn-secondary' : 'btn-primary';
+$('btn-next').textContent = ultimo ? 'Repasar desde el primero' : 'Siguiente';
 const badge = $('mode-badge-turns');
 const modeNames = { normal: '🎭 Normal', multiple: '🔀 Múltiple', escondite: '🕵️ Escondite', bandos: '⚔️ Bandos', preguntas: '🎤 Preguntas' };
 const modeLbl = modeNames[state.gameMode] || '🎭 Normal';
@@ -1650,14 +1714,15 @@ renderTurn(); vibrate(20); sfx('pass');
 });
 $('btn-go-game').addEventListener('click', () => { vibrate(40); goToGame(); });
 $('btn-back-setup').addEventListener('click', () => { resetRound(); showScreen('screen-setup'); });
+// playerName es texto normal: aquí se escapa.
 function showStartingPlayerDialog(playerName) {
 const overlay = document.createElement('div');
-overlay.style.cssText = 'position:fixed;inset:0;z-index:1100;background:rgba(0,0,0,0.82);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:24px;animation:fadeIn .2s ease;';
+overlay.style.cssText = 'position:fixed;inset:0;z-index:1100;background:rgba(0,0,0,0.82);display:flex;align-items:center;justify-content:center;padding:24px;animation:fadeIn .2s ease;';
 overlay.innerHTML = `
 <div style="background:var(--bg-card);border-radius:22px;padding:36px 28px;text-align:center;max-width:320px;width:100%;border:1.5px solid var(--border-strong);box-shadow:0 24px 60px rgba(0,0,0,.6);">
   <div style="font-size:2.6rem;margin-bottom:14px;">🎲</div>
   <div style="font-size:.72rem;color:var(--text-faded);letter-spacing:.25em;text-transform:uppercase;margin-bottom:8px;">Comienza la partida</div>
-  <div style="font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:.08em;color:var(--accent);text-shadow:0 0 20px var(--accent-glow);margin-bottom:6px;">${playerName}</div>
+  <div style="font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:.08em;color:var(--accent);text-shadow:0 0 20px var(--accent-glow);margin-bottom:6px;">${escapeHtml(playerName)}</div>
   <div style="font-size:.88rem;color:var(--text-dim);margin-bottom:24px;">empieza el juego</div>
   <button onclick="this.closest('[data-dialog]').remove();vibrate(20);" style="width:100%;background:linear-gradient(135deg,var(--accent) 0%,#e0264a 100%);border:none;border-radius:14px;color:white;font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:.15em;padding:16px;cursor:pointer;box-shadow:0 6px 24px var(--accent-glow);">¡A jugar!</button>
 </div>`;
@@ -1695,14 +1760,14 @@ const startingName = playerNames[startingPlayer - 1] || ('Jugador ' + startingPl
 showStartingPlayerDialog(startingName);
 if (state.timerOn || state.quickOn) {
 $('timer-area').style.display = 'block'; $('no-timer-area').style.display = 'none';
-state.timerRemaining = state.quickOn ? state.quickSecs : state.timerSeconds; state.timerRunning = false;
+state.timerBase = state.timerRemaining = state.quickOn ? state.quickSecs : state.timerSeconds; state.timerRunning = false;
 if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval = null; }
 renderTimer(); $('btn-timer-start').textContent = 'Iniciar';
 if (state.quickOn) startTimer(); // modo rápido: el cronómetro arranca solo
 } else { $('timer-area').style.display = 'none'; $('no-timer-area').style.display = 'block'; }
 }
 // ---- Pista progresiva en el modo de un solo móvil: cada eliminación es una ronda; la pista se vuelve más fácil (difícil → media → fácil). ----
-function pistaProgresivaLocal() { return !!(pistaRealOn() && state.hintLevel === 'prog' && !state.customOn && state.gameMode !== 'bandos'); }
+function pistaProgresivaLocal() { return !!(pistaRealOn() && state.hintLevel === 'prog' && !state.customOn && state.gameMode !== 'bandos' && !esPreguntas()); }
 function actualizarBotonPista() {
 const b = $('btn-pista-ronda'); if (!b) return;
 b.style.display = pistaProgresivaLocal() ? 'block' : 'none';
@@ -1754,15 +1819,19 @@ else if (state.timerRemaining<=10) { el.classList.add('danger'); $('timer-label'
 else if (state.timerRemaining<=30) { el.classList.add('warning'); $('timer-label').textContent='Tiempo restante'; }
 else { $('timer-label').textContent = state.timerRunning ? 'Tiempo restante' : 'En pausa'; }
 }
+// El tiempo se calcula con la hora de fin, no restando segundos: con la pantalla bloqueada el navegador frena los temporizadores.
 function startTimer() {
 if (state.timerRunning || state.timerRemaining<=0) return;
-state.timerRunning=true; $('btn-timer-start').textContent='Pausar'; renderTimer();
-state.timerInterval = setInterval(()=>{
-state.timerRemaining--;
-if (state.timerRemaining<=10 && state.timerRemaining>0) { vibrate(40); sfx('tick'); }
-if (state.timerRemaining<=0) { sfx('alarm'); state.timerRemaining=0; clearInterval(state.timerInterval); state.timerInterval=null; state.timerRunning=false; $('btn-timer-start').textContent='Iniciar'; vibrate([200,100,200,100,400]); }
+state.timerRunning=true; state.timerEnd=Date.now()+state.timerRemaining*1000; $('btn-timer-start').textContent='Pausar'; renderTimer();
+state.timerInterval = setInterval(tickLocal, 250);
+}
+function tickLocal() {
+if (!state.timerRunning) return;
+const s = Math.max(0, Math.ceil((state.timerEnd - Date.now()) / 1000)); if (s === state.timerRemaining) return;
+state.timerRemaining = s;
+if (s<=10 && s>0) { vibrate(40); sfx('tick'); }
+if (s===0) { sfx('alarm'); clearInterval(state.timerInterval); state.timerInterval=null; state.timerRunning=false; $('btn-timer-start').textContent='Iniciar'; vibrate([200,100,200,100,400]); }
 renderTimer();
-},1000);
 }
 function pauseTimer() {
 state.timerRunning=false;
@@ -1770,25 +1839,33 @@ if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterv
 $('btn-timer-start').textContent='Iniciar'; renderTimer();
 }
 $('btn-timer-start').addEventListener('click', () => { if (state.timerRunning) pauseTimer(); else startTimer(); vibrate(15); });
-$('btn-timer-reset').addEventListener('click', () => { if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval=null; } state.timerRunning=false; state.timerRemaining=state.timerSeconds; $('btn-timer-start').textContent='Iniciar'; renderTimer(); vibrate(20); });
-$('btn-timer-change').addEventListener('click', () => { const v=parseInt($('inp-timer-change').value); if (!v||v<10) return; pauseTimer(); state.timerSeconds=v; state.timerRemaining=v; $('inp-timer').value=v; $('inp-timer-change').value=''; renderTimer(); vibrate(20); });
+$('btn-timer-reset').addEventListener('click', () => { if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval=null; } state.timerRunning=false; state.timerRemaining=state.timerBase||state.timerSeconds; $('btn-timer-start').textContent='Iniciar'; renderTimer(); vibrate(20); });
+$('btn-timer-change').addEventListener('click', () => {
+const inp = $('inp-timer-change'), v = parseInt(inp.value);
+if (!v || v < 10 || v > 3600) { $('timer-label').textContent = 'Escribe entre 10 y 3600 segundos'; inp.focus(); return; }
+pauseTimer(); state.timerBase = state.timerRemaining = v; if (!state.quickOn) { state.timerSeconds = v; $('inp-timer').value = v; } // en modo rápido solo cambia esta ronda
+inp.value = ''; renderTimer(); vibrate(20);
+});
 $('btn-end-game').addEventListener('click', () => { if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval=null; } state.timerRunning=false; resetRound(); showScreen('screen-setup'); vibrate(30); });
-$('btn-ver-resultados').addEventListener('click', () => { showResultsModal(); vibrate(15); });
+$('btn-ver-resultados').addEventListener('click', async () => {
+if (await preguntar('¿Ver los resultados?', 'La partida no ha terminado: se verán los roles y las palabras de todos.', 'Ver resultados')) { showResultsModal(); vibrate(15); }
+});
 $('btn-ver-resultados-victoria').addEventListener('click', () => { showResultsModal(); vibrate(15); });
+$('btn-otra-ronda').addEventListener('click', () => { // mismos jugadores y ajustes
+resetRound(); $('btn-start').click();
+if ($('screen-victoria').classList.contains('active')) showScreen('screen-setup'); // no se pudo empezar: el motivo está bajo «Comenzar»
+});
 $('btn-end-victoria').addEventListener('click', () => { resetRound(); showScreen('screen-setup'); vibrate(30); });
-function resetRound() { if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval=null; } state.timerRunning=false; state.timerRemaining=state.timerSeconds; state.word=null; state.category=null; state.impostorSet=new Set(); state.currentPlayer=0; state.revealed=false; state.words=[]; state.wordCategories=[]; state.playerWordIdx={}; state.esconditeKey=null; state.alcaldeWord=null; state.alcaldePlayer=null; state.alcaldeNumWords=1; state.alcaldeHints=[]; state.esconditeKeyWritten=false; state.firstImpostor=null; state.allSeen=false; state.eliminated=new Set(); resetWordHistory(); }
+function resetRound() { if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval=null; } state.timerRunning=false; state.timerRemaining=state.timerSeconds; state.word=null; state.category=null; state.impostorSet=new Set(); state.currentPlayer=0; state.revealed=false; state.words=[]; state.wordCategories=[]; state.playerWordIdx={}; state.esconditeKey=null; state.alcaldePlayer=null; state.alcaldeNumWords=1; state.alcaldeHints=[]; state.esconditeKeyWritten=false; state.firstImpostor=null; state.allSeen=false; state.eliminated=new Set(); }
 function getPlayerWord(playerNum) {
 if (esPreguntas()) return playerNum === state.preguntador ? '—' : (state.pregunta ? state.pregunta.r : '—');
 if (state.gameMode === 'bandos') return (state.impostorSet.has(playerNum) ? state.wordB : state.word || '—').replace(/\s*\(.*\)$/, '').trim();
-if (state.customOn || state.gameMode === 'normal' || state.gameMode === 'escondite') {
-return state.word ? state.word.replace(/\s*\(.*\)$/, '').trim() : '—';
-}
-if (state.gameMode === 'multiple') {
+if (state.words.length > 1) { // Múltiple, con categorías o con palabras del Alcalde
 const idx = state.playerWordIdx[playerNum];
 if (idx === undefined) return '—';
 return state.words[idx] ? state.words[idx].replace(/\s*\(.*\)$/, '').trim() : '—';
 }
-return '—';
+return state.word ? state.word.replace(/\s*\(.*\)$/, '').trim() : '—';
 }
 function buildGamePlayersList(containerId) {
 const container = $(containerId);
@@ -1810,9 +1887,9 @@ const tag = document.createElement('div'); tag.className = 'btn-ver-rol eliminat
 row.appendChild(tag); container.appendChild(row);
 continue;
 }
-if (esPreguntas() && containerId === 'victoria-players-list') { // al final se ven los roles, sin botones
+if (containerId === 'victoria-players-list') { // al final se ven los roles, sin botones
 row.appendChild(nameEl);
-const tag = document.createElement('div'); tag.className = 'btn-ver-rol eliminated'; tag.textContent = (state.impostorSet.has(i) ? '🃏 Farolero' : '✅ Verdadero') + (isElim ? ' ✕' : '');
+const tag = document.createElement('div'); tag.className = 'btn-ver-rol rol-tag'; const tx = textosRol(rolLocal(i)); tag.textContent = tx.icon + ' ' + tx.nombre + (isElim ? ' ✕' : '');
 row.appendChild(tag); container.appendChild(row);
 continue;
 }
@@ -1820,11 +1897,13 @@ const btn = document.createElement('button');
 btn.className = 'btn-ver-rol' + (isElim ? ' eliminated' : '');
 btn.textContent = isElim ? 'Eliminado' : (esPreguntas() ? (state.pregModo === 'B' ? '¿Es este?' : 'Eliminar') : 'Ver rol');
 btn.dataset.player = i;
-btn.addEventListener('click', e => {
+btn.addEventListener('click', async e => {
 e.stopPropagation();
-if (isElim || (esPreguntas() && $('screen-victoria').classList.contains('active'))) return;
-if (esPreguntas() && !confirm(state.pregModo === 'B' ? '¿' + name + ' es quien dice la verdad?' : '¿Eliminar a ' + name + '?')) return;
-showRolModal(i);
+if (isElim) return;
+const ok = esPreguntas()
+? await preguntar(state.pregModo === 'B' ? '¿' + name + ' dice la verdad?' : '¿Eliminar a ' + name + '?', state.pregModo === 'B' ? 'Solo hay una oportunidad.' : 'Si decía la verdad, el preguntador pierde.', state.pregModo === 'B' ? 'Sí, es este' : 'Eliminar')
+: await preguntar('¿Eliminar a ' + name + '?', 'Se verá su rol y quedará fuera de la partida.', 'Eliminar y ver su rol');
+if (ok && !state.eliminated.has(i) && $('screen-game').classList.contains('active')) showRolModal(i);
 });
 row.appendChild(nameEl);
 row.appendChild(btn);
@@ -1840,7 +1919,7 @@ const tx = textosRol(rolLocal(playerNum));
 const verdictClass = tx.cls, icon = tx.icon, verdict = tx.verdict, msg = tx.msg;
 overlay.innerHTML = `<div class="rol-card">
 <div class="rol-player-label">Jugador ${playerNum}</div>
-<div class="rol-player-name">${name}</div>
+<div class="rol-player-name">${escapeHtml(name)}</div>
 <div class="rol-icon">${icon}</div>
 <div class="rol-verdict ${verdictClass}">${verdict}</div>
 <div class="rol-sub">${msg}</div>
@@ -1919,9 +1998,9 @@ const word = isImp && state.gameMode !== 'bandos' && !esPreguntas()
 : getPlayerWord(i);
 const elimMark = isElim ? ' <span class="elim-mark">✕</span>' : '';
 rows += `<tr>
-<td>${name}${elimMark}</td>
+<td>${escapeHtml(name)}${elimMark}</td>
 <td class="${roleClass}">${roleName}</td>
-<td style="color:var(--text-faded);font-size:0.8rem;">${word}</td>
+<td style="color:var(--text-faded);font-size:0.8rem;">${escapeHtml(word)}</td>
 </tr>`;
 }
 overlay.innerHTML = `<div class="results-card">
@@ -1943,29 +2022,10 @@ document.body.appendChild(overlay);
 $('btn-open-archivo').addEventListener('click', () => { buildArchivoScreen(); showScreen('screen-archivo'); });
 $('btn-save-main').addEventListener('click', () => { saveWordsJson('save-feedback-main'); });
 $('btn-back-from-archivo').addEventListener('click', () => { showScreen('screen-setup'); });
-function parseWordDesc(raw) {
-const m = raw.match(/^(.*?)\s*\((.+)\)\s*$/);
-if (m) return { word: m[1].trim(), desc: m[2].trim() };
-return { word: raw.trim(), desc: '' };
-}
-function buildCrossMap() {
-const map = {}; // palabra_norm -> [catIdx, ...]
-CATEGORIES.forEach((cat, ci) => {
-cat.words.forEach(w => {
-const k = parseWordDesc(w).word.trim().toLowerCase();
-if (!map[k]) map[k] = [];
-if (!map[k].includes(ci)) map[k].push(ci);
-});
-});
-return map;
-}
 // La pantalla «Archivo de palabras» la pinta js/editor.js (editar, mover, imágenes, deshacer…).
 function buildArchivoScreen() { if (typeof Editor !== 'undefined') Editor.render(); }
-// ===== Lista de palabras: formato JSON (bloque #palabras-json de index.html) =====
-const WORDS_LIMITS = { maxFileBytes: 2 * 1024 * 1024, maxCats: 300, maxWordsPerCat: 5000, maxNameLen: 80, maxWordLen: 200, maxHintLen: 120 };
-function escapeHtml(s) {
-return String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-}
+// ===== Lista de palabras (la de serie está en js/palabras.js; las guardadas y compartidas usan el mismo formato en JSON) =====
+const WORDS_LIMITS = { maxFileBytes: 8 * 1024 * 1024, maxCats: 300, maxWordsPerCat: 5000, maxNameLen: 80, maxWordLen: 200, maxHintLen: 120 };
 // Valida la estructura y devuelve { categories, dupCount, dupInfo }. Lanza Error con mensaje en español.
 // opts.dedupe: true = eliminar repetidas dentro de cada categoría (carga de archivo); false = dejarlas (lista de serie).
 function parseWordsData(obj, opts) {
@@ -2061,19 +2121,20 @@ out.push(o);
 });
 return out;
 }
-// Preguntas de serie por id de categoría (para completar listas guardadas antes de que existieran o recibidas por QR).
-function preguntasDeSerie() {
-const out = {};
-try { const el = document.getElementById('palabras-json'); if (el) parseWordsData(JSON.parse(el.textContent), { dedupe: false }).categories.forEach(c => { if (c.preguntas.length) out[c.id] = c.preguntas; }); } catch (e) { /* sin lista de serie */ }
-return out;
+// Lista de serie ya analizada, por id de categoría. Se analiza una sola vez (son 1,6 MB): no modificar lo que devuelve.
+let _serie = null;
+function categoriasDeSerie() {
+if (!_serie) { try { _serie = parseWordsData(window.PALABRAS_SERIE, { dedupe: false }).categories; } catch (e) { _serie = []; /* sin lista de serie */ } }
+return _serie;
 }
+const serieDe = id => categoriasDeSerie().find(c => c.id === id);
+const preguntasDeSerie = id => { const c = serieDe(id); return c ? c.preguntas : []; };
 function completarPreguntasDeSerie(cats) {
-const serie = preguntasDeSerie();
-cats.forEach(c => { if (!c.pqDef && (!c.preguntas || !c.preguntas.length) && serie[c.id]) c.preguntas = serie[c.id].map(q => Object.assign({}, q)); });
+cats.forEach(c => { if (!c.pqDef && (!c.preguntas || !c.preguntas.length) && preguntasDeSerie(c.id).length) c.preguntas = preguntasDeSerie(c.id).map(q => Object.assign({}, q)); });
 }
 // Preguntas «propias» de una categoría (las que no están, idénticas, en la de serie): son las que viajan por QR.
 function preguntasPropias(cat) {
-const serie = new Set((preguntasDeSerie()[cat.id] || []).map(q => JSON.stringify([q.p, q.r, q.n])));
+const serie = new Set(preguntasDeSerie(cat.id).map(q => JSON.stringify([q.p, q.r, q.n])));
 return (cat.preguntas || []).filter(q => !serie.has(JSON.stringify([q.p, q.r, q.n])));
 }
 // Clave de la palabra de la lista a la que pertenece una pregunta: la enlazada («w») o, si no, la que coincide con la respuesta.
@@ -2082,17 +2143,9 @@ const claves = new Set(cat.words.map(pistaClave));
 if (q.w && claves.has(q.w)) return q.w;
 const k = pistaClave(q.r); return claves.has(k) ? k : null;
 }
-// Pistas de la lista de serie por id de categoría (para compartir solo lo que el usuario ha cambiado o añadido).
-let _pistasSerie = null;
-function pistasDeSerie() {
-if (_pistasSerie) return _pistasSerie;
-_pistasSerie = {};
-try { const el = document.getElementById('palabras-json'); if (el) parseWordsData(JSON.parse(el.textContent), { dedupe: false }).categories.forEach(c => { _pistasSerie[c.id] = c.pistas || {}; }); } catch (e) { /* sin lista de serie */ }
-return _pistasSerie;
-}
 // Pistas «propias» de una categoría: las que no están, idénticas, en la lista de serie.
 function pistasPropias(cat) {
-const serie = pistasDeSerie()[cat.id] || {}, o = {};
+const sc = serieDe(cat.id), serie = (sc && sc.pistas) || {}, o = {};
 Object.keys(cat.pistas || {}).forEach(k => { if (!tiene(serie, k) || JSON.stringify(serie[k]) !== JSON.stringify(cat.pistas[k])) o[k] = cat.pistas[k]; });
 return o;
 }
@@ -2103,7 +2156,7 @@ CATEGORIES.forEach(cat => { if (!isCatBlocked(cat)) state.selectedCats.add(cat.i
 buildCatGrid();
 updateAllBtn();
 }
-// Exporta la lista actual como palabras.json (mismo formato que el bloque de index.html)
+// Exporta la lista actual como palabras.json (mismo formato que js/palabras.js)
 function buildWordsJson() {
 const lines = ['{', '  "version": 3,', '  "categorias": ['];
 CATEGORIES.forEach((cat, i) => {
@@ -2178,7 +2231,7 @@ completarPreguntasDeSerie(result.categories); // un JSON sin "preguntas" (anteri
 applyCategories(result.categories);
 if (typeof Misiones !== 'undefined' && result.misiones) Misiones.set(result.misiones);
 if (typeof Editor !== "undefined") Editor.guardar();
-buildArchivoScreen(new Set());
+buildArchivoScreen();
 const nWords = result.categories.reduce((a, c) => a + c.words.length, 0);
 let msg = '✓ Lista cargada — ' + result.categories.length + ' categorías, ' + nWords + ' palabras (solo en este dispositivo)';
 if (result.dupCount > 0) {
@@ -2192,7 +2245,7 @@ $('inp-load-file').addEventListener('change', (e) => {
 const file = e.target.files && e.target.files[0];
 if (!file) return;
 if (file.size > WORDS_LIMITS.maxFileBytes) {
-showLoadFeedback('No se cargó: el archivo es demasiado grande (máximo 2 MB).', 'error');
+showLoadFeedback('No se cargó: el archivo es demasiado grande (máximo 8 MB).', 'error');
 e.target.value = '';
 return;
 }
@@ -2213,28 +2266,26 @@ if (footer.classList.contains('visible') && !footer.contains(e.target) && e.targ
 footer.classList.remove('visible');
 }
 });
-// La lista de serie vive en el bloque <script id="palabras-json" type="application/json"> de index.html.
-// Se lee con JSON.parse(textContent): sin fetch ni archivos externos, así funciona también con doble clic (file://).
+// La lista de serie vive en js/palabras.js, que se carga como un <script> normal: así funciona también con doble clic (file://).
 function loadSeedWords() {
-const el = document.getElementById('palabras-json');
 let ok = false;
 try {
-if (!el) throw new Error('no se encontró el bloque "palabras-json" en index.html.');
-const res = parseWordsData(JSON.parse(el.textContent), { dedupe: false });
+if (!window.PALABRAS_SERIE) throw new Error('el archivo no se ha cargado o tiene una coma o comilla mal puesta.');
+const res = parseWordsData(window.PALABRAS_SERIE, { dedupe: false });
 applyCategories(res.categories);
 if (typeof Misiones !== 'undefined') Misiones.set(res.misiones || null);
 ok = true;
-if (res.dupCount > 0) console.warn('Palabras repetidas en la lista de serie (revisa index.html):', res.dupInfo);
+if (res.dupCount > 0) console.warn('Palabras repetidas en la lista de serie (revisa js/palabras.js):', res.dupInfo);
 } catch (err) {
 console.error('Lista de palabras de serie no válida:', err);
-alert('No se pudo leer la lista de palabras de index.html (bloque palabras-json): ' + err.message);
+alert('No se pudo leer la lista de palabras de js/palabras.js: ' + err.message);
 }
 return ok;
 }
 loadSeedWords();
 $('btn-restore-seed').addEventListener('click', () => {
-if (!confirm('¿Restaurar la lista de serie? Se perderán los cambios hechos o cargados en esta sesión.')) return;
-if (loadSeedWords()) { if (typeof Editor !== "undefined") Editor.olvidar(); const eb = $('archivo-lista-estado'); if (eb) eb.textContent = ''; buildArchivoScreen(new Set()); showLoadFeedback('✓ Lista de serie restaurada', 'ok'); vibrate(30); }
+if (!confirm('¿Restaurar la lista de serie? Se perderán los cambios que hayas hecho o cargado en este navegador.')) return;
+if (loadSeedWords()) { if (typeof Editor !== "undefined") Editor.olvidar(); const eb = $('archivo-lista-estado'); if (eb) eb.textContent = ''; buildArchivoScreen(); showLoadFeedback('✓ Lista de serie restaurada', 'ok'); vibrate(30); }
 });
 
 // ===== Pantalla de inicio: un solo móvil u online =====
@@ -2276,3 +2327,6 @@ document.querySelectorAll('[data-pt]').forEach(b => b.addEventListener('click', 
 document.querySelectorAll('[data-pn]').forEach(b => b.addEventListener('click', () => { state.pregNivel = b.dataset.pn; updatePreguntasCfg(); vibrate(10); }));
 document.querySelectorAll('[data-kc]').forEach(b => b.addEventListener('click', () => { state.keyCat = b.dataset.kc; updateEscCfg(); vibrate(10); }));
 $('alc-rot').addEventListener('click', () => { state.alcaldeMode = 'rotate'; updateModeUI(); vibrate(10); });
+
+// Lo que se toca y no es un botón también funciona con teclado y lector de pantalla.
+['reveal-card', 'on-reveal-card', 'names-collapsible-header', 'cat-collapsible-header', 'opts-header'].forEach(id => accesible($(id)));

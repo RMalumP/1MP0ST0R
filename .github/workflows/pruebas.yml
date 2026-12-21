@@ -1,0 +1,20 @@
+name: Pruebas
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/pruebas.js
+      - name: Las preguntas de origen coinciden con la lista
+        run: python3 tools/importar-preguntas.py datos/preguntas/*.json --solo-comprobar

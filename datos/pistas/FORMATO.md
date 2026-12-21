@@ -27,9 +27,9 @@ Transformar cada palabra del archivo `words.json` en un objeto con:
 
 ## Cómo se incorporan al juego (para quien mantiene el repositorio)
 
-1. Guarda el JSON de la categoría en `datos/pistas/<ID>.json` (el `id` debe ser el de la categoría en `index.html`, p. ej. `PAISES`).
+1. Guarda el JSON de la categoría en `datos/pistas/<ID>.json` (el `id` debe ser el de la categoría en `js/palabras.js`, p. ej. `PAISES`).
 2. Comprueba sin escribir nada: `python3 tools/importar-pistas.py datos/pistas/<ID>.json --solo-comprobar`
-3. Escribe las pistas en `index.html`: `python3 tools/importar-pistas.py datos/pistas/<ID>.json`
+3. Escribe las pistas en `js/palabras.js`: `python3 tools/importar-pistas.py datos/pistas/<ID>.json`
    (repetible; la palabra de la lista no se toca, así que lo que va entre paréntesis se conserva).
 
 Reglas que comprueba la herramienta: exactamente 3 pistas con texto, máximo 120 caracteres cada una, la palabra debe existir en la categoría
@@ -37,4 +37,4 @@ Reglas que comprueba la herramienta: exactamente 3 pistas con texto, máximo 120
 Cuidado con la exactitud: las pistas deben ser ciertas (se revisaron a mano las de PAISES) y la difícil debe ser más críptica que la media.
 
 Orden de las pistas: `hints[0]` = fácil (la más reveladora, normalmente la capital/definición), `hints[1]` = media, `hints[2]` = difícil (la más críptica).
-En `index.html` quedan en el mapa `"pistas"` de cada categoría: `"afganistan": ["fácil", "media", "difícil"]`.
+En `js/palabras.js` quedan en el mapa `"pistas"` de cada categoría: `"afganistan": ["fácil", "media", "difícil"]`.

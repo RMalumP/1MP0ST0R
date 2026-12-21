@@ -10,10 +10,14 @@ Sin npm, sin bundler, sin backend propio. Todo el interfaz y los mensajes están
 ## Estructura
 
 ```
-index.html                  Interfaz + lista de palabras de serie (bloque <script id="palabras-json">)
+index.html                  Interfaz
+js/palabras.js              Lista de palabras de serie, con sus pistas y preguntas (aquí se cambian las palabras)
+js/serie-anterior.js        Generado: para quien tenía la lista guardada con la versión anterior (se usa una sola vez)
 css/styles.css              Estilos
 js/script.js                Lógica del juego (modo local), lista de palabras, Guardar/Cargar JSON, imágenes (Wikipedia, Commons y, como último recurso, Openverse)
-js/editor.js             Editor de palabras (renombrar, editar palabra y descripción, imágenes, mover, deshacer, guardado en el navegador)
+js/editor.js                Editor de palabras (renombrar, editar palabra y descripción, imágenes, mover, deshacer, guardado en el navegador)
+js/ajustes.js               Recuerda nombres, ajustes y categorías entre partidas (modo local)
+fonts/                      Tipografías Bebas Neue y Outfit (licencia OFL)
 js/online.js                Modo online: sala, lobby, reparto de roles, eliminaciones, cronómetro, expulsar jugadores
 js/transport.js             Fachada de transporte: elige Firebase o PeerJS automáticamente
 js/transport-firebase.js    Transporte principal (Firebase Realtime Database + Auth anónima). Aquí va firebaseConfig
@@ -24,7 +28,8 @@ firebase/database.rules.json  Reglas de seguridad de Realtime Database (se pegan
 cloudflare/worker.js        Worker de Cloudflare que reparte las credenciales TURN sin ponerlas en el repo
 docs/GUIA.md                Guía paso a paso de toda la configuración (para no programadores)
 docs/PRUEBAS.md             Lista de pruebas con 2–3 móviles + limitaciones conocidas
-datos/pistas/, tools/        Pistas por niveles (JSON de origen) y herramienta para importarlas a index.html
+datos/, tools/              Pistas y preguntas (JSON de origen) y herramientas para importarlas a js/palabras.js
+tests/                      Pruebas automáticas (node tests/pruebas.js); se ejecutan solas en GitHub al subir cambios
 docs/prompt-original.md     Prompt original del proyecto y resumen de lo hecho en cada fase
 ```
 
@@ -37,16 +42,15 @@ Detalle completo en [`docs/GUIA.md`](docs/GUIA.md).
 3. Autorizar el dominio `rmalump.github.io` en Firebase → Authentication → Settings.
 4. (Respaldo PeerJS) Cuenta gratuita de Metered + Worker de Cloudflare con `cloudflare/worker.js`.
 5. Pegar la URL del Worker en `TURN_PROXY_URL` de `js/transport-peer.js`.
-6. Activar GitHub Pages (rama `main`, carpeta `/ (root)`) y probar con 2–3 móviles.
+6. Activar GitHub Pages (rama `modalidades`, carpeta `/ (root)`) y probar con 2–3 móviles.
 
 Sin los pasos 4–5 el juego funciona igualmente con Firebase; sin 1–3 solo funcionará el respaldo PeerJS (solo STUN) y el modo local.
 
 ## Cómo cambiar las palabras
 
-Desde el móvil: «Archivo de palabras» (un único editor: renombrar, editar palabra y descripción, imagen por palabra o categoría, mover entre categorías, quitar repetidas, ordenar, buscar y deshacer). Los cambios se guardan en el navegador de ese dispositivo.
+Desde el móvil: «Archivo de palabras» (un único editor: renombrar, editar palabra y descripción, imagen por palabra o categoría, mover entre categorías, quitar repetidas, ordenar, buscar y deshacer). Se guardan en el navegador de ese dispositivo **solo los cambios**: si la lista de serie mejora, las novedades te llegan y tus cambios siguen ahí. «＋ Añadir las palabras de serie que no tienes» recupera lo que falte.
 
-
-Se editan en el bloque `palabras-json` de `index.html`. Cada categoría tiene `id`, `nombre`, `bloqueada` (desmarcada por defecto), `sinImagenes` y `palabras` (admiten descripción entre paréntesis: `"Mercurio (planeta)"`).
+La lista de serie se edita en `js/palabras.js`. Cada categoría tiene `id`, `nombre`, `bloqueada` (desmarcada por defecto), `sinImagenes` y `palabras` (admiten descripción entre paréntesis: `"Mercurio (planeta)"`).
 Las **misiones** se editan en la pestaña «📋 Misiones» del editor y se guardan en un bloque opcional `"misiones": { "palabras": [...], "acciones": [...], "impostor": [...], "civil": [...] }` del mismo JSON.
 Opcional por categoría: `"imagen": "Archivo.jpg"` (imagen de Wikimedia Commons para todas las palabras) o `"imagenes": { "pizza": "Pizza.jpg" }` (por palabra; la clave va en minúsculas y sin acentos). Si existe, se usa siempre y no se busca en Wikipedia.
 En la partida, tocar la foto enseña otra de la misma palabra y mantenerla pulsada la amplía hasta que se suelta.
@@ -89,7 +93,7 @@ En secreto, uno (o los que elijas con el contador «Verdaderos») dice la respue
 - **Online**: el preguntador elimina o señala desde su móvil (o el anfitrión con «Eliminar»). No se combina con Personalizada, Traidor, misiones ni pistas.
 - **Imágenes**: si están activadas, los que ven la respuesta (verdaderos y faroleros) ven también su foto, con las mismas limitaciones que el modo normal (interruptor «Imágenes», categorías sin imágenes, filtro de contenido); el preguntador nunca la ve.
 
-Las preguntas van en el campo `"preguntas"` de cada categoría del bloque `palabras-json` (cerca de 1.500 de serie en 38 categorías; las respuestas son palabras de la lista).
+Las preguntas van en el campo `"preguntas"` de cada categoría de `js/palabras.js` (cerca de 1.500 de serie en 38 categorías; las respuestas son palabras de la lista).
 Se añaden desde `datos/preguntas/<ID>.json` con `python3 tools/importar-preguntas.py datos/preguntas/*.json` (primero con `--solo-comprobar`; detalle en `datos/preguntas/FORMATO.md`).
 **Editor**: Editar listas → pestaña «🎤 Preguntas». Cada palabra puede tener **hasta tres preguntas, una por nivel** (las píldoras F · M · D indican cuáles tiene); también hay preguntas «sueltas» cuya respuesta no es una palabra de la lista. Al renombrar o mover una palabra, sus preguntas la acompañan.
 Guardar/Cargar las conserva; por QR solo viajan las preguntas propias (las de serie se completan al recibir una categoría). Las listas guardadas en el navegador antes de existir las preguntas las reciben al cargarse.
@@ -98,12 +102,13 @@ Guardar/Cargar las conserva; por QR solo viajan las preguntas propias (las de se
 
 - La sala se identifica por SHA-256(nombre + contraseña): no hay listado de salas y la contraseña nunca se guarda ni se envía.
 - El anfitrión reparte los roles; cada móvil recibe solo su tarjeta ya resuelta.
-- Un móvil puede servir para **dos jugadores** (el anfitrión pulsa «👥 +1»); ese móvil alterna las tarjetas con un botón «Pasar». El anfitrión también puede cambiar nombres (✏️).
+- Un móvil puede servir para **dos jugadores** (el anfitrión pulsa «⋯» junto al jugador → «👥 Añadir jugador»); ese móvil alterna las tarjetas con un botón «Pasar». En el mismo menú «⋯» se cambian los nombres, el orden y se expulsa a alguien.
 - **Relevo de anfitrión** (Firebase): si el anfitrión desaparece, pasa automáticamente al siguiente jugador de la lista. El anfitrión aguanta 10 minutos en segundo plano (pantalla bloqueada) antes del relevo; los jugadores sin conexión del lobby se quitan solos a los 10 minutos.
 - **Votación integrada** (opcional), **palabras propuestas** por los jugadores, **resumen final** para todos, hasta 2 invitados por móvil y orden de jugadores editable.
 - **Ronda rápida**, **historial de rondas** y **pista** con tres tipos (categoría, inicial y letras, descripción) y, nuevo, **💡 Pistas reales por niveles** (fácil, media, difícil o progresiva por ronda; ver «Pistas por niveles»).
 - **Escondite configurable**: los impostores pueden conocer o no la palabra de la gente, y su palabra común puede ser de la misma categoría o de otra.
 - **Más modalidades** (todas opcionales): modo **Bandos**, modo **🎤 Preguntas**, **Traidor**, **Misiones secretas**, **Pista escalonada**, **Modo rápido**, Alcalde **sin repetir** con desempate por voto de gracia, **estadísticas** y **lista de palabras por QR** (con lector de cámara).
 - **Compartir sala** con un enlace o **código QR**; **sonidos** (se pueden apagar en Opciones); app **instalable** y modo local **sin conexión**.
+- **Si el anfitrión recarga** la página en plena ronda, la partida sigue igual: ajustes, roles, votos ya recibidos y clave de Escondite se guardan en su móvil hasta que acaba la ronda.
 - El anfitrión puede **expulsar** a un jugador desde el panel de la sala (en el lobby).
 - Si Firebase no responde en ~5 s, el anfitrión crea la sala por PeerJS (su móvil hace de servidor: no debe cerrar ni recargar la pestaña).

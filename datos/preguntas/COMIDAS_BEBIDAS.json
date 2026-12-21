@@ -2,7 +2,7 @@
   "id": "COMIDAS_BEBIDAS",
   "preguntas": [
     {
-      "pregunta": "¿Qué pequeños pimientos verdes, fritos y con sal gruesa, llevan el nombre de un municipio coruñés?",
+      "pregunta": "¿Qué tapa verde, frita y con sal gruesa, lleva el nombre de un municipio coruñés?",
       "respuesta": "Pimientos del padrón",
       "nivel": "facil",
       "nota": "Refrán popular: unos pican y otros no."
@@ -152,7 +152,7 @@
       "nota": "Se come con la mano; la injera recoge los guisos."
     },
     {
-      "pregunta": "¿Qué pimientos verdes gallegos llegaron, según la tradición, desde México de la mano de frailes franciscanos del convento de Herbón?",
+      "pregunta": "¿Qué verdura gallega llegó, según la tradición, desde México de la mano de frailes franciscanos del convento de Herbón?",
       "respuesta": "Pimientos del padrón",
       "nivel": "medio",
       "nota": "Tradición ligada al convento franciscano de Herbón (Padrón)."
