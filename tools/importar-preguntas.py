@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Importa las preguntas de la modalidad «Preguntas» al bloque <script id="palabras-json"> de index.html.
+"""Importa las preguntas de la modalidad «Preguntas» al archivo js/palabras.js.
 
 Uso:
-    python3 tools/importar-preguntas.py datos/preguntas/*.json [--html index.html] [--solo-comprobar]
+    python3 tools/importar-preguntas.py datos/preguntas/*.json [--lista js/palabras.js] [--solo-comprobar]
 
 Formato de entrada (ver datos/preguntas/FORMATO.md):
     { "id": "ANIMALES",
       "preguntas": [ { "pregunta": "¿…?", "respuesta": "…", "nivel": "facil|medio|dificil", "nota": "opcional" } ] }
 
 Comprueba que:
-  - la categoría existe en index.html;
+  - la categoría existe en js/palabras.js;
   - hay texto de pregunta y de respuesta (y no son demasiado largos);
   - el nivel es válido;
   - no hay preguntas repetidas (en todos los archivos) ni dos preguntas con la misma respuesta y el mismo nivel en una categoría
@@ -19,6 +19,7 @@ Si no hay errores, escribe/reemplaza el campo "preguntas" de cada categoría (re
 Si la respuesta coincide con una palabra de la categoría, la enlaza (campo "w").
 """
 import argparse, json, re, sys, unicodedata
+import lista
 
 MAX_PREGUNTA = 200
 MAX_RESPUESTA = 60
@@ -77,16 +78,11 @@ def enlazar(kr, claves, palabra=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('archivos', nargs='+')
-    ap.add_argument('--html', default='index.html')
+    ap.add_argument('--lista', default='js/palabras.js')
     ap.add_argument('--solo-comprobar', action='store_true')
     a = ap.parse_args()
 
-    html = open(a.html, encoding='utf-8', newline='').read()
-    m = re.search(r'(<script id="palabras-json" type="application/json">\n)(.*?)(\n</script>)', html, re.S)
-    if not m:
-        sys.exit('No encuentro el bloque palabras-json en ' + a.html)
-    bloque = m.group(2)
-    datos = json.loads(bloque)
+    cabecera, datos = lista.leer(a.lista)
     errores = 0
     vistas_global = {}
     totales = {'f': 0, 'm': 0, 'd': 0}
@@ -101,7 +97,7 @@ def main():
         cid = src.get('id')
         cat = next((c for c in datos['categorias'] if c['id'] == cid), None)
         if not cat:
-            print('✗ %s: la categoría "%s" no existe en %s' % (ruta, cid, a.html)); errores += 1; continue
+            print('✗ %s: la categoría "%s" no existe en %s' % (ruta, cid, a.lista)); errores += 1; continue
         # Una categoría puede repartirse en varios archivos (ANIMALES.json, ANIMALES__t3.json…): se suman en orden.
         claves = {}
         for w in cat['palabras']:
@@ -155,29 +151,17 @@ def main():
     if errores:
         sys.exit('Hay %d errores: no se ha escrito nada.' % errores)
 
-    # --- escritura textual (no se reformatea el resto del bloque) ---
     for cid, salida in por_cat.items():
-        i_id = bloque.index('"id": ' + json.dumps(cid, ensure_ascii=False))
-        i_pal = bloque.index('      "palabras": [', i_id)
-        tramo = bloque[i_id:i_pal]
-        i_ant = tramo.find('      "preguntas": [')
-        if i_ant >= 0:
-            i_fin = tramo.index('\n      ],\n', i_ant) + len('\n      ],\n')
-            bloque = bloque[:i_id + i_ant] + bloque[i_id + i_fin:]
-            i_pal = bloque.index('      "palabras": [', i_id)
-        if not salida:
-            continue
-        lineas = ['      "preguntas": [']
-        for n, e in enumerate(salida):
-            lineas.append('        %s%s' % (json.dumps(e, ensure_ascii=False), ',' if n < len(salida) - 1 else ''))
-        lineas.append('      ],')
-        bloque = bloque[:i_pal] + '\n'.join(lineas) + '\n' + bloque[i_pal:]
+        cat = next(c for c in datos['categorias'] if c['id'] == cid)
+        if salida:
+            cat['preguntas'] = salida
+        else:
+            cat.pop('preguntas', None)
 
-    json.loads(bloque)  # el bloque sigue siendo JSON válido
     if a.solo_comprobar:
         print('Comprobación correcta (no se ha escrito nada).'); return
-    open(a.html, 'w', encoding='utf-8', newline='').write(html[:m.start(2)] + bloque + html[m.end(2):])
-    print('✓ Escrito en', a.html)
+    lista.escribir(a.lista, cabecera, datos)
+    print('✓ Escrito en', a.lista)
 
 
 if __name__ == '__main__':

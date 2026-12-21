@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Importa pistas por niveles al bloque <script id="palabras-json"> de index.html.
+"""Importa pistas por niveles al archivo js/palabras.js.
 
 Uso:
-    python3 tools/importar-pistas.py datos/pistas/PAISES.json [otro.json ...] [--html index.html] [--solo-comprobar]
+    python3 tools/importar-pistas.py datos/pistas/PAISES.json [otro.json ...] [--lista js/palabras.js] [--solo-comprobar]
 
 Formato de entrada (ver datos/pistas/FORMATO.md):
     { "id": "PAISES", "name": "PAISES",
       "words": [ { "word": "Afganistán", "hints": ["fácil", "media", "difícil"] } ] }
 
 Qué hace por cada archivo:
-  - busca la categoría por "id" en index.html;
+  - busca la categoría por "id" en js/palabras.js;
   - empareja cada palabra con la de la lista ignorando mayúsculas, acentos y lo que va entre paréntesis
     (la palabra de la lista NO se toca: «Birmania (Myanmar)» sigue igual);
   - escribe/reemplaza el mapa "pistas" de esa categoría (repetible: se puede volver a ejecutar);
@@ -17,6 +17,7 @@ Qué hace por cada archivo:
 No se modifica ninguna otra parte del archivo.
 """
 import argparse, json, re, sys, unicodedata
+import lista
 
 MAX_LEN = 120
 
@@ -56,17 +57,12 @@ def raices(palabra):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('archivos', nargs='+')
-    ap.add_argument('--html', default='index.html')
+    ap.add_argument('--lista', default='js/palabras.js')
     ap.add_argument('--solo-comprobar', action='store_true')
     ap.add_argument('--permitir', action='store_true', help='no tratar como error las pistas 2 y 3 que contienen el nombre de la palabra')
     a = ap.parse_args()
 
-    html = open(a.html, encoding='utf-8', newline='').read()
-    m = re.search(r'(<script id="palabras-json" type="application/json">\n)(.*?)(\n</script>)', html, re.S)
-    if not m:
-        sys.exit('No encuentro el bloque palabras-json en ' + a.html)
-    bloque = m.group(2)
-    datos = json.loads(bloque)
+    cabecera, datos = lista.leer(a.lista)
     errores = 0
 
     for ruta in a.archivos:
@@ -74,7 +70,7 @@ def main():
         cid = src.get('id')
         cat = next((c for c in datos['categorias'] if c['id'] == cid), None)
         if not cat:
-            print('✗ %s: la categoría "%s" no existe en %s' % (ruta, cid, a.html)); errores += 1; continue
+            print('✗ %s: la categoría "%s" no existe en %s' % (ruta, cid, a.lista)); errores += 1; continue
         claves = {}
         for w in cat['palabras']:
             claves.setdefault(pista_clave(w), w)
@@ -104,26 +100,14 @@ def main():
         for x in avisos: print('  ⚠', x)
         if sin: print('  · sin pista (%d): %s%s' % (len(sin), ', '.join(sin[:8]), ' …' if len(sin) > 8 else ''))
 
-        # --- escritura textual (no se reformatea el resto del bloque) ---
-        i_id = bloque.index('"id": ' + json.dumps(cid, ensure_ascii=False))
-        i_pal = bloque.index('      "palabras": [', i_id)
-        i_ant = bloque.find('      "pistas": {', i_id)
-        ini = i_ant if 0 <= i_ant < i_pal else i_pal
-        lineas = ['      "pistas": {']
-        ks = list(pistas)
-        for n, k in enumerate(ks):
-            lineas.append('        %s: %s%s' % (json.dumps(k, ensure_ascii=False), json.dumps(pistas[k], ensure_ascii=False), ',' if n < len(ks) - 1 else ''))
-        lineas.append('      },')
-        bloque = bloque[:ini] + '\n'.join(lineas) + '\n' + bloque[i_pal:]
+        cat['pistas'] = pistas
 
     if errores:
         sys.exit('Hay errores: no se ha escrito nada.')
-    json.loads(bloque)  # el bloque sigue siendo JSON válido
     if a.solo_comprobar:
         print('Comprobación correcta (no se ha escrito nada).'); return
-    bloque = re.sub(r'"version": \d+', '"version": 3', bloque, count=1)
-    open(a.html, 'w', encoding='utf-8', newline='').write(html[:m.start(2)] + bloque + html[m.end(2):])
-    print('✓ Escrito en', a.html)
+    lista.escribir(a.lista, cabecera, datos)
+    print('✓ Escrito en', a.lista)
 
 
 if __name__ == '__main__':

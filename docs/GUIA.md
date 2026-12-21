@@ -75,7 +75,7 @@ Edítalos en GitHub: abre el archivo → lápiz ✏️ → pega → **Commit cha
 ## 7. GitHub Pages
 
 1. Sube los archivos **respetando carpetas** (`css/`, `js/`, `firebase/`, `cloudflare/`, `docs/`) a la raíz del repositorio: **Add file → Upload files** o edita con el lápiz ✏️ → **Commit changes**.
-2. **Settings → Pages** → *Build and deployment* → **Source: Deploy from a branch** → rama `main`, carpeta **`/ (root)`** → **Save**.
+2. **Settings → Pages** → *Build and deployment* → **Source: Deploy from a branch** → rama `modalidades`, carpeta **`/ (root)`** → **Save**.
 3. Espera 1–3 minutos y abre `https://rmalump.github.io/NOMBRE-DEL-REPOSITORIO/`. Si ves una versión vieja, recarga forzando (Ctrl+F5 / en el móvil, abre en pestaña privada).
 
 ## 8. Primera prueba y errores típicos

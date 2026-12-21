@@ -2,7 +2,7 @@
 // Usa lo que define js/script.js (CATEGORIES, state, parseLine, buildWordsJson, parseWordsData, applyCategories, buildCatGrid…).
 const Editor = (function () {
 'use strict';
-const KEY = 'impostor.lista.v1', PAGE = 40, MAX_UNDO = 25;
+const KEY = 'impostor.lista.v2', KEY_V1 = 'impostor.lista.v1', PAGE = 40, PAGE_BUSCAR = 10, MAX_AUTO = 8, MAX_UNDO = 25;
 const undo = [], abiertas = new Set(), pagina = {}, abiertasM = new Set(['palabras']), pistasAbiertas = new Set(), soloSin = new Set();
 let vista = 'palabras';
 let guardarT = null;
@@ -13,42 +13,127 @@ function partir(w) { const m = String(w).match(/^(.*?)\s*\((.+)\)\s*$/); return 
 const unir = (p, d) => d ? p + ' (' + d + ')' : p;
 const clave = w => imgNorm(partir(w).p);
 function ls(fn) { try { return fn(localStorage); } catch (e) { return null; } }
-function firmaSerie() { const e = document.getElementById('palabras-json'); let h = 5381; const t = e ? e.textContent : ''; for (let i = 0; i < t.length; i++) h = ((h << 5) + h + t.charCodeAt(i)) | 0; return String(h); }
+const hash = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h << 5) + h + t.charCodeAt(i)) | 0; return String(h); };
+let _firma = null;
+function firmaSerie() { if (_firma === null) _firma = hash(JSON.stringify(window.PALABRAS_SERIE || null)); return _firma; }
+const copia = o => JSON.parse(JSON.stringify(o));
+
+// ---------- diferencias con la lista de serie ----------
+// Se guardan solo los cambios del usuario, no la lista entera: así, cuando la lista de serie mejora, las novedades llegan y sus cambios siguen ahí.
+const IG = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const pregK = x => JSON.stringify([x.p, x.r, x.n, x.w || '']);
+const CAMPOS = ['name', 'blocked', 'noImages', 'image', 'pqDef'];
+const limpiaCat = c => ({ id: c.id, name: c.name, words: c.words.slice(), blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: copia(c.images || {}), pistas: copia(c.pistas || {}), preguntas: copia(c.preguntas || []), pqDef: !!c.pqDef, unsorted: false });
+function diferencias(base, cats) {
+  const d = { base: base.map(c => c.id), borradas: [], cats: {} };
+  base.forEach(b => { if (!cats.some(c => c.id === b.id)) d.borradas.push(b.id); });
+  cats.forEach(c0 => {
+    const c = limpiaCat(c0), b0 = base.find(x => x.id === c.id);
+    if (!b0) { d.cats[c.id] = { toda: c }; return; }
+    const b = limpiaCat(b0), o = {}, bw = new Set(b.words), cw = new Set(c.words);
+    const fuera = b.words.filter(w => !cw.has(w));
+    if (fuera.length * 2 > b.words.length) { d.cats[c.id] = { toda: c }; return; } // se parece poco a la de serie: es una lista propia
+    CAMPOS.forEach(k => { if (c[k] !== b[k]) (o.campos = o.campos || {})[k] = c[k]; });
+    if (!IG(c.images, b.images)) o.images = c.images;
+    if (fuera.length) o.quita = fuera;
+    const nuevas = c.words.filter(w => !bw.has(w)); if (nuevas.length) o.pon = nuevas;
+    if (!IG(b.words.filter(w => cw.has(w)).concat(nuevas), c.words)) o.orden = c.words;
+    const pp = {}, pq = [];
+    Object.keys(c.pistas).forEach(k => { if (!tiene(b.pistas, k) || !IG(b.pistas[k], c.pistas[k])) pp[k] = c.pistas[k]; });
+    Object.keys(b.pistas).forEach(k => { if (!tiene(c.pistas, k)) pq.push(k); });
+    if (Object.keys(pp).length) o.pistasPon = pp; if (pq.length) o.pistasQuita = pq;
+    const bp = new Set(b.preguntas.map(pregK)), cp = new Set(c.preguntas.map(pregK));
+    const gq = b.preguntas.map(pregK).filter(k => !cp.has(k)), gp = c.preguntas.filter(x => !bp.has(pregK(x)));
+    if (gq.length) o.pregQuita = gq; if (gp.length) o.pregPon = gp;
+    if (Object.keys(o).length) d.cats[c.id] = o;
+  });
+  const orden = cats.map(c => c.id); if (!IG(orden, base.map(c => c.id).filter(id => orden.includes(id)).concat(orden.filter(id => !base.some(b => b.id === id))))) d.orden = orden;
+  return d;
+}
+const ordenarComo = (l, orden, k) => { const pos = new Map(orden.map((x, i) => [x, i])); return l.map((x, i) => [pos.has(k(x)) ? pos.get(k(x)) : 1e6 + i, x]).sort((a, b) => a[0] - b[0]).map(x => x[1]); };
+function aplicarDiferencias(base, d) {
+  const propia = d.borradas.length * 2 > d.base.length; // quitó más de la mitad de las categorías: no se le añaden categorías nuevas de serie
+  let out = [];
+  base.forEach(b0 => {
+    if (d.borradas.includes(b0.id) || (propia && !d.base.includes(b0.id))) return;
+    const o = d.cats[b0.id]; if (o && o.toda) { out.push(limpiaCat(o.toda)); return; }
+    const c = limpiaCat(b0); out.push(c); if (!o) return;
+    Object.assign(c, o.campos || {}); if (o.images) c.images = copia(o.images);
+    if (o.quita) { const q0 = new Set(o.quita); c.words = c.words.filter(w => !q0.has(w)); }
+    if (o.pon) { const ya = new Set(c.words); c.words = c.words.concat(o.pon.filter(w => !ya.has(w))); }
+    if (o.orden) c.words = ordenarComo(c.words, o.orden, w => w);
+    (o.pistasQuita || []).forEach(k => { delete c.pistas[k]; }); Object.assign(c.pistas, copia(o.pistasPon || {}));
+    if (o.pregQuita) { const q0 = new Set(o.pregQuita); c.preguntas = c.preguntas.filter(x => !q0.has(pregK(x))); }
+    if (o.pregPon) { const ya = new Set(c.preguntas.map(x => norm(x.p))); c.preguntas = c.preguntas.concat(copia(o.pregPon.filter(x => !ya.has(norm(x.p))))); }
+  });
+  Object.keys(d.cats).forEach(id => { if (d.cats[id].toda && !out.some(c => c.id === id)) out.push(limpiaCat(d.cats[id].toda)); });
+  if (d.orden) out = ordenarComo(out, d.orden, c => c.id);
+  return out;
+}
+// Comparación completa sin depender del orden de pistas y preguntas (para comprobar que lo guardado se recupera igual).
+const resumen = cats => JSON.stringify(cats.map(c => { const x = limpiaCat(c); x.pistas = Object.keys(x.pistas).sort().map(k => [k, x.pistas[k]]); x.images = Object.keys(x.images).sort().map(k => [k, x.images[k]]); x.preguntas = x.preguntas.map(pregK).sort(); return x; }));
 
 // ---------- guardado en el navegador ----------
-function guardar() {
-  clearTimeout(guardarT);
-  guardarT = setTimeout(() => {
-    const ok = ls(s => { s.setItem(KEY, JSON.stringify({ firma: firmaSerie(), t: Date.now(), json: buildWordsJson() })); return true; });
-    estado(ok ? 'Guardado en este navegador ✓' : 'No se pudo guardar en el navegador (sin espacio o bloqueado).');
-  }, 400);
+function paquete() {
+  const mis = Misiones.personalizadas() ? Misiones.get() : null, base = categoriasDeSerie();
+  if (base.length) { const dif = diferencias(base, CATEGORIES); if (resumen(aplicarDiferencias(base, dif)) === resumen(CATEGORIES)) return { v: 2, t: Date.now(), dif, mis }; }
+  return { v: 2, t: Date.now(), firma: firmaSerie(), json: buildWordsJson() }; // red de seguridad: la lista entera
 }
-function olvidar() { ls(s => s.removeItem(KEY)); estado(''); }
+function guardarYa() {
+  clearTimeout(guardarT); guardarT = null;
+  const ok = ls(s => { s.setItem(KEY, JSON.stringify(paquete())); return true; });
+  estado(ok ? 'Guardado en este navegador ✓' : 'No se pudo guardar en el navegador (sin espacio o bloqueado).'); botonNovedades();
+}
+function guardar() { clearTimeout(guardarT); guardarT = setTimeout(guardarYa, 400); }
+window.addEventListener('pagehide', () => { if (guardarT) guardarYa(); }); // no perder el último cambio al cerrar
+function olvidar() { clearTimeout(guardarT); guardarT = null; ls(s => { s.removeItem(KEY); s.removeItem(KEY_V1); }); estado(''); botonNovedades(); }
 function estado(txt) { const b = q('archivo-lista-estado'); if (b) b.textContent = txt || ''; }
 function cargarGuardada() {
-  const raw = ls(s => s.getItem(KEY)); if (!raw) return false;
+  const raw = ls(s => s.getItem(KEY)); if (!raw) return cargarV1();
   try {
-    const d = JSON.parse(raw), r = parseWordsData(JSON.parse(d.json), { dedupe: false });
-    // Listas guardadas antes de las pistas (versión < 3): se les añaden las pistas de la lista de serie (solo esta vez).
-    if (!(JSON.parse(d.json).version >= 3)) completarPistasDeSerie(r.categories);
-    completarPreguntasDeSerie(r.categories); // las preguntas son de serie (no se editan aquí): las listas guardadas antes de que existieran las reciben
-
-    applyCategories(r.categories);
-    Misiones.set(r.misiones || null);
-    const b = q('archivo-lista-estado');
-    if (b) b.textContent = 'Usando tu lista guardada en este navegador' + (d.firma !== firmaSerie() ? ' (la lista de serie ha cambiado desde entonces: pulsa «Restaurar lista de serie» para usar la nueva)' : '') + '.';
+    const d = JSON.parse(raw);
+    if (d.dif) { applyCategories(aplicarDiferencias(categoriasDeSerie(), d.dif)); Misiones.set(d.mis || null); }
+    else { const r = parseWordsData(JSON.parse(d.json), { dedupe: false }); applyCategories(r.categories); Misiones.set(r.misiones || null); }
+    estado('Usando la lista de serie con tus cambios, guardados en este navegador.');
     return true;
-  } catch (e) { olvidar(); return false; }
+  } catch (e) { console.error('Lista guardada no válida:', e); ls(s => { s.setItem(KEY + '.error', raw); s.removeItem(KEY); }); return false; } // se aparta, no se borra
+}
+// Listas guardadas por versiones anteriores (la lista entera). No se tocan: si algo va mal, siguen ahí.
+function cargarV1() {
+  const raw = ls(s => s.getItem(KEY_V1)); if (!raw) return false;
+  try {
+    const d = JSON.parse(raw), json = JSON.parse(d.json), r = parseWordsData(json, { dedupe: false }), serie = categoriasDeSerie(), P = window.PARCHE_SERIE_ANTERIOR;
+    if (!(json.version >= 3)) completarPistasDeSerie(r.categories); // anteriores a las pistas
+    completarPreguntasDeSerie(r.categories); // anteriores a las preguntas
+    let cats = r.categories;
+    // Guardada con la lista de serie inmediatamente anterior: se separan los cambios del usuario y se aplican sobre la nueva.
+    if (P && d.firma === P.anterior && firmaSerie() === P.actual) cats = aplicarDiferencias(serie, diferencias(aplicarDiferencias(serie, P.dif), r.categories));
+    applyCategories(cats); Misiones.set(r.misiones || null); guardarYa();
+    estado('Usando tu lista guardada en este navegador.');
+    return true;
+  } catch (e) { console.error('Lista guardada no válida:', e); return false; }
+}
+// Lo que hay en la lista de serie y no en la del usuario (también lo que haya quitado a propósito).
+function faltanDeSerie() { let n = 0; categoriasDeSerie().forEach(s => { const c = CATEGORIES.find(x => x.id === s.id), ya = new Set(c ? c.words.map(clave) : []); s.words.forEach(w => { if (!ya.has(clave(w))) n++; }); }); return n; }
+function botonNovedades() { const b = q('btn-add-serie'); if (!b) return; const n = faltanDeSerie(); b.style.display = n ? '' : 'none'; b.textContent = '＋ Añadir las ' + n + ' palabras de serie que no tienes'; }
+function anadirDeSerie() {
+  if (!confirm('Se añadirán las palabras, pistas y preguntas de la lista de serie que no tienes, incluidas las que hayas quitado. No se borra nada tuyo y se puede deshacer con ↶. ¿Seguir?')) return;
+  snap(); let n = 0;
+  categoriasDeSerie().forEach(s => {
+    const c = CATEGORIES.find(x => x.id === s.id);
+    if (!c) { CATEGORIES.push(limpiaCat(s)); n += s.words.length; if (!s.blocked) state.selectedCats.add(s.id); return; }
+    const ya = new Set(c.words.map(clave)); s.words.forEach(w => { if (!ya.has(clave(w))) { ya.add(clave(w)); c.words.push(w); n++; } });
+    const pr = new Set((c.preguntas || []).map(x => norm(x.p))); c.preguntas = (c.preguntas || []).concat(copia(s.preguntas.filter(x => !pr.has(norm(x.p)))));
+  });
+  completarPistasDeSerie(CATEGORIES); cambio({ grid: true }); render(); aviso(n + ' palabras añadidas.');
 }
 
 // Copia a las categorías (mismo id) las pistas de serie que les falten, para palabras que existan en ellas.
 function completarPistasDeSerie(cats) {
-  const el = document.getElementById('palabras-json'); if (!el) return;
-  let serie; try { serie = parseWordsData(JSON.parse(el.textContent), { dedupe: false }).categories; } catch (e) { return; }
-  serie.forEach(sc => {
+  categoriasDeSerie().forEach(sc => {
     const c = cats.find(x => x.id === sc.id); if (!c) return;
     const claves = new Set(c.words.map(pistaClave)); c.pistas = c.pistas || {};
-    Object.keys(sc.pistas || {}).forEach(k => { if (claves.has(k) && !tiene(c.pistas, k)) c.pistas[k] = sc.pistas[k]; });
+    Object.keys(sc.pistas || {}).forEach(k => { if (claves.has(k) && !tiene(c.pistas, k)) c.pistas[k] = copia(sc.pistas[k]); });
   });
 }
 // Una palabra «tiene pista propia» si hay texto global o al menos un nivel con texto.
@@ -76,16 +161,16 @@ function render() {
   if (vista === 'misiones') { renderMisiones(); return; }
   if (vista === 'preguntas') { renderPreguntas(); return; }
   const lista = q('editor-list'), f = norm(q('editor-search').value); lista.innerHTML = '';
-  let visibles = 0;
+  let visibles = 0, autos = 0;
   CATEGORIES.forEach((cat, ci) => {
     const coincideCat = !f || norm(cat.name).includes(f);
     const coincidePal = !!f && cat.words.some(w => norm(w).includes(f));
     if (f && !coincideCat && !coincidePal) return;
     visibles++;
-    const card = el('div', 'cat-card' + (abiertas.has(cat.id) || (f && coincidePal && !coincideCat) ? ' open' : ''));
+    const card = el('div', 'cat-card' + (abiertas.has(cat.id) || (f && coincidePal && !coincideCat && autos++ < MAX_AUTO) ? ' open' : ''));
     const h = el('div', 'cat-card-header');
     h.append(el('span', 'cat-card-name', cat.name), el('span', 'cat-card-count', (cat.blocked ? '🔒 ' : '') + (cat.noImages ? '🚫🖼 ' : '') + cat.words.length + (cat.words.some(w => tienePista(cat, w)) ? ' · 💡' + cat.words.filter(w => tienePista(cat, w)).length : '')));
-    h.appendChild(el('span', 'cat-card-chevron', '▼'));
+    h.appendChild(el('span', 'cat-card-chevron', '▼')); accesible(h);
     h.addEventListener('click', () => { if (abiertas.has(cat.id)) abiertas.delete(cat.id); else abiertas.add(cat.id); render(); });
     card.appendChild(h);
     if (card.classList.contains('open')) { const b = el('div', 'cat-card-body'); cuerpo(b, ci, f); card.appendChild(b); }
@@ -96,6 +181,7 @@ function render() {
 function interruptor(texto, ayuda, on, fn) {
   const row = el('div', 'toggle-row'), lab = el('div', 'toggle-label', texto), sw = el('div', 'switch' + (on ? ' on' : ''));
   if (ayuda) lab.appendChild(el('small', '', ayuda));
+  accesible(sw, 'switch'); sw.setAttribute('aria-label', texto); sw.setAttribute('aria-checked', on ? 'true' : 'false');
   sw.addEventListener('click', () => { const v = !sw.classList.contains('on'); sw.classList.toggle('on', v); fn(v); });
   row.append(lab, sw); return row;
 }
@@ -136,10 +222,10 @@ function cuerpo(b, ci, f) {
   // palabras
   b.appendChild(interruptor('Solo palabras sin pista', 'Para ver qué palabras aún no tienen pista propia (' + cat.words.filter(w => !tienePista(cat, w)).length + ')', soloSin.has(cat.id), v => { if (v) soloSin.add(cat.id); else soloSin.delete(cat.id); pagina[cat.id] = PAGE; render(); }));
   const idx = cat.words.map((w, i) => i).filter(i => (!f || norm(cat.words[i]).includes(f) || norm(cat.name).includes(f)) && !(soloSin.has(cat.id) && tienePista(cat, cat.words[i])));
-  const lim = pagina[cat.id] || PAGE, ver = idx.slice(0, lim);
+  const kpg = f ? 'B|' + cat.id : cat.id, lim = pagina[kpg] || (f ? PAGE_BUSCAR : PAGE), ver = idx.slice(0, lim);
   b.appendChild(el('div', 'section-title', 'Palabras (' + idx.length + ')')).style.marginTop = '14px';
   ver.forEach(i => b.appendChild(fila(cat, ci, i, rep)));
-  if (idx.length > ver.length) { const m = el('button', 'btn-secondary btn-ghost', 'Mostrar más (' + (idx.length - ver.length) + ' restantes)'); m.addEventListener('click', () => { pagina[cat.id] = lim + PAGE; render(); }); b.appendChild(m); }
+  if (idx.length > ver.length) { const m = el('button', 'btn-secondary btn-ghost', 'Mostrar más (' + (idx.length - ver.length) + ' restantes)'); m.addEventListener('click', () => { pagina[kpg] = lim + PAGE; render(); }); b.appendChild(m); }
   const del = el('button', 'btn-del-cat-body', '🗑 Eliminar categoría'); del.style.cssText = 'margin:14px 0 0;width:100%;';
   del.addEventListener('click', () => { if (!confirm('¿Eliminar la categoría «' + cat.name + '»? Se puede deshacer con ↶.')) return; snap(); state.selectedCats.delete(cat.id); CATEGORIES.splice(ci, 1); abiertas.delete(cat.id); cambio({ grid: true }); render(); });
   b.appendChild(del);
@@ -228,7 +314,7 @@ function renderMisiones() {
     const items = M[k], visibles = items.map((t, i) => i).filter(i => !f || norm(items[i]).includes(f));
     if (f && !visibles.length) return;
     const card = el('div', 'cat-card' + (abiertasM.has(k) || f ? ' open' : ''));
-    const h = el('div', 'cat-card-header'); h.append(el('span', 'cat-card-name', titulo), el('span', 'cat-card-count', String(items.length)), el('span', 'cat-card-chevron', '▼'));
+    const h = el('div', 'cat-card-header'); h.append(el('span', 'cat-card-name', titulo), el('span', 'cat-card-count', String(items.length)), el('span', 'cat-card-chevron', '▼')); accesible(h);
     h.addEventListener('click', () => { if (abiertasM.has(k)) abiertasM.delete(k); else abiertasM.add(k); render(); }); card.appendChild(h);
     if (card.classList.contains('open')) {
       const b = el('div', 'cat-card-body'); b.style.padding = '12px';
@@ -261,16 +347,16 @@ function renderPreguntas() {
   const lista = q('editor-list'), f = norm(q('editor-search').value); lista.innerHTML = '';
   const info = el('div', 'on-msg', 'Preguntas de la modalidad 🎤 Preguntas. Cada palabra puede tener hasta tres, una por nivel (lo difícil que es colar un farol). Toca una palabra para escribir sus preguntas; borra el texto para quitar una. Deben ser curiosidades poco conocidas: el preguntador no ve la respuesta.');
   info.style.marginBottom = '10px'; lista.appendChild(info);
-  let vis = 0;
+  let vis = 0, autos = 0;
   CATEGORIES.forEach(cat => {
     const pr = cat.preguntas || [], okCat = !f || norm(cat.name).includes(f);
     const okAlgo = !!f && (cat.words.some(w => norm(w).includes(f)) || pr.some(x => norm(x.p).includes(f) || norm(x.r).includes(f)));
     if (f && !okCat && !okAlgo) return;
     vis++;
     const conP = new Set(pr.map(x => palabraDePregunta(cat, x)).filter(Boolean));
-    const card = el('div', 'cat-card' + (abiertasP.has(cat.id) || (f && okAlgo && !okCat) ? ' open' : ''));
+    const card = el('div', 'cat-card' + (abiertasP.has(cat.id) || (f && okAlgo && !okCat && autos++ < MAX_AUTO) ? ' open' : ''));
     const h = el('div', 'cat-card-header');
-    h.append(el('span', 'cat-card-name', cat.name), el('span', 'cat-card-count', '🎤 ' + pr.length + (pr.length ? ' · ' + conP.size + '/' + cat.words.length : '')), el('span', 'cat-card-chevron', '▼'));
+    h.append(el('span', 'cat-card-name', cat.name), el('span', 'cat-card-count', '🎤 ' + pr.length + (pr.length ? ' · ' + conP.size + '/' + cat.words.length : '')), el('span', 'cat-card-chevron', '▼')); accesible(h);
     h.addEventListener('click', () => { alternar(abiertasP, cat.id); render(); });
     card.appendChild(h);
     if (card.classList.contains('open')) { const b = el('div', 'cat-card-body'); b.style.padding = '12px'; cuerpoPreguntas(b, cat, f); card.appendChild(b); }
@@ -289,7 +375,7 @@ function cuerpoPreguntas(b, cat, f) {
     if (soloSinP.has(cat.id) && mias.length) return false;
     return !f || norm(cat.name).includes(f) || norm(w).includes(f) || mias.some(x => norm(x.p).includes(f) || norm(x.r).includes(f));
   });
-  const kp = 'P|' + cat.id, lim = pagina[kp] || PAGE, ver = idx.slice(0, lim);
+  const kp = (f ? 'BP|' : 'P|') + cat.id, lim = pagina[kp] || (f ? PAGE_BUSCAR : PAGE), ver = idx.slice(0, lim);
   b.appendChild(el('div', 'section-title', 'Palabras (' + idx.length + ')')).style.marginTop = '14px';
   ver.forEach(i => b.appendChild(filaPregunta(cat, cat.words[i], porPal[pistaClave(cat.words[i])] || [])));
   if (idx.length > ver.length) { const m = el('button', 'btn-secondary btn-ghost', 'Mostrar más (' + (idx.length - ver.length) + ' restantes)'); m.addEventListener('click', () => { pagina[kp] = lim + PAGE; render(); }); b.appendChild(m); }
@@ -311,7 +397,7 @@ function selectNivel(v) { const s = el('select', 'field-inp'); NIVELES_P.forEach
 // Una palabra: nombre + F M D (los niveles que ya tienen pregunta). Al tocarla se abren las tres cajas.
 function filaPregunta(cat, w, mias) {
   const k = pistaClave(w), box = el('div', 'ed-word'), clavePanel = cat.id + '|' + k, limpia = partir(w).p;
-  const r1 = el('div', 'ed-row ed-preg-head'); r1.setAttribute('role', 'button');
+  const r1 = el('div', 'ed-row ed-preg-head'); accesible(r1);
   const pills = el('div', 'ed-preg-pills');
   NIVELES_P.forEach(([n, t]) => { const on = mias.some(x => x.n === n), pl = el('span', 'ed-preg-pill' + (on ? ' on' : ''), t.charAt(0)); pl.title = t + (on ? ': tiene pregunta' : ': sin pregunta'); pills.appendChild(pl); });
   r1.append(el('div', 'ed-preg-pal', limpia), pills); box.appendChild(r1);
@@ -381,7 +467,9 @@ function nueva() {
 // ---------- pantalla ----------
 function enlazar() {
   q('editor-undo').addEventListener('click', deshacer);
-  q('editor-search').addEventListener('input', render);
+  let buscarT = null;
+  q('editor-search').addEventListener('input', () => { clearTimeout(buscarT); buscarT = setTimeout(() => { Object.keys(pagina).forEach(k => { if (/^BP?\|/.test(k)) delete pagina[k]; }); render(); }, 200); });
+  q('btn-add-serie').addEventListener('click', anadirDeSerie); botonNovedades();
   q('editor-new-btn').addEventListener('click', nueva);
   q('editor-undo').disabled = true;
   q('editor-tab-pal').addEventListener('click', () => { vista = 'palabras'; q('editor-search').value = ''; render(); });
@@ -400,16 +488,17 @@ function persistencia() {
 cargarGuardada();
 enlazar();
 persistencia();
-// Fusiona categorías recibidas (por QR/enlace): si ya existe una con el mismo nombre se le añaden las palabras nuevas; si no, se crea.
+// La misma categoría aunque uno de los dos tenga la lista con los nombres antiguos (el identificador no cambia).
+const mismaCat = c => CATEGORIES.find(x => norm(x.name) === norm(c.name)) || CATEGORIES.find(x => x.id === c.id);
+// Fusiona categorías recibidas (por QR/enlace): si ya existe la misma se le añaden las palabras nuevas; si no, se crea.
 function fusionar(cats, mis) {
   // El QR solo trae las pistas propias: en las categorías que aún no tienes se completan con las de serie (no pisa lo recibido ni resucita pistas que quitaste).
-  completarPistasDeSerie(cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name))));
+  completarPistasDeSerie(cats.filter(c => !mismaCat(c)));
   // El QR solo lleva las preguntas propias: en las categorías nuevas se suman a las de serie.
-  const serieP = preguntasDeSerie();
-  cats.filter(c => !CATEGORIES.some(x => norm(x.name) === norm(c.name))).forEach(c => { const ya = new Set((c.preguntas || []).map(x => norm(x.p))); c.preguntas = (serieP[c.id] || []).filter(x => !ya.has(norm(x.p))).map(x => Object.assign({}, x)).concat(c.preguntas || []); });
+  cats.filter(c => !mismaCat(c)).forEach(c => { const ya = new Set((c.preguntas || []).map(x => norm(x.p))); c.preguntas = preguntasDeSerie(c.id).filter(x => !ya.has(norm(x.p))).map(x => Object.assign({}, x)).concat(c.preguntas || []); });
   snap(); let nuevas = 0, palabras = 0, misiones = 0;
   cats.forEach(c => {
-    let dest = CATEGORIES.find(x => norm(x.name) === norm(c.name));
+    let dest = mismaCat(c);
     if (!dest) {
       let id = c.id || 'IMPORTADA'; while (CATEGORIES.some(x => x.id === id)) id += '_';
       dest = { id, name: c.name, words: [], blocked: !!c.blocked, noImages: !!c.noImages, image: c.image || '', images: Object.assign({}, c.images || {}), pistas: {}, preguntas: (c.preguntas || []).slice(), unsorted: false };
@@ -430,5 +519,5 @@ function fusionar(cats, mis) {
   cambio({ grid: true }); render();
   return { nuevas, palabras, misiones };
 }
-return { guardar, olvidar, render, fusionar };
+return { guardar, olvidar, render, fusionar, _diferencias: diferencias, _aplicar: aplicarDiferencias, _resumen: resumen, _firma: firmaSerie, _hash: hash };
 })();

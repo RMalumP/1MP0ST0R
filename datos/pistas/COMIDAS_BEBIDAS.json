@@ -1,6 +1,6 @@
 {
   "id": "COMIDAS_BEBIDAS",
-  "name": "COMIDAS BEBIDAS",
+  "name": "COMIDAS_BEBIDAS",
   "words": [
     {
       "word": "Pizza (Italia)",
@@ -573,7 +573,7 @@
     {
       "word": "Mate (Argentina/Uruguay/Paraguay/Brasil)",
       "hints": [
-        "Infusión de yerba mate en un recipiente.",
+        "Infusión típica de Argentina y Uruguay que se comparte en una calabaza.",
         "Se bebe con bombilla.",
         "Su nombre es quechua; es símbolo de amistad en el Cono Sur."
       ]

@@ -1,6 +1,6 @@
 # Formato de las preguntas (modalidad «Preguntas»)
 
-Cada archivo `datos/preguntas/<ID>.json` contiene las preguntas de **una** categoría ya existente en `index.html`
+Cada archivo `datos/preguntas/<ID>.json` contiene las preguntas de **una** categoría ya existente en `js/palabras.js`
 (el `id` debe coincidir con el de la categoría, p. ej. `ANIMALES`).
 Una categoría puede repartirse en varios archivos (`ANIMALES.json`, `ANIMALES__t3a.json`…): la herramienta los suma en orden y comprueba los repetidos entre todos.
 
@@ -49,15 +49,15 @@ Reparto objetivo: un tercio de cada nivel.
 - También se pueden escribir y editar desde la app: **Editar listas → 🎤 Preguntas** (cada palabra muestra F · M · D con los niveles que ya tienen pregunta).
 - No se usan las pistas de la lista (lo que va entre paréntesis) como preguntas.
 - **Se reutilizan las palabras y categorías que ya existen**: siempre que se pueda, la respuesta es una palabra de la lista de esa categoría (escrita igual, sin lo que va entre paréntesis). Objetivo: al menos el 80 % enlazadas. Solo se usan categorías que ya existen.
-- Si la respuesta coincide con una palabra de la categoría, la herramienta la enlaza sola (campo `w` en `index.html`); si no, puede forzarse con `palabra`.
+- Si la respuesta coincide con una palabra de la categoría, la herramienta la enlaza sola (campo `w` en `js/palabras.js`); si no, puede forzarse con `palabra`.
 
 ## Cómo se incorporan al juego
 
 1. Comprueba sin escribir nada: `python3 tools/importar-preguntas.py datos/preguntas/*.json --solo-comprobar`
-2. Escribe en `index.html`: `python3 tools/importar-preguntas.py datos/preguntas/*.json`
+2. Escribe en `js/palabras.js`: `python3 tools/importar-preguntas.py datos/preguntas/*.json`
    (repetible; reemplaza el campo `"preguntas"` de cada categoría y no toca nada más).
 
-En `index.html` quedan así, dentro de cada categoría:
+En `js/palabras.js` quedan así, dentro de cada categoría:
 
 ```json
 "preguntas": [

@@ -83,14 +83,6 @@
       ]
     },
     {
-      "word": "Heidi (serie de montañas suizas)",
-      "hints": [
-        "Niña huérfana de la montaña, creada por la escritora suiza Johanna Spyri.",
-        "Vive con su abuelo en los Alpes y ayuda a sus vecinos.",
-        "Su primera novela se publicó en 1880."
-      ]
-    },
-    {
       "word": "Heidi (niña huérfana que vive con su abuelo)",
       "hints": [
         "Niña huérfana de la montaña, creada por la escritora suiza Johanna Spyri.",
@@ -184,14 +176,6 @@
         "Villano de la serie Mazinger Z, creador de robots malvados.",
         "Es el científico malvado que quiere dominar el mundo con sus robots.",
         "Tiene una base en una isla y lanza sus ataques desde allí."
-      ]
-    },
-    {
-      "word": "Mazinger Z (el robot de fotones)",
-      "hints": [
-        "Robot gigante japonés creado por Go Nagai en 1972.",
-        "Es una máquina de combate pilotada desde su cabina, con energía de fotones.",
-        "Fue el primero de una gran familia de máquinas creadas por Go Nagai."
       ]
     },
     {
@@ -325,7 +309,7 @@
     {
       "word": "Candy (niña pelirroja con pecas)",
       "hints": [
-        "Protagonista de la serie Candy Candy, huérfana pelirroja y pecosa.",
+        "Huérfana pecosa enamorada de Anthony y de Terry, en un anime de los setenta.",
         "Es una joven pecosa que estudia y vive aventuras en un colegio.",
         "Su personaje surgió de una novela de Kyoko Mizuki."
       ]
@@ -368,14 +352,6 @@
         "Amigo de Lulú en los cómics y dibujos animados de los años treinta.",
         "Es el compañero de juegos de la niña protagonista.",
         "Aparece como compañero de la protagonista en la serie."
-      ]
-    },
-    {
-      "word": "Mafalda (tira cómica animada argentina)",
-      "hints": [
-        "Niña argentina de tira cómica creada por Quino, muy preocupada por la paz.",
-        "Es una niña pequeña que critica el mundo de los adultos.",
-        "Su personaje nació en 1964 en la revista Primera Plana."
       ]
     },
     {
@@ -456,30 +432,6 @@
         "Perro pastor alemán de una serie de televisión de los años cincuenta en Estados Unidos.",
         "Es un animal valiente y leal que ayuda a un fuerte del oeste.",
         "Su serie se emitió en la década de 1950."
-      ]
-    },
-    {
-      "word": "Rintintín (perro valiente y leal)",
-      "hints": [
-        "Perro pastor alemán de una serie de televisión de los años cincuenta en Estados Unidos.",
-        "Es un animal valiente y leal que ayuda a un fuerte del oeste.",
-        "Su serie se emitió en la década de 1950."
-      ]
-    },
-    {
-      "word": "Corazón",
-      "hints": [
-        "Personaje de dibujos animados con un nombre de sentimiento.",
-        "Pertenece a una serie infantil de animación de carácter sentimental.",
-        "Su nombre se usa como personaje central en un programa de dibujos."
-      ]
-    },
-    {
-      "word": "valiente (personaje)",
-      "hints": [
-        "Personaje de dibujos animados de carácter valeroso.",
-        "Su nombre remite a un carácter que se enfrenta a los peligros.",
-        "Pertenece a una serie infantil de animación clásica."
       ]
     },
     {
@@ -691,14 +643,6 @@
       ]
     },
     {
-      "word": "Don Gato (Top Cat, Hanna-Barbera)",
-      "hints": [
-        "Gato callejero de la serie de Hanna-Barbera de los sesenta, líder de su banda.",
-        "Es el líder de un grupo de gatos callejeros en Nueva York.",
-        "Su serie se emitió en 1961 y se llamaba Top Cat en inglés."
-      ]
-    },
-    {
       "word": "Don Gato (gato callejero)",
       "hints": [
         "Gato callejero de la serie de Hanna-Barbera de los sesenta, líder de su banda.",
@@ -845,7 +789,7 @@
     {
       "word": "Jerry (ratón astuto)",
       "hints": [
-        "Ratón astuto de la serie Tom y Jerry, enemigo del gato.",
+        "Ratón astuto que siempre se escapa de Tom.",
         "Es un pequeño roedor listo que se libra de cada persecución.",
         "Es el protagonista de la serie de Hanna-Barbera."
       ]
@@ -872,22 +816,6 @@
         "Felino de dibujos animados de color rosa.",
         "Protagonista de cortos que empezaron en los años sesenta.",
         "Su música de presentación, de Henry Mancini, es muy reconocible."
-      ]
-    },
-    {
-      "word": "El inspector",
-      "hints": [
-        "Serie de dibujos animados de un detective.",
-        "Su protagonista tiene equipos inventados que usa para resolver casos.",
-        "Es una serie de animación de los años ochenta de tono cómico."
-      ]
-    },
-    {
-      "word": "Popeye (EE.UU.)",
-      "hints": [
-        "Marinero de dibujos animados que se fortalece comiendo espinacas.",
-        "Es un marinero que toma espinacas para ganar fuerza.",
-        "Su personaje nació en un cómic de Elzie Crisler Segar en 1929."
       ]
     },
     {
@@ -920,14 +848,6 @@
         "Amigo de Popeye, perezoso y muy aficionado a las hamburguesas.",
         "Es el compañero que siempre pide una hamburguesa y no la paga.",
         "Su frase habitual es que pagará el martes."
-      ]
-    },
-    {
-      "word": "Betty Boop (EE.UU., años 30)",
-      "hints": [
-        "Dibujos de los años treinta de una chica con falda corta y gran carisma.",
-        "Es una chica de dibujos de Estados Unidos de los años treinta.",
-        "Su personaje fue creado por Max Fleischer en 1930."
       ]
     },
     {
@@ -1005,7 +925,7 @@
     {
       "word": "Coyote (ingeniero fallido)",
       "hints": [
-        "Coyote torpe de los dibujos de Warner Bros que persigue al pájaro.",
+        "Persigue sin éxito al Correcaminos con inventos que siempre fallan.",
         "Es un can que siempre falla en sus trampas.",
         "Sus trampas son comprados en una tienda de la compañía Acme."
       ]
@@ -1283,14 +1203,6 @@
       ]
     },
     {
-      "word": "Los Snorkels (Snorks)",
-      "hints": [
-        "Seres azules de la serie de dibujos belgas, parientes de los pitufos.",
-        "Son criaturas del mar y primos de los pitufos.",
-        "Fueron creados por Peyo en los años ochenta."
-      ]
-    },
-    {
       "word": "Los Snorkels (bajo el agua)",
       "hints": [
         "Seres azules de la serie de dibujos belgas, parientes de los pitufos.",
@@ -1328,14 +1240,6 @@
         "Personaje de dibujos animados con un papel de guía.",
         "Enseña a los protagonistas a través de sus consejos y su experiencia.",
         "Es un personaje habitual en las series infantiles de animación."
-      ]
-    },
-    {
-      "word": "Pedro",
-      "hints": [
-        "Pastor joven de la montaña, amigo de Heidi y del mundo de los animales.",
-        "Cuida rebaños en los Alpes y acompaña a la protagonista en la montaña.",
-        "Es el primer compañero de la protagonista en la montaña."
       ]
     },
     {
@@ -1501,7 +1405,7 @@
     {
       "word": "Genio",
       "hints": [
-        "Genio de la lámpara en la película Aladdín, de Disney.",
+        "Ser azul que sale de la lámpara de Aladdín.",
         "Es el espíritu de la lámpara que concede tres deseos.",
         "Es un espíritu con gran sentido del humor en la película."
       ]

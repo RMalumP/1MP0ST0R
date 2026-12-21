@@ -131,7 +131,7 @@
       "nivel": "facil"
     },
     {
-      "pregunta": "¿Qué espejo muestra a quien se mira su deseo más profundo, y su nombre es «deseo» escrito al revés?",
+      "pregunta": "¿Qué objeto muestra a quien se mira en él su deseo más profundo, y su nombre es «deseo» escrito al revés?",
       "respuesta": "Espejo de Oesed",
       "nivel": "dificil",
       "nota": "En inglés, Erised es «desire» al revés."
@@ -178,13 +178,13 @@
       "nota": "picante"
     },
     {
-      "pregunta": "¿Qué tienda de varitas del Callejón Diagon dice estar abierta desde el año 382 a. C.?",
+      "pregunta": "¿Qué negocio del Callejón Diagon dice estar abierto desde el año 382 a. C.?",
       "respuesta": "Tienda de varitas de Ollivanders",
       "nivel": "dificil",
       "nota": "Cartel de la tienda en La piedra filosofal."
     },
     {
-      "pregunta": "¿Qué poción dejó a Hermione con bigotes, cola y orejas de gato tras un error de ingredientes?",
+      "pregunta": "¿Qué brebaje dejó a Hermione con bigotes, cola y orejas de gato tras un error de ingredientes?",
       "respuesta": "Poción multijugos",
       "nivel": "facil",
       "nota": "La cámara de los secretos: usó un pelo de gato."
@@ -204,7 +204,7 @@
       "nota": "Rowling lo relacionó con «abracadabra»."
     },
     {
-      "pregunta": "¿Qué escoba de competición llegó a Harry de forma anónima por Navidad y la envió su padrino?",
+      "pregunta": "¿Qué regalo de competición le llegó a Harry de forma anónima por Navidad, enviado por su padrino?",
       "respuesta": "Escoba Firebolt",
       "nivel": "dificil",
       "nota": "Sirius la envió (El prisionero de Azkaban)."
